@@ -2,7 +2,7 @@
   "id": "6471394316",
   "name": "invideo: AI Video Editor",
   "month": "202611",
-  "fetchedAt": "2026-11-30T12:21:30.483Z",
+  "fetchedAt": "2026-11-30T14:02:06.852Z",
   "storefronts": {
     "ae": {
       "currency": "AED",
@@ -38,6 +38,11 @@
           "amount": 229.99
         },
         {
+          "name": "Plus Monthly 1x",
+          "price": "AED 229.99",
+          "amount": 229.99
+        },
+        {
           "name": "Generative",
           "price": "AED 499.99",
           "amount": 499.99
@@ -48,17 +53,12 @@
           "amount": 99.99
         },
         {
-          "name": "Plus Monthly 1x",
-          "price": "AED 229.99",
-          "amount": 229.99
-        },
-        {
           "name": "Max Monthly 1x",
           "price": "AED 399.99",
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:13.324Z"
+      "fetchedAt": "2026-11-30T13:57:47.271Z"
     },
     "af": {
       "currency": "USD",
@@ -114,7 +114,7 @@
           "amount": 479.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:14.823Z"
+      "fetchedAt": "2026-11-30T13:57:48.795Z"
     },
     "ag": {
       "currency": "USD",
@@ -170,7 +170,7 @@
           "amount": 959.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:16.301Z"
+      "fetchedAt": "2026-11-30T13:57:50.247Z"
     },
     "ai": {
       "currency": "USD",
@@ -226,7 +226,7 @@
           "amount": 80
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:17.957Z"
+      "fetchedAt": "2026-11-30T13:57:51.739Z"
     },
     "al": {
       "currency": "USD",
@@ -282,7 +282,7 @@
           "amount": 149.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:19.294Z"
+      "fetchedAt": "2026-11-30T13:57:53.360Z"
     },
     "am": {
       "currency": "USD",
@@ -313,6 +313,11 @@
           "amount": 39
         },
         {
+          "name": "Max",
+          "price": "USD 69.99",
+          "amount": 69.99
+        },
+        {
           "name": "Ultra Monthly 1x",
           "price": "USD 100.00",
           "amount": 100
@@ -321,11 +326,6 @@
           "name": "Basic Monthly 1x",
           "price": "USD 10.00",
           "amount": 10
-        },
-        {
-          "name": "Max",
-          "price": "USD 69.99",
-          "amount": 69.99
         },
         {
           "name": "Extra Credits 50 1x",
@@ -338,7 +338,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:20.794Z"
+      "fetchedAt": "2026-11-30T13:57:54.830Z"
     },
     "ao": {
       "currency": "USD",
@@ -394,20 +394,20 @@
           "amount": 50
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:22.325Z"
+      "fetchedAt": "2026-11-30T13:57:56.325Z"
     },
     "ar": {
       "currency": "USD",
       "items": [
         {
-          "name": "Plus Monthly 1x",
-          "price": "USD 20.00",
-          "amount": 20
-        },
-        {
           "name": "Plus",
           "price": "USD 24.99",
           "amount": 24.99
+        },
+        {
+          "name": "Plus Monthly 1x",
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "Basic Monthly 1x",
@@ -430,11 +430,6 @@
           "amount": 59.99
         },
         {
-          "name": "Extra Credits 50 1x",
-          "price": "USD 50.00",
-          "amount": 50
-        },
-        {
           "name": "Basic Yearly 1x",
           "price": "USD 54.00",
           "amount": 54
@@ -445,12 +440,17 @@
           "amount": 9
         },
         {
-          "name": "Extra Credits 250 1x",
-          "price": "USD 250.00",
-          "amount": 250
+          "name": "Extra Credits 50 1x",
+          "price": "USD 50.00",
+          "amount": 50
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "USD 9.00",
+          "amount": 9
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:23.802Z"
+      "fetchedAt": "2026-11-30T13:57:57.927Z"
     },
     "at": {
       "currency": "EUR",
@@ -491,11 +491,6 @@
           "amount": 60
         },
         {
-          "name": "Plus Monthly 1x",
-          "price": "70,00 €",
-          "amount": 70
-        },
-        {
           "name": "Generative",
           "price": "129,99 €",
           "amount": 129.99
@@ -504,9 +499,14 @@
           "name": "Gen25 1x",
           "price": "29,00 €",
           "amount": 29
+        },
+        {
+          "name": "Plus Monthly 1x",
+          "price": "70,00 €",
+          "amount": 70
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:25.352Z"
+      "fetchedAt": "2026-11-30T13:57:59.281Z"
     },
     "au": {
       "currency": "AUD",
@@ -562,7 +562,7 @@
           "amount": 19
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:26.828Z"
+      "fetchedAt": "2026-11-30T13:58:00.803Z"
     },
     "az": {
       "currency": "USD",
@@ -603,14 +603,14 @@
           "amount": 10
         },
         {
-          "name": "Pro Monthly 1x",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
           "name": "Basic Monthly 1x",
           "price": "USD 10.00",
           "amount": 10
+        },
+        {
+          "name": "Pro Monthly 1x",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "Ads Pack 1x",
@@ -618,7 +618,7 @@
           "amount": 29
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:28.431Z"
+      "fetchedAt": "2026-11-30T13:58:02.310Z"
     },
     "ba": {
       "currency": "EUR",
@@ -639,14 +639,14 @@
           "amount": 29.99
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "10,00 €",
-          "amount": 10
-        },
-        {
           "name": "Plus and Generative mini pack",
           "price": "39,00 €",
           "amount": 39
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "10,00 €",
+          "amount": 10
         },
         {
           "name": "Pro Monthly 1x",
@@ -674,7 +674,7 @@
           "amount": 1199.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:29.762Z"
+      "fetchedAt": "2026-11-30T13:58:03.763Z"
     },
     "bb": {
       "currency": "USD",
@@ -730,7 +730,7 @@
           "amount": 599.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:31.290Z"
+      "fetchedAt": "2026-11-30T13:58:05.251Z"
     },
     "be": {
       "currency": "EUR",
@@ -739,6 +739,11 @@
           "name": "Plus",
           "price": "29,99 €",
           "amount": 29.99
+        },
+        {
+          "name": "Starter Monthly 1x",
+          "price": "22,00 €",
+          "amount": 22
         },
         {
           "name": "Plus Monthly 1x",
@@ -751,9 +756,9 @@
           "amount": 39
         },
         {
-          "name": "Starter Monthly 1x",
-          "price": "22,00 €",
-          "amount": 22
+          "name": "Max",
+          "price": "69,99 €",
+          "amount": 69.99
         },
         {
           "name": "Generative",
@@ -761,9 +766,9 @@
           "amount": 129.99
         },
         {
-          "name": "Max",
-          "price": "69,99 €",
-          "amount": 69.99
+          "name": "Plus Monthly 1x",
+          "price": "70,00 €",
+          "amount": 70
         },
         {
           "name": "Starter Monthly 1x",
@@ -779,14 +784,9 @@
           "name": "Ads Pack 1x",
           "price": "29,00 €",
           "amount": 29
-        },
-        {
-          "name": "Extra Credits 50 1x",
-          "price": "60,00 €",
-          "amount": 60
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:32.887Z"
+      "fetchedAt": "2026-11-30T13:58:06.776Z"
     },
     "bf": {
       "currency": "USD",
@@ -842,7 +842,7 @@
           "amount": 959.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:34.251Z"
+      "fetchedAt": "2026-11-30T13:58:08.263Z"
     },
     "bg": {
       "currency": "EUR",
@@ -888,17 +888,17 @@
           "amount": 29
         },
         {
-          "name": "Pro Monthly 1x",
-          "price": "35,00 €",
-          "amount": 35
-        },
-        {
           "name": "Basic Monthly 1x",
           "price": "10,00 €",
           "amount": 10
+        },
+        {
+          "name": "Pro Monthly 1x",
+          "price": "35,00 €",
+          "amount": 35
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:35.880Z"
+      "fetchedAt": "2026-11-30T13:58:09.798Z"
     },
     "bh": {
       "currency": "USD",
@@ -914,14 +914,19 @@
           "amount": 50
         },
         {
+          "name": "Plus and Generative mini pack",
+          "price": "$39.00",
+          "amount": 39
+        },
+        {
           "name": "Starter Monthly 1x",
           "price": "$22.00",
           "amount": 22
         },
         {
-          "name": "Plus and Generative mini pack",
-          "price": "$39.00",
-          "amount": 39
+          "name": "Plus Monthly 1x",
+          "price": "$70.00",
+          "amount": 70
         },
         {
           "name": "Plus Monthly 1x",
@@ -947,14 +952,9 @@
           "name": "Gen25 1x",
           "price": "$29.00",
           "amount": 29
-        },
-        {
-          "name": "Max Monthly 1x",
-          "price": "$100.00",
-          "amount": 100
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:37.266Z"
+      "fetchedAt": "2026-11-30T13:58:11.217Z"
     },
     "bj": {
       "currency": "USD",
@@ -1010,7 +1010,7 @@
           "amount": 1299.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:38.799Z"
+      "fetchedAt": "2026-11-30T13:58:12.814Z"
     },
     "bm": {
       "currency": "USD",
@@ -1066,7 +1066,7 @@
           "amount": 2799.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:40.390Z"
+      "fetchedAt": "2026-11-30T13:58:14.273Z"
     },
     "bn": {
       "currency": "USD",
@@ -1122,7 +1122,7 @@
           "amount": 239.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:41.793Z"
+      "fetchedAt": "2026-11-30T13:58:15.790Z"
     },
     "bo": {
       "currency": "USD",
@@ -1178,7 +1178,7 @@
           "amount": 2799.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:43.359Z"
+      "fetchedAt": "2026-11-30T13:58:17.276Z"
     },
     "br": {
       "currency": "BRL",
@@ -1209,14 +1209,14 @@
           "amount": 299.9
         },
         {
-          "name": "Basic Yearly 1x",
-          "price": "R$ 349,90",
-          "amount": 349.9
-        },
-        {
           "name": "Pro Monthly 1x",
           "price": "R$ 199,90",
           "amount": 199.9
+        },
+        {
+          "name": "Basic Yearly 1x",
+          "price": "R$ 349,90",
+          "amount": 349.9
         },
         {
           "name": "Extra Credits 50 1x",
@@ -1234,7 +1234,7 @@
           "amount": 599.9
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:44.888Z"
+      "fetchedAt": "2026-11-30T13:58:18.809Z"
     },
     "bs": {
       "currency": "USD",
@@ -1255,11 +1255,6 @@
           "amount": 9
         },
         {
-          "name": "Pro Monthly 1x",
-          "price": "USD 30.00",
-          "amount": 30
-        },
-        {
           "name": "Plus and Generative mini pack",
           "price": "USD 39.00",
           "amount": 39
@@ -1268,6 +1263,11 @@
           "name": "Gen25 1x",
           "price": "USD 29.00",
           "amount": 29
+        },
+        {
+          "name": "Pro Monthly 1x",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "Generative",
@@ -1290,7 +1290,7 @@
           "amount": 50
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:46.250Z"
+      "fetchedAt": "2026-11-30T13:58:20.297Z"
     },
     "bt": {
       "currency": "USD",
@@ -1346,7 +1346,7 @@
           "amount": 80
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:47.795Z"
+      "fetchedAt": "2026-11-30T13:58:21.803Z"
     },
     "bw": {
       "currency": "USD",
@@ -1402,20 +1402,20 @@
           "amount": 1099.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:49.208Z"
+      "fetchedAt": "2026-11-30T13:58:23.249Z"
     },
     "by": {
       "currency": "USD",
       "items": [
         {
-          "name": "Basic Monthly 1x",
-          "price": "USD 10.00",
-          "amount": 10
-        },
-        {
           "name": "Plus",
           "price": "USD 29.99",
           "amount": 29.99
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "USD 10.00",
+          "amount": 10
         },
         {
           "name": "Plus Monthly 1x",
@@ -1458,7 +1458,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:50.867Z"
+      "fetchedAt": "2026-11-30T13:58:24.711Z"
     },
     "bz": {
       "currency": "USD",
@@ -1514,7 +1514,7 @@
           "amount": 80
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:52.264Z"
+      "fetchedAt": "2026-11-30T13:58:26.430Z"
     },
     "ca": {
       "currency": "CAD",
@@ -1570,20 +1570,20 @@
           "amount": 149.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:53.833Z"
+      "fetchedAt": "2026-11-30T13:58:27.801Z"
     },
     "cd": {
       "currency": "USD",
       "items": [
         {
-          "name": "Plus",
-          "price": "USD 24.99",
-          "amount": 24.99
-        },
-        {
           "name": "Basic Monthly 1x",
           "price": "USD 9.00",
           "amount": 9
+        },
+        {
+          "name": "Plus",
+          "price": "USD 24.99",
+          "amount": 24.99
         },
         {
           "name": "Plus Monthly 1x",
@@ -1626,7 +1626,7 @@
           "amount": 50
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:55.306Z"
+      "fetchedAt": "2026-11-30T13:58:29.327Z"
     },
     "cg": {
       "currency": "USD",
@@ -1682,7 +1682,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:56.751Z"
+      "fetchedAt": "2026-11-30T13:58:30.776Z"
     },
     "ch": {
       "currency": "CHF",
@@ -1703,14 +1703,14 @@
           "amount": 18
         },
         {
-          "name": "Max",
-          "price": "CHF 60.00",
-          "amount": 60
-        },
-        {
           "name": "Starter Monthly 1x",
           "price": "CHF 18.00",
           "amount": 18
+        },
+        {
+          "name": "Max",
+          "price": "CHF 60.00",
+          "amount": 60
         },
         {
           "name": "Extra Credits 50 1x",
@@ -1718,14 +1718,14 @@
           "amount": 40
         },
         {
-          "name": "Plus Monthly 1x",
-          "price": "CHF 50.00",
-          "amount": 50
-        },
-        {
           "name": "Ads Pack 1x",
           "price": "CHF 20.00",
           "amount": 20
+        },
+        {
+          "name": "Plus Monthly 1x",
+          "price": "CHF 50.00",
+          "amount": 50
         },
         {
           "name": "Generative add-on 1x",
@@ -1738,7 +1738,7 @@
           "amount": 120
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:58.468Z"
+      "fetchedAt": "2026-11-30T13:58:32.369Z"
     },
     "ci": {
       "currency": "USD",
@@ -1759,19 +1759,14 @@
           "amount": 25
         },
         {
-          "name": "Extra Credits 50 1x",
-          "price": "60,00 $US",
-          "amount": 60
-        },
-        {
           "name": "Max",
           "price": "59,99 $US",
           "amount": 59.99
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "10,00 $US",
-          "amount": 10
+          "name": "Extra Credits 50 1x",
+          "price": "60,00 $US",
+          "amount": 60
         },
         {
           "name": "Ads Pack 1x",
@@ -1792,9 +1787,14 @@
           "name": "Gen25 1x",
           "price": "29,00 $US",
           "amount": 29
+        },
+        {
+          "name": "Generative add-on 1x",
+          "price": "14,00 $US",
+          "amount": 14
         }
       ],
-      "fetchedAt": "2026-11-29T11:17:59.874Z"
+      "fetchedAt": "2026-11-30T13:58:33.802Z"
     },
     "cl": {
       "currency": "CLP",
@@ -1815,17 +1815,22 @@
           "amount": 22990
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "$9.990",
-          "amount": 9990
-        },
-        {
           "name": "Plus and Generative mini pack",
           "price": "$39.990",
           "amount": 39990
         },
         {
           "name": "Max",
+          "price": "$59.990",
+          "amount": 59990
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "$9.990",
+          "amount": 9990
+        },
+        {
+          "name": "Basic Yearly 1x",
           "price": "$59.990",
           "amount": 59990
         },
@@ -1843,14 +1848,9 @@
           "name": "Generative add-on 1x",
           "price": "$12.990",
           "amount": 12990
-        },
-        {
-          "name": "Gen25 1x",
-          "price": "$29.990",
-          "amount": 29990
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:01.346Z"
+      "fetchedAt": "2026-11-30T13:58:35.303Z"
     },
     "cm": {
       "currency": "USD",
@@ -1861,14 +1861,14 @@
           "amount": 40
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "10,00 $US",
-          "amount": 10
-        },
-        {
           "name": "Plus",
           "price": "29,99 $US",
           "amount": 29.99
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "10,00 $US",
+          "amount": 10
         },
         {
           "name": "Plus Monthly 1x",
@@ -1906,7 +1906,7 @@
           "amount": 10
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:02.851Z"
+      "fetchedAt": "2026-11-30T13:58:36.897Z"
     },
     "cn": {
       "available": false,
@@ -1946,14 +1946,14 @@
           "amount": 39900
         },
         {
-          "name": "Basic Yearly 1x",
-          "price": "$ 249.900,00",
-          "amount": 249900
-        },
-        {
           "name": "Max",
           "price": "$ 349.900,00",
           "amount": 349900
+        },
+        {
+          "name": "Basic Yearly 1x",
+          "price": "$ 249.900,00",
+          "amount": 249900
         },
         {
           "name": "Pro Monthly 1x",
@@ -1966,7 +1966,7 @@
           "amount": 229900
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:05.837Z"
+      "fetchedAt": "2026-11-30T13:58:38.333Z"
     },
     "cr": {
       "currency": "USD",
@@ -1987,24 +1987,24 @@
           "amount": 35
         },
         {
-          "name": "Basic Yearly 1x",
-          "price": "USD 54.00",
-          "amount": 54
-        },
-        {
           "name": "Plus Monthly 1x",
           "price": "USD 20.00",
           "amount": 20
         },
         {
-          "name": "Pro Monthly 1x",
-          "price": "USD 30.00",
-          "amount": 30
+          "name": "Basic Yearly 1x",
+          "price": "USD 54.00",
+          "amount": 54
         },
         {
           "name": "Max",
           "price": "USD 59.99",
           "amount": 59.99
+        },
+        {
+          "name": "Pro Monthly 1x",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "Generative",
@@ -2022,7 +2022,7 @@
           "amount": 25
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:07.240Z"
+      "fetchedAt": "2026-11-30T13:58:39.818Z"
     },
     "cv": {
       "currency": "USD",
@@ -2078,7 +2078,7 @@
           "amount": 479.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:08.888Z"
+      "fetchedAt": "2026-11-30T13:58:41.290Z"
     },
     "cy": {
       "currency": "EUR",
@@ -2089,14 +2089,14 @@
           "amount": 29.99
         },
         {
-          "name": "Plus and Generative mini pack",
-          "price": "39,00 €",
-          "amount": 39
-        },
-        {
           "name": "Basic Monthly 1x",
           "price": "10,00 €",
           "amount": 10
+        },
+        {
+          "name": "Plus and Generative mini pack",
+          "price": "39,00 €",
+          "amount": 39
         },
         {
           "name": "Plus Monthly 1x",
@@ -2134,11 +2134,16 @@
           "amount": 60
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:10.279Z"
+      "fetchedAt": "2026-11-30T13:58:42.759Z"
     },
     "cz": {
       "currency": "CZK",
       "items": [
+        {
+          "name": "Extra Credits 50 1x",
+          "price": "1 290,00 Kč",
+          "amount": 1290
+        },
         {
           "name": "Plus",
           "price": "699,00 Kč",
@@ -2155,19 +2160,14 @@
           "amount": 499
         },
         {
-          "name": "Plus Monthly 1x",
-          "price": "1 490,00 Kč",
-          "amount": 1490
-        },
-        {
-          "name": "Extra Credits 50 1x",
-          "price": "1 290,00 Kč",
-          "amount": 1290
-        },
-        {
           "name": "Plus and Generative mini pack",
           "price": "999,00 Kč",
           "amount": 999
+        },
+        {
+          "name": "Plus Monthly 1x",
+          "price": "1 490,00 Kč",
+          "amount": 1490
         },
         {
           "name": "Max",
@@ -2190,7 +2190,7 @@
           "amount": 499
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:11.777Z"
+      "fetchedAt": "2026-11-30T13:58:44.285Z"
     },
     "de": {
       "currency": "EUR",
@@ -2201,17 +2201,17 @@
           "amount": 29.99
         },
         {
+          "name": "Starter Monthly 1x",
+          "price": "22,00 €",
+          "amount": 22
+        },
+        {
           "name": "Plus and Generative mini pack",
           "price": "39,00 €",
           "amount": 39
         },
         {
           "name": "Plus Monthly 1x",
-          "price": "22,00 €",
-          "amount": 22
-        },
-        {
-          "name": "Starter Monthly 1x",
           "price": "22,00 €",
           "amount": 22
         },
@@ -2246,7 +2246,7 @@
           "amount": 29
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:13.588Z"
+      "fetchedAt": "2026-11-30T13:58:45.791Z"
     },
     "dk": {
       "currency": "DKK",
@@ -2257,14 +2257,14 @@
           "amount": 199
         },
         {
-          "name": "Plus Monthly 1x",
-          "price": "179,00 kr",
-          "amount": 179
-        },
-        {
           "name": "Plus and Generative mini pack",
           "price": "299,00 kr",
           "amount": 299
+        },
+        {
+          "name": "Plus Monthly 1x",
+          "price": "179,00 kr",
+          "amount": 179
         },
         {
           "name": "Max",
@@ -2302,7 +2302,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:14.826Z"
+      "fetchedAt": "2026-11-30T13:58:47.246Z"
     },
     "dm": {
       "currency": "USD",
@@ -2358,7 +2358,7 @@
           "amount": 359.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:16.298Z"
+      "fetchedAt": "2026-11-30T13:58:48.768Z"
     },
     "do": {
       "currency": "USD",
@@ -2414,7 +2414,7 @@
           "amount": 12
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:17.892Z"
+      "fetchedAt": "2026-11-30T13:58:50.296Z"
     },
     "dz": {
       "currency": "USD",
@@ -2470,7 +2470,7 @@
           "amount": 107.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:19.444Z"
+      "fetchedAt": "2026-11-30T13:58:51.778Z"
     },
     "ec": {
       "currency": "USD",
@@ -2496,6 +2496,11 @@
           "amount": 20
         },
         {
+          "name": "Basic Monthly 1x",
+          "price": "USD 9.00",
+          "amount": 9
+        },
+        {
           "name": "Pro Monthly 1x",
           "price": "USD 30.00",
           "amount": 30
@@ -2504,11 +2509,6 @@
           "name": "Max",
           "price": "USD 59.99",
           "amount": 59.99
-        },
-        {
-          "name": "Basic Monthly 1x",
-          "price": "USD 9.00",
-          "amount": 9
         },
         {
           "name": "Basic Yearly 1x",
@@ -2526,7 +2526,7 @@
           "amount": 50
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:20.828Z"
+      "fetchedAt": "2026-11-30T13:58:53.356Z"
     },
     "ee": {
       "currency": "EUR",
@@ -2535,6 +2535,11 @@
           "name": "Plus",
           "price": "29,99 €",
           "amount": 29.99
+        },
+        {
+          "name": "Plus V4 Monthly 1x",
+          "price": "35,00 €",
+          "amount": 35
         },
         {
           "name": "Basic Monthly 1x",
@@ -2575,14 +2580,9 @@
           "name": "Max",
           "price": "69,99 €",
           "amount": 69.99
-        },
-        {
-          "name": "Gen25 1x",
-          "price": "29,00 €",
-          "amount": 29
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:22.466Z"
+      "fetchedAt": "2026-11-30T13:58:54.775Z"
     },
     "eg": {
       "currency": "EGP",
@@ -2608,6 +2608,11 @@
           "amount": 1999.99
         },
         {
+          "name": "Pro Monthly 1x",
+          "price": "EGP 1,499.99",
+          "amount": 1499.99
+        },
+        {
           "name": "Extra Credits 50 1x",
           "price": "EGP 2,499.99",
           "amount": 2499.99
@@ -2618,27 +2623,22 @@
           "amount": 1999.99
         },
         {
-          "name": "Pro Monthly 1x",
-          "price": "EGP 1,499.99",
-          "amount": 1499.99
+          "name": "Basic Monthly 1x",
+          "price": "EGP 499.99",
+          "amount": 499.99
         },
         {
-          "name": "Pro Monthly 1x",
-          "price": "EGP 1,499.99",
-          "amount": 1499.99
+          "name": "Max Monthly 1x",
+          "price": "EGP 4,999.99",
+          "amount": 4999.99
         },
         {
-          "name": "Generative",
-          "price": "EGP 5,999.99",
-          "amount": 5999.99
-        },
-        {
-          "name": "Gen25 1x",
-          "price": "EGP 1,299.99",
-          "amount": 1299.99
+          "name": "Basic Yearly 1x",
+          "price": "EGP 2,999.99",
+          "amount": 2999.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:23.739Z"
+      "fetchedAt": "2026-11-30T13:58:56.215Z"
     },
     "es": {
       "currency": "EUR",
@@ -2649,12 +2649,12 @@
           "amount": 29.99
         },
         {
-          "name": "Plus Monthly 1x",
+          "name": "Starter Monthly 1x",
           "price": "22,00 €",
           "amount": 22
         },
         {
-          "name": "Starter Monthly 1x",
+          "name": "Plus Monthly 1x",
           "price": "22,00 €",
           "amount": 22
         },
@@ -2669,6 +2669,11 @@
           "amount": 69.99
         },
         {
+          "name": "Plus Monthly 1x",
+          "price": "70,00 €",
+          "amount": 70
+        },
+        {
           "name": "Generative",
           "price": "129,99 €",
           "amount": 129.99
@@ -2679,22 +2684,17 @@
           "amount": 29
         },
         {
-          "name": "Starter Monthly 1x",
-          "price": "22,00 €",
-          "amount": 22
-        },
-        {
           "name": "Generative add-on 1x",
           "price": "14,00 €",
           "amount": 14
         },
         {
-          "name": "Plus Monthly 1x",
-          "price": "70,00 €",
-          "amount": 70
+          "name": "Starter Monthly 1x",
+          "price": "22,00 €",
+          "amount": 22
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:25.258Z"
+      "fetchedAt": "2026-11-30T13:58:57.755Z"
     },
     "fi": {
       "currency": "EUR",
@@ -2715,14 +2715,14 @@
           "amount": 39
         },
         {
-          "name": "Max Monthly 1x",
-          "price": "100,00 €",
-          "amount": 100
-        },
-        {
           "name": "Max",
           "price": "69,99 €",
           "amount": 69.99
+        },
+        {
+          "name": "Max Monthly 1x",
+          "price": "100,00 €",
+          "amount": 100
         },
         {
           "name": "Ads Pack 1x",
@@ -2750,7 +2750,7 @@
           "amount": 29
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:26.837Z"
+      "fetchedAt": "2026-11-30T13:58:59.306Z"
     },
     "fj": {
       "currency": "USD",
@@ -2761,11 +2761,6 @@
           "amount": 24.99
         },
         {
-          "name": "Ultra Monthly 1x",
-          "price": "USD 80.00",
-          "amount": 80
-        },
-        {
           "name": "Max",
           "price": "USD 59.99",
           "amount": 59.99
@@ -2774,6 +2769,11 @@
           "name": "Basic Monthly 1x",
           "price": "USD 9.00",
           "amount": 9
+        },
+        {
+          "name": "Ultra Monthly 1x",
+          "price": "USD 80.00",
+          "amount": 80
         },
         {
           "name": "Plus Monthly 1x",
@@ -2806,7 +2806,7 @@
           "amount": 394.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:28.281Z"
+      "fetchedAt": "2026-11-30T13:59:00.816Z"
     },
     "fm": {
       "currency": "USD",
@@ -2862,7 +2862,7 @@
           "amount": 159.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:29.755Z"
+      "fetchedAt": "2026-11-30T13:59:02.301Z"
     },
     "fr": {
       "currency": "EUR",
@@ -2918,7 +2918,7 @@
           "amount": 129.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:31.375Z"
+      "fetchedAt": "2026-11-30T13:59:03.809Z"
     },
     "ga": {
       "currency": "USD",
@@ -2974,7 +2974,7 @@
           "amount": 959.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:32.868Z"
+      "fetchedAt": "2026-11-30T13:59:05.328Z"
     },
     "gb": {
       "currency": "GBP",
@@ -2985,14 +2985,14 @@
           "amount": 24.99
         },
         {
-          "name": "Plus and Generative mini pack",
-          "price": "£35.00",
-          "amount": 35
-        },
-        {
           "name": "Plus Monthly 1x",
           "price": "£20.00",
           "amount": 20
+        },
+        {
+          "name": "Plus and Generative mini pack",
+          "price": "£35.00",
+          "amount": 35
         },
         {
           "name": "Max",
@@ -3030,7 +3030,7 @@
           "amount": 25
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:34.321Z"
+      "fetchedAt": "2026-11-30T13:59:06.737Z"
     },
     "gd": {
       "currency": "USD",
@@ -3086,7 +3086,7 @@
           "amount": 959.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:35.971Z"
+      "fetchedAt": "2026-11-30T13:59:08.283Z"
     },
     "ge": {
       "currency": "USD",
@@ -3102,16 +3102,6 @@
           "amount": 29.99
         },
         {
-          "name": "Basic Yearly 1x",
-          "price": "USD 69.00",
-          "amount": 69
-        },
-        {
-          "name": "Extra Credits 50 1x",
-          "price": "USD 60.00",
-          "amount": 60
-        },
-        {
           "name": "Plus Monthly 1x",
           "price": "USD 25.00",
           "amount": 25
@@ -3122,14 +3112,19 @@
           "amount": 39
         },
         {
+          "name": "Basic Yearly 1x",
+          "price": "USD 69.00",
+          "amount": 69
+        },
+        {
+          "name": "Extra Credits 50 1x",
+          "price": "USD 60.00",
+          "amount": 60
+        },
+        {
           "name": "Max",
           "price": "USD 69.99",
           "amount": 69.99
-        },
-        {
-          "name": "Pro Monthly 1x",
-          "price": "USD 40.00",
-          "amount": 40
         },
         {
           "name": "Basic Monthly 1x",
@@ -3137,12 +3132,17 @@
           "amount": 10
         },
         {
+          "name": "Pro Monthly 1x",
+          "price": "USD 40.00",
+          "amount": 40
+        },
+        {
           "name": "Ads Pack 1x",
           "price": "USD 29.00",
           "amount": 29
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:37.330Z"
+      "fetchedAt": "2026-11-30T13:59:09.801Z"
     },
     "gh": {
       "currency": "USD",
@@ -3178,14 +3178,14 @@
           "amount": 60
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "USD 10.00",
-          "amount": 10
-        },
-        {
           "name": "Ads Pack 1x",
           "price": "USD 29.00",
           "amount": 29
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "USD 10.00",
+          "amount": 10
         },
         {
           "name": "Generative",
@@ -3198,7 +3198,7 @@
           "amount": 29
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:38.857Z"
+      "fetchedAt": "2026-11-30T13:59:11.297Z"
     },
     "gm": {
       "currency": "USD",
@@ -3254,7 +3254,7 @@
           "amount": 394.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:40.289Z"
+      "fetchedAt": "2026-11-30T13:59:12.769Z"
     },
     "gr": {
       "currency": "EUR",
@@ -3265,12 +3265,12 @@
           "amount": 29.99
         },
         {
-          "name": "Plus Monthly 1x",
+          "name": "Starter Monthly 1x",
           "price": "22,00 €",
           "amount": 22
         },
         {
-          "name": "Starter Monthly 1x",
+          "name": "Plus Monthly 1x",
           "price": "22,00 €",
           "amount": 22
         },
@@ -3280,14 +3280,14 @@
           "amount": 39
         },
         {
-          "name": "Extra Credits 50 1x",
-          "price": "60,00 €",
-          "amount": 60
-        },
-        {
           "name": "Max",
           "price": "69,99 €",
           "amount": 69.99
+        },
+        {
+          "name": "Extra Credits 50 1x",
+          "price": "60,00 €",
+          "amount": 60
         },
         {
           "name": "Plus Monthly 1x",
@@ -3310,7 +3310,7 @@
           "amount": 129.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:41.777Z"
+      "fetchedAt": "2026-11-30T13:59:14.279Z"
     },
     "gt": {
       "currency": "USD",
@@ -3326,14 +3326,14 @@
           "amount": 35
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "USD 9.00",
-          "amount": 9
-        },
-        {
           "name": "Plus Monthly 1x",
           "price": "USD 20.00",
           "amount": 20
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "USD 9.00",
+          "amount": 9
         },
         {
           "name": "Generative",
@@ -3344,11 +3344,6 @@
           "name": "Max",
           "price": "USD 59.99",
           "amount": 59.99
-        },
-        {
-          "name": "Plus V4 Monthly 1x",
-          "price": "USD 30.00",
-          "amount": 30
         },
         {
           "name": "Generative add-on 1x",
@@ -3364,9 +3359,14 @@
           "name": "Ads Pack 1x",
           "price": "USD 25.00",
           "amount": 25
+        },
+        {
+          "name": "Extra Credits 50 1x",
+          "price": "USD 50.00",
+          "amount": 50
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:43.431Z"
+      "fetchedAt": "2026-11-30T13:59:15.756Z"
     },
     "gw": {
       "currency": "USD",
@@ -3422,7 +3422,7 @@
           "amount": 159.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:44.737Z"
+      "fetchedAt": "2026-11-30T13:59:17.306Z"
     },
     "gy": {
       "currency": "USD",
@@ -3478,7 +3478,7 @@
           "amount": 239.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:46.315Z"
+      "fetchedAt": "2026-11-30T13:59:18.823Z"
     },
     "hk": {
       "currency": "HKD",
@@ -3519,6 +3519,11 @@
           "amount": 88
         },
         {
+          "name": "Extra Credits 250 1x",
+          "price": "HK$ 1,888.00",
+          "amount": 1888
+        },
+        {
           "name": "Generative",
           "price": "HK$ 888.00",
           "amount": 888
@@ -3527,14 +3532,9 @@
           "name": "Extra Credits 50 1x",
           "price": "HK$ 388.00",
           "amount": 388
-        },
-        {
-          "name": "Gen25 1x",
-          "price": "HK$ 188.00",
-          "amount": 188
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:47.762Z"
+      "fetchedAt": "2026-11-30T13:59:20.270Z"
     },
     "hn": {
       "currency": "USD",
@@ -3545,14 +3545,14 @@
           "amount": 24.99
         },
         {
-          "name": "Plus Monthly 1x",
-          "price": "USD 20.00",
-          "amount": 20
-        },
-        {
           "name": "Plus and Generative mini pack",
           "price": "USD 35.00",
           "amount": 35
+        },
+        {
+          "name": "Plus Monthly 1x",
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "Basic Monthly 1x",
@@ -3590,7 +3590,7 @@
           "amount": 25
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:49.382Z"
+      "fetchedAt": "2026-11-30T13:59:21.869Z"
     },
     "hr": {
       "currency": "EUR",
@@ -3606,14 +3606,14 @@
           "amount": 10
         },
         {
-          "name": "Pro Monthly 1x",
-          "price": "35,00 €",
-          "amount": 35
-        },
-        {
           "name": "Plus and Generative mini pack",
           "price": "39,00 €",
           "amount": 39
+        },
+        {
+          "name": "Pro Monthly 1x",
+          "price": "35,00 €",
+          "amount": 35
         },
         {
           "name": "Plus Monthly 1x",
@@ -3646,7 +3646,7 @@
           "amount": 14
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:51.161Z"
+      "fetchedAt": "2026-11-30T13:59:23.246Z"
     },
     "hu": {
       "currency": "HUF",
@@ -3662,14 +3662,14 @@
           "amount": 8990
         },
         {
-          "name": "Plus and Generative mini pack",
-          "price": "HUF14,990.00",
-          "amount": 14990
-        },
-        {
           "name": "Starter Monthly 1x",
           "price": "HUF8,990.00",
           "amount": 8990
+        },
+        {
+          "name": "Plus and Generative mini pack",
+          "price": "HUF14,990.00",
+          "amount": 14990
         },
         {
           "name": "Ads Pack 1x",
@@ -3702,7 +3702,7 @@
           "amount": 9990
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:52.311Z"
+      "fetchedAt": "2026-11-30T13:59:24.829Z"
     },
     "id": {
       "currency": "IDR",
@@ -3733,9 +3733,9 @@
           "amount": 999
         },
         {
-          "name": "Pro Monthly 1x",
-          "price": "Rp 599ribu",
-          "amount": 599
+          "name": "Basic Monthly 1x",
+          "price": "Rp 149ribu",
+          "amount": 149
         },
         {
           "name": "Generative add-on 1x",
@@ -3743,14 +3743,14 @@
           "amount": 229
         },
         {
+          "name": "Pro Monthly 1x",
+          "price": "Rp 599ribu",
+          "amount": 599
+        },
+        {
           "name": "Ads Pack 1x",
           "price": "Rp 499ribu",
           "amount": 499
-        },
-        {
-          "name": "Basic Monthly 1x",
-          "price": "Rp 149ribu",
-          "amount": 149
         },
         {
           "name": "Extra Credits 50 1x",
@@ -3758,7 +3758,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:53.793Z"
+      "fetchedAt": "2026-11-30T13:59:26.281Z"
     },
     "ie": {
       "currency": "EUR",
@@ -3769,14 +3769,14 @@
           "amount": 29.99
         },
         {
-          "name": "Plus and Generative mini pack",
-          "price": "€39.00",
-          "amount": 39
-        },
-        {
           "name": "Starter Monthly 1x",
           "price": "€22.00",
           "amount": 22
+        },
+        {
+          "name": "Plus and Generative mini pack",
+          "price": "€39.00",
+          "amount": 39
         },
         {
           "name": "Plus Monthly 1x",
@@ -3794,14 +3794,14 @@
           "amount": 129.99
         },
         {
-          "name": "Max Monthly 1x",
-          "price": "€100.00",
-          "amount": 100
-        },
-        {
           "name": "Generative add-on 1x",
           "price": "€14.00",
           "amount": 14
+        },
+        {
+          "name": "Max Monthly 1x",
+          "price": "€100.00",
+          "amount": 100
         },
         {
           "name": "Gen25 1x",
@@ -3814,7 +3814,7 @@
           "amount": 60
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:55.370Z"
+      "fetchedAt": "2026-11-30T13:59:27.772Z"
     },
     "il": {
       "currency": "ILS",
@@ -3865,12 +3865,12 @@
           "amount": 79.9
         },
         {
-          "name": "Generative add-on 1x",
-          "price": "₪39.90",
-          "amount": 39.9
+          "name": "Starter Monthly 1x",
+          "price": "₪69.90",
+          "amount": 69.9
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:56.787Z"
+      "fetchedAt": "2026-11-30T13:59:29.252Z"
     },
     "in": {
       "currency": "INR",
@@ -3906,14 +3906,14 @@
           "amount": 5900
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "₹ 999",
-          "amount": 999
-        },
-        {
           "name": "Pro Monthly 1x",
           "price": "₹ 2,999",
           "amount": 2999
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "₹ 999",
+          "amount": 999
         },
         {
           "name": "Basic Monthly 1x",
@@ -3926,7 +3926,7 @@
           "amount": 2499
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:58.495Z"
+      "fetchedAt": "2026-11-30T13:59:30.768Z"
     },
     "iq": {
       "currency": "USD",
@@ -3982,7 +3982,7 @@
           "amount": 9
         }
       ],
-      "fetchedAt": "2026-11-29T11:18:59.827Z"
+      "fetchedAt": "2026-11-30T13:59:32.276Z"
     },
     "is": {
       "currency": "USD",
@@ -4038,7 +4038,7 @@
           "amount": 60
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:01.276Z"
+      "fetchedAt": "2026-11-30T13:59:33.797Z"
     },
     "it": {
       "currency": "EUR",
@@ -4074,14 +4074,14 @@
           "amount": 69.99
         },
         {
-          "name": "Generative",
-          "price": "129,99 €",
-          "amount": 129.99
-        },
-        {
           "name": "Plus Monthly 1x",
           "price": "70,00 €",
           "amount": 70
+        },
+        {
+          "name": "Generative",
+          "price": "129,99 €",
+          "amount": 129.99
         },
         {
           "name": "Generative add-on 1x",
@@ -4094,7 +4094,7 @@
           "amount": 29
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:02.798Z"
+      "fetchedAt": "2026-11-30T13:59:35.373Z"
     },
     "jm": {
       "currency": "USD",
@@ -4110,24 +4110,24 @@
           "amount": 35
         },
         {
-          "name": "Max Monthly 1x",
-          "price": "USD 150.00",
-          "amount": 150
-        },
-        {
           "name": "Plus Monthly 1x",
           "price": "USD 20.00",
           "amount": 20
         },
         {
-          "name": "Starter Monthly 1x",
-          "price": "USD 20.00",
-          "amount": 20
+          "name": "Max Monthly 1x",
+          "price": "USD 150.00",
+          "amount": 150
         },
         {
           "name": "Max",
           "price": "USD 59.99",
           "amount": 59.99
+        },
+        {
+          "name": "Starter Monthly 1x",
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "Extra Credits 50 1x",
@@ -4150,7 +4150,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:04.245Z"
+      "fetchedAt": "2026-11-30T13:59:36.824Z"
     },
     "jo": {
       "currency": "USD",
@@ -4181,14 +4181,9 @@
           "amount": 30
         },
         {
-          "name": "Max",
-          "price": "$59.99",
-          "amount": 59.99
-        },
-        {
-          "name": "Ultra Monthly 1x",
-          "price": "$80.00",
-          "amount": 80
+          "name": "Basic Yearly 1x",
+          "price": "$54.00",
+          "amount": 54
         },
         {
           "name": "Basic Monthly 1x",
@@ -4196,17 +4191,22 @@
           "amount": 9
         },
         {
-          "name": "Extra Credits 50 1x",
-          "price": "$50.00",
-          "amount": 50
+          "name": "Max",
+          "price": "$59.99",
+          "amount": 59.99
         },
         {
-          "name": "Ads Pack 1x",
-          "price": "$25.00",
-          "amount": 25
+          "name": "Basic Monthly 1x",
+          "price": "$9.00",
+          "amount": 9
+        },
+        {
+          "name": "Ultra Monthly 1x",
+          "price": "$80.00",
+          "amount": 80
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:05.756Z"
+      "fetchedAt": "2026-11-30T13:59:38.406Z"
     },
     "jp": {
       "currency": "JPY",
@@ -4242,14 +4242,14 @@
           "amount": 8000
         },
         {
-          "name": "Starter Yearly 1x",
-          "price": "¥20,000",
-          "amount": 20000
-        },
-        {
           "name": "Gen25 1x",
           "price": "¥4,000",
           "amount": 4000
+        },
+        {
+          "name": "Starter Yearly 1x",
+          "price": "¥20,000",
+          "amount": 20000
         },
         {
           "name": "Plus Monthly 1x",
@@ -4257,12 +4257,12 @@
           "amount": 10000
         },
         {
-          "name": "Max Monthly 1x",
-          "price": "¥15,000",
-          "amount": 15000
+          "name": "Starter Monthly 1x",
+          "price": "¥3,000",
+          "amount": 3000
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:07.287Z"
+      "fetchedAt": "2026-11-30T13:59:39.800Z"
     },
     "ke": {
       "currency": "USD",
@@ -4303,11 +4303,6 @@
           "amount": 10
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "USD 10.00",
-          "amount": 10
-        },
-        {
           "name": "Gen25 1x",
           "price": "USD 29.00",
           "amount": 29
@@ -4316,17 +4311,22 @@
           "name": "Generative add-on 2x",
           "price": "USD 29.00",
           "amount": 29
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "USD 10.00",
+          "amount": 10
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:08.731Z"
+      "fetchedAt": "2026-11-30T13:59:41.270Z"
     },
     "kg": {
       "currency": "USD",
       "items": [
         {
-          "name": "Basic Monthly 1x",
-          "price": "USD 9.00",
-          "amount": 9
+          "name": "Plus and Generative mini pack",
+          "price": "USD 39.00",
+          "amount": 39
         },
         {
           "name": "Basic Monthly 1x",
@@ -4339,14 +4339,14 @@
           "amount": 22
         },
         {
+          "name": "Basic Monthly 1x",
+          "price": "USD 9.00",
+          "amount": 9
+        },
+        {
           "name": "Pro Monthly 1x",
           "price": "USD 30.00",
           "amount": 30
-        },
-        {
-          "name": "Plus and Generative mini pack",
-          "price": "USD 39.00",
-          "amount": 39
         },
         {
           "name": "Plus",
@@ -4374,7 +4374,7 @@
           "amount": 9
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:10.265Z"
+      "fetchedAt": "2026-11-30T13:59:42.833Z"
     },
     "kh": {
       "currency": "USD",
@@ -4383,6 +4383,11 @@
           "name": "Plus",
           "price": "USD 29.99",
           "amount": 29.99
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "USD 9.00",
+          "amount": 9
         },
         {
           "name": "Max",
@@ -4405,11 +4410,6 @@
           "amount": 22
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "USD 9.00",
-          "amount": 9
-        },
-        {
           "name": "Ads Pack 1x",
           "price": "USD 29.00",
           "amount": 29
@@ -4430,7 +4430,7 @@
           "amount": 29.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:11.767Z"
+      "fetchedAt": "2026-11-30T13:59:44.359Z"
     },
     "kn": {
       "currency": "USD",
@@ -4486,7 +4486,7 @@
           "amount": 80
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:13.289Z"
+      "fetchedAt": "2026-11-30T13:59:45.794Z"
     },
     "kr": {
       "currency": "KRW",
@@ -4527,14 +4527,14 @@
           "amount": 179000
         },
         {
-          "name": "Plus Monthly 1x",
-          "price": "￦99,000",
-          "amount": 99000
-        },
-        {
           "name": "Generative add-on 1x",
           "price": "￦19,000",
           "amount": 19000
+        },
+        {
+          "name": "Plus Monthly 1x",
+          "price": "￦99,000",
+          "amount": 99000
         },
         {
           "name": "Gen25 1x",
@@ -4542,7 +4542,7 @@
           "amount": 44000
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:14.951Z"
+      "fetchedAt": "2026-11-30T13:59:47.260Z"
     },
     "kw": {
       "currency": "USD",
@@ -4553,14 +4553,19 @@
           "amount": 24.99
         },
         {
+          "name": "Starter Monthly 1x",
+          "price": "$20.00",
+          "amount": 20
+        },
+        {
           "name": "Plus Monthly 1x",
           "price": "$20.00",
           "amount": 20
         },
         {
-          "name": "Starter Monthly 1x",
-          "price": "$20.00",
-          "amount": 20
+          "name": "Extra Credits 50 1x",
+          "price": "$50.00",
+          "amount": 50
         },
         {
           "name": "Plus and Generative mini pack",
@@ -4571,11 +4576,6 @@
           "name": "Plus Monthly 1x",
           "price": "$60.00",
           "amount": 60
-        },
-        {
-          "name": "Extra Credits 50 1x",
-          "price": "$50.00",
-          "amount": 50
         },
         {
           "name": "Max",
@@ -4593,25 +4593,25 @@
           "amount": 25
         },
         {
-          "name": "Max Monthly 1x",
-          "price": "$100.00",
-          "amount": 100
+          "name": "Starter Yearly 1x",
+          "price": "$119.99",
+          "amount": 119.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:16.207Z"
+      "fetchedAt": "2026-11-30T13:59:48.759Z"
     },
     "ky": {
       "currency": "USD",
       "items": [
         {
-          "name": "Plus",
-          "price": "USD 24.99",
-          "amount": 24.99
-        },
-        {
           "name": "Plus Monthly 1x",
           "price": "USD 20.00",
           "amount": 20
+        },
+        {
+          "name": "Plus",
+          "price": "USD 24.99",
+          "amount": 24.99
         },
         {
           "name": "Max",
@@ -4654,7 +4654,7 @@
           "amount": 239.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:17.912Z"
+      "fetchedAt": "2026-11-30T13:59:50.243Z"
     },
     "kz": {
       "currency": "KZT",
@@ -4665,19 +4665,24 @@
           "amount": 4990
         },
         {
-          "name": "Plus",
-          "price": "14,990.00₸",
-          "amount": 14990
-        },
-        {
           "name": "Plus Monthly 1x",
           "price": "11,990.00₸",
           "amount": 11990
         },
         {
+          "name": "Plus",
+          "price": "14,990.00₸",
+          "amount": 14990
+        },
+        {
           "name": "Plus and Generative mini pack",
           "price": "19,990.00₸",
           "amount": 19990
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "4,990.00₸",
+          "amount": 4990
         },
         {
           "name": "Pro Monthly 1x",
@@ -4690,19 +4695,14 @@
           "amount": 29990
         },
         {
+          "name": "Basic Monthly 1x",
+          "price": "4,990.00₸",
+          "amount": 4990
+        },
+        {
           "name": "Pro Monthly 1x",
           "price": "17,990.00₸",
           "amount": 17990
-        },
-        {
-          "name": "Basic Monthly 1x",
-          "price": "4,990.00₸",
-          "amount": 4990
-        },
-        {
-          "name": "Basic Monthly 1x",
-          "price": "4,990.00₸",
-          "amount": 4990
         },
         {
           "name": "Generative add-on 1x",
@@ -4710,7 +4710,7 @@
           "amount": 6990
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:19.287Z"
+      "fetchedAt": "2026-11-30T13:59:51.804Z"
     },
     "la": {
       "currency": "USD",
@@ -4766,7 +4766,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:20.734Z"
+      "fetchedAt": "2026-11-30T13:59:53.283Z"
     },
     "lb": {
       "currency": "USD",
@@ -4777,14 +4777,14 @@
           "amount": 24.99
         },
         {
-          "name": "Plus Monthly 1x",
-          "price": "$20.00",
-          "amount": 20
-        },
-        {
           "name": "Basic Monthly 1x",
           "price": "$9.00",
           "amount": 9
+        },
+        {
+          "name": "Plus Monthly 1x",
+          "price": "$20.00",
+          "amount": 20
         },
         {
           "name": "Plus and Generative mini pack",
@@ -4822,11 +4822,16 @@
           "amount": 12
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:22.291Z"
+      "fetchedAt": "2026-11-30T13:59:54.774Z"
     },
     "lc": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Basic Monthly 1x",
+          "price": "USD 9.00",
+          "amount": 9
+        },
         {
           "name": "Plus",
           "price": "USD 24.99",
@@ -4871,14 +4876,9 @@
           "name": "Team Monthly 5x",
           "price": "USD 394.99",
           "amount": 394.99
-        },
-        {
-          "name": "Ultra Monthly 1x",
-          "price": "USD 239.99",
-          "amount": 239.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:23.818Z"
+      "fetchedAt": "2026-11-30T13:59:56.335Z"
     },
     "lk": {
       "currency": "USD",
@@ -4887,11 +4887,6 @@
           "name": "Plus",
           "price": "USD 24.99",
           "amount": 24.99
-        },
-        {
-          "name": "Basic Monthly 1x",
-          "price": "USD 9.00",
-          "amount": 9
         },
         {
           "name": "Plus and Generative mini pack",
@@ -4907,6 +4902,11 @@
           "name": "Basic Yearly 1x",
           "price": "USD 54.00",
           "amount": 54
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "USD 9.00",
+          "amount": 9
         },
         {
           "name": "Basic Monthly 1x",
@@ -4934,7 +4934,7 @@
           "amount": 30
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:25.349Z"
+      "fetchedAt": "2026-11-30T13:59:57.739Z"
     },
     "lr": {
       "currency": "USD",
@@ -4990,7 +4990,7 @@
           "amount": 959.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:26.912Z"
+      "fetchedAt": "2026-11-30T13:59:59.255Z"
     },
     "lt": {
       "currency": "EUR",
@@ -5021,11 +5021,6 @@
           "amount": 35
         },
         {
-          "name": "Extra Credits 50 1x",
-          "price": "60,00 €",
-          "amount": 60
-        },
-        {
           "name": "Pro Monthly 1x",
           "price": "35,00 €",
           "amount": 35
@@ -5041,12 +5036,17 @@
           "amount": 10
         },
         {
+          "name": "Extra Credits 50 1x",
+          "price": "60,00 €",
+          "amount": 60
+        },
+        {
           "name": "Generative add-on 1x",
           "price": "14,00 €",
           "amount": 14
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:28.339Z"
+      "fetchedAt": "2026-11-30T14:00:00.831Z"
     },
     "lu": {
       "currency": "EUR",
@@ -5102,7 +5102,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:29.842Z"
+      "fetchedAt": "2026-11-30T14:00:02.256Z"
     },
     "lv": {
       "currency": "EUR",
@@ -5158,20 +5158,20 @@
           "amount": 29
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:31.252Z"
+      "fetchedAt": "2026-11-30T14:00:03.832Z"
     },
     "ly": {
       "currency": "USD",
       "items": [
         {
-          "name": "Plus",
-          "price": "$24.99",
-          "amount": 24.99
-        },
-        {
           "name": "Plus Monthly 1x",
           "price": "$20.00",
           "amount": 20
+        },
+        {
+          "name": "Plus",
+          "price": "$24.99",
+          "amount": 24.99
         },
         {
           "name": "Plus and Generative mini pack",
@@ -5214,7 +5214,7 @@
           "amount": 959.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:32.765Z"
+      "fetchedAt": "2026-11-30T14:00:05.304Z"
     },
     "ma": {
       "currency": "USD",
@@ -5235,6 +5235,11 @@
           "amount": 20
         },
         {
+          "name": "Basic Monthly 1x",
+          "price": "$10.00",
+          "amount": 10
+        },
+        {
           "name": "Max Monthly 1x",
           "price": "$100.00",
           "amount": 100
@@ -5245,19 +5250,9 @@
           "amount": 40
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "$10.00",
-          "amount": 10
-        },
-        {
           "name": "Max",
           "price": "$59.99",
           "amount": 59.99
-        },
-        {
-          "name": "Basic Yearly 1x",
-          "price": "$69.00",
-          "amount": 69
         },
         {
           "name": "Generative",
@@ -5268,9 +5263,14 @@
           "name": "Pro Yearly 1x",
           "price": "$300.00",
           "amount": 300
+        },
+        {
+          "name": "Basic Yearly 1x",
+          "price": "$69.00",
+          "amount": 69
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:34.456Z"
+      "fetchedAt": "2026-11-30T14:00:06.812Z"
     },
     "md": {
       "currency": "USD",
@@ -5286,6 +5286,11 @@
           "amount": 29.99
         },
         {
+          "name": "Basic Yearly 1x",
+          "price": "USD 129.99",
+          "amount": 129.99
+        },
+        {
           "name": "Basic Monthly 1x",
           "price": "USD 10.00",
           "amount": 10
@@ -5294,11 +5299,6 @@
           "name": "Plus Monthly 1x",
           "price": "USD 25.00",
           "amount": 25
-        },
-        {
-          "name": "Basic Yearly 1x",
-          "price": "USD 129.99",
-          "amount": 129.99
         },
         {
           "name": "Plus and Generative mini pack",
@@ -5326,7 +5326,7 @@
           "amount": 10
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:35.707Z"
+      "fetchedAt": "2026-11-30T14:00:08.288Z"
     },
     "me": {
       "currency": "EUR",
@@ -5382,11 +5382,16 @@
           "amount": 899.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:37.267Z"
+      "fetchedAt": "2026-11-30T14:00:09.784Z"
     },
     "mg": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Basic Monthly 1x",
+          "price": "USD 9.00",
+          "amount": 9
+        },
         {
           "name": "Plus Monthly 1x",
           "price": "USD 20.00",
@@ -5431,14 +5436,9 @@
           "name": "Ultra Yearly 1x",
           "price": "USD 1,399.99",
           "amount": 1399.99
-        },
-        {
-          "name": "Ultra Yearly 1x",
-          "price": "USD 959.99",
-          "amount": 959.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:38.755Z"
+      "fetchedAt": "2026-11-30T14:00:11.357Z"
     },
     "mk": {
       "currency": "USD",
@@ -5494,7 +5494,7 @@
           "amount": 9
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:40.242Z"
+      "fetchedAt": "2026-11-30T14:00:12.838Z"
     },
     "ml": {
       "currency": "USD",
@@ -5550,7 +5550,7 @@
           "amount": 239.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:41.762Z"
+      "fetchedAt": "2026-11-30T14:00:14.378Z"
     },
     "mm": {
       "currency": "USD",
@@ -5606,7 +5606,7 @@
           "amount": 239.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:43.244Z"
+      "fetchedAt": "2026-11-30T14:00:15.862Z"
     },
     "mn": {
       "currency": "USD",
@@ -5662,7 +5662,7 @@
           "amount": 25
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:44.732Z"
+      "fetchedAt": "2026-11-30T14:00:17.314Z"
     },
     "mo": {
       "currency": "USD",
@@ -5718,7 +5718,7 @@
           "amount": 479.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:46.236Z"
+      "fetchedAt": "2026-11-30T14:00:18.794Z"
     },
     "mr": {
       "currency": "USD",
@@ -5774,7 +5774,7 @@
           "amount": 239.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:47.807Z"
+      "fetchedAt": "2026-11-30T14:00:20.378Z"
     },
     "ms": {
       "currency": "USD",
@@ -5830,7 +5830,7 @@
           "amount": 159.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:49.327Z"
+      "fetchedAt": "2026-11-30T14:00:21.846Z"
     },
     "mt": {
       "currency": "EUR",
@@ -5839,6 +5839,11 @@
           "name": "Plus",
           "price": "29,99 €",
           "amount": 29.99
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "10,00 €",
+          "amount": 10
         },
         {
           "name": "Basic Monthly 1x",
@@ -5871,11 +5876,6 @@
           "amount": 69.99
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "10,00 €",
-          "amount": 10
-        },
-        {
           "name": "Plus V4 Monthly 1x",
           "price": "35,00 €",
           "amount": 35
@@ -5886,20 +5886,20 @@
           "amount": 10
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:50.766Z"
+      "fetchedAt": "2026-11-30T14:00:23.338Z"
     },
     "mu": {
       "currency": "USD",
       "items": [
         {
-          "name": "Plus",
-          "price": "USD 24.99",
-          "amount": 24.99
-        },
-        {
           "name": "Max",
           "price": "USD 59.99",
           "amount": 59.99
+        },
+        {
+          "name": "Plus",
+          "price": "USD 24.99",
+          "amount": 24.99
         },
         {
           "name": "Plus Monthly 1x",
@@ -5912,14 +5912,14 @@
           "amount": 35
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "USD 10.00",
-          "amount": 10
-        },
-        {
           "name": "Gen25 1x",
           "price": "USD 29.00",
           "amount": 29
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "USD 10.00",
+          "amount": 10
         },
         {
           "name": "Max Monthly 1x",
@@ -5942,7 +5942,7 @@
           "amount": 1299.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:52.358Z"
+      "fetchedAt": "2026-11-30T14:00:24.817Z"
     },
     "mv": {
       "currency": "USD",
@@ -5958,14 +5958,14 @@
           "amount": 20
         },
         {
-          "name": "Extra Credits 50 1x",
-          "price": "USD 50.00",
-          "amount": 50
-        },
-        {
           "name": "Plus and Generative mini pack",
           "price": "USD 35.00",
           "amount": 35
+        },
+        {
+          "name": "Extra Credits 50 1x",
+          "price": "USD 50.00",
+          "amount": 50
         },
         {
           "name": "Max Monthly 1x",
@@ -5998,7 +5998,7 @@
           "amount": 2799.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:53.776Z"
+      "fetchedAt": "2026-11-30T14:00:26.327Z"
     },
     "mw": {
       "currency": "USD",
@@ -6054,7 +6054,7 @@
           "amount": 80
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:55.378Z"
+      "fetchedAt": "2026-11-30T14:00:27.790Z"
     },
     "mx": {
       "currency": "MXN",
@@ -6100,30 +6100,30 @@
           "amount": 199
         },
         {
+          "name": "Basic Monthly 1x",
+          "price": "$199.00",
+          "amount": 199
+        },
+        {
           "name": "Gen25 1x",
           "price": "$499.00",
           "amount": 499
-        },
-        {
-          "name": "Extra Credits 50 1x",
-          "price": "$999.00",
-          "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:56.865Z"
+      "fetchedAt": "2026-11-30T14:00:29.273Z"
     },
     "my": {
       "currency": "MYR",
       "items": [
         {
-          "name": "Extra Credits 50 1x",
-          "price": "RM229.90",
-          "amount": 229.9
-        },
-        {
           "name": "Plus",
           "price": "RM119.90",
           "amount": 119.9
+        },
+        {
+          "name": "Extra Credits 50 1x",
+          "price": "RM229.90",
+          "amount": 229.9
         },
         {
           "name": "Plus Monthly 1x",
@@ -6151,14 +6151,14 @@
           "amount": 119.9
         },
         {
+          "name": "Starter Monthly 1x",
+          "price": "RM99.90",
+          "amount": 99.9
+        },
+        {
           "name": "Gen25 1x",
           "price": "RM119.90",
           "amount": 119.9
-        },
-        {
-          "name": "Plus Monthly 1x",
-          "price": "RM299.90",
-          "amount": 299.9
         },
         {
           "name": "Generative add-on 1x",
@@ -6166,7 +6166,7 @@
           "amount": 59.9
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:58.298Z"
+      "fetchedAt": "2026-11-30T14:00:30.781Z"
     },
     "mz": {
       "currency": "USD",
@@ -6182,14 +6182,14 @@
           "amount": 24.99
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "USD 9.00",
-          "amount": 9
-        },
-        {
           "name": "Plus Monthly 1x",
           "price": "USD 20.00",
           "amount": 20
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "USD 9.00",
+          "amount": 9
         },
         {
           "name": "Max",
@@ -6222,20 +6222,20 @@
           "amount": 9
         }
       ],
-      "fetchedAt": "2026-11-29T11:19:59.783Z"
+      "fetchedAt": "2026-11-30T14:00:32.308Z"
     },
     "na": {
       "currency": "USD",
       "items": [
         {
-          "name": "Basic Yearly 1x",
-          "price": "USD 54.00",
-          "amount": 54
-        },
-        {
           "name": "Plus",
           "price": "USD 24.99",
           "amount": 24.99
+        },
+        {
+          "name": "Basic Yearly 1x",
+          "price": "USD 54.00",
+          "amount": 54
         },
         {
           "name": "Plus Monthly 1x",
@@ -6278,7 +6278,7 @@
           "amount": 394.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:01.541Z"
+      "fetchedAt": "2026-11-30T14:00:33.788Z"
     },
     "ne": {
       "currency": "USD",
@@ -6334,7 +6334,7 @@
           "amount": 359.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:02.759Z"
+      "fetchedAt": "2026-11-30T14:00:35.323Z"
     },
     "ng": {
       "currency": "NGN",
@@ -6370,11 +6370,6 @@
           "amount": 59900
         },
         {
-          "name": "Pro Monthly 1x",
-          "price": "₦ 49,900.00",
-          "amount": 49900
-        },
-        {
           "name": "Basic Monthly 1x",
           "price": "₦ 14,900.00",
           "amount": 14900
@@ -6385,25 +6380,30 @@
           "amount": 39900
         },
         {
+          "name": "Pro Monthly 1x",
+          "price": "₦ 49,900.00",
+          "amount": 49900
+        },
+        {
           "name": "Extra Credits 50 1x",
           "price": "₦ 79,900.00",
           "amount": 79900
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:04.399Z"
+      "fetchedAt": "2026-11-30T14:00:36.786Z"
     },
     "ni": {
       "currency": "USD",
       "items": [
         {
-          "name": "Basic Monthly 1x",
-          "price": "USD 9.00",
-          "amount": 9
-        },
-        {
           "name": "Plus",
           "price": "USD 24.99",
           "amount": 24.99
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "USD 9.00",
+          "amount": 9
         },
         {
           "name": "Plus and Generative mini pack",
@@ -6446,7 +6446,7 @@
           "amount": 1099.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:05.874Z"
+      "fetchedAt": "2026-11-30T14:00:38.735Z"
     },
     "nl": {
       "currency": "EUR",
@@ -6467,14 +6467,14 @@
           "amount": 22
         },
         {
-          "name": "Extra Credits 50 1x",
-          "price": "€ 60,00",
-          "amount": 60
-        },
-        {
           "name": "Starter Monthly 1x",
           "price": "€ 22,00",
           "amount": 22
+        },
+        {
+          "name": "Extra Credits 50 1x",
+          "price": "€ 60,00",
+          "amount": 60
         },
         {
           "name": "Max",
@@ -6502,7 +6502,7 @@
           "amount": 29
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:07.264Z"
+      "fetchedAt": "2026-11-30T14:00:39.936Z"
     },
     "no": {
       "currency": "NOK",
@@ -6518,12 +6518,12 @@
           "amount": 449
         },
         {
-          "name": "Plus Monthly 1x",
+          "name": "Starter Monthly 1x",
           "price": "249,00 kr",
           "amount": 249
         },
         {
-          "name": "Starter Monthly 1x",
+          "name": "Plus Monthly 1x",
           "price": "249,00 kr",
           "amount": 249
         },
@@ -6548,17 +6548,17 @@
           "amount": 249
         },
         {
+          "name": "Plus Monthly 1x",
+          "price": "799,00 kr",
+          "amount": 799
+        },
+        {
           "name": "Generative add-on 1x",
           "price": "149,00 kr",
           "amount": 149
-        },
-        {
-          "name": "Gen25 1x",
-          "price": "299,00 kr",
-          "amount": 299
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:08.804Z"
+      "fetchedAt": "2026-11-30T14:00:41.314Z"
     },
     "np": {
       "currency": "USD",
@@ -6614,7 +6614,7 @@
           "amount": 1299.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:10.327Z"
+      "fetchedAt": "2026-11-30T14:00:42.815Z"
     },
     "nr": {
       "currency": "USD",
@@ -6670,7 +6670,7 @@
           "amount": 159.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:11.745Z"
+      "fetchedAt": "2026-11-30T14:00:44.339Z"
     },
     "nz": {
       "currency": "NZD",
@@ -6686,12 +6686,12 @@
           "amount": 59
         },
         {
-          "name": "Starter Monthly 1x",
+          "name": "Plus Monthly 1x",
           "price": "$40.00",
           "amount": 40
         },
         {
-          "name": "Plus Monthly 1x",
+          "name": "Starter Monthly 1x",
           "price": "$40.00",
           "amount": 40
         },
@@ -6699,11 +6699,6 @@
           "name": "Max",
           "price": "$99.99",
           "amount": 99.99
-        },
-        {
-          "name": "Plus Monthly 1x",
-          "price": "$100.00",
-          "amount": 100
         },
         {
           "name": "Generative add-on 1x",
@@ -6716,6 +6711,11 @@
           "amount": 49
         },
         {
+          "name": "Plus Monthly 1x",
+          "price": "$100.00",
+          "amount": 100
+        },
+        {
           "name": "Generative",
           "price": "$199.99",
           "amount": 199.99
@@ -6726,7 +6726,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:13.295Z"
+      "fetchedAt": "2026-11-30T14:00:45.817Z"
     },
     "om": {
       "currency": "USD",
@@ -6742,6 +6742,11 @@
           "amount": 20
         },
         {
+          "name": "Starter Monthly 1x",
+          "price": "$20.00",
+          "amount": 20
+        },
+        {
           "name": "Plus and Generative mini pack",
           "price": "$35.00",
           "amount": 35
@@ -6752,19 +6757,14 @@
           "amount": 20
         },
         {
-          "name": "Starter Monthly 1x",
-          "price": "$20.00",
-          "amount": 20
+          "name": "Max",
+          "price": "$59.99",
+          "amount": 59.99
         },
         {
           "name": "Plus Monthly 1x",
           "price": "$60.00",
           "amount": 60
-        },
-        {
-          "name": "Max",
-          "price": "$59.99",
-          "amount": 59.99
         },
         {
           "name": "Ads Pack 1x",
@@ -6782,7 +6782,7 @@
           "amount": 50
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:14.850Z"
+      "fetchedAt": "2026-11-30T14:00:47.322Z"
     },
     "pa": {
       "currency": "USD",
@@ -6803,24 +6803,24 @@
           "amount": 35
         },
         {
-          "name": "Extra Credits 50 1x",
-          "price": "USD 50.00",
-          "amount": 50
-        },
-        {
           "name": "Plus Monthly 1x",
           "price": "USD 20.00",
           "amount": 20
         },
         {
-          "name": "Pro Monthly 1x",
-          "price": "USD 30.00",
-          "amount": 30
+          "name": "Extra Credits 50 1x",
+          "price": "USD 50.00",
+          "amount": 50
         },
         {
           "name": "Ads Pack 1x",
           "price": "USD 25.00",
           "amount": 25
+        },
+        {
+          "name": "Pro Monthly 1x",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "Generative add-on 1x",
@@ -6838,7 +6838,7 @@
           "amount": 119.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:16.242Z"
+      "fetchedAt": "2026-11-30T14:00:48.866Z"
     },
     "pe": {
       "currency": "PEN",
@@ -6869,6 +6869,11 @@
           "amount": 149.9
         },
         {
+          "name": "Plus V4 Monthly 1x",
+          "price": "S/ 129.90",
+          "amount": 129.9
+        },
+        {
           "name": "Max",
           "price": "S/ 229.90",
           "amount": 229.9
@@ -6887,14 +6892,9 @@
           "name": "Pro Monthly 1x",
           "price": "S/ 129.90",
           "amount": 129.9
-        },
-        {
-          "name": "Gen25 1x",
-          "price": "S/ 99.90",
-          "amount": 99.9
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:17.787Z"
+      "fetchedAt": "2026-11-30T14:00:50.387Z"
     },
     "pg": {
       "currency": "USD",
@@ -6950,7 +6950,7 @@
           "amount": 959.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:19.283Z"
+      "fetchedAt": "2026-11-30T14:00:51.788Z"
     },
     "ph": {
       "currency": "PHP",
@@ -6976,14 +6976,14 @@
           "amount": 599
         },
         {
-          "name": "Pro Monthly 1x",
-          "price": "₱ 1,990.00",
-          "amount": 1990
-        },
-        {
           "name": "Max",
           "price": "₱ 3,490.00",
           "amount": 3490
+        },
+        {
+          "name": "Pro Monthly 1x",
+          "price": "₱ 1,990.00",
+          "amount": 1990
         },
         {
           "name": "Basic Yearly 1x",
@@ -7006,7 +7006,7 @@
           "amount": 2990
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:20.861Z"
+      "fetchedAt": "2026-11-30T14:00:53.318Z"
     },
     "pk": {
       "currency": "PKR",
@@ -7015,6 +7015,11 @@
           "name": "Plus",
           "price": "Rs 6,900.00",
           "amount": 6900
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "Rs 2,500.00",
+          "amount": 2500
         },
         {
           "name": "Plus Monthly 1x",
@@ -7027,14 +7032,14 @@
           "amount": 2500
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "Rs 2,500.00",
-          "amount": 2500
-        },
-        {
           "name": "Pro Monthly 1x",
           "price": "Rs 7,900.00",
           "amount": 7900
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "Rs 2,500.00",
+          "amount": 2500
         },
         {
           "name": "Plus and Generative mini pack",
@@ -7052,17 +7057,12 @@
           "amount": 7900
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "Rs 2,500.00",
-          "amount": 2500
-        },
-        {
           "name": "Generative",
           "price": "Rs 29,900.00",
           "amount": 29900
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:22.323Z"
+      "fetchedAt": "2026-11-30T14:00:54.739Z"
     },
     "pl": {
       "currency": "PLN",
@@ -7073,12 +7073,12 @@
           "amount": 129.99
         },
         {
-          "name": "Plus Monthly 1x",
+          "name": "Starter Monthly 1x",
           "price": "99,99 zł",
           "amount": 99.99
         },
         {
-          "name": "Starter Monthly 1x",
+          "name": "Plus Monthly 1x",
           "price": "99,99 zł",
           "amount": 99.99
         },
@@ -7091,6 +7091,11 @@
           "name": "Max",
           "price": "299,99 zł",
           "amount": 299.99
+        },
+        {
+          "name": "Plus Yearly 1x",
+          "price": "1 499,99 zł",
+          "amount": 1499.99
         },
         {
           "name": "Ads Pack 1x",
@@ -7111,14 +7116,9 @@
           "name": " Plus Yearly 1x",
           "price": "999,99 zł",
           "amount": 999.99
-        },
-        {
-          "name": "Plus Monthly 1x",
-          "price": "99,99 zł",
-          "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:23.723Z"
+      "fetchedAt": "2026-11-30T14:00:56.249Z"
     },
     "pt": {
       "currency": "EUR",
@@ -7154,6 +7154,11 @@
           "amount": 399.99
         },
         {
+          "name": "Starter Monthly 1x",
+          "price": "22,00 €",
+          "amount": 22
+        },
+        {
           "name": "Max",
           "price": "69,99 €",
           "amount": 69.99
@@ -7167,14 +7172,9 @@
           "name": "Ads Pack 1x",
           "price": "29,00 €",
           "amount": 29
-        },
-        {
-          "name": "Generative",
-          "price": "129,99 €",
-          "amount": 129.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:25.289Z"
+      "fetchedAt": "2026-11-30T14:00:57.844Z"
     },
     "pw": {
       "currency": "USD",
@@ -7230,16 +7230,11 @@
           "amount": 359.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:26.817Z"
+      "fetchedAt": "2026-11-30T14:00:59.291Z"
     },
     "py": {
       "currency": "USD",
       "items": [
-        {
-          "name": "Generative",
-          "price": "USD 119.99",
-          "amount": 119.99
-        },
         {
           "name": "Plus",
           "price": "USD 24.99",
@@ -7249,6 +7244,11 @@
           "name": "Plus and Generative mini pack",
           "price": "USD 35.00",
           "amount": 35
+        },
+        {
+          "name": "Generative",
+          "price": "USD 119.99",
+          "amount": 119.99
         },
         {
           "name": "Ads Pack 1x",
@@ -7286,7 +7286,7 @@
           "amount": 9
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:28.364Z"
+      "fetchedAt": "2026-11-30T14:01:00.868Z"
     },
     "qa": {
       "currency": "QAR",
@@ -7312,19 +7312,24 @@
           "amount": 199.99
         },
         {
-          "name": "Starter Monthly 1x",
-          "price": "QAR 69.99",
-          "amount": 69.99
-        },
-        {
-          "name": "Starter Monthly 1x",
-          "price": "QAR 69.99",
-          "amount": 69.99
-        },
-        {
           "name": "Generative",
           "price": "QAR 399.99",
           "amount": 399.99
+        },
+        {
+          "name": "Starter Monthly 1x",
+          "price": "QAR 69.99",
+          "amount": 69.99
+        },
+        {
+          "name": "Plus Monthly 1x",
+          "price": "QAR 199.99",
+          "amount": 199.99
+        },
+        {
+          "name": "Starter Monthly 1x",
+          "price": "QAR 69.99",
+          "amount": 69.99
         },
         {
           "name": "Max Monthly 1x",
@@ -7335,14 +7340,9 @@
           "name": "Extra Credits 50 1x",
           "price": "QAR 199.99",
           "amount": 199.99
-        },
-        {
-          "name": "Plus Monthly 1x",
-          "price": "QAR 199.99",
-          "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:29.810Z"
+      "fetchedAt": "2026-11-30T14:01:02.306Z"
     },
     "ro": {
       "currency": "RON",
@@ -7358,19 +7358,24 @@
           "amount": 99.99
         },
         {
-          "name": "Starter Monthly 1x",
-          "price": "99,99 lei",
-          "amount": 99.99
-        },
-        {
           "name": "Max",
           "price": "299,99 lei",
           "amount": 299.99
         },
         {
+          "name": "Starter Monthly 1x",
+          "price": "99,99 lei",
+          "amount": 99.99
+        },
+        {
           "name": "Plus and Generative mini pack",
           "price": "199,99 lei",
           "amount": 199.99
+        },
+        {
+          "name": "Plus Monthly 1x",
+          "price": "299,99 lei",
+          "amount": 299.99
         },
         {
           "name": "Generative",
@@ -7391,14 +7396,9 @@
           "name": "Ads Pack 1x",
           "price": "129,99 lei",
           "amount": 129.99
-        },
-        {
-          "name": "Max Monthly 1x",
-          "price": "499,99 lei",
-          "amount": 499.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:31.339Z"
+      "fetchedAt": "2026-11-30T14:01:03.791Z"
     },
     "rs": {
       "currency": "EUR",
@@ -7454,7 +7454,7 @@
           "amount": 35
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:32.792Z"
+      "fetchedAt": "2026-11-30T14:01:05.381Z"
     },
     "ru": {
       "currency": "RUB",
@@ -7470,6 +7470,11 @@
           "amount": 2990
         },
         {
+          "name": "Basic Monthly 1x",
+          "price": "799,00 ₽",
+          "amount": 799
+        },
+        {
           "name": "Max",
           "price": "4 990,00 ₽",
           "amount": 4990
@@ -7480,19 +7485,14 @@
           "amount": 4490
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "799,00 ₽",
-          "amount": 799
+          "name": "Generative add-on 1x",
+          "price": "999,00 ₽",
+          "amount": 999
         },
         {
           "name": "Pro Monthly 1x",
           "price": "2 490,00 ₽",
           "amount": 2490
-        },
-        {
-          "name": "Generative add-on 1x",
-          "price": "999,00 ₽",
-          "amount": 999
         },
         {
           "name": "Ads Pack 1x",
@@ -7510,7 +7510,7 @@
           "amount": 1790
         }
       ],
-      "fetchedAt": "2026-11-29T11:20:34.511Z"
+      "fetchedAt": "2026-11-30T14:01:06.812Z"
     },
     "rw": {
       "currency": "USD",
@@ -7566,7 +7566,7 @@
           "amount": 959.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:06.119Z"
+      "fetchedAt": "2026-11-30T14:01:08.324Z"
     },
     "sa": {
       "currency": "SAR",
@@ -7597,12 +7597,12 @@
           "amount": 199.99
         },
         {
-          "name": "Max",
+          "name": "Plus Monthly 1x",
           "price": "SAR 249.99",
           "amount": 249.99
         },
         {
-          "name": "Plus Monthly 1x",
+          "name": "Max",
           "price": "SAR 249.99",
           "amount": 249.99
         },
@@ -7622,7 +7622,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:07.478Z"
+      "fetchedAt": "2026-11-30T14:01:09.836Z"
     },
     "sb": {
       "currency": "USD",
@@ -7678,7 +7678,7 @@
           "amount": 359.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:09.004Z"
+      "fetchedAt": "2026-11-30T14:01:11.361Z"
     },
     "sc": {
       "currency": "USD",
@@ -7734,7 +7734,7 @@
           "amount": 1399.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:10.574Z"
+      "fetchedAt": "2026-11-30T14:01:12.900Z"
     },
     "se": {
       "currency": "SEK",
@@ -7775,11 +7775,6 @@
           "amount": 599
         },
         {
-          "name": "Plus Monthly 1x",
-          "price": "799,00 kr",
-          "amount": 799
-        },
-        {
           "name": "Ads Pack 1x",
           "price": "299,00 kr",
           "amount": 299
@@ -7788,9 +7783,14 @@
           "name": "Generative",
           "price": "1 495,00 kr",
           "amount": 1495
+        },
+        {
+          "name": "Plus Monthly 1x",
+          "price": "799,00 kr",
+          "amount": 799
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:11.902Z"
+      "fetchedAt": "2026-11-30T14:01:14.293Z"
     },
     "sg": {
       "currency": "SGD",
@@ -7811,14 +7811,14 @@
           "amount": 49.98
         },
         {
-          "name": "Starter Monthly 1x",
-          "price": "S$ 29.98",
-          "amount": 29.98
-        },
-        {
           "name": "Max",
           "price": "S$ 89.98",
           "amount": 89.98
+        },
+        {
+          "name": "Starter Monthly 1x",
+          "price": "S$ 29.98",
+          "amount": 29.98
         },
         {
           "name": "Extra Credits 50 1x",
@@ -7831,11 +7831,6 @@
           "amount": 34.98
         },
         {
-          "name": "Starter Yearly 1x",
-          "price": "S$ 179.98",
-          "amount": 179.98
-        },
-        {
           "name": "Generative",
           "price": "S$ 179.98",
           "amount": 179.98
@@ -7844,9 +7839,14 @@
           "name": "Ads Pack 1x",
           "price": "S$ 34.98",
           "amount": 34.98
+        },
+        {
+          "name": "Starter Yearly 1x",
+          "price": "S$ 179.98",
+          "amount": 179.98
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:13.747Z"
+      "fetchedAt": "2026-11-30T14:01:15.836Z"
     },
     "si": {
       "currency": "EUR",
@@ -7857,14 +7857,14 @@
           "amount": 29.99
         },
         {
-          "name": "Pro Monthly 1x",
-          "price": "35,00 €",
-          "amount": 35
-        },
-        {
           "name": "Basic Monthly 1x",
           "price": "10,00 €",
           "amount": 10
+        },
+        {
+          "name": "Pro Monthly 1x",
+          "price": "35,00 €",
+          "amount": 35
         },
         {
           "name": "Plus and Generative mini pack",
@@ -7902,7 +7902,7 @@
           "amount": 60
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:15.767Z"
+      "fetchedAt": "2026-11-30T14:01:17.277Z"
     },
     "sk": {
       "currency": "EUR",
@@ -7948,17 +7948,17 @@
           "amount": 10
         },
         {
-          "name": "Pro Monthly 1x",
-          "price": "35,00 €",
-          "amount": 35
-        },
-        {
           "name": "Plus Monthly 1x",
           "price": "29,00 €",
           "amount": 29
+        },
+        {
+          "name": "Pro Monthly 1x",
+          "price": "35,00 €",
+          "amount": 35
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:16.850Z"
+      "fetchedAt": "2026-11-30T14:01:18.802Z"
     },
     "sl": {
       "currency": "USD",
@@ -8014,7 +8014,7 @@
           "amount": 80
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:18.071Z"
+      "fetchedAt": "2026-11-30T14:01:20.282Z"
     },
     "sn": {
       "currency": "USD",
@@ -8035,14 +8035,14 @@
           "amount": 39
         },
         {
-          "name": "Pro Monthly 1x",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
           "name": "Max",
           "price": "USD 59.99",
           "amount": 59.99
+        },
+        {
+          "name": "Pro Monthly 1x",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "Basic Monthly 1x",
@@ -8070,7 +8070,7 @@
           "amount": 14
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:19.942Z"
+      "fetchedAt": "2026-11-30T14:01:21.856Z"
     },
     "sr": {
       "currency": "USD",
@@ -8126,7 +8126,7 @@
           "amount": 499.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:21.419Z"
+      "fetchedAt": "2026-11-30T14:01:23.292Z"
     },
     "st": {
       "currency": "USD",
@@ -8182,7 +8182,7 @@
           "amount": 159.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:22.989Z"
+      "fetchedAt": "2026-11-30T14:01:24.759Z"
     },
     "sv": {
       "currency": "USD",
@@ -8238,7 +8238,7 @@
           "amount": 9
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:24.994Z"
+      "fetchedAt": "2026-11-30T14:01:26.343Z"
     },
     "sz": {
       "currency": "USD",
@@ -8294,7 +8294,7 @@
           "amount": 359.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:26.164Z"
+      "fetchedAt": "2026-11-30T14:01:27.888Z"
     },
     "tc": {
       "currency": "USD",
@@ -8350,7 +8350,7 @@
           "amount": 1399.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:29.165Z"
+      "fetchedAt": "2026-11-30T14:01:29.355Z"
     },
     "td": {
       "currency": "USD",
@@ -8406,7 +8406,7 @@
           "amount": 1399.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:31.870Z"
+      "fetchedAt": "2026-11-30T14:01:30.843Z"
     },
     "th": {
       "currency": "THB",
@@ -8418,6 +8418,11 @@
         },
         {
           "name": "Plus Monthly 1x",
+          "price": "฿699.00",
+          "amount": 699
+        },
+        {
+          "name": "Starter Monthly 1x",
           "price": "฿699.00",
           "amount": 699
         },
@@ -8437,9 +8442,14 @@
           "amount": 3990
         },
         {
-          "name": "Starter Monthly 1x",
-          "price": "฿699.00",
-          "amount": 699
+          "name": "Max Monthly 1x",
+          "price": "฿4,990.00",
+          "amount": 4990
+        },
+        {
+          "name": "Plus Monthly 1x",
+          "price": "฿1,990.00",
+          "amount": 1990
         },
         {
           "name": "Ads Pack 1x",
@@ -8450,19 +8460,9 @@
           "name": "Extra Credits 50 1x",
           "price": "฿1,990.00",
           "amount": 1990
-        },
-        {
-          "name": "Generative add-on 1x",
-          "price": "฿399.00",
-          "amount": 399
-        },
-        {
-          "name": "Extra Credits 250 1x",
-          "price": "฿9,990.00",
-          "amount": 9990
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:34.056Z"
+      "fetchedAt": "2026-11-30T14:01:32.318Z"
     },
     "tj": {
       "currency": "USD",
@@ -8518,20 +8518,20 @@
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:34.972Z"
+      "fetchedAt": "2026-11-30T14:01:33.804Z"
     },
     "tm": {
       "currency": "USD",
       "items": [
         {
-          "name": "Extra Credits 50 1x",
-          "price": "USD 50.00",
-          "amount": 50
-        },
-        {
           "name": "Plus and Generative mini pack",
           "price": "USD 35.00",
           "amount": 35
+        },
+        {
+          "name": "Extra Credits 50 1x",
+          "price": "USD 50.00",
+          "amount": 50
         },
         {
           "name": "Ads Pack 1x",
@@ -8574,7 +8574,7 @@
           "amount": 479.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:36.367Z"
+      "fetchedAt": "2026-11-30T14:01:35.333Z"
     },
     "tn": {
       "currency": "USD",
@@ -8630,7 +8630,7 @@
           "amount": 239.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:37.411Z"
+      "fetchedAt": "2026-11-30T14:01:36.815Z"
     },
     "to": {
       "currency": "USD",
@@ -8686,7 +8686,7 @@
           "amount": 159.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:39.182Z"
+      "fetchedAt": "2026-11-30T14:01:38.445Z"
     },
     "tr": {
       "currency": "TRY",
@@ -8722,6 +8722,11 @@
           "amount": 1499.99
         },
         {
+          "name": "Basic Monthly 1x",
+          "price": "₺499,99",
+          "amount": 499.99
+        },
+        {
           "name": "Basic Yearly 1x",
           "price": "₺2.999,99",
           "amount": 2999.99
@@ -8732,17 +8737,12 @@
           "amount": 1499.99
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "₺499,99",
-          "amount": 499.99
-        },
-        {
-          "name": "Extra Credits 50 1x",
-          "price": "₺2.499,99",
-          "amount": 2499.99
+          "name": "Generative",
+          "price": "₺4.999,99",
+          "amount": 4999.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:40.611Z"
+      "fetchedAt": "2026-11-30T14:01:39.804Z"
     },
     "tt": {
       "currency": "USD",
@@ -8751,6 +8751,11 @@
           "name": "Plus and Generative mini pack",
           "price": "USD 35.00",
           "amount": 35
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "USD 9.00",
+          "amount": 9
         },
         {
           "name": "Plus",
@@ -8763,19 +8768,14 @@
           "amount": 59.99
         },
         {
-          "name": "Pro Monthly 1x",
-          "price": "USD 30.00",
-          "amount": 30
-        },
-        {
           "name": "Plus Monthly 1x",
           "price": "USD 20.00",
           "amount": 20
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "USD 9.00",
-          "amount": 9
+          "name": "Pro Monthly 1x",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "Gen25 1x",
@@ -8798,7 +8798,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:42.185Z"
+      "fetchedAt": "2026-11-30T14:01:41.300Z"
     },
     "tw": {
       "currency": "TWD",
@@ -8814,6 +8814,11 @@
           "amount": 690
         },
         {
+          "name": "Starter Monthly 1x",
+          "price": "$690.00",
+          "amount": 690
+        },
+        {
           "name": "Extra Credits 50 1x",
           "price": "$1,490.00",
           "amount": 1490
@@ -8824,9 +8829,9 @@
           "amount": 1190
         },
         {
-          "name": "Starter Monthly 1x",
-          "price": "$690.00",
-          "amount": 690
+          "name": "Starter Yearly 1x",
+          "price": "$3,990.00",
+          "amount": 3990
         },
         {
           "name": "Max",
@@ -8839,22 +8844,17 @@
           "amount": 2990
         },
         {
-          "name": "Plus Monthly 1x",
-          "price": "$1,990.00",
-          "amount": 1990
-        },
-        {
           "name": "Ads Pack 1x",
           "price": "$790.00",
           "amount": 790
         },
         {
-          "name": "Gen25 1x",
-          "price": "$790.00",
-          "amount": 790
+          "name": "Plus Monthly 1x",
+          "price": "$1,990.00",
+          "amount": 1990
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:43.564Z"
+      "fetchedAt": "2026-11-30T14:01:42.834Z"
     },
     "tz": {
       "currency": "TZS",
@@ -8910,20 +8910,20 @@
           "amount": 299900
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:45.632Z"
+      "fetchedAt": "2026-11-30T14:01:44.317Z"
     },
     "ua": {
       "currency": "USD",
       "items": [
         {
-          "name": "Plus Monthly 1x",
-          "price": "25,00 USD",
-          "amount": 25
-        },
-        {
           "name": "Basic Monthly 1x",
           "price": "10,00 USD",
           "amount": 10
+        },
+        {
+          "name": "Plus Monthly 1x",
+          "price": "25,00 USD",
+          "amount": 25
         },
         {
           "name": "Plus",
@@ -8936,11 +8936,6 @@
           "amount": 39
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "10,00 USD",
-          "amount": 10
-        },
-        {
           "name": "Max",
           "price": "69,99 USD",
           "amount": 69.99
@@ -8951,22 +8946,27 @@
           "amount": 10
         },
         {
-          "name": "Plus Monthly 1x",
-          "price": "29,00 USD",
-          "amount": 29
+          "name": "Pro Monthly 1x",
+          "price": "40,00 USD",
+          "amount": 40
+        },
+        {
+          "name": "Extra Credits 50 1x",
+          "price": "60,00 USD",
+          "amount": 60
+        },
+        {
+          "name": "Basic Yearly 1x",
+          "price": "69,00 USD",
+          "amount": 69
         },
         {
           "name": "Ads Pack 1x",
           "price": "29,00 USD",
           "amount": 29
-        },
-        {
-          "name": "Pro Monthly 1x",
-          "price": "40,00 USD",
-          "amount": 40
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:47.391Z"
+      "fetchedAt": "2026-11-30T14:01:45.839Z"
     },
     "ug": {
       "currency": "USD",
@@ -9022,7 +9022,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:48.231Z"
+      "fetchedAt": "2026-11-30T14:01:47.350Z"
     },
     "us": {
       "currency": "USD",
@@ -9078,7 +9078,7 @@
           "amount": 50
         }
       ],
-      "fetchedAt": "2026-11-30T12:21:30.482Z"
+      "fetchedAt": "2026-11-30T14:01:48.866Z"
     },
     "uy": {
       "currency": "USD",
@@ -9089,9 +9089,9 @@
           "amount": 9
         },
         {
-          "name": "Pro Monthly 1x",
-          "price": "USD 30.00",
-          "amount": 30
+          "name": "Plus",
+          "price": "USD 24.99",
+          "amount": 24.99
         },
         {
           "name": "Plus Monthly 1x",
@@ -9099,9 +9099,9 @@
           "amount": 20
         },
         {
-          "name": "Plus",
-          "price": "USD 24.99",
-          "amount": 24.99
+          "name": "Pro Monthly 1x",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "Plus and Generative mini pack",
@@ -9134,7 +9134,7 @@
           "amount": 25
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:51.480Z"
+      "fetchedAt": "2026-11-30T14:01:50.576Z"
     },
     "uz": {
       "currency": "USD",
@@ -9155,14 +9155,14 @@
           "amount": 22
         },
         {
-          "name": "Ultra Monthly 1x",
-          "price": "USD 90.00",
-          "amount": 90
-        },
-        {
           "name": "Plus and Generative mini pack",
           "price": "USD 39.00",
           "amount": 39
+        },
+        {
+          "name": "Ultra Monthly 1x",
+          "price": "USD 90.00",
+          "amount": 90
         },
         {
           "name": "Pro Monthly 1x",
@@ -9190,7 +9190,7 @@
           "amount": 30
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:52.672Z"
+      "fetchedAt": "2026-11-30T14:01:51.821Z"
     },
     "vc": {
       "currency": "USD",
@@ -9246,7 +9246,7 @@
           "amount": 959.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:54.054Z"
+      "fetchedAt": "2026-11-30T14:01:53.330Z"
     },
     "ve": {
       "currency": "USD",
@@ -9302,7 +9302,7 @@
           "amount": 959.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:55.581Z"
+      "fetchedAt": "2026-11-30T14:01:54.819Z"
     },
     "vg": {
       "currency": "USD",
@@ -9358,7 +9358,7 @@
           "amount": 479.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:57.133Z"
+      "fetchedAt": "2026-11-30T14:01:56.391Z"
     },
     "vn": {
       "currency": "VND",
@@ -9367,6 +9367,11 @@
           "name": "Plus",
           "price": "799.000đ",
           "amount": 799000
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "299.000đ",
+          "amount": 299000
         },
         {
           "name": "Max",
@@ -9379,17 +9384,17 @@
           "amount": 599000
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "299.000đ",
-          "amount": 299000
-        },
-        {
           "name": "Plus and Generative mini pack",
           "price": "999.000đ",
           "amount": 999000
         },
         {
           "name": "Extra Credits 50 1x",
+          "price": "1.499.000đ",
+          "amount": 1499000
+        },
+        {
+          "name": "Basic Yearly 1x",
           "price": "1.499.000đ",
           "amount": 1499000
         },
@@ -9407,14 +9412,9 @@
           "name": "Basic Monthly 1x",
           "price": "299.000đ",
           "amount": 299000
-        },
-        {
-          "name": "Essential",
-          "price": "999.000đ",
-          "amount": 999000
         }
       ],
-      "fetchedAt": "2026-11-29T11:21:58.603Z"
+      "fetchedAt": "2026-11-30T14:01:57.863Z"
     },
     "vu": {
       "currency": "USD",
@@ -9470,7 +9470,7 @@
           "amount": 359.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:22:00.036Z"
+      "fetchedAt": "2026-11-30T14:01:59.282Z"
     },
     "xk": {
       "currency": "EUR",
@@ -9526,7 +9526,7 @@
           "amount": 229
         }
       ],
-      "fetchedAt": "2026-11-29T11:22:01.521Z"
+      "fetchedAt": "2026-11-30T14:02:00.835Z"
     },
     "ye": {
       "currency": "USD",
@@ -9582,7 +9582,7 @@
           "amount": 2799.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:22:03.127Z"
+      "fetchedAt": "2026-11-30T14:02:02.392Z"
     },
     "za": {
       "currency": "ZAR",
@@ -9618,14 +9618,14 @@
           "amount": 599.99
         },
         {
-          "name": "Ultra Monthly 1x",
-          "price": "R1,499.99",
-          "amount": 1499.99
-        },
-        {
           "name": "Basic Yearly 1x",
           "price": "R999.99",
           "amount": 999.99
+        },
+        {
+          "name": "Ultra Monthly 1x",
+          "price": "R1,499.99",
+          "amount": 1499.99
         },
         {
           "name": "Generative",
@@ -9638,25 +9638,20 @@
           "amount": 499.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:22:04.619Z"
+      "fetchedAt": "2026-11-30T14:02:03.813Z"
     },
     "zm": {
       "currency": "USD",
       "items": [
         {
-          "name": "Plus Monthly 1x",
-          "price": "USD 25.00",
-          "amount": 25
+          "name": "Max",
+          "price": "USD 579.00",
+          "amount": 579
         },
         {
           "name": "Plus",
-          "price": "USD 29.99",
-          "amount": 29.99
-        },
-        {
-          "name": "Plus and Generative mini pack",
-          "price": "USD 39.00",
-          "amount": 39
+          "price": "USD 299.99",
+          "amount": 299.99
         },
         {
           "name": "Max",
@@ -9664,14 +9659,29 @@
           "amount": 59.99
         },
         {
-          "name": "Basic Monthly 1x",
-          "price": "USD 10.00",
-          "amount": 10
+          "name": "Plus",
+          "price": "USD 29.99",
+          "amount": 29.99
         },
         {
-          "name": "Max Monthly 1x",
-          "price": "USD 119.00",
-          "amount": 119
+          "name": "Basic",
+          "price": "USD 11.99",
+          "amount": 11.99
+        },
+        {
+          "name": "Essential",
+          "price": "USD 34.99",
+          "amount": 34.99
+        },
+        {
+          "name": "Generative",
+          "price": "USD 149.99",
+          "amount": 149.99
+        },
+        {
+          "name": "Generative add-on 1x",
+          "price": "USD 14.00",
+          "amount": 14
         },
         {
           "name": "Generative add-on 2x",
@@ -9679,35 +9689,25 @@
           "amount": 29
         },
         {
-          "name": "Scale Monthly 5x",
-          "price": "USD 1,299.99",
-          "amount": 1299.99
-        },
-        {
-          "name": "Team Yearly 5x",
-          "price": "USD 3,499.99",
-          "amount": 3499.99
-        },
-        {
-          "name": "Team Monthly 5x",
-          "price": "USD 499.99",
-          "amount": 499.99
+          "name": "Generative add-on 6x",
+          "price": "USD 89.00",
+          "amount": 89
         }
       ],
-      "fetchedAt": "2026-11-29T11:22:06.029Z"
+      "fetchedAt": "2026-11-30T14:02:05.345Z"
     },
     "zw": {
       "currency": "USD",
       "items": [
         {
-          "name": "Basic Monthly 1x",
-          "price": "USD 10.00",
-          "amount": 10
-        },
-        {
           "name": "Plus",
           "price": "USD 29.99",
           "amount": 29.99
+        },
+        {
+          "name": "Basic Monthly 1x",
+          "price": "USD 10.00",
+          "amount": 10
         },
         {
           "name": "Max",
@@ -9750,7 +9750,7 @@
           "amount": 1299.99
         }
       ],
-      "fetchedAt": "2026-11-29T11:22:07.776Z"
+      "fetchedAt": "2026-11-30T14:02:06.852Z"
     }
   }
 }

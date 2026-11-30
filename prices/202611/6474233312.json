@@ -2,7 +2,7 @@
   "id": "6474233312",
   "name": "Kimi",
   "month": "202611",
-  "fetchedAt": "2026-11-30T12:08:13.905Z",
+  "fetchedAt": "2026-11-30T12:36:00.420Z",
   "storefronts": {
     "ae": {
       "currency": "AED",
@@ -33,9 +33,9 @@
           "amount": 399.99
         },
         {
-          "name": "Ultra",
-          "price": "AED 799.99",
-          "amount": 799.99
+          "name": "Max",
+          "price": "AED 399.99",
+          "amount": 399.99
         },
         {
           "name": "Vivace",
@@ -43,9 +43,9 @@
           "amount": 799.99
         },
         {
-          "name": "Max",
-          "price": "AED 399.99",
-          "amount": 399.99
+          "name": "Ultra",
+          "price": "AED 799.99",
+          "amount": 799.99
         },
         {
           "name": "Plus Annual Pass",
@@ -58,7 +58,7 @@
           "amount": 1499.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:23.748Z"
+      "fetchedAt": "2026-11-30T12:31:39.372Z"
     },
     "af": {
       "currency": "USD",
@@ -114,7 +114,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:25.291Z"
+      "fetchedAt": "2026-11-30T12:31:40.903Z"
     },
     "ag": {
       "currency": "USD",
@@ -170,7 +170,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:26.701Z"
+      "fetchedAt": "2026-11-30T12:31:42.334Z"
     },
     "ai": {
       "currency": "USD",
@@ -226,7 +226,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:28.239Z"
+      "fetchedAt": "2026-11-30T12:31:43.873Z"
     },
     "al": {
       "currency": "USD",
@@ -282,7 +282,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:29.923Z"
+      "fetchedAt": "2026-11-30T12:31:45.294Z"
     },
     "am": {
       "currency": "USD",
@@ -308,14 +308,14 @@
           "amount": 49
         },
         {
-          "name": "Max",
-          "price": "USD 119.00",
-          "amount": 119
-        },
-        {
           "name": "Vivace",
           "price": "USD 229.00",
           "amount": 229
+        },
+        {
+          "name": "Max",
+          "price": "USD 119.00",
+          "amount": 119
         },
         {
           "name": "Allegro",
@@ -338,11 +338,16 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:31.652Z"
+      "fetchedAt": "2026-11-30T12:31:46.945Z"
     },
     "ao": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Plus",
+          "price": "USD 19.00",
+          "amount": 19
+        },
         {
           "name": "Moderato",
           "price": "USD 19.00",
@@ -352,11 +357,6 @@
           "name": "Allegretto",
           "price": "USD 39.00",
           "amount": 39
-        },
-        {
-          "name": "Plus",
-          "price": "USD 19.00",
-          "amount": 19
         },
         {
           "name": "Moderato Annual Pass",
@@ -394,7 +394,7 @@
           "amount": 39
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:32.752Z"
+      "fetchedAt": "2026-11-30T12:31:48.349Z"
     },
     "ar": {
       "currency": "USD",
@@ -450,7 +450,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:34.194Z"
+      "fetchedAt": "2026-11-30T12:31:49.789Z"
     },
     "at": {
       "currency": "EUR",
@@ -461,14 +461,14 @@
           "amount": 22
         },
         {
-          "name": "Allegretto",
-          "price": "45,00 €",
-          "amount": 45
-        },
-        {
           "name": "Plus",
           "price": "22,00 €",
           "amount": 22
+        },
+        {
+          "name": "Allegretto",
+          "price": "45,00 €",
+          "amount": 45
         },
         {
           "name": "Pro",
@@ -506,7 +506,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:35.796Z"
+      "fetchedAt": "2026-11-30T12:31:51.359Z"
     },
     "au": {
       "currency": "AUD",
@@ -537,19 +537,14 @@
           "amount": 149
         },
         {
-          "name": "Vivace",
-          "price": "$299.00",
-          "amount": 299
-        },
-        {
           "name": "Max",
           "price": "$149.00",
           "amount": 149
         },
         {
-          "name": "Plus Annual Pass",
-          "price": "$299.99",
-          "amount": 299.99
+          "name": "Vivace",
+          "price": "$299.00",
+          "amount": 299
         },
         {
           "name": "Moderato Annual Pass",
@@ -557,12 +552,17 @@
           "amount": 299.99
         },
         {
-          "name": "Ultra",
-          "price": "$299.00",
-          "amount": 299
+          "name": "Plus Annual Pass",
+          "price": "$299.99",
+          "amount": 299.99
+        },
+        {
+          "name": "Allegretto Annual Pass",
+          "price": "$599.99",
+          "amount": 599.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:37.370Z"
+      "fetchedAt": "2026-11-30T12:31:52.802Z"
     },
     "az": {
       "currency": "USD",
@@ -578,14 +578,14 @@
           "amount": 22
         },
         {
-          "name": "Allegretto",
-          "price": "USD 49.00",
-          "amount": 49
-        },
-        {
           "name": "Allegro",
           "price": "USD 119.00",
           "amount": 119
+        },
+        {
+          "name": "Allegretto",
+          "price": "USD 49.00",
+          "amount": 49
         },
         {
           "name": "Max",
@@ -618,7 +618,7 @@
           "amount": 49
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:38.747Z"
+      "fetchedAt": "2026-11-30T12:31:54.404Z"
     },
     "ba": {
       "currency": "EUR",
@@ -674,7 +674,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:40.205Z"
+      "fetchedAt": "2026-11-30T12:31:55.764Z"
     },
     "bb": {
       "currency": "USD",
@@ -730,7 +730,7 @@
           "amount": 119
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:41.772Z"
+      "fetchedAt": "2026-11-30T12:31:57.321Z"
     },
     "be": {
       "currency": "EUR",
@@ -751,9 +751,9 @@
           "amount": 45
         },
         {
-          "name": "Max",
-          "price": "99,00 €",
-          "amount": 99
+          "name": "Pro",
+          "price": "45,00 €",
+          "amount": 45
         },
         {
           "name": "Allegro",
@@ -771,9 +771,9 @@
           "amount": 199.99
         },
         {
-          "name": "Pro",
-          "price": "45,00 €",
-          "amount": 45
+          "name": "Max",
+          "price": "99,00 €",
+          "amount": 99
         },
         {
           "name": "Plus Annual Pass",
@@ -786,7 +786,7 @@
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:43.334Z"
+      "fetchedAt": "2026-11-30T12:31:58.853Z"
     },
     "bf": {
       "currency": "USD",
@@ -842,7 +842,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:44.972Z"
+      "fetchedAt": "2026-11-30T12:32:00.346Z"
     },
     "bg": {
       "currency": "EUR",
@@ -898,7 +898,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:46.404Z"
+      "fetchedAt": "2026-11-30T12:32:01.759Z"
     },
     "bh": {
       "currency": "USD",
@@ -954,7 +954,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:47.751Z"
+      "fetchedAt": "2026-11-30T12:32:03.299Z"
     },
     "bj": {
       "currency": "USD",
@@ -1010,7 +1010,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:49.361Z"
+      "fetchedAt": "2026-11-30T12:32:04.799Z"
     },
     "bm": {
       "currency": "USD",
@@ -1066,7 +1066,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:50.904Z"
+      "fetchedAt": "2026-11-30T12:32:06.362Z"
     },
     "bn": {
       "currency": "USD",
@@ -1122,7 +1122,7 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:52.253Z"
+      "fetchedAt": "2026-11-30T12:32:07.882Z"
     },
     "bo": {
       "currency": "USD",
@@ -1178,7 +1178,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:53.666Z"
+      "fetchedAt": "2026-11-30T12:32:09.298Z"
     },
     "br": {
       "currency": "BRL",
@@ -1189,14 +1189,14 @@
           "amount": 119.9
         },
         {
-          "name": "Allegretto",
-          "price": "R$ 249,90",
-          "amount": 249.9
-        },
-        {
           "name": "Plus",
           "price": "R$ 119,90",
           "amount": 119.9
+        },
+        {
+          "name": "Allegretto",
+          "price": "R$ 249,90",
+          "amount": 249.9
         },
         {
           "name": "Allegro",
@@ -1234,7 +1234,7 @@
           "amount": 1299.9
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:55.292Z"
+      "fetchedAt": "2026-11-30T12:32:10.815Z"
     },
     "bs": {
       "currency": "USD",
@@ -1290,7 +1290,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:56.740Z"
+      "fetchedAt": "2026-11-30T12:32:12.303Z"
     },
     "bt": {
       "currency": "USD",
@@ -1346,7 +1346,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:58.271Z"
+      "fetchedAt": "2026-11-30T12:32:13.821Z"
     },
     "bw": {
       "currency": "USD",
@@ -1402,7 +1402,7 @@
           "amount": 39
         }
       ],
-      "fetchedAt": "2026-11-29T09:27:59.772Z"
+      "fetchedAt": "2026-11-30T12:32:15.301Z"
     },
     "by": {
       "currency": "USD",
@@ -1458,7 +1458,7 @@
           "amount": 229
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:01.270Z"
+      "fetchedAt": "2026-11-30T12:32:16.852Z"
     },
     "bz": {
       "currency": "USD",
@@ -1514,7 +1514,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:02.732Z"
+      "fetchedAt": "2026-11-30T12:32:18.370Z"
     },
     "ca": {
       "currency": "CAD",
@@ -1550,14 +1550,14 @@
           "amount": 129
         },
         {
-          "name": "Plus Annual Pass",
-          "price": "$249.99",
-          "amount": 249.99
-        },
-        {
           "name": "Vivace",
           "price": "$249.00",
           "amount": 249
+        },
+        {
+          "name": "Plus Annual Pass",
+          "price": "$249.99",
+          "amount": 249.99
         },
         {
           "name": "Moderato Annual Pass",
@@ -1570,11 +1570,16 @@
           "amount": 499.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:04.332Z"
+      "fetchedAt": "2026-11-30T12:32:19.862Z"
     },
     "cd": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Allegretto",
+          "price": "USD 39.00",
+          "amount": 39
+        },
         {
           "name": "Moderato",
           "price": "USD 19.00",
@@ -1584,11 +1589,6 @@
           "name": "Plus",
           "price": "USD 19.00",
           "amount": 19
-        },
-        {
-          "name": "Allegretto",
-          "price": "USD 39.00",
-          "amount": 39
         },
         {
           "name": "Vivace",
@@ -1626,7 +1626,7 @@
           "amount": 374.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:05.683Z"
+      "fetchedAt": "2026-11-30T12:32:21.329Z"
     },
     "cg": {
       "currency": "USD",
@@ -1682,7 +1682,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:07.576Z"
+      "fetchedAt": "2026-11-30T12:32:22.805Z"
     },
     "ch": {
       "currency": "CHF",
@@ -1713,6 +1713,11 @@
           "amount": 90
         },
         {
+          "name": "Ultra",
+          "price": "CHF 180.00",
+          "amount": 180
+        },
+        {
           "name": "Max",
           "price": "CHF 90.00",
           "amount": 90
@@ -1721,11 +1726,6 @@
           "name": "Vivace",
           "price": "CHF 200.00",
           "amount": 200
-        },
-        {
-          "name": "Ultra",
-          "price": "CHF 180.00",
-          "amount": 180
         },
         {
           "name": "Moderato Annual Pass",
@@ -1738,7 +1738,7 @@
           "amount": 300
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:08.894Z"
+      "fetchedAt": "2026-11-30T12:32:24.327Z"
     },
     "ci": {
       "currency": "USD",
@@ -1794,7 +1794,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:10.334Z"
+      "fetchedAt": "2026-11-30T12:32:25.816Z"
     },
     "cl": {
       "currency": "CLP",
@@ -1820,14 +1820,14 @@
           "amount": 39990
         },
         {
-          "name": "Vivace",
-          "price": "$229.990",
-          "amount": 229990
-        },
-        {
           "name": "Allegro",
           "price": "$99.990",
           "amount": 99990
+        },
+        {
+          "name": "Vivace",
+          "price": "$229.990",
+          "amount": 229990
         },
         {
           "name": "Moderato Annual Pass",
@@ -1850,7 +1850,7 @@
           "amount": 999990
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:11.650Z"
+      "fetchedAt": "2026-11-30T12:32:27.338Z"
     },
     "cm": {
       "currency": "USD",
@@ -1906,7 +1906,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:13.216Z"
+      "fetchedAt": "2026-11-30T12:32:28.801Z"
     },
     "cn": {
       "currency": "CNY",
@@ -1962,7 +1962,7 @@
           "amount": 468
         }
       ],
-      "fetchedAt": "2026-11-30T12:08:12.341Z"
+      "fetchedAt": "2026-11-30T12:32:30.437Z"
     },
     "co": {
       "currency": "COP",
@@ -2018,7 +2018,7 @@
           "amount": 9999900
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:16.272Z"
+      "fetchedAt": "2026-11-30T12:32:31.825Z"
     },
     "cr": {
       "currency": "USD",
@@ -2074,7 +2074,7 @@
           "amount": 374.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:17.779Z"
+      "fetchedAt": "2026-11-30T12:32:33.334Z"
     },
     "cv": {
       "currency": "USD",
@@ -2130,7 +2130,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:19.227Z"
+      "fetchedAt": "2026-11-30T12:32:34.854Z"
     },
     "cy": {
       "currency": "EUR",
@@ -2186,7 +2186,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:20.737Z"
+      "fetchedAt": "2026-11-30T12:32:36.388Z"
     },
     "cz": {
       "currency": "CZK",
@@ -2205,6 +2205,11 @@
           "name": "Allegretto",
           "price": "999,00 Kč",
           "amount": 999
+        },
+        {
+          "name": "Max",
+          "price": "2 790,00 Kč",
+          "amount": 2790
         },
         {
           "name": "Plus",
@@ -2235,14 +2240,9 @@
           "name": "Ultra",
           "price": "4 990,00 Kč",
           "amount": 4990
-        },
-        {
-          "name": "Max Annual Pass",
-          "price": "24 990,00 Kč",
-          "amount": 24990
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:22.164Z"
+      "fetchedAt": "2026-11-30T12:32:37.801Z"
     },
     "de": {
       "currency": "EUR",
@@ -2293,12 +2293,12 @@
           "amount": 99
         },
         {
-          "name": "Pro Annual Pass",
-          "price": "399,99 €",
-          "amount": 399.99
+          "name": "Plus Annual Pass",
+          "price": "199,99 €",
+          "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:23.763Z"
+      "fetchedAt": "2026-11-30T12:32:39.454Z"
     },
     "dk": {
       "currency": "DKK",
@@ -2354,7 +2354,7 @@
           "amount": 7999
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:25.217Z"
+      "fetchedAt": "2026-11-30T12:32:40.807Z"
     },
     "dm": {
       "currency": "USD",
@@ -2410,7 +2410,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:26.738Z"
+      "fetchedAt": "2026-11-30T12:32:42.387Z"
     },
     "do": {
       "currency": "USD",
@@ -2466,7 +2466,7 @@
           "amount": 374.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:28.236Z"
+      "fetchedAt": "2026-11-30T12:32:43.854Z"
     },
     "dz": {
       "currency": "USD",
@@ -2522,7 +2522,7 @@
           "amount": 39
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:29.801Z"
+      "fetchedAt": "2026-11-30T12:32:45.359Z"
     },
     "ec": {
       "currency": "USD",
@@ -2578,7 +2578,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:31.264Z"
+      "fetchedAt": "2026-11-30T12:32:46.859Z"
     },
     "ee": {
       "currency": "EUR",
@@ -2634,7 +2634,7 @@
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:32.721Z"
+      "fetchedAt": "2026-11-30T12:32:48.378Z"
     },
     "eg": {
       "currency": "EGP",
@@ -2660,14 +2660,14 @@
           "amount": 4999.99
         },
         {
-          "name": "Max",
-          "price": "EGP 4,999.99",
-          "amount": 4999.99
-        },
-        {
           "name": "Pro",
           "price": "EGP 1,999.99",
           "amount": 1999.99
+        },
+        {
+          "name": "Max",
+          "price": "EGP 4,999.99",
+          "amount": 4999.99
         },
         {
           "name": "Ultra",
@@ -2680,17 +2680,17 @@
           "amount": 9999.99
         },
         {
-          "name": "Allegretto Annual Pass",
-          "price": "EGP 19,999.99",
-          "amount": 19999.99
-        },
-        {
           "name": "Moderato Annual Pass",
           "price": "EGP 9,999.99",
           "amount": 9999.99
+        },
+        {
+          "name": "Allegretto Annual Pass",
+          "price": "EGP 19,999.99",
+          "amount": 19999.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:34.163Z"
+      "fetchedAt": "2026-11-30T12:32:49.868Z"
     },
     "es": {
       "currency": "EUR",
@@ -2731,14 +2731,14 @@
           "amount": 229
         },
         {
-          "name": "Vivace",
-          "price": "229,00 €",
-          "amount": 229
-        },
-        {
           "name": "Moderato Annual Pass",
           "price": "199,99 €",
           "amount": 199.99
+        },
+        {
+          "name": "Vivace",
+          "price": "229,00 €",
+          "amount": 229
         },
         {
           "name": "Allegretto Annual Pass",
@@ -2746,7 +2746,7 @@
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:35.790Z"
+      "fetchedAt": "2026-11-30T12:32:51.351Z"
     },
     "fi": {
       "currency": "EUR",
@@ -2802,7 +2802,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:37.309Z"
+      "fetchedAt": "2026-11-30T12:32:52.830Z"
     },
     "fj": {
       "currency": "USD",
@@ -2858,7 +2858,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:38.894Z"
+      "fetchedAt": "2026-11-30T12:32:54.328Z"
     },
     "fm": {
       "currency": "USD",
@@ -2914,7 +2914,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:40.206Z"
+      "fetchedAt": "2026-11-30T12:32:55.848Z"
     },
     "fr": {
       "currency": "EUR",
@@ -2970,7 +2970,7 @@
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:41.681Z"
+      "fetchedAt": "2026-11-30T12:32:57.347Z"
     },
     "ga": {
       "currency": "USD",
@@ -3026,7 +3026,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:43.273Z"
+      "fetchedAt": "2026-11-30T12:32:58.888Z"
     },
     "gb": {
       "currency": "GBP",
@@ -3052,14 +3052,14 @@
           "amount": 39
         },
         {
-          "name": "Allegro",
-          "price": "£99.00",
-          "amount": 99
-        },
-        {
           "name": "Vivace",
           "price": "£199.00",
           "amount": 199
+        },
+        {
+          "name": "Allegro",
+          "price": "£99.00",
+          "amount": 99
         },
         {
           "name": "Max",
@@ -3072,17 +3072,17 @@
           "amount": 199
         },
         {
-          "name": "Moderato Annual Pass",
+          "name": "Plus Annual Pass",
           "price": "£179.99",
           "amount": 179.99
         },
         {
-          "name": "Plus Annual Pass",
+          "name": "Moderato Annual Pass",
           "price": "£179.99",
           "amount": 179.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:44.761Z"
+      "fetchedAt": "2026-11-30T12:33:00.315Z"
     },
     "gd": {
       "currency": "USD",
@@ -3138,7 +3138,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:46.202Z"
+      "fetchedAt": "2026-11-30T12:33:01.997Z"
     },
     "ge": {
       "currency": "USD",
@@ -3194,7 +3194,7 @@
           "amount": 449.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:47.819Z"
+      "fetchedAt": "2026-11-30T12:33:03.390Z"
     },
     "gh": {
       "currency": "USD",
@@ -3250,7 +3250,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:49.238Z"
+      "fetchedAt": "2026-11-30T12:33:04.839Z"
     },
     "gm": {
       "currency": "USD",
@@ -3306,7 +3306,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:50.722Z"
+      "fetchedAt": "2026-11-30T12:33:06.371Z"
     },
     "gr": {
       "currency": "EUR",
@@ -3362,7 +3362,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T09:28:52.282Z"
+      "fetchedAt": "2026-11-30T12:33:07.811Z"
     },
     "gt": {
       "currency": "USD",
@@ -3418,7 +3418,7 @@
           "amount": 374.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:24.380Z"
+      "fetchedAt": "2026-11-30T12:33:09.285Z"
     },
     "gw": {
       "currency": "USD",
@@ -3474,7 +3474,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:25.913Z"
+      "fetchedAt": "2026-11-30T12:33:10.821Z"
     },
     "gy": {
       "currency": "USD",
@@ -3530,7 +3530,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:27.430Z"
+      "fetchedAt": "2026-11-30T12:33:12.350Z"
     },
     "hk": {
       "currency": "HKD",
@@ -3561,12 +3561,17 @@
           "amount": 788
         },
         {
+          "name": "Plus Annual Pass",
+          "price": "HK$ 1,488.00",
+          "amount": 1488
+        },
+        {
           "name": "Vivace",
           "price": "HK$ 1,488.00",
           "amount": 1488
         },
         {
-          "name": "Plus Annual Pass",
+          "name": "Moderato Annual Pass",
           "price": "HK$ 1,488.00",
           "amount": 1488
         },
@@ -3576,17 +3581,12 @@
           "amount": 788
         },
         {
-          "name": "Moderato Annual Pass",
-          "price": "HK$ 1,488.00",
-          "amount": 1488
-        },
-        {
           "name": "Allegretto Annual Pass",
           "price": "HK$ 2,888.00",
           "amount": 2888
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:28.908Z"
+      "fetchedAt": "2026-11-30T12:33:13.881Z"
     },
     "hn": {
       "currency": "USD",
@@ -3642,7 +3642,7 @@
           "amount": 374.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:30.433Z"
+      "fetchedAt": "2026-11-30T12:33:15.420Z"
     },
     "hr": {
       "currency": "EUR",
@@ -3698,7 +3698,7 @@
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:31.933Z"
+      "fetchedAt": "2026-11-30T12:33:16.852Z"
     },
     "hu": {
       "currency": "HUF",
@@ -3754,7 +3754,7 @@
           "amount": 179990
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:33.499Z"
+      "fetchedAt": "2026-11-30T12:33:18.339Z"
     },
     "id": {
       "currency": "IDR",
@@ -3795,6 +3795,11 @@
           "amount": 3499
         },
         {
+          "name": "Plus Annual Pass",
+          "price": "Rp 2,999juta",
+          "amount": 2999
+        },
+        {
           "name": "Ultra",
           "price": "Rp 3,499juta",
           "amount": 3499
@@ -3803,14 +3808,9 @@
           "name": "Moderato Annual Pass",
           "price": "Rp 2,999juta",
           "amount": 2999
-        },
-        {
-          "name": "Plus Annual Pass",
-          "price": "Rp 2,999juta",
-          "amount": 2999
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:34.961Z"
+      "fetchedAt": "2026-11-30T12:33:19.857Z"
     },
     "ie": {
       "currency": "EUR",
@@ -3831,14 +3831,14 @@
           "amount": 22
         },
         {
-          "name": "Pro",
-          "price": "€45.00",
-          "amount": 45
-        },
-        {
           "name": "Allegro",
           "price": "€99.00",
           "amount": 99
+        },
+        {
+          "name": "Pro",
+          "price": "€45.00",
+          "amount": 45
         },
         {
           "name": "Moderato Annual Pass",
@@ -3866,7 +3866,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:36.459Z"
+      "fetchedAt": "2026-11-30T12:33:21.317Z"
     },
     "il": {
       "currency": "ILS",
@@ -3887,14 +3887,14 @@
           "amount": 69.9
         },
         {
+          "name": "Pro",
+          "price": "₪129.90",
+          "amount": 129.9
+        },
+        {
           "name": "Allegro",
           "price": "₪349.90",
           "amount": 349.9
-        },
-        {
-          "name": "Plus Annual Pass",
-          "price": "₪599.90",
-          "amount": 599.9
         },
         {
           "name": "Vivace",
@@ -3902,9 +3902,9 @@
           "amount": 699.9
         },
         {
-          "name": "Pro",
-          "price": "₪129.90",
-          "amount": 129.9
+          "name": "Plus Annual Pass",
+          "price": "₪599.90",
+          "amount": 599.9
         },
         {
           "name": "Ultra",
@@ -3922,7 +3922,7 @@
           "amount": 1299.9
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:37.926Z"
+      "fetchedAt": "2026-11-30T12:33:22.882Z"
     },
     "in": {
       "currency": "INR",
@@ -3958,12 +3958,12 @@
           "amount": 9900
         },
         {
-          "name": "Ultra",
+          "name": "Vivace",
           "price": "₹ 19,900",
           "amount": 19900
         },
         {
-          "name": "Vivace",
+          "name": "Ultra",
           "price": "₹ 19,900",
           "amount": 19900
         },
@@ -3978,7 +3978,7 @@
           "amount": 19900
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:39.499Z"
+      "fetchedAt": "2026-11-30T12:33:24.386Z"
     },
     "iq": {
       "currency": "USD",
@@ -4034,7 +4034,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:41.043Z"
+      "fetchedAt": "2026-11-30T12:33:25.896Z"
     },
     "is": {
       "currency": "USD",
@@ -4090,7 +4090,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:42.511Z"
+      "fetchedAt": "2026-11-30T12:33:27.421Z"
     },
     "it": {
       "currency": "EUR",
@@ -4126,14 +4126,14 @@
           "amount": 229
         },
         {
-          "name": "Max",
-          "price": "99,00 €",
-          "amount": 99
-        },
-        {
           "name": "Moderato Annual Pass",
           "price": "199,99 €",
           "amount": 199.99
+        },
+        {
+          "name": "Max",
+          "price": "99,00 €",
+          "amount": 99
         },
         {
           "name": "Ultra",
@@ -4146,7 +4146,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:43.943Z"
+      "fetchedAt": "2026-11-30T12:33:28.855Z"
     },
     "jm": {
       "currency": "USD",
@@ -4202,7 +4202,7 @@
           "amount": 39
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:45.455Z"
+      "fetchedAt": "2026-11-30T12:33:30.545Z"
     },
     "jo": {
       "currency": "USD",
@@ -4218,14 +4218,14 @@
           "amount": 19
         },
         {
-          "name": "Max",
-          "price": "$99.00",
-          "amount": 99
-        },
-        {
           "name": "Pro",
           "price": "$39.00",
           "amount": 39
+        },
+        {
+          "name": "Max",
+          "price": "$99.00",
+          "amount": 99
         },
         {
           "name": "Allegretto",
@@ -4258,7 +4258,7 @@
           "amount": 199
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:46.927Z"
+      "fetchedAt": "2026-11-30T12:33:31.991Z"
     },
     "jp": {
       "currency": "JPY",
@@ -4274,12 +4274,12 @@
           "amount": 3000
         },
         {
-          "name": "Pro",
+          "name": "Allegretto",
           "price": "¥6,000",
           "amount": 6000
         },
         {
-          "name": "Allegretto",
+          "name": "Pro",
           "price": "¥6,000",
           "amount": 6000
         },
@@ -4314,7 +4314,7 @@
           "amount": 30000
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:48.464Z"
+      "fetchedAt": "2026-11-30T12:33:33.362Z"
     },
     "ke": {
       "currency": "USD",
@@ -4325,17 +4325,17 @@
           "amount": 22
         },
         {
-          "name": "Allegretto",
-          "price": "USD 49.00",
-          "amount": 49
-        },
-        {
           "name": "Plus",
           "price": "USD 22.00",
           "amount": 22
         },
         {
           "name": "Pro",
+          "price": "USD 49.00",
+          "amount": 49
+        },
+        {
+          "name": "Allegretto",
           "price": "USD 49.00",
           "amount": 49
         },
@@ -4370,7 +4370,7 @@
           "amount": 119
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:50.022Z"
+      "fetchedAt": "2026-11-30T12:33:34.867Z"
     },
     "kg": {
       "currency": "USD",
@@ -4401,14 +4401,14 @@
           "amount": 99
         },
         {
-          "name": "Vivace",
-          "price": "USD 199.00",
-          "amount": 199
-        },
-        {
           "name": "Allegretto",
           "price": "USD 39.00",
           "amount": 39
+        },
+        {
+          "name": "Vivace",
+          "price": "USD 199.00",
+          "amount": 199
         },
         {
           "name": "Ultra",
@@ -4426,7 +4426,7 @@
           "amount": 1999
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:51.525Z"
+      "fetchedAt": "2026-11-30T12:33:36.347Z"
     },
     "kh": {
       "currency": "USD",
@@ -4482,7 +4482,7 @@
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:52.874Z"
+      "fetchedAt": "2026-11-30T12:33:37.826Z"
     },
     "kn": {
       "currency": "USD",
@@ -4538,7 +4538,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:54.432Z"
+      "fetchedAt": "2026-11-30T12:33:39.296Z"
     },
     "kr": {
       "currency": "KRW",
@@ -4594,7 +4594,7 @@
           "amount": 299000
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:56.007Z"
+      "fetchedAt": "2026-11-30T12:33:40.897Z"
     },
     "kw": {
       "currency": "USD",
@@ -4650,7 +4650,7 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:57.422Z"
+      "fetchedAt": "2026-11-30T12:33:42.399Z"
     },
     "ky": {
       "currency": "USD",
@@ -4706,7 +4706,7 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:29:58.956Z"
+      "fetchedAt": "2026-11-30T12:33:43.805Z"
     },
     "kz": {
       "currency": "KZT",
@@ -4747,12 +4747,12 @@
           "amount": 99990
         },
         {
-          "name": "Ultra",
+          "name": "Vivace",
           "price": "119,990.00₸",
           "amount": 119990
         },
         {
-          "name": "Vivace",
+          "name": "Ultra",
           "price": "119,990.00₸",
           "amount": 119990
         },
@@ -4762,7 +4762,7 @@
           "amount": 199990
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:00.518Z"
+      "fetchedAt": "2026-11-30T12:33:45.363Z"
     },
     "la": {
       "currency": "USD",
@@ -4818,7 +4818,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:02.184Z"
+      "fetchedAt": "2026-11-30T12:33:46.859Z"
     },
     "lb": {
       "currency": "USD",
@@ -4874,7 +4874,7 @@
           "amount": 374.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:03.521Z"
+      "fetchedAt": "2026-11-30T12:33:48.351Z"
     },
     "lc": {
       "currency": "USD",
@@ -4930,7 +4930,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:04.910Z"
+      "fetchedAt": "2026-11-30T12:33:49.844Z"
     },
     "lk": {
       "currency": "USD",
@@ -4986,7 +4986,7 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:06.459Z"
+      "fetchedAt": "2026-11-30T12:33:51.331Z"
     },
     "lr": {
       "currency": "USD",
@@ -5042,7 +5042,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:08.051Z"
+      "fetchedAt": "2026-11-30T12:33:52.861Z"
     },
     "lt": {
       "currency": "EUR",
@@ -5053,6 +5053,11 @@
           "amount": 22
         },
         {
+          "name": "Pro",
+          "price": "45,00 €",
+          "amount": 45
+        },
+        {
           "name": "Moderato",
           "price": "22,00 €",
           "amount": 22
@@ -5064,11 +5069,6 @@
         },
         {
           "name": "Allegretto",
-          "price": "45,00 €",
-          "amount": 45
-        },
-        {
-          "name": "Pro",
           "price": "45,00 €",
           "amount": 45
         },
@@ -5098,11 +5098,16 @@
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:09.351Z"
+      "fetchedAt": "2026-11-30T12:33:54.339Z"
     },
     "lu": {
       "currency": "EUR",
       "items": [
+        {
+          "name": "Allegro",
+          "price": "99,00 €",
+          "amount": 99
+        },
         {
           "name": "Moderato",
           "price": "22,00 €",
@@ -5124,11 +5129,6 @@
           "amount": 45
         },
         {
-          "name": "Allegro",
-          "price": "99,00 €",
-          "amount": 99
-        },
-        {
           "name": "Ultra Annual Pass",
           "price": "2.299,99 €",
           "amount": 2299.99
@@ -5154,7 +5154,7 @@
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:10.951Z"
+      "fetchedAt": "2026-11-30T12:33:55.651Z"
     },
     "lv": {
       "currency": "EUR",
@@ -5210,7 +5210,7 @@
           "amount": 45
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:12.472Z"
+      "fetchedAt": "2026-11-30T12:33:57.398Z"
     },
     "ly": {
       "currency": "USD",
@@ -5266,7 +5266,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:14.068Z"
+      "fetchedAt": "2026-11-30T12:33:58.820Z"
     },
     "ma": {
       "currency": "USD",
@@ -5322,7 +5322,7 @@
           "amount": 199
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:15.481Z"
+      "fetchedAt": "2026-11-30T12:34:00.356Z"
     },
     "md": {
       "currency": "USD",
@@ -5378,7 +5378,7 @@
           "amount": 49
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:16.891Z"
+      "fetchedAt": "2026-11-30T12:34:01.959Z"
     },
     "me": {
       "currency": "EUR",
@@ -5434,7 +5434,7 @@
           "amount": 39
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:18.466Z"
+      "fetchedAt": "2026-11-30T12:34:03.280Z"
     },
     "mg": {
       "currency": "USD",
@@ -5490,7 +5490,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:19.905Z"
+      "fetchedAt": "2026-11-30T12:34:04.922Z"
     },
     "mk": {
       "currency": "USD",
@@ -5546,7 +5546,7 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:21.408Z"
+      "fetchedAt": "2026-11-30T12:34:06.340Z"
     },
     "ml": {
       "currency": "USD",
@@ -5602,7 +5602,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:22.935Z"
+      "fetchedAt": "2026-11-30T12:34:07.876Z"
     },
     "mm": {
       "currency": "USD",
@@ -5658,18 +5658,18 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:24.431Z"
+      "fetchedAt": "2026-11-30T12:34:09.375Z"
     },
     "mn": {
       "currency": "USD",
       "items": [
         {
-          "name": "Plus",
+          "name": "Moderato",
           "price": "USD 19.00",
           "amount": 19
         },
         {
-          "name": "Moderato",
+          "name": "Plus",
           "price": "USD 19.00",
           "amount": 19
         },
@@ -5714,7 +5714,7 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:25.900Z"
+      "fetchedAt": "2026-11-30T12:34:10.889Z"
     },
     "mo": {
       "currency": "USD",
@@ -5770,7 +5770,7 @@
           "amount": 374.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:27.602Z"
+      "fetchedAt": "2026-11-30T12:34:12.387Z"
     },
     "mr": {
       "currency": "USD",
@@ -5826,7 +5826,7 @@
           "amount": 39
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:28.945Z"
+      "fetchedAt": "2026-11-30T12:34:13.962Z"
     },
     "ms": {
       "currency": "USD",
@@ -5882,7 +5882,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:30.494Z"
+      "fetchedAt": "2026-11-30T12:34:15.369Z"
     },
     "mt": {
       "currency": "EUR",
@@ -5938,7 +5938,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:31.935Z"
+      "fetchedAt": "2026-11-30T12:34:16.829Z"
     },
     "mu": {
       "currency": "USD",
@@ -5994,7 +5994,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:33.469Z"
+      "fetchedAt": "2026-11-30T12:34:18.401Z"
     },
     "mv": {
       "currency": "USD",
@@ -6050,7 +6050,7 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:35.000Z"
+      "fetchedAt": "2026-11-30T12:34:19.876Z"
     },
     "mw": {
       "currency": "USD",
@@ -6106,7 +6106,7 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:36.504Z"
+      "fetchedAt": "2026-11-30T12:34:21.355Z"
     },
     "mx": {
       "currency": "MXN",
@@ -6137,14 +6137,14 @@
           "amount": 1999
         },
         {
-          "name": "Max",
-          "price": "$1,999.00",
-          "amount": 1999
-        },
-        {
           "name": "Vivace",
           "price": "$3,999.00",
           "amount": 3999
+        },
+        {
+          "name": "Max",
+          "price": "$1,999.00",
+          "amount": 1999
         },
         {
           "name": "Allegretto Annual Pass",
@@ -6162,7 +6162,7 @@
           "amount": 3999
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:38.169Z"
+      "fetchedAt": "2026-11-30T12:34:22.831Z"
     },
     "my": {
       "currency": "MYR",
@@ -6218,7 +6218,7 @@
           "amount": 2.9
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:39.531Z"
+      "fetchedAt": "2026-11-30T12:34:24.414Z"
     },
     "mz": {
       "currency": "USD",
@@ -6274,7 +6274,7 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:40.926Z"
+      "fetchedAt": "2026-11-30T12:34:26.018Z"
     },
     "na": {
       "currency": "USD",
@@ -6330,7 +6330,7 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:42.445Z"
+      "fetchedAt": "2026-11-30T12:34:27.353Z"
     },
     "ne": {
       "currency": "USD",
@@ -6386,7 +6386,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:44.086Z"
+      "fetchedAt": "2026-11-30T12:34:28.933Z"
     },
     "ng": {
       "currency": "NGN",
@@ -6397,14 +6397,14 @@
           "amount": 29900
         },
         {
-          "name": "Plus",
-          "price": "₦ 29,900.00",
-          "amount": 29900
-        },
-        {
           "name": "Allegretto",
           "price": "₦ 59,900.00",
           "amount": 59900
+        },
+        {
+          "name": "Plus",
+          "price": "₦ 29,900.00",
+          "amount": 29900
         },
         {
           "name": "Pro",
@@ -6442,7 +6442,7 @@
           "amount": 299900
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:45.423Z"
+      "fetchedAt": "2026-11-30T12:34:30.382Z"
     },
     "ni": {
       "currency": "USD",
@@ -6453,14 +6453,14 @@
           "amount": 19
         },
         {
-          "name": "Plus",
-          "price": "USD 19.00",
-          "amount": 19
-        },
-        {
           "name": "Allegretto",
           "price": "USD 39.00",
           "amount": 39
+        },
+        {
+          "name": "Plus",
+          "price": "USD 19.00",
+          "amount": 19
         },
         {
           "name": "Ultra Annual Pass",
@@ -6498,7 +6498,7 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:46.928Z"
+      "fetchedAt": "2026-11-30T12:34:31.942Z"
     },
     "nl": {
       "currency": "EUR",
@@ -6519,19 +6519,24 @@
           "amount": 45
         },
         {
-          "name": "Pro",
-          "price": "€ 45,00",
-          "amount": 45
-        },
-        {
           "name": "Allegro",
           "price": "€ 99,00",
           "amount": 99
         },
         {
+          "name": "Pro",
+          "price": "€ 45,00",
+          "amount": 45
+        },
+        {
           "name": "Plus Annual Pass",
           "price": "€ 199,99",
           "amount": 199.99
+        },
+        {
+          "name": "Max",
+          "price": "€ 99,00",
+          "amount": 99
         },
         {
           "name": "Vivace",
@@ -6547,14 +6552,9 @@
           "name": "Allegretto Annual Pass",
           "price": "€ 399,99",
           "amount": 399.99
-        },
-        {
-          "name": "Ultra",
-          "price": "€ 229,00",
-          "amount": 229
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:48.438Z"
+      "fetchedAt": "2026-11-30T12:34:33.527Z"
     },
     "no": {
       "currency": "NOK",
@@ -6610,7 +6610,7 @@
           "amount": 2490
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:49.913Z"
+      "fetchedAt": "2026-11-30T12:34:34.819Z"
     },
     "np": {
       "currency": "USD",
@@ -6666,7 +6666,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:51.572Z"
+      "fetchedAt": "2026-11-30T12:34:36.381Z"
     },
     "nr": {
       "currency": "USD",
@@ -6722,7 +6722,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:52.994Z"
+      "fetchedAt": "2026-11-30T12:34:37.893Z"
     },
     "nz": {
       "currency": "NZD",
@@ -6733,14 +6733,14 @@
           "amount": 35
         },
         {
-          "name": "Plus",
-          "price": "$35.00",
-          "amount": 35
-        },
-        {
           "name": "Allegretto",
           "price": "$69.00",
           "amount": 69
+        },
+        {
+          "name": "Plus",
+          "price": "$35.00",
+          "amount": 35
         },
         {
           "name": "Pro",
@@ -6778,7 +6778,7 @@
           "amount": 1799.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:54.482Z"
+      "fetchedAt": "2026-11-30T12:34:39.404Z"
     },
     "om": {
       "currency": "USD",
@@ -6834,7 +6834,7 @@
           "amount": 199
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:56.152Z"
+      "fetchedAt": "2026-11-30T12:34:40.854Z"
     },
     "pa": {
       "currency": "USD",
@@ -6845,14 +6845,14 @@
           "amount": 19
         },
         {
-          "name": "Pro",
-          "price": "USD 39.00",
-          "amount": 39
-        },
-        {
           "name": "Plus",
           "price": "USD 19.00",
           "amount": 19
+        },
+        {
+          "name": "Pro",
+          "price": "USD 39.00",
+          "amount": 39
         },
         {
           "name": "Allegretto",
@@ -6890,7 +6890,7 @@
           "amount": 374.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:57.454Z"
+      "fetchedAt": "2026-11-30T12:34:42.359Z"
     },
     "pe": {
       "currency": "PEN",
@@ -6901,14 +6901,14 @@
           "amount": 79.9
         },
         {
-          "name": "Allegretto",
-          "price": "S/ 179.90",
-          "amount": 179.9
-        },
-        {
           "name": "Plus",
           "price": "S/ 79.90",
           "amount": 79.9
+        },
+        {
+          "name": "Allegretto",
+          "price": "S/ 179.90",
+          "amount": 179.9
         },
         {
           "name": "Pro",
@@ -6946,7 +6946,7 @@
           "amount": 3999.9
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:59.052Z"
+      "fetchedAt": "2026-11-30T12:34:43.860Z"
     },
     "pg": {
       "currency": "USD",
@@ -7002,7 +7002,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:00.455Z"
+      "fetchedAt": "2026-11-30T12:34:45.558Z"
     },
     "ph": {
       "currency": "PHP",
@@ -7023,6 +7023,11 @@
           "amount": 2490
         },
         {
+          "name": "Vivace",
+          "price": "₱ 12,990.00",
+          "amount": 12990
+        },
+        {
           "name": "Allegro",
           "price": "₱ 5,990.00",
           "amount": 5990
@@ -7036,11 +7041,6 @@
           "name": "Moderato Annual Pass",
           "price": "₱ 9,990.00",
           "amount": 9990
-        },
-        {
-          "name": "Vivace",
-          "price": "₱ 12,990.00",
-          "amount": 12990
         },
         {
           "name": "Allegretto Annual Pass",
@@ -7058,7 +7058,7 @@
           "amount": 12990
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:01.942Z"
+      "fetchedAt": "2026-11-30T12:34:46.843Z"
     },
     "pk": {
       "currency": "PKR",
@@ -7114,7 +7114,7 @@
           "amount": 49900
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:03.428Z"
+      "fetchedAt": "2026-11-30T12:34:48.420Z"
     },
     "pl": {
       "currency": "PLN",
@@ -7170,7 +7170,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:04.963Z"
+      "fetchedAt": "2026-11-30T12:34:49.883Z"
     },
     "pt": {
       "currency": "EUR",
@@ -7226,7 +7226,7 @@
           "amount": 229
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:06.457Z"
+      "fetchedAt": "2026-11-30T12:34:51.383Z"
     },
     "pw": {
       "currency": "USD",
@@ -7282,7 +7282,7 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:08.002Z"
+      "fetchedAt": "2026-11-30T12:34:52.838Z"
     },
     "py": {
       "currency": "USD",
@@ -7338,7 +7338,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:09.603Z"
+      "fetchedAt": "2026-11-30T12:34:54.399Z"
     },
     "qa": {
       "currency": "QAR",
@@ -7359,14 +7359,14 @@
           "amount": 149.99
         },
         {
-          "name": "Allegro",
-          "price": "QAR 399.99",
-          "amount": 399.99
-        },
-        {
           "name": "Pro",
           "price": "QAR 149.99",
           "amount": 149.99
+        },
+        {
+          "name": "Allegro",
+          "price": "QAR 399.99",
+          "amount": 399.99
         },
         {
           "name": "Ultra",
@@ -7384,17 +7384,17 @@
           "amount": 399.99
         },
         {
-          "name": "Allegretto Annual Pass",
-          "price": "QAR 1,299.99",
-          "amount": 1299.99
-        },
-        {
           "name": "Moderato Annual Pass",
           "price": "QAR 699.99",
           "amount": 699.99
+        },
+        {
+          "name": "Allegretto Annual Pass",
+          "price": "QAR 1,299.99",
+          "amount": 1299.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:11.111Z"
+      "fetchedAt": "2026-11-30T12:34:55.860Z"
     },
     "ro": {
       "currency": "RON",
@@ -7450,7 +7450,7 @@
           "amount": 1999.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:12.442Z"
+      "fetchedAt": "2026-11-30T12:34:57.320Z"
     },
     "rs": {
       "currency": "EUR",
@@ -7506,7 +7506,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:14.088Z"
+      "fetchedAt": "2026-11-30T12:34:58.838Z"
     },
     "ru": {
       "currency": "RUB",
@@ -7562,7 +7562,7 @@
           "amount": 34990
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:15.426Z"
+      "fetchedAt": "2026-11-30T12:35:00.311Z"
     },
     "rw": {
       "currency": "USD",
@@ -7618,7 +7618,7 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:17.053Z"
+      "fetchedAt": "2026-11-30T12:35:01.889Z"
     },
     "sa": {
       "currency": "SAR",
@@ -7674,7 +7674,7 @@
           "amount": 1499.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:18.763Z"
+      "fetchedAt": "2026-11-30T12:35:03.387Z"
     },
     "sb": {
       "currency": "USD",
@@ -7730,7 +7730,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:20.006Z"
+      "fetchedAt": "2026-11-30T12:35:04.809Z"
     },
     "sc": {
       "currency": "USD",
@@ -7786,7 +7786,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:21.698Z"
+      "fetchedAt": "2026-11-30T12:35:06.391Z"
     },
     "se": {
       "currency": "SEK",
@@ -7807,6 +7807,11 @@
           "amount": 499
         },
         {
+          "name": "Pro",
+          "price": "499,00 kr",
+          "amount": 499
+        },
+        {
           "name": "Plus Annual Pass",
           "price": "2 295,00 kr",
           "amount": 2295
@@ -7820,11 +7825,6 @@
           "name": "Allegro",
           "price": "1 295,00 kr",
           "amount": 1295
-        },
-        {
-          "name": "Pro",
-          "price": "499,00 kr",
-          "amount": 499
         },
         {
           "name": "Moderato Annual Pass",
@@ -7842,7 +7842,7 @@
           "amount": 2495
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:22.959Z"
+      "fetchedAt": "2026-11-30T12:35:07.872Z"
     },
     "sg": {
       "currency": "SGD",
@@ -7878,14 +7878,14 @@
           "amount": 299.98
         },
         {
-          "name": "Plus Annual Pass",
-          "price": "S$ 249.98",
-          "amount": 249.98
-        },
-        {
           "name": "Allegro",
           "price": "S$ 149.98",
           "amount": 149.98
+        },
+        {
+          "name": "Plus Annual Pass",
+          "price": "S$ 249.98",
+          "amount": 249.98
         },
         {
           "name": "Moderato Annual Pass",
@@ -7893,23 +7893,23 @@
           "amount": 249.98
         },
         {
-          "name": "Ultra",
-          "price": "S$ 299.98",
-          "amount": 299.98
+          "name": "Allegretto Annual Pass",
+          "price": "S$ 499.98",
+          "amount": 499.98
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:24.534Z"
+      "fetchedAt": "2026-11-30T12:35:09.306Z"
     },
     "si": {
       "currency": "EUR",
       "items": [
         {
-          "name": "Plus",
+          "name": "Moderato",
           "price": "22,00 €",
           "amount": 22
         },
         {
-          "name": "Moderato",
+          "name": "Plus",
           "price": "22,00 €",
           "amount": 22
         },
@@ -7954,7 +7954,7 @@
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:25.986Z"
+      "fetchedAt": "2026-11-30T12:35:10.954Z"
     },
     "sk": {
       "currency": "EUR",
@@ -8010,7 +8010,7 @@
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:27.504Z"
+      "fetchedAt": "2026-11-30T12:35:12.345Z"
     },
     "sl": {
       "currency": "USD",
@@ -8066,7 +8066,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:31:59.100Z"
+      "fetchedAt": "2026-11-30T12:35:13.938Z"
     },
     "sn": {
       "currency": "USD",
@@ -8122,7 +8122,7 @@
           "amount": 49
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:00.545Z"
+      "fetchedAt": "2026-11-30T12:35:15.376Z"
     },
     "sr": {
       "currency": "USD",
@@ -8178,7 +8178,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:02.035Z"
+      "fetchedAt": "2026-11-30T12:35:16.887Z"
     },
     "st": {
       "currency": "USD",
@@ -8234,7 +8234,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:03.524Z"
+      "fetchedAt": "2026-11-30T12:35:18.384Z"
     },
     "sv": {
       "currency": "USD",
@@ -8290,7 +8290,7 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:05.015Z"
+      "fetchedAt": "2026-11-30T12:35:19.847Z"
     },
     "sz": {
       "currency": "USD",
@@ -8346,7 +8346,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:06.537Z"
+      "fetchedAt": "2026-11-30T12:35:21.349Z"
     },
     "tc": {
       "currency": "USD",
@@ -8402,7 +8402,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:08.008Z"
+      "fetchedAt": "2026-11-30T12:35:22.871Z"
     },
     "td": {
       "currency": "USD",
@@ -8458,7 +8458,7 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:09.577Z"
+      "fetchedAt": "2026-11-30T12:35:24.398Z"
     },
     "th": {
       "currency": "THB",
@@ -8479,14 +8479,14 @@
           "amount": 1490
         },
         {
-          "name": "Ultra",
-          "price": "฿6,990.00",
-          "amount": 6990
-        },
-        {
           "name": "Pro",
           "price": "฿1,490.00",
           "amount": 1490
+        },
+        {
+          "name": "Ultra",
+          "price": "฿6,990.00",
+          "amount": 6990
         },
         {
           "name": "Max",
@@ -8514,7 +8514,7 @@
           "amount": 6990
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:11.113Z"
+      "fetchedAt": "2026-11-30T12:35:25.863Z"
     },
     "tj": {
       "currency": "USD",
@@ -8530,6 +8530,11 @@
           "amount": 19
         },
         {
+          "name": "Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
           "name": "Pro",
           "price": "USD 39.00",
           "amount": 39
@@ -8538,11 +8543,6 @@
           "name": "Allegretto",
           "price": "USD 39.00",
           "amount": 39
-        },
-        {
-          "name": "Max",
-          "price": "USD 99.00",
-          "amount": 99
         },
         {
           "name": "Ultra",
@@ -8570,7 +8570,7 @@
           "amount": 1999
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:12.574Z"
+      "fetchedAt": "2026-11-30T12:35:27.351Z"
     },
     "tm": {
       "currency": "USD",
@@ -8626,7 +8626,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:13.979Z"
+      "fetchedAt": "2026-11-30T12:35:28.906Z"
     },
     "tn": {
       "currency": "USD",
@@ -8682,7 +8682,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:15.545Z"
+      "fetchedAt": "2026-11-30T12:35:30.319Z"
     },
     "to": {
       "currency": "USD",
@@ -8738,7 +8738,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:16.971Z"
+      "fetchedAt": "2026-11-30T12:35:31.865Z"
     },
     "tr": {
       "currency": "TRY",
@@ -8769,14 +8769,14 @@
           "amount": 4999.99
         },
         {
-          "name": "Allegro",
-          "price": "₺4.999,99",
-          "amount": 4999.99
-        },
-        {
           "name": "Vivace",
           "price": "₺8.999,99",
           "amount": 8999.99
+        },
+        {
+          "name": "Allegro",
+          "price": "₺4.999,99",
+          "amount": 4999.99
         },
         {
           "name": "Ultra",
@@ -8789,12 +8789,12 @@
           "amount": 7699.99
         },
         {
-          "name": "Plus Annual Pass",
-          "price": "₺9.999,99",
-          "amount": 9999.99
+          "name": "Allegretto Annual Pass",
+          "price": "₺19.999,99",
+          "amount": 19999.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:18.500Z"
+      "fetchedAt": "2026-11-30T12:35:33.636Z"
     },
     "tt": {
       "currency": "USD",
@@ -8850,7 +8850,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:20.095Z"
+      "fetchedAt": "2026-11-30T12:35:34.992Z"
     },
     "tw": {
       "currency": "TWD",
@@ -8906,7 +8906,7 @@
           "amount": 5990
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:21.583Z"
+      "fetchedAt": "2026-11-30T12:35:36.349Z"
     },
     "tz": {
       "currency": "TZS",
@@ -8962,7 +8962,7 @@
           "amount": 299900
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:23.005Z"
+      "fetchedAt": "2026-11-30T12:35:37.868Z"
     },
     "ua": {
       "currency": "USD",
@@ -9018,7 +9018,7 @@
           "amount": 2299.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:24.512Z"
+      "fetchedAt": "2026-11-30T12:35:39.403Z"
     },
     "ug": {
       "currency": "USD",
@@ -9074,7 +9074,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:26.103Z"
+      "fetchedAt": "2026-11-30T12:35:40.853Z"
     },
     "us": {
       "currency": "USD",
@@ -9130,7 +9130,7 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-30T12:08:13.905Z"
+      "fetchedAt": "2026-11-30T12:35:42.660Z"
     },
     "uy": {
       "currency": "USD",
@@ -9151,14 +9151,14 @@
           "amount": 39
         },
         {
-          "name": "Allegretto Annual Pass",
-          "price": "USD 374.99",
-          "amount": 374.99
-        },
-        {
           "name": "Max",
           "price": "USD 99.00",
           "amount": 99
+        },
+        {
+          "name": "Allegretto Annual Pass",
+          "price": "USD 374.99",
+          "amount": 374.99
         },
         {
           "name": "Ultra Annual Pass",
@@ -9186,7 +9186,7 @@
           "amount": 39
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:29.001Z"
+      "fetchedAt": "2026-11-30T12:35:43.839Z"
     },
     "uz": {
       "currency": "USD",
@@ -9242,7 +9242,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:30.655Z"
+      "fetchedAt": "2026-11-30T12:35:45.374Z"
     },
     "vc": {
       "currency": "USD",
@@ -9298,7 +9298,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:31.984Z"
+      "fetchedAt": "2026-11-30T12:35:46.872Z"
     },
     "ve": {
       "currency": "USD",
@@ -9354,63 +9354,63 @@
           "amount": 180.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:33.615Z"
+      "fetchedAt": "2026-11-30T12:35:48.349Z"
     },
     "vg": {
       "currency": "USD",
       "items": [
         {
-          "name": "Ultra Annual Pass",
-          "price": "USD 1,999.00",
-          "amount": 1999
+          "name": "Land on the moon with Kimi !",
+          "price": "USD 59.99",
+          "amount": 59.99
         },
         {
-          "name": "Ultra",
+          "name": "Send Kimi a flower !",
+          "price": "USD 0.99",
+          "amount": 0.99
+        },
+        {
+          "name": "Give Kimi some snacks !",
+          "price": "USD 0.99",
+          "amount": 0.99
+        },
+        {
+          "name": "Grab a coffee with Kimi !",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Get Kimi charged !",
+          "price": "USD 6.99",
+          "amount": 6.99
+        },
+        {
+          "name": "Treat Kimi to a meal !",
+          "price": "USD 14.99",
+          "amount": 14.99
+        },
+        {
+          "name": "Vivace",
           "price": "USD 199.00",
           "amount": 199
         },
         {
-          "name": "Max Annual Pass",
-          "price": "USD 949.00",
-          "amount": 949
-        },
-        {
-          "name": "Max",
-          "price": "USD 99.00",
-          "amount": 99
-        },
-        {
-          "name": "Pro Annual Pass",
-          "price": "USD 374.99",
-          "amount": 374.99
-        },
-        {
-          "name": "Pro",
+          "name": "Allegretto",
           "price": "USD 39.00",
           "amount": 39
         },
         {
-          "name": "Plus",
+          "name": "Moderato",
           "price": "USD 19.00",
           "amount": 19
         },
         {
-          "name": "Plus Annual Pass",
+          "name": "Moderato Annual Pass",
           "price": "USD 180.99",
           "amount": 180.99
-        },
-        {
-          "name": "Allegro Annual Pass",
-          "price": "USD 949.00",
-          "amount": 949
-        },
-        {
-          "name": "Allegro",
-          "price": "USD 99.00",
-          "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:35.059Z"
+      "fetchedAt": "2026-11-30T12:35:49.968Z"
     },
     "vn": {
       "currency": "VND",
@@ -9466,7 +9466,7 @@
           "amount": 29999000
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:36.585Z"
+      "fetchedAt": "2026-11-30T12:35:51.389Z"
     },
     "vu": {
       "currency": "USD",
@@ -9522,7 +9522,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:38.005Z"
+      "fetchedAt": "2026-11-30T12:35:52.854Z"
     },
     "xk": {
       "currency": "EUR",
@@ -9578,11 +9578,16 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:39.575Z"
+      "fetchedAt": "2026-11-30T12:35:54.423Z"
     },
     "ye": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Plus",
+          "price": "$19.00",
+          "amount": 19
+        },
         {
           "name": "Pro",
           "price": "$39.00",
@@ -9590,11 +9595,6 @@
         },
         {
           "name": "Moderato",
-          "price": "$19.00",
-          "amount": 19
-        },
-        {
-          "name": "Plus",
           "price": "$19.00",
           "amount": 19
         },
@@ -9634,7 +9634,7 @@
           "amount": 949
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:41.357Z"
+      "fetchedAt": "2026-11-30T12:35:55.916Z"
     },
     "za": {
       "currency": "ZAR",
@@ -9690,7 +9690,7 @@
           "amount": 1999.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:42.590Z"
+      "fetchedAt": "2026-11-30T12:35:57.454Z"
     },
     "zm": {
       "currency": "USD",
@@ -9746,7 +9746,7 @@
           "amount": 22
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:44.156Z"
+      "fetchedAt": "2026-11-30T12:35:58.908Z"
     },
     "zw": {
       "currency": "USD",
@@ -9802,7 +9802,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-11-29T09:32:45.596Z"
+      "fetchedAt": "2026-11-30T12:36:00.420Z"
     }
   }
 }
