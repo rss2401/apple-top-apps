@@ -2,7 +2,7 @@
   "id": "407248490",
   "name": "TF1+ : Streaming, TV en Direct",
   "month": "202611",
-  "fetchedAt": "2026-11-16T10:22:51.750Z",
+  "fetchedAt": "2026-11-30T12:17:34.231Z",
   "storefronts": {
     "fr": {
       "currency": "EUR",
@@ -21,11 +21,6 @@
           "name": "TF1+ Avant-Première à la carte",
           "price": "0,69 €",
           "amount": 0.69
-        },
-        {
-          "name": "TF1+ Pack 5 épisodes Avant-Première",
-          "price": "3,99 €",
-          "amount": 3.99
         },
         {
           "name": "Annuel",
@@ -54,11 +49,16 @@
         },
         {
           "name": "TF1+ Cinéma à la carte",
+          "price": "3,99 €",
+          "amount": 3.99
+        },
+        {
+          "name": "TF1+ Cinéma à la carte",
           "price": "4,99 €",
           "amount": 4.99
         }
       ],
-      "fetchedAt": "2026-11-16T10:22:51.747Z"
+      "fetchedAt": "2026-11-30T12:17:34.230Z"
     }
   }
 }

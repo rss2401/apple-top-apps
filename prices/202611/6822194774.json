@@ -2,7 +2,7 @@
   "id": "6822194774",
   "name": "TypeDraw",
   "month": "202611",
-  "fetchedAt": "2026-11-23T11:19:43.211Z",
+  "fetchedAt": "2026-11-30T12:13:37.861Z",
   "storefronts": {
     "cn": {
       "currency": "CNY",
@@ -28,7 +28,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-11-23T11:19:35.675Z"
+      "fetchedAt": "2026-11-30T12:13:30.431Z"
     },
     "de": {
       "currency": "EUR",
@@ -54,18 +54,18 @@
           "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-11-23T11:19:37.151Z"
+      "fetchedAt": "2026-11-30T12:13:31.985Z"
     },
     "fr": {
       "currency": "EUR",
       "items": [
         {
-          "name": "Atlantic Notebook",
+          "name": "Bordeaux Notebook",
           "price": "1,99 €",
           "amount": 1.99
         },
         {
-          "name": "Highlands Notebook",
+          "name": "Atlantic Notebook",
           "price": "1,99 €",
           "amount": 1.99
         },
@@ -75,12 +75,12 @@
           "amount": 1.99
         },
         {
-          "name": "Bordeaux Notebook",
+          "name": "Highlands Notebook",
           "price": "1,99 €",
           "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-11-23T11:19:38.646Z"
+      "fetchedAt": "2026-11-30T12:13:33.417Z"
     },
     "gb": {
       "currency": "GBP",
@@ -91,7 +91,7 @@
           "amount": 1.99
         },
         {
-          "name": "Highlands Notebook",
+          "name": "Sahara Notebook",
           "price": "£1.99",
           "amount": 1.99
         },
@@ -101,12 +101,12 @@
           "amount": 1.99
         },
         {
-          "name": "Sahara Notebook",
+          "name": "Highlands Notebook",
           "price": "£1.99",
           "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-11-23T11:19:40.181Z"
+      "fetchedAt": "2026-11-30T12:13:34.910Z"
     },
     "jp": {
       "currency": "JPY",
@@ -117,6 +117,11 @@
           "amount": 300
         },
         {
+          "name": "Highlands Notebook",
+          "price": "¥300",
+          "amount": 300
+        },
+        {
           "name": "Bordeaux Notebook",
           "price": "¥300",
           "amount": 300
@@ -125,14 +130,9 @@
           "name": "Sahara Notebook",
           "price": "¥300",
           "amount": 300
-        },
-        {
-          "name": "Highlands Notebook",
-          "price": "¥300",
-          "amount": 300
         }
       ],
-      "fetchedAt": "2026-11-23T11:19:41.668Z"
+      "fetchedAt": "2026-11-30T12:13:36.350Z"
     },
     "us": {
       "currency": "USD",
@@ -158,7 +158,7 @@
           "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-11-23T11:19:43.210Z"
+      "fetchedAt": "2026-11-30T12:13:37.861Z"
     }
   }
 }

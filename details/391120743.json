@@ -2,9 +2,7 @@
   "resultCount": 1,
   "results": [
     {
-      "artistViewUrl": "https://apps.apple.com/de/developer/new-yorker/id775713993?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/1e/9c/781e9c45-fab7-eb25-69d6-15f9d198b458/app_icon_prod-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/1e/9c/781e9c45-fab7-eb25-69d6-15f9d198b458/app_icon_prod-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
       ],
@@ -138,7 +136,9 @@
         "iPadAir13M4Cellular-iPadAir13M4Cellular",
         "iPhone18Pro-iPhone18Pro",
         "iPhone18ProMax-iPhone18ProMax",
-        "iPhoneDuo-iPhoneDuo"
+        "iPhoneDuo-iPhoneDuo",
+        "iPadMiniA20Pro-iPadMiniA20Pro",
+        "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "advisories": [],
       "kind": "software",
@@ -161,49 +161,51 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/c7/40/94c740ba-d98f-f402-513f-db22453eaf74/iPad_2064x2752_AUTUMN26_2.jpg/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/1e/9c/781e9c45-fab7-eb25-69d6-15f9d198b458/app_icon_prod-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
-      "trackViewUrl": "https://apps.apple.com/de/app/new-yorker-mode-lifestyle/id391120743?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.58146,
-      "trackCensoredName": "NEW YORKER - Mode & Lifestyle",
-      "minimumOsVersion": "15.0",
-      "price": 0,
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/6b/25/9e6b2525-c67b-d7d9-73a2-151064ecd1c8/app_icon_prod-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/de/developer/new-yorker/id775713993?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/6b/25/9e6b2525-c67b-d7d9-73a2-151064ecd1c8/app_icon_prod-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/6b/25/9e6b2525-c67b-d7d9-73a2-151064ecd1c8/app_icon_prod-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "releaseNotes": "Alles eine Sache der Performance! Daher haben wir diese jetzt optimiert.",
       "genres": [
         "Lifestyle",
         "Unterhaltung"
       ],
-      "artistId": 775713993,
-      "artistName": "New Yorker",
+      "price": 0,
+      "currentVersionReleaseDate": "2026-11-18T08:06:19Z",
       "bundleId": "de.pilot.newyorker.iphone",
-      "releaseNotes": "Um dir eine problemfreie Nutzung unserer App zu ermöglichen, haben wir Bugs behoben.",
+      "trackId": 391120743,
+      "trackName": "NEW YORKER - Mode & Lifestyle",
+      "releaseDate": "2010-10-06T07:00:00Z",
       "genreIds": [
         "6012",
         "6016"
       ],
+      "minimumOsVersion": "15.0",
       "primaryGenreName": "Lifestyle",
       "primaryGenreId": 6012,
       "sellerName": "New Yorker Group-Services International GmbH & Co.KG",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-09-29T21:49:07Z",
-      "version": "3.13.40",
+      "version": "3.13.41",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Du willst keine Fashion-News verpassen und bist ständig auf der Suche nach neuen, aufregenden Looks? \n\nMit der NEW YORKER App bist du immer top gestylt! \n\nHol dir die neuesten Trends direkt auf dein Smartphone, finde dein perfektes Outfit für jeden Anlass und entdecke die coolsten Styles der Saison für sie und ihn.\n\nLade die App jetzt herunter und erlebe Fashion auf eine völlig neue Weise!”\n\nHighlights:\n\n\n- Exklusive Mitgliederangebote: Hol dir die GET MORE club Rabatte und spezielle Angebote, die nur in der App verfügbar sind.\n\n\n- Storelocator: Finde den NEW YORKER Store direkt in deiner Nähe mit Öffnungszeiten, Wegbeschreibung und Kontaktdaten.\n\n\n- Favoriten: Erstelle deine persönliche Liste mit Lieblingsartikeln und teile sie mit Freunden.\n\n\n- Lifestyle & Entertainment Tipps: Bleib up-to-date mit den neuesten Lifestyle-Artikeln, Modetrends, Event-Tipps und spannenden Gewinnspielen.\n\n\n- Benachrichtigungen: \"Lass dir keine Trends, Aktionen oder Promos entgehen – Push-Nachrichten informieren dich sofort über die neuesten Angebote!“\n\n\nLade dir jetzt die NEW YORKER App herunter und sei immer einen Schritt voraus in der Modewelt!",
+      "averageUserRatingForCurrentVersion": 4.58551,
+      "sellerUrl": "http://www.newyorker.de",
       "languageCodesISO2A": [
         "EN",
         "DE"
       ],
-      "fileSizeBytes": "39098368",
+      "fileSizeBytes": "39151616",
       "formattedPrice": "Gratis",
-      "userRatingCountForCurrentVersion": 37105,
+      "userRatingCountForCurrentVersion": 38978,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.58146,
-      "sellerUrl": "http://www.newyorker.de",
-      "releaseDate": "2010-10-06T07:00:00Z",
-      "trackId": 391120743,
-      "trackName": "NEW YORKER - Mode & Lifestyle",
-      "userRatingCount": 37105,
+      "trackCensoredName": "NEW YORKER - Mode & Lifestyle",
+      "trackViewUrl": "https://apps.apple.com/de/app/new-yorker-mode-lifestyle/id391120743?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.58551,
+      "artistId": 775713993,
+      "artistName": "New Yorker",
+      "userRatingCount": 38978,
       "country": "DEU"
     }
   ]

@@ -2,18 +2,18 @@
   "id": "432850619",
   "name": "FL Studio Mobile",
   "month": "202611",
-  "fetchedAt": "2026-11-23T11:05:46.017Z",
+  "fetchedAt": "2026-11-30T11:59:52.774Z",
   "storefronts": {
     "cn": {
       "currency": "CNY",
       "items": [
         {
-          "name": "Acoustic Guitars",
+          "name": "Tuned 808 Bass",
           "price": "¥8.00",
           "amount": 8
         },
         {
-          "name": "Tuned 808 Bass",
+          "name": "Acoustic Guitars",
           "price": "¥8.00",
           "amount": 8
         },
@@ -38,14 +38,14 @@
           "amount": 15
         },
         {
-          "name": "Sliced Beats",
-          "price": "¥8.00",
-          "amount": 8
-        },
-        {
           "name": "Groove Machine Synth",
           "price": "¥0.00",
           "amount": 0
+        },
+        {
+          "name": "Sliced Beats",
+          "price": "¥8.00",
+          "amount": 8
         },
         {
           "name": "Synth Plucks",
@@ -58,7 +58,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-11-23T11:05:38.536Z"
+      "fetchedAt": "2026-11-30T11:59:45.245Z"
     },
     "de": {
       "currency": "EUR",
@@ -79,14 +79,14 @@
           "amount": 3.99
         },
         {
-          "name": "Synth Lead",
-          "price": "1,99 €",
-          "amount": 1.99
-        },
-        {
           "name": "Sliced Beats",
           "price": "0,99 €",
           "amount": 0.99
+        },
+        {
+          "name": "Synth Lead",
+          "price": "1,99 €",
+          "amount": 1.99
         },
         {
           "name": "Amped Guitar & Bass",
@@ -104,17 +104,17 @@
           "amount": 1.99
         },
         {
+          "name": "PsyTrance",
+          "price": "2,99 €",
+          "amount": 2.99
+        },
+        {
           "name": "Groove Machine Synth",
           "price": "0,00 €",
           "amount": 0
-        },
-        {
-          "name": "Technocraft",
-          "price": "1,99 €",
-          "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-11-23T11:05:39.967Z"
+      "fetchedAt": "2026-11-30T11:59:46.832Z"
     },
     "fr": {
       "currency": "EUR",
@@ -130,22 +130,22 @@
           "amount": 3.99
         },
         {
-          "name": "Synth Lead",
-          "price": "1,99 €",
-          "amount": 1.99
-        },
-        {
           "name": "Amped Guitar & Bass",
           "price": "2,99 €",
           "amount": 2.99
         },
         {
-          "name": "Sliced Beats",
+          "name": "Voices",
           "price": "0,99 €",
           "amount": 0.99
         },
         {
-          "name": "Voices",
+          "name": "Synth Lead",
+          "price": "1,99 €",
+          "amount": 1.99
+        },
+        {
+          "name": "Sliced Beats",
           "price": "0,99 €",
           "amount": 0.99
         },
@@ -170,7 +170,7 @@
           "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-11-23T11:05:41.505Z"
+      "fetchedAt": "2026-11-30T11:59:48.195Z"
     },
     "gb": {
       "currency": "GBP",
@@ -206,6 +206,11 @@
           "amount": 0.99
         },
         {
+          "name": "Acoustic Guitars",
+          "price": "£0.99",
+          "amount": 0.99
+        },
+        {
           "name": "Groove Machine Synth",
           "price": "£0.00",
           "amount": 0
@@ -216,25 +221,20 @@
           "amount": 1.99
         },
         {
-          "name": "Acoustic Guitars",
-          "price": "£0.99",
-          "amount": 0.99
-        },
-        {
           "name": "Synth Plucks",
           "price": "£1.99",
           "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-11-23T11:05:43.099Z"
+      "fetchedAt": "2026-11-30T11:59:49.731Z"
     },
     "jp": {
       "currency": "JPY",
       "items": [
         {
-          "name": "Synth Lead",
-          "price": "¥300",
-          "amount": 300
+          "name": "Tuned 808 Bass",
+          "price": "¥150",
+          "amount": 150
         },
         {
           "name": "Varazdin Orchestral Mobile",
@@ -242,19 +242,19 @@
           "amount": 600
         },
         {
-          "name": "Amped Guitar & Bass",
-          "price": "¥500",
-          "amount": 500
-        },
-        {
-          "name": "Tuned 808 Bass",
-          "price": "¥150",
-          "amount": 150
+          "name": "Synth Lead",
+          "price": "¥300",
+          "amount": 300
         },
         {
           "name": "Voices",
           "price": "¥150",
           "amount": 150
+        },
+        {
+          "name": "Amped Guitar & Bass",
+          "price": "¥500",
+          "amount": 500
         },
         {
           "name": "Sliced Beats",
@@ -282,7 +282,7 @@
           "amount": 0
         }
       ],
-      "fetchedAt": "2026-11-23T11:05:44.642Z"
+      "fetchedAt": "2026-11-30T11:59:51.236Z"
     },
     "us": {
       "currency": "USD",
@@ -298,14 +298,14 @@
           "amount": 3.99
         },
         {
-          "name": "Amped Guitar & Bass",
-          "price": "$2.99",
-          "amount": 2.99
-        },
-        {
           "name": "Synth Lead",
           "price": "$1.99",
           "amount": 1.99
+        },
+        {
+          "name": "Amped Guitar & Bass",
+          "price": "$2.99",
+          "amount": 2.99
         },
         {
           "name": "Voices",
@@ -338,7 +338,7 @@
           "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-11-23T11:05:46.016Z"
+      "fetchedAt": "2026-11-30T11:59:52.772Z"
     }
   }
 }

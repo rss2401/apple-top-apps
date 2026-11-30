@@ -2,7 +2,7 @@
   "id": "1064216828",
   "name": "Reddit",
   "month": "202611",
-  "fetchedAt": "2026-11-23T11:13:42.863Z",
+  "fetchedAt": "2026-11-30T12:07:51.330Z",
   "storefronts": {
     "de": {
       "currency": "EUR",
@@ -79,14 +79,19 @@
           "amount": 4.99
         },
         {
+          "name": "Reddit Gold",
+          "price": "£5.99",
+          "amount": 5.99
+        },
+        {
           "name": "Reddit Annual Premium",
           "price": "£58.99",
           "amount": 58.99
         },
         {
-          "name": "Reddit Gold",
-          "price": "£5.99",
-          "amount": 5.99
+          "name": "Collectible Avatar - Tier 999",
+          "price": "£9.99",
+          "amount": 9.99
         },
         {
           "name": "Collectible Avatar - Tier 999",
@@ -104,17 +109,12 @@
           "amount": 9.99
         },
         {
-          "name": "Collectible Avatar - Tier 999",
-          "price": "£9.99",
-          "amount": 9.99
-        },
-        {
           "name": "Collectible Avatar - Tier 499",
           "price": "£4.99",
           "amount": 4.99
         }
       ],
-      "fetchedAt": "2026-11-23T11:13:41.774Z"
+      "fetchedAt": "2026-11-30T12:07:49.848Z"
     },
     "us": {
       "currency": "USD",
@@ -170,7 +170,7 @@
           "amount": 4.99
         }
       ],
-      "fetchedAt": "2026-11-23T11:13:42.862Z"
+      "fetchedAt": "2026-11-30T12:07:51.329Z"
     }
   }
 }

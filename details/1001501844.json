@@ -208,9 +208,6 @@
       "userRatingCount": 2528442
     },
     {
-      "artistViewUrl": "https://apps.apple.com/gb/developer/deliveroo/id1001501843?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/a2/fa/68a2faa4-6218-6e1d-fe91-61f47db936c5/DeliverooDefault-0-0-1x_U007epad-0-1-0-P3-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/a2/fa/68a2faa4-6218-6e1d-fe91-61f47db936c5/DeliverooDefault-0-0-1x_U007epad-0-1-0-P3-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/54/81/02/54810285-9945-804f-e9c6-dcd7232d6190/pr_source.png/640x1136bb.png",
@@ -229,10 +226,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/db/1f/03db1f6d-d70d-e408-bf60-e5594c4ea175/0192579b-34c7-44bd-b5c6-e6e13df99c11_iPadOS-EN-7.jpg/576x768bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/a2/fa/68a2faa4-6218-6e1d-fe91-61f47db936c5/DeliverooDefault-0-0-1x_U007epad-0-1-0-P3-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/62/2f/6b622f96-42c5-232b-d742-105c6fd702a1/DeliverooDefault-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -371,12 +365,16 @@
         "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References"
       ],
       "kind": "software",
-      "bundleId": "com.deliveroo.orderapp",
-      "contentAdvisoryRating": "12+",
-      "averageUserRating": 4.62172,
-      "trackCensoredName": "Deliveroo: Food & Shopping",
-      "trackViewUrl": "https://apps.apple.com/gb/app/deliveroo-food-shopping/id1001501844?uo=4",
-      "releaseNotes": "The Deliveroo chefs have been busy cooking up some new features for you:\n • We’ve been updating our app to use the latest technologies to make Deliveroo faster and easier to use than ever before\n • We've made several improvements to Deliveroo Plus, our free delivery subscription service\n • We’ve also made some changes to our Grocery feature so you can get all your essentials delivered in no time\n\nWe’re always making improvements, so keep your eyes peeled and make sure to keep updating your app to get all the latest features.\n\nBon appetit!",
+      "features": [
+        "iosUniversal"
+      ],
+      "artistViewUrl": "https://apps.apple.com/gb/developer/deliveroo/id1001501843?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/62/2f/6b622f96-42c5-232b-d742-105c6fd702a1/DeliverooDefault-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/62/2f/6b622f96-42c5-232b-d742-105c6fd702a1/DeliverooDefault-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "fileSizeBytes": "420004864",
+      "formattedPrice": "Free",
+      "userRatingCountForCurrentVersion": 2615057,
+      "trackContentRating": "12+",
       "languageCodesISO2A": [
         "AR",
         "NL",
@@ -386,12 +384,8 @@
         "ZH",
         "ZH"
       ],
-      "averageUserRatingForCurrentVersion": 4.62172,
       "sellerUrl": "https://deliveroo.co.uk",
-      "fileSizeBytes": "427816960",
-      "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 2609724,
-      "trackContentRating": "12+",
+      "averageUserRatingForCurrentVersion": 4.6212,
       "artistId": 1001501843,
       "artistName": "Deliveroo",
       "genres": [
@@ -399,10 +393,12 @@
         "Shopping"
       ],
       "price": 0,
-      "minimumOsVersion": "17.0",
+      "bundleId": "com.deliveroo.orderapp",
       "releaseDate": "2015-07-02T17:11:16Z",
-      "trackName": "Deliveroo: Food & Shopping",
       "trackId": 1001501844,
+      "trackName": "Deliveroo: Food & Shopping",
+      "releaseNotes": "The Deliveroo chefs have been busy cooking up some new features for you:\n • We’ve been updating our app to use the latest technologies to make Deliveroo faster and easier to use than ever before\n • We've made several improvements to Deliveroo Plus, our free delivery subscription service\n • We’ve also made some changes to our Grocery feature so you can get all your essentials delivered in no time\n\nWe’re always making improvements, so keep your eyes peeled and make sure to keep updating your app to get all the latest features.\n\nBon appetit!",
+      "minimumOsVersion": "17.0",
       "genreIds": [
         "6023",
         "6024"
@@ -411,12 +407,16 @@
       "primaryGenreId": 6023,
       "sellerName": "ROOFOODS LTD",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-11T09:40:50Z",
-      "version": "3.348.0",
+      "currentVersionReleaseDate": "2026-11-24T10:24:32Z",
+      "version": "3.349.0",
       "wrapperType": "software",
       "currency": "GBP",
       "description": "Hungry? Get your favourite meals, takeaways and groceries delivered to your door in minutes with Deliveroo. From local gems to big-name brands, discover thousands of restaurants and supermarkets near you.\n\nALL YOUR FAVOURITES, DELIVERED:\n\n- Restaurants: Big brands and local gems\n- Grocery: Always fresh with our Freshness Promise\n- Convenience: Beauty essentials, flowers, gifts, DIY and more in minutes\n\nOrder from the restaurants you’re craving...\n\n- Sushi or pizza?\n- A Chinese or Indian?\n- Burgers, pasta, breakfast or something sweet?\n\nAll of your favourites are just a tap away from top brands like KFC, McDonald’s, Burger King, Subway, Nando’s, Wagamama, Popeyes, Papa John’s, Wingstop, Giggling Squid, Kokoro, Pizza Express, Five Guys, Franco Manca, Dishoom, Pho, Taco Bell, Starbucks, Gail's Bakery, Joe & the Juice, GBK and more!\n\nOr Fancy something different? Discover thousands of local gems that deliver right to your door.\n\n£0 DELIVERY FEE WITH DELIVEROO PLUS\n\nBecome a member and you’ll also unlock:\n\n- Exclusive offers and member-only deals\n- Monthly rewards that help your money go further\n- Discounted service fees*\n- Earn 10% back on restaurant orders over £30*\n\n*Plus Gold members only\n\nIt’s the simplest way to save while enjoying what you love most.\n\nSUPERMARKETS SORTED\n\nGet groceries delivered fast from top supermarkets, including Waitrose, ASDA, Morrisons, M&S, Sainsbury’s, Co-Op, Amazon Fresh, Whole Foods, Spar, One Stop, Iceland and Majestic Wine.\n\nMORE THAN FOOD\n\nWe’re here for the everyday essentials and little treats too. From Boots and Healf to Not On The High Street, B&Q, Screwfix, Accessorize and The Perfume Shop, we've got you covered.\n\nWHY CHOOSE DELIVEROO?\n\n- Track every order live from kitchen to doorstep\n- Enjoy fast, reliable delivery when it matters\n- Order for right now or schedule for later\n- Pick up deals you won’t find anywhere else\n\nDownload the app today and let us bring the best of your neighbourhood straight to your door.\n\nT&Cs apply. Visit the website for full details.",
-      "userRatingCount": 2609724,
+      "trackCensoredName": "Deliveroo: Food & Shopping",
+      "trackViewUrl": "https://apps.apple.com/gb/app/deliveroo-food-shopping/id1001501844?uo=4",
+      "contentAdvisoryRating": "12+",
+      "averageUserRating": 4.6212,
+      "userRatingCount": 2615057,
       "country": "GBR"
     },
     {

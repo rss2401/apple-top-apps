@@ -2,7 +2,7 @@
   "id": "6763518834",
   "name": "NaviBeat: Navidrome Player",
   "month": "202611",
-  "fetchedAt": "2026-11-02T10:09:38.352Z",
+  "fetchedAt": "2026-11-30T12:19:35.086Z",
   "storefronts": {
     "de": {
       "currency": "EUR",
@@ -35,6 +35,22 @@
         }
       ],
       "fetchedAt": "2026-11-01T09:48:41.373Z"
+    },
+    "gb": {
+      "currency": "GBP",
+      "items": [
+        {
+          "name": "Library Doctor",
+          "price": "£3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "NaviSyncRock",
+          "price": "£4.99",
+          "amount": 4.99
+        }
+      ],
+      "fetchedAt": "2026-11-30T12:19:35.080Z"
     }
   }
 }

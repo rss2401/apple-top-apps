@@ -242,10 +242,10 @@
       "userRatingCount": 304169
     },
     {
+      "artistViewUrl": "https://apps.apple.com/us/developer/google/id281956209?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/2a/93/4c2a936b-6aa1-7b7e-a47d-5dc769c38107/chat_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/2a/93/4c2a936b-6aa1-7b7e-a47d-5dc769c38107/chat_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -382,9 +382,9 @@
       ],
       "advisories": [],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/us/developer/google/id281956209?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/2a/93/4c2a936b-6aa1-7b7e-a47d-5dc769c38107/chat_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/2a/93/4c2a936b-6aa1-7b7e-a47d-5dc769c38107/chat_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/100x100bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3d/48/de/3d48ded0-6137-e27d-4d0b-174d0e26732d/APP_IPHONE_65-0.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/c5/9e/44c59e55-50df-d914-d23b-990534bc022a/APP_IPHONE_65-1.png/320x480bb.jpg",
@@ -407,34 +407,28 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/2a/93/4c2a936b-6aa1-7b7e-a47d-5dc769c38107/chat_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
-      "releaseNotes": "Bug fixes and performance improvements.",
-      "price": 0,
+      "averageUserRating": 4.636,
+      "trackCensoredName": "Google Chat",
+      "trackViewUrl": "https://apps.apple.com/us/app/google-chat/id1163852619?uo=4",
+      "contentAdvisoryRating": "4+",
       "genres": [
         "Business",
         "Productivity"
       ],
+      "artistId": 281956209,
+      "artistName": "Google",
       "bundleId": "com.google.Dynamite",
-      "minimumOsVersion": "18.0",
-      "trackId": 1163852619,
-      "trackName": "Google Chat",
-      "genreIds": [
-        "6000",
-        "6007"
-      ],
+      "sellerName": "Google LLC",
       "primaryGenreName": "Business",
       "primaryGenreId": 6000,
-      "sellerName": "Google LLC",
+      "minimumOsVersion": "18.0",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-16T19:49:34Z",
+      "releaseDate": "2018-02-28T13:37:21Z",
+      "releaseNotes": "Bug fixes and performance improvements.",
       "version": "1.0.500",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Google Chat is the best way for teams using Workspace to connect, collaborate and get things done.\n\nAI-first messaging & collaboration, transformed by Gemini\n• Stay on top of things with conversation summaries\n• Automatically translate messages across more than 120 languages\n• Find what you’re looking for with AI-powered search\n• Capture action items so the whole team is on the same page\n\nEverything teams need to stay connected and get work done\n• Start a chat with a colleague, a group or even your whole team\n• Tell your team when you’re heads-down or ready to connect with personalized status updates\n• Share detailed updates with audio & video messages\n• Connect in real-time, anytime with huddles\n\nThe full power of Workspace to transform your teamwork\n• Integrated with Workspace apps like Gmail, Calendar, Drive, Tasks, and Meet\n• Streamline teamwork with smart chips to link files, people and spaces\n• Stay on top of requests, comments and approvals with the Google Drive app for Chat\n• Install powerful, popular Chat apps like PagerDuty, Jira, GitHub, Workday, and many more\n• Build no-code, low-code and pro-code apps with Chat APIs\n\nSecure\n• Protected by Google’s cloud-native, zero-trust architecture\n• No desktop apps to patch, no data stored on end-user devices\n• Keeps data safe with AI-powered data loss prevention (DLP) plus phishing & malware detection\n• Migrate away from insecure legacy platforms\n\nChat is included as part of Google Workspace for consumer, education, and business customers.\nSome premium features require a paid subscription.\n\nFollow us for more:\nTwitter: https://twitter.com/googleworkspace\nLinkedin: https://www.linkedin.com/showcase/googleworkspace\nFacebook: https://www.facebook.com/googleworkspace/",
-      "trackCensoredName": "Google Chat",
-      "trackViewUrl": "https://apps.apple.com/us/app/google-chat/id1163852619?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.63605,
-      "averageUserRatingForCurrentVersion": 4.63605,
       "sellerUrl": "https://workspace.google.com/products/chat/",
       "languageCodesISO2A": [
         "AF",
@@ -497,12 +491,18 @@
       ],
       "fileSizeBytes": "426519552",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 307733,
+      "userRatingCountForCurrentVersion": 307846,
       "trackContentRating": "4+",
-      "releaseDate": "2018-02-28T13:37:21Z",
-      "artistId": 281956209,
-      "artistName": "Google",
-      "userRatingCount": 307733,
+      "averageUserRatingForCurrentVersion": 4.636,
+      "trackName": "Google Chat",
+      "trackId": 1163852619,
+      "genreIds": [
+        "6000",
+        "6007"
+      ],
+      "currentVersionReleaseDate": "2026-11-16T19:49:34Z",
+      "price": 0,
+      "userRatingCount": 307846,
       "country": "USA"
     }
   ]

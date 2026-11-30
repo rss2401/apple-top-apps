@@ -476,10 +476,10 @@
       "country": "JPN"
     },
     {
+      "artistViewUrl": "https://apps.apple.com/us/developer/google/id281956209?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/89/32/a38932c9-c05f-2c81-f778-b2f84aad070b/calendar_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/89/32/a38932c9-c05f-2c81-f778-b2f84aad070b/calendar_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -617,9 +617,9 @@
       ],
       "advisories": [],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/us/developer/google/id281956209?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/89/32/a38932c9-c05f-2c81-f778-b2f84aad070b/calendar_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/89/32/a38932c9-c05f-2c81-f778-b2f84aad070b/calendar_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/f7/8c/3ff78cf3-b3d7-d0ed-e3bc-12879b7714a0/APP_IPHONE_65-0.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/b9/25/f0b925c2-7cb0-b73e-03d5-1774b5ab1212/APP_IPHONE_65-1.png/320x480bb.jpg",
@@ -642,32 +642,27 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/89/32/a38932c9-c05f-2c81-f778-b2f84aad070b/calendar_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg",
-      "releaseNotes": "• Bug fixes and performance improvements.",
-      "price": 0,
+      "averageUserRating": 4.53449,
+      "trackCensoredName": "Google Calendar: Get Organized",
+      "trackViewUrl": "https://apps.apple.com/us/app/google-calendar-get-organized/id909319292?uo=4",
+      "contentAdvisoryRating": "4+",
       "genres": [
         "Productivity"
       ],
+      "artistId": 281956209,
+      "artistName": "Google",
       "bundleId": "com.google.calendar",
-      "minimumOsVersion": "18.0",
-      "trackId": 909319292,
-      "trackName": "Google Calendar: Get Organized",
-      "genreIds": [
-        "6007"
-      ],
+      "sellerName": "Google LLC",
       "primaryGenreName": "Productivity",
       "primaryGenreId": 6007,
-      "sellerName": "Google LLC",
+      "minimumOsVersion": "18.0",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-16T13:23:49Z",
+      "releaseDate": "2015-03-10T16:50:41Z",
+      "releaseNotes": "• Bug fixes and performance improvements.",
       "version": "26.44.0",
       "wrapperType": "software",
       "currency": "USD",
       "description": "The official Google Calendar app helps you stay organized and plan your day with easy event creation, multiple calendars, customizable views, widgets, and tasks.\n\nWith Google Calendar, you can:\n• Get events automatically added to your Calendar from Gmail, including flight, hotel, concert, and restaurant reservations.\n• Go from using Calendar on your iPhone, iPad, or Apple Watch to your computer without missing a beat when you’re logged into the same Google account.\n• Consolidate and view Google Calendar events side-by-side with other calendars on your device, including Exchange and iCloud.\n• Keep family, friends, and colleagues in the loop with shared calendars, so they can view, add, or modify events.\n• Quickly switch between month, week, and day views.\n• Stay on top of to-dos by creating and managing tasks alongside your events in Calendar.\n• Personalize your Google Calendar with light or dark mode or by color-coding your events\n• Always know what's next while on the go with Google Calendar on Apple Watch by customizing your watch face with Calendar complications or adding widgets.\n\nGoogle Calendar is part of Google Workspace, allowing you and your team to easily connect, create, and collaborate across all your favorite Google tools. You can:\n• Collaborate in a hybrid work environment by adding a Google Meet video call to an Calendar event\n• Get access to professional booking pages to easily book clients and customers*.\n• Schedule meetings with teammates by checking their availability or layering their calendars in a single view\n• Add your working location to your calendar to make it easier for your teammates to schedule meetings with you*.\n• Keep everyone on track for a meeting by attaching meeting notes, pre-read materials, and other documents directly to a calendar event.\n• Use Google Calendar with confidence knowing it’s supported by Google’s enterprise-level privacy, user safety and data security.\n\n* Requires a Google Workspace or Google One AI Premium subscription",
-      "trackCensoredName": "Google Calendar: Get Organized",
-      "trackViewUrl": "https://apps.apple.com/us/app/google-calendar-get-organized/id909319292?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.53441,
-      "averageUserRatingForCurrentVersion": 4.53441,
       "sellerUrl": "http://www.google.com/calendar/about",
       "languageCodesISO2A": [
         "BN",
@@ -717,12 +712,17 @@
       ],
       "fileSizeBytes": "282129408",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 132871,
+      "userRatingCountForCurrentVersion": 132950,
       "trackContentRating": "4+",
-      "releaseDate": "2015-03-10T16:50:41Z",
-      "artistId": 281956209,
-      "artistName": "Google",
-      "userRatingCount": 132871,
+      "averageUserRatingForCurrentVersion": 4.53449,
+      "trackName": "Google Calendar: Get Organized",
+      "trackId": 909319292,
+      "genreIds": [
+        "6007"
+      ],
+      "currentVersionReleaseDate": "2026-11-16T13:23:49Z",
+      "price": 0,
+      "userRatingCount": 132950,
       "country": "USA"
     }
   ]
