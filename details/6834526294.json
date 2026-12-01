@@ -2,10 +2,6 @@
   "resultCount": 1,
   "results": [
     {
-      "screenshotUrls": [],
-      "features": [
-        "iosUniversal"
-      ],
       "ipadScreenshotUrls": [],
       "appletvScreenshotUrls": [],
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/f8/3f/b1f83f9f-804d-8900-1ab7-7982ba14fc27/AppIcon-0-0-1x_U007ewatch-0-1-85-220.png/60x60bb.jpg",
@@ -13,6 +9,7 @@
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/f8/3f/b1f83f9f-804d-8900-1ab7-7982ba14fc27/AppIcon-0-0-1x_U007ewatch-0-1-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/cn/developer/%E6%A5%9A%E5%B1%B1-%E9%B2%81/id6783846220?uo=4",
       "isGameCenterEnabled": false,
+      "screenshotUrls": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -148,40 +145,43 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "features": [
+        "iosUniversal"
+      ],
       "advisories": [],
       "kind": "software",
+      "releaseNotes": "修复了一些小 bug，Cheers! (^_^)/U",
       "averageUserRatingForCurrentVersion": 5,
       "averageUserRating": 5,
+      "trackCensoredName": "Monster Sip",
+      "languageCodesISO2A": [
+        "EN"
+      ],
       "fileSizeBytes": "11076608",
       "formattedPrice": "¥8.00",
       "contentAdvisoryRating": "4+",
       "userRatingCountForCurrentVersion": 3,
       "trackViewUrl": "https://apps.apple.com/cn/app/monster-sip/id6834526294?uo=4",
       "trackContentRating": "4+",
-      "trackCensoredName": "Monster Sip",
-      "languageCodesISO2A": [
-        "EN"
-      ],
+      "artistId": 6783846220,
+      "artistName": "楚山 鲁",
       "genres": [
         "娱乐"
       ],
-      "artistId": 6783846220,
-      "artistName": "楚山 鲁",
       "price": 8,
-      "bundleId": "com.watchgame.monstersips",
-      "currentVersionReleaseDate": "2026-11-22T10:59:02Z",
-      "trackName": "Monster Sip",
-      "trackId": 6834526294,
-      "releaseDate": "2026-11-19T08:00:00Z",
       "genreIds": [
         "6016"
       ],
-      "minimumOsVersion": "17.0",
+      "trackId": 6834526294,
+      "trackName": "Monster Sip",
+      "bundleId": "com.watchgame.monstersips",
+      "sellerName": "楚山 鲁",
       "primaryGenreName": "Entertainment",
       "primaryGenreId": 6016,
-      "sellerName": "楚山 鲁",
+      "releaseDate": "2026-11-19T08:00:00Z",
+      "minimumOsVersion": "17.0",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "修复了一些小 bug，Cheers! (^_^)/U",
+      "currentVersionReleaseDate": "2026-11-22T10:59:02Z",
       "version": "1.0.1",
       "wrapperType": "software",
       "currency": "CNY",

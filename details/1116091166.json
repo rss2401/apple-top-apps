@@ -2,11 +2,11 @@
   "resultCount": 1,
   "results": [
     {
-      "advisories": [],
-      "artistViewUrl": "https://apps.apple.com/de/developer/allianz-deutschland-ag/id400433914?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/81/16/ba81169e-b349-6bdf-531d-04d065eab2ef/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/81/16/ba81169e-b349-6bdf-531d-04d065eab2ef/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -137,7 +137,9 @@
         "iPadAir13M4Cellular-iPadAir13M4Cellular",
         "iPhone18Pro-iPhone18Pro",
         "iPhone18ProMax-iPhone18ProMax",
-        "iPhoneDuo-iPhoneDuo"
+        "iPhoneDuo-iPhoneDuo",
+        "iPadMiniA20Pro-iPadMiniA20Pro",
+        "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "kind": "software",
       "screenshotUrls": [
@@ -152,14 +154,11 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/57/52/425752ed-8e73-843b-15ce-f396854f4966/a086501c-a64d-4c7f-b549-be86fdc906d8_Ipad_3.jpg/576x768bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/81/16/ba81169e-b349-6bdf-531d-04d065eab2ef/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "trackCensoredName": "Meine Allianz",
-      "trackViewUrl": "https://apps.apple.com/de/app/meine-allianz/id1116091166?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.50722,
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/da/6c/04da6c86-9528-b228-7fb3-14b3b951d176/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/da/6c/04da6c86-9528-b228-7fb3-14b3b951d176/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/da/6c/04da6c86-9528-b228-7fb3-14b3b951d176/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/de/developer/allianz-deutschland-ag/id400433914?uo=4",
+      "releaseNotes": "Verbessert, bereinigt, aktualisiert – wir arbeiten im Hintergrund an der Meine Allianz App, damit Sie sich auf das konzentrieren können, was Ihnen wichtig ist. Das Update 5.18.1 enthält grundlegende Verbesserungen und Fehlerbehebungen – für Ihren reibungslosen Alltag mit der App.",
       "artistId": 400433914,
       "artistName": "Allianz Deutschland AG",
       "genres": [
@@ -167,36 +166,39 @@
         "Produktivität"
       ],
       "price": 0,
-      "releaseDate": "2016-12-08T16:12:41Z",
-      "currentVersionReleaseDate": "2026-10-13T13:41:16Z",
-      "releaseNotes": "Verbessert, bereinigt, aktualisiert – wir arbeiten im Hintergrund an der Meine Allianz App, damit Sie sich auf das konzentrieren können, was Ihnen wichtig ist. Das Update 5.15.0 enthält grundlegende Verbesserungen und Fehlerbehebungen – für Ihren reibungslosen Alltag mit der App.",
-      "trackId": 1116091166,
-      "trackName": "Meine Allianz",
+      "bundleId": "de.allianz.MeineAllianz",
+      "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6000",
         "6007"
       ],
+      "minimumOsVersion": "15.0",
+      "releaseDate": "2016-12-08T16:12:41Z",
       "primaryGenreName": "Business",
       "primaryGenreId": 6000,
+      "trackId": 1116091166,
+      "trackName": "Meine Allianz",
       "sellerName": "Allianz Deutschland AG",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "version": "5.15.0",
+      "currentVersionReleaseDate": "2026-11-24T15:23:26Z",
+      "version": "5.18.1",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Einfach, übersichtlich und jederzeit für Sie da: Mit der Meine Allianz App haben Sie überall Zugriff auf Ihre Versicherungsverträge – und damit alle Details bei Bedarf zur Hand.\n\nAlle Vorteile auf einen Blick:\n- Behalten Sie den Überblick über sämtliche Versicherungsverträge.\n- Erreichen Sie direkt Ihren Allianz Ansprechpartner.\n- Senden und empfangen Sie Nachrichten sicher und verschlüsselt über das Allianz Postfach.\n- Finden Sie alle Kontaktmöglichkeiten sowie aktuelle Produktinformationen.\n- Loggen Sie sich bequem ein mit Ihrer Touch ID/ Face ID.\n\nSo geht’s:\nEinfach auf dem Meine Allianz Kundenportal im Web registrieren und die App auf dem Smartphone installieren. Falls Sie Meine Allianz bereits nutzen, melden Sie sich einfach in der App mit Ihren Zugangsdaten an.\n\nMehr Sicherheit:\nDie Sicherheit Ihrer Daten liegt uns am Herzen. Über das Postfach können Sie Nachrichten sicher und verschlüsselt mit Ihrem Allianz Ansprechpartner austauschen. Zusätzlich können Sie die App durch einen Code via SMS einmalig absichern.\n\nMehr Service:\n- Persönliche und kompetente Betreuung ist für uns selbstverständlich. Deshalb finden Sie in der App alle Kontaktdaten Ihres persönlichen Allianz Ansprechpartners. Ob Anruf oder Nachricht im Postfach – Ihre Vertrauensperson in Sachen Versicherung ist jetzt noch einfacher erreichbar.\n\n- Der kostenlose Allianz Unfallmelder erkennt automatisch, wenn Sie einen Verkehrsunfall in einem Fahrzeug hatten. Unsere Schadenexperten rufen Sie an und unterstützen Sie individuell und situationsgerecht am Unfallort. Sobald Sie sich entscheiden, den Schaden zu melden, besprechen wir gemeinsam die nächsten Schritte zur Abwicklung des Schadens. Außerdem helfen wir Ihnen, Ihre Mobilität sicherzustellen. Den Allianz Unfallmelder können Sie optional in der Meine Allianz App aktivieren, wenn Sie eine KFZ-Versicherung bei der Allianz abgeschlossen haben.\n\n\nSie finden die Datenschutzhinweise und Nutzungsbedingungen der Meine Allianz App auf folgender Webseite: \n\nhttps://www.allianz.de/service/meine-allianz/nutzungsbedingungen/",
-      "minimumOsVersion": "15.0",
-      "averageUserRatingForCurrentVersion": 4.50722,
+      "averageUserRatingForCurrentVersion": 4.50448,
       "sellerUrl": "https://www.allianz.de/",
-      "userRatingCountForCurrentVersion": 173388,
+      "averageUserRating": 4.50448,
+      "trackCensoredName": "Meine Allianz",
       "languageCodesISO2A": [
         "EN",
         "DE"
       ],
-      "fileSizeBytes": "102779904",
+      "fileSizeBytes": "103276544",
       "formattedPrice": "Gratis",
+      "contentAdvisoryRating": "4+",
+      "userRatingCountForCurrentVersion": 181959,
+      "trackViewUrl": "https://apps.apple.com/de/app/meine-allianz/id1116091166?uo=4",
       "trackContentRating": "4+",
-      "bundleId": "de.allianz.MeineAllianz",
-      "userRatingCount": 173388,
+      "userRatingCount": 181959,
       "country": "DEU"
     }
   ]

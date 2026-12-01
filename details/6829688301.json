@@ -2,12 +2,6 @@
   "resultCount": 1,
   "results": [
     {
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/5c/30/d15c30cd-6854-716a-2917-1b427bf341a6/01-_U5f00_U5c40-_U7e41_U4f53-108.png/320x480bb.jpg"
-      ],
-      "features": [
-        "iosUniversal"
-      ],
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/7a/00/757a0040-87ef-254e-ef2f-81ea7c01915d/01-iPad-_U5bb6_U65cf_U6811.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/96/61/f29661a4-5f7e-0ba0-5f1b-46411f58bdda/02-iPad-_U4eba_U7269_U8be6_U60c5.png/360x480bb.jpg"
@@ -18,6 +12,9 @@
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/ec/98/4bec98d6-d99d-a36f-034d-47321f15afe7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/cn/developer/%E5%BC%84%E5%BD%B1-%E6%9D%8E/id6829584018?uo=4",
       "isGameCenterEnabled": false,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/5c/30/d15c30cd-6854-716a-2917-1b427bf341a6/01-_U5f00_U5c40-_U7e41_U4f53-108.png/320x480bb.jpg"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -152,6 +149,9 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "features": [
+        "iosUniversal"
+      ],
       "advisories": [
         "偶尔/轻微的现实暴力",
         "偶尔/轻微的烟酒或毒品使用或相关内容",
@@ -161,38 +161,38 @@
         "频繁/强烈的成人或性暗示题材"
       ],
       "kind": "software",
+      "releaseNotes": "新增相守誓约与血脉牵绊祈愿，补充对应人物经历及家中近事。花神参赛年龄调整为18岁至未满30岁。优化张罗婚事按钮位置，旧位置自动避开家族悬浮栏。重新整理设置界面分组与图标，常用设置更紧凑，语言与隐私政策集中在底部。",
       "averageUserRatingForCurrentVersion": 5,
       "averageUserRating": 5,
+      "trackCensoredName": "千秋家录",
+      "languageCodesISO2A": [
+        "ZH"
+      ],
       "fileSizeBytes": "128893952",
       "formattedPrice": "¥3.00",
       "contentAdvisoryRating": "17+",
       "userRatingCountForCurrentVersion": 2,
       "trackViewUrl": "https://apps.apple.com/cn/app/%E5%8D%83%E7%A7%8B%E5%AE%B6%E5%BD%95/id6829688301?uo=4",
       "trackContentRating": "17+",
-      "trackCensoredName": "千秋家录",
-      "languageCodesISO2A": [
-        "ZH"
-      ],
+      "artistId": 6829584018,
+      "artistName": "弄影 李",
       "genres": [
         "工具"
       ],
-      "artistId": 6829584018,
-      "artistName": "弄影 李",
       "price": 3,
-      "bundleId": "com.qianqiu.familychronicle",
-      "currentVersionReleaseDate": "2026-11-29T07:07:41Z",
-      "trackName": "千秋家录",
-      "trackId": 6829688301,
-      "releaseDate": "2026-11-11T08:00:00Z",
       "genreIds": [
         "6002"
       ],
-      "minimumOsVersion": "16.4",
+      "trackId": 6829688301,
+      "trackName": "千秋家录",
+      "bundleId": "com.qianqiu.familychronicle",
+      "sellerName": "弄影 李",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
-      "sellerName": "弄影 李",
+      "releaseDate": "2026-11-11T08:00:00Z",
+      "minimumOsVersion": "16.4",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "新增相守誓约与血脉牵绊祈愿，补充对应人物经历及家中近事。花神参赛年龄调整为18岁至未满30岁。优化张罗婚事按钮位置，旧位置自动避开家族悬浮栏。重新整理设置界面分组与图标，常用设置更紧凑，语言与隐私政策集中在底部。",
+      "currentVersionReleaseDate": "2026-11-29T07:07:41Z",
       "version": "1.0.6",
       "wrapperType": "software",
       "currency": "CNY",

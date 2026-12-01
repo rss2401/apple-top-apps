@@ -203,10 +203,10 @@
       "userRatingCount": 46783
     },
     {
-      "artistViewUrl": "https://apps.apple.com/us/developer/google/id281956209?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/1a/cc/701accc8-a437-22ba-faaf-4226aa45a766/google_earth_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/1a/cc/701accc8-a437-22ba-faaf-4226aa45a766/google_earth_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -343,9 +343,6 @@
       ],
       "advisories": [],
       "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/fd/26/15fd2694-b3f7-661d-0f7c-0b19b08852c4/APP_IPHONE_67-1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/df/88/d5df88cd-23ca-48ff-52b4-19789df839ab/APP_IPHONE_67-2.png/320x480bb.jpg",
@@ -363,47 +360,50 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/83/b8/a383b85f-02ee-07e3-d867-4c0145d7895c/APP_IPAD_PRO_3GEN_129-6.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/1a/cc/701accc8-a437-22ba-faaf-4226aa45a766/google_earth_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/1a/cc/701accc8-a437-22ba-faaf-4226aa45a766/google_earth_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
-      "averageUserRating": 4.01046,
-      "trackCensoredName": "Google Earth",
-      "trackViewUrl": "https://apps.apple.com/us/app/google-earth/id293622097?uo=4",
-      "contentAdvisoryRating": "4+",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/1a/cc/701accc8-a437-22ba-faaf-4226aa45a766/google_earth_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/us/developer/google/id281956209?uo=4",
+      "artistId": 281956209,
+      "artistName": "Google",
       "genres": [
         "Travel",
         "Navigation"
       ],
-      "artistId": 281956209,
-      "artistName": "Google",
-      "bundleId": "com.google.b612",
-      "sellerName": "Google LLC",
+      "price": 0,
+      "minimumOsVersion": "17.0",
+      "releaseNotes": "Thanks for using Google Earth! This version includes bug fixes.\nOur recent release brings a fresh new look, with new features to help you collaborate with others across devices, create maps on the go, and add photos from your camera to your maps.",
+      "trackId": 293622097,
+      "trackName": "Google Earth",
+      "genreIds": [
+        "6003",
+        "6010"
+      ],
+      "releaseDate": "2008-10-27T07:00:00Z",
       "primaryGenreName": "Travel",
       "primaryGenreId": 6003,
-      "minimumOsVersion": "17.0",
+      "sellerName": "Google LLC",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseDate": "2008-10-27T07:00:00Z",
-      "releaseNotes": "Thanks for using Google Earth! This version includes bug fixes.\nOur recent release brings a fresh new look, with new features to help you collaborate with others across devices, create maps on the go, and add photos from your camera to your maps.",
+      "currentVersionReleaseDate": "2026-11-17T22:48:22Z",
       "version": "10.127.83",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Create and collaborate on immersive, data-driven maps from anywhere, with the new Google Earth.\nSee the world from above with high-resolution satellite imagery, explore 3D terrain and buildings in hundreds of cities, and dive in to streets and neighborhoods with Street View's 360° perspectives.",
+      "averageUserRatingForCurrentVersion": 4.01034,
+      "bundleId": "com.google.b612",
       "sellerUrl": "https://www.google.com/earth/",
+      "averageUserRating": 4.01034,
+      "trackCensoredName": "Google Earth",
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "172382208",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 47692,
+      "contentAdvisoryRating": "4+",
+      "userRatingCountForCurrentVersion": 47693,
+      "trackViewUrl": "https://apps.apple.com/us/app/google-earth/id293622097?uo=4",
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.01046,
-      "trackName": "Google Earth",
-      "trackId": 293622097,
-      "genreIds": [
-        "6003",
-        "6010"
-      ],
-      "currentVersionReleaseDate": "2026-11-17T22:48:22Z",
-      "price": 0,
-      "userRatingCount": 47692,
+      "userRatingCount": 47693,
       "country": "USA"
     }
   ]

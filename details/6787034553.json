@@ -187,15 +187,6 @@
       "userRatingCount": 0
     },
     {
-      "artistViewUrl": "https://apps.apple.com/cn/developer/%E5%8D%9A%E5%AE%87-%E5%A7%9A/id6786924730?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/e0/aa/99e0aa7e-6792-575c-c8b6-9729484f6213/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/e0/aa/99e0aa7e-6792-575c-c8b6-9729484f6213/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
-      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/ab/3c/a3ab3c42-9b26-c17b-06d0-89cccc63df08/Screenshot_iPhone_18_Pro_2026-10-08_at_21.15.51.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/2b/08/cb2b08b1-3f08-7598-07ed-3a7a7157a007/Screenshot_iPhone_18_Pro_2026-10-08_at_21.15.15.png/320x480bb.jpg",
@@ -203,12 +194,20 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/c6/55/e1c65550-ce96-b21f-5f67-843a75fbed1e/Screenshot_iPhone_18_Pro_2026-10-08_at_21.14.14.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/fb/5f/18fb5f3e-4516-a8c7-5a5f-27eb165844ce/Screenshot_iPhone_18_Pro_2026-10-08_at_21.13.04.png/320x480bb.jpg"
       ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/e0/aa/99e0aa7e-6792-575c-c8b6-9729484f6213/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/4b/04/3a4b0433-2a9b-f298-0c16-5e2a498ba82e/output_10009e6bffb676138c4755a790f0bce6.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/28/4f/f2284fd7-a67a-1bf1-b6bd-4cf36157346d/output_9eb87891c4ef1dfd59d02490790ca9bc.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/e0/aa/99e0aa7e-6792-575c-c8b6-9729484f6213/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/e0/aa/99e0aa7e-6792-575c-c8b6-9729484f6213/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/cn/developer/%E5%8D%9A%E5%AE%87-%E5%A7%9A/id6786924730?uo=4",
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -343,46 +342,47 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "trackCensoredName": "UnionApp",
+      "kind": "software",
+      "averageUserRatingForCurrentVersion": 4.85106,
       "trackViewUrl": "https://apps.apple.com/cn/app/unionapp/id6787034553?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.84783,
-      "releaseNotes": "中二谱面模拟器 更好的ui优化",
-      "price": 3,
-      "genres": [
-        "工具",
-        "效率"
-      ],
-      "artistId": 6786924730,
-      "artistName": "博宇 姚",
-      "bundleId": "org.ast.unionapp",
-      "trackName": "UnionApp",
-      "trackId": 6787034553,
-      "releaseDate": "2026-07-19T07:00:00Z",
-      "genreIds": [
-        "6002",
-        "6007"
-      ],
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "sellerName": "博宇 姚",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-23T23:26:58Z",
-      "version": "1.1.8",
-      "wrapperType": "software",
-      "currency": "CNY",
-      "description": "UnionApp 是面向 maimai DX 玩家的全能工具。支持收藏品与牌子查询、区域跑图进度、KaleidxScope，以及国服、国际服、日服和私服成绩查询；支持多账号、Best 50、PC 50、附近机厅搜索、Aime 读卡、谱面播放与制谱。",
+      "trackContentRating": "4+",
+      "averageUserRating": 4.85106,
       "sellerUrl": "https://union.godserver.cn/",
+      "trackCensoredName": "UnionApp",
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "192927744",
       "formattedPrice": "¥3.00",
-      "userRatingCountForCurrentVersion": 46,
-      "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.84783,
+      "contentAdvisoryRating": "4+",
+      "userRatingCountForCurrentVersion": 47,
+      "releaseNotes": "中二谱面模拟器 更好的ui优化",
+      "artistId": 6786924730,
+      "artistName": "博宇 姚",
+      "genres": [
+        "工具",
+        "效率"
+      ],
+      "price": 3,
+      "genreIds": [
+        "6002",
+        "6007"
+      ],
+      "bundleId": "org.ast.unionapp",
       "minimumOsVersion": "15.6",
-      "userRatingCount": 46,
+      "releaseDate": "2026-07-19T07:00:00Z",
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
+      "sellerName": "博宇 姚",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "trackId": 6787034553,
+      "trackName": "UnionApp",
+      "currentVersionReleaseDate": "2026-11-23T23:26:58Z",
+      "version": "1.1.8",
+      "wrapperType": "software",
+      "currency": "CNY",
+      "description": "UnionApp 是面向 maimai DX 玩家的全能工具。支持收藏品与牌子查询、区域跑图进度、KaleidxScope，以及国服、国际服、日服和私服成绩查询；支持多账号、Best 50、PC 50、附近机厅搜索、Aime 读卡、谱面播放与制谱。",
+      "userRatingCount": 47,
       "country": "CHN"
     }
   ]

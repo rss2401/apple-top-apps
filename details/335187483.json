@@ -228,6 +228,11 @@
     },
     {
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
+      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/d6/da/2dd6da36-8054-9032-8a03-0dd09cdae200/aa4b19bd-25ef-4f0c-8e4b-2d71f8a4866a_1266327_UK_IOS55_Screen1_1242x2208_iPhone_5.5.jpg/392x696bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/8a/99/278a99f5-dc2e-0aae-d343-4be6578ace0c/bce22fbd-0f39-47ed-8dfa-76f9551eafc7_1266327_UK_IOS55_Screen2_1242x2208_iPhone_5.5.jpg/392x696bb.jpg",
@@ -248,7 +253,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/90/50/ed9050e6-e019-f73a-0ace-7c14c2dc3476/fb017aeb-da18-4c33-a5c4-24a980089bca_C8_EN_IMG_2048x2732_009854_R1_HERO_V2.png/576x768bb.png"
       ],
       "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/61/5e/7a615eea-119f-3ef5-7974-6a056427fe45/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/61/5e/7a615eea-119f-3ef5-7974-6a056427fe45/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/61/5e/7a615eea-119f-3ef5-7974-6a056427fe45/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/gb/developer/amazon/id335187486?uo=4",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -383,18 +391,34 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
-      "kind": "software",
-      "features": [
-        "iosUniversal"
+      "releaseNotes": "Enjoy our latest update where we fixed some bugs and improved our app to give you a seamless shopping experience.",
+      "artistId": 335187486,
+      "artistName": "Amazon",
+      "genres": [
+        "Shopping",
+        "Lifestyle"
       ],
-      "artistViewUrl": "https://apps.apple.com/gb/developer/amazon/id335187486?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/61/5e/7a615eea-119f-3ef5-7974-6a056427fe45/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/61/5e/7a615eea-119f-3ef5-7974-6a056427fe45/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
-      "fileSizeBytes": "248589312",
-      "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 1096086,
-      "trackContentRating": "4+",
+      "price": 0,
+      "minimumOsVersion": "16.0",
+      "releaseDate": "2009-10-24T01:13:17Z",
+      "primaryGenreName": "Shopping",
+      "primaryGenreId": 6024,
+      "genreIds": [
+        "6024",
+        "6012"
+      ],
+      "sellerName": "Amazon Europe Core SARL",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-09T18:22:14Z",
+      "version": "27.20.0",
+      "wrapperType": "software",
+      "currency": "GBP",
+      "description": "Comprehensive\nQuickly search, get product details, read reviews and purchase millions of products available from Amazon.co.uk, Amazon.com.be and other merchants.\n\nConvenient\nSign in with your existing Amazon account to access your basket, payment and shipping options. No need to create a new account to manage your 1-Click settings and wish lists, track your orders and use your Prime membership benefits. Shop just as you do on the web.\n \nFast\nCompare prices and check availability instantly by scanning a barcode, snapping a picture or typing your search. \n \nSecure\nAll purchases are routed through Amazon's secure servers.\n \nUniversal\nShop Amazon.co.uk, Amazon.de, Amazon.es, Amazon.fr, Amazon.com, Amazon.it, Amazon.cn, Amazon.co.jp or Amazon.com.be from a single app.\n\nBy using this app, you agree to Amazon’s Conditions of Use (www.amazon.co.uk/conditionsofuse or www.amazon.com.be/conditionsofuse). Please see our Privacy Notice (www.amazon.co.uk/privacynotice or www.amazon.com.be/privacynotice), our Cookies Notice (www.amazon.co.uk/cookies or www.amazon.com.be/cookies) and our Interest-Based Ads Notice (www.amazon.co.uk/interestbasedads or ou www.amazon.com.be/interestbasedads).\n\nIf your device supports TrueDepth technology, the app will use your device camera to detect your facial movements only while using certain features such as virtually try-on products like sunglasses. All information processed using this technology remains on your device and is not otherwise stored, processed or shared by Amazon.",
+      "bundleId": "com.amazon.AmazonUK",
+      "sellerUrl": "https://www.amazon.co.uk/app",
+      "averageUserRatingForCurrentVersion": 4.79929,
+      "averageUserRating": 4.79929,
+      "trackCensoredName": "Amazon Shopping",
       "languageCodesISO2A": [
         "AR",
         "BN",
@@ -423,39 +447,15 @@
         "ZH",
         "TR"
       ],
-      "sellerUrl": "https://www.amazon.co.uk/app",
-      "averageUserRatingForCurrentVersion": 4.79932,
-      "artistId": 335187486,
-      "artistName": "Amazon",
-      "genres": [
-        "Shopping",
-        "Lifestyle"
-      ],
-      "price": 0,
-      "bundleId": "com.amazon.AmazonUK",
-      "releaseDate": "2009-10-24T01:13:17Z",
+      "fileSizeBytes": "248589312",
+      "formattedPrice": "Free",
+      "contentAdvisoryRating": "4+",
+      "userRatingCountForCurrentVersion": 1096204,
+      "trackViewUrl": "https://apps.apple.com/gb/app/amazon-shopping/id335187483?uo=4",
+      "trackContentRating": "4+",
       "trackId": 335187483,
       "trackName": "Amazon Shopping",
-      "releaseNotes": "Enjoy our latest update where we fixed some bugs and improved our app to give you a seamless shopping experience.",
-      "minimumOsVersion": "16.0",
-      "genreIds": [
-        "6024",
-        "6012"
-      ],
-      "primaryGenreName": "Shopping",
-      "primaryGenreId": 6024,
-      "sellerName": "Amazon Europe Core SARL",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-09T18:22:14Z",
-      "version": "27.20.0",
-      "wrapperType": "software",
-      "currency": "GBP",
-      "description": "Comprehensive\nQuickly search, get product details, read reviews and purchase millions of products available from Amazon.co.uk, Amazon.com.be and other merchants.\n\nConvenient\nSign in with your existing Amazon account to access your basket, payment and shipping options. No need to create a new account to manage your 1-Click settings and wish lists, track your orders and use your Prime membership benefits. Shop just as you do on the web.\n \nFast\nCompare prices and check availability instantly by scanning a barcode, snapping a picture or typing your search. \n \nSecure\nAll purchases are routed through Amazon's secure servers.\n \nUniversal\nShop Amazon.co.uk, Amazon.de, Amazon.es, Amazon.fr, Amazon.com, Amazon.it, Amazon.cn, Amazon.co.jp or Amazon.com.be from a single app.\n\nBy using this app, you agree to Amazon’s Conditions of Use (www.amazon.co.uk/conditionsofuse or www.amazon.com.be/conditionsofuse). Please see our Privacy Notice (www.amazon.co.uk/privacynotice or www.amazon.com.be/privacynotice), our Cookies Notice (www.amazon.co.uk/cookies or www.amazon.com.be/cookies) and our Interest-Based Ads Notice (www.amazon.co.uk/interestbasedads or ou www.amazon.com.be/interestbasedads).\n\nIf your device supports TrueDepth technology, the app will use your device camera to detect your facial movements only while using certain features such as virtually try-on products like sunglasses. All information processed using this technology remains on your device and is not otherwise stored, processed or shared by Amazon.",
-      "trackCensoredName": "Amazon Shopping",
-      "trackViewUrl": "https://apps.apple.com/gb/app/amazon-shopping/id335187483?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.79932,
-      "userRatingCount": 1096086,
+      "userRatingCount": 1096204,
       "country": "GBR"
     }
   ]

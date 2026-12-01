@@ -214,9 +214,6 @@
       "artistViewUrl": "https://apps.apple.com/cn/developer/jan-biniok/id1482490088?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/9e/84/739e845c-3970-0174-ffef-75ec375a6706/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/9e/84/739e845c-3970-0174-ffef-75ec375a6706/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
-      "advisories": [],
-      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/48/1c/54481c24-5a51-d1ff-d2f5-47e8396b8a84/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2024-11-18_at_19.22.44.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/c1/15/60c11570-f16b-f94a-8af7-94f24cdad89f/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2024-11-18_at_19.23.00.png/320x480bb.jpg",
@@ -232,6 +229,7 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/9e/84/739e845c-3970-0174-ffef-75ec375a6706/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -370,36 +368,13 @@
       "features": [
         "iosUniversal"
       ],
-      "averageUserRating": 3.7094,
+      "advisories": [],
+      "kind": "software",
       "trackCensoredName": "Tampermonkey",
       "trackViewUrl": "https://apps.apple.com/cn/app/tampermonkey/id6738342400?uo=4",
       "contentAdvisoryRating": "4+",
+      "averageUserRating": 3.7094,
       "releaseNotes": "修复切换时编辑器菜单无法正确关闭的问题\n修复脚本和站点图标未显示在仪表板中的问题\n修复在 iOS 上保存导出文件的问题\n修复 @require data: URI 的处理",
-      "artistId": 1482490088,
-      "artistName": "Jan Biniok",
-      "genres": [
-        "效率",
-        "软件开发工具"
-      ],
-      "sellerName": "Jan Biniok",
-      "price": 15,
-      "bundleId": "net.tampermonkey.SafariWebExt",
-      "trackId": 6738342400,
-      "trackName": "Tampermonkey",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "genreIds": [
-        "6007",
-        "6026"
-      ],
-      "releaseDate": "2024-11-18T08:00:00Z",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-10-09T01:03:22Z",
-      "version": "5.6.6243",
-      "wrapperType": "software",
-      "currency": "CNY",
-      "description": "Tampermonkey 是一款广受欢迎的浏览器扩展，兼容所有主流浏览器。\n它允许您使用用户脚本——添加或修改功能的小型 JavaScript 程序——来自定义和增强网页。\n使用 Tampermonkey，您可以轻松地在任何网站上创建、管理和运行这些脚本。",
-      "averageUserRatingForCurrentVersion": 3.7094,
       "languageCodesISO2A": [
         "AR",
         "HR",
@@ -432,7 +407,32 @@
       "formattedPrice": "¥15.00",
       "userRatingCountForCurrentVersion": 117,
       "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 3.7094,
+      "artistName": "Jan Biniok",
+      "artistId": 1482490088,
+      "genres": [
+        "效率",
+        "软件开发工具"
+      ],
+      "price": 15,
+      "bundleId": "net.tampermonkey.SafariWebExt",
+      "trackId": 6738342400,
+      "trackName": "Tampermonkey",
+      "releaseDate": "2024-11-18T08:00:00Z",
+      "genreIds": [
+        "6007",
+        "6026"
+      ],
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
       "minimumOsVersion": "15.0",
+      "sellerName": "Jan Biniok",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-10-09T01:03:22Z",
+      "version": "5.6.6243",
+      "wrapperType": "software",
+      "currency": "CNY",
+      "description": "Tampermonkey 是一款广受欢迎的浏览器扩展，兼容所有主流浏览器。\n它允许您使用用户脚本——添加或修改功能的小型 JavaScript 程序——来自定义和增强网页。\n使用 Tampermonkey，您可以轻松地在任何网站上创建、管理和运行这些脚本。",
       "userRatingCount": 117,
       "country": "CHN"
     },
@@ -451,11 +451,11 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/56/4b/4d564b07-989e-b9a5-ad30-190f7c51e410/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2024-11-18_at_19.09.44.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/9e/84/739e845c-3970-0174-ffef-75ec375a6706/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/9e/84/739e845c-3970-0174-ffef-75ec375a6706/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/9e/84/739e845c-3970-0174-ffef-75ec375a6706/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/jp/developer/jan-biniok/id1482490088?uo=4",
       "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -591,11 +591,19 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
+      "features": [
+        "iosUniversal"
+      ],
       "kind": "software",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/9e/84/739e845c-3970-0174-ffef-75ec375a6706/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/9e/84/739e845c-3970-0174-ffef-75ec375a6706/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/jp/developer/jan-biniok/id1482490088?uo=4",
+      "advisories": [],
+      "releaseNotes": "トグル時にエディターメニューが正しく閉じられない問題を修正\nダッシュボードにスクリプトとサイトのアイコンが表示されない問題を修正\niOSでのエクスポートファイルの保存問題を修正\n@require の data: URI 処理を修正",
+      "genreIds": [
+        "6007",
+        "6026"
+      ],
+      "averageUserRatingForCurrentVersion": 4.72222,
+      "averageUserRating": 4.72222,
+      "trackCensoredName": "Tampermonkey",
       "languageCodesISO2A": [
         "AR",
         "HR",
@@ -624,41 +632,33 @@
         "UK",
         "VI"
       ],
-      "averageUserRatingForCurrentVersion": 4.72222,
       "fileSizeBytes": "7003136",
       "formattedPrice": "¥500",
+      "contentAdvisoryRating": "4+",
       "userRatingCountForCurrentVersion": 18,
+      "trackViewUrl": "https://apps.apple.com/jp/app/tampermonkey/id6738342400?uo=4",
       "trackContentRating": "4+",
       "genres": [
         "仕事効率化",
         "開発ツール"
       ],
-      "price": 500,
+      "artistId": 1482490088,
+      "artistName": "Jan Biniok",
       "minimumOsVersion": "15.0",
       "bundleId": "net.tampermonkey.SafariWebExt",
-      "genreIds": [
-        "6007",
-        "6026"
-      ],
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "trackId": 6738342400,
-      "trackName": "Tampermonkey",
-      "sellerName": "Jan Biniok",
       "releaseDate": "2024-11-18T08:00:00Z",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-10-09T01:03:22Z",
-      "releaseNotes": "トグル時にエディターメニューが正しく閉じられない問題を修正\nダッシュボードにスクリプトとサイトのアイコンが表示されない問題を修正\niOSでのエクスポートファイルの保存問題を修正\n@require の data: URI 処理を修正",
+      "trackName": "Tampermonkey",
+      "trackId": 6738342400,
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
       "version": "5.6.6243",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "Tampermonkeyは、すべての主要なブラウザと互換性のある非常に人気のあるブラウザー拡張機能です。\nユーザースクリプト—機能を追加または変更する小さなJavaScriptプログラム—を使用してウェブページをカスタマイズし、強化できます。\nTampermonkeyを使えば、これらのスクリプトを簡単に作成、管理、実行できます。",
-      "averageUserRating": 4.72222,
-      "trackViewUrl": "https://apps.apple.com/jp/app/tampermonkey/id6738342400?uo=4",
-      "trackCensoredName": "Tampermonkey",
-      "contentAdvisoryRating": "4+",
-      "artistId": 1482490088,
-      "artistName": "Jan Biniok",
+      "price": 500,
+      "sellerName": "Jan Biniok",
+      "currentVersionReleaseDate": "2026-10-09T01:03:22Z",
       "userRatingCount": 18,
       "country": "JPN"
     },
@@ -903,11 +903,13 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/56/4b/4d564b07-989e-b9a5-ad30-190f7c51e410/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2024-11-18_at_19.09.44.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/9e/84/739e845c-3970-0174-ffef-75ec375a6706/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
-      "artistViewUrl": "https://apps.apple.com/fr/developer/jan-biniok/id1482490088?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/9e/84/739e845c-3970-0174-ffef-75ec375a6706/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/9e/84/739e845c-3970-0174-ffef-75ec375a6706/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/9e/84/739e845c-3970-0174-ffef-75ec375a6706/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/fr/developer/jan-biniok/id1482490088?uo=4",
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -1043,12 +1045,13 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "isGameCenterEnabled": false,
       "advisories": [],
       "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
+      "averageUserRating": 3.77778,
       "averageUserRatingForCurrentVersion": 3.77778,
+      "releaseNotes": "Corrigé la fermeture du menu de l'éditeur lors du basculement\nCorrigé l'affichage des icônes des scripts et des sites dans le tableau de bord\nCorrigé l'enregistrement des fichiers d'export sur iOS\nCorrigé le traitement des URI data: pour @require",
+      "trackCensoredName": "Tampermonkey",
       "languageCodesISO2A": [
         "AR",
         "HR",
@@ -1079,38 +1082,35 @@
       ],
       "fileSizeBytes": "7003136",
       "formattedPrice": "2,99 €",
-      "userRatingCountForCurrentVersion": 9,
-      "trackContentRating": "4+",
-      "trackCensoredName": "Tampermonkey",
-      "trackViewUrl": "https://apps.apple.com/fr/app/tampermonkey/id6738342400?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 3.77778,
-      "trackId": 6738342400,
-      "trackName": "Tampermonkey",
-      "minimumOsVersion": "15.0",
+      "userRatingCountForCurrentVersion": 9,
+      "trackViewUrl": "https://apps.apple.com/fr/app/tampermonkey/id6738342400?uo=4",
+      "trackContentRating": "4+",
+      "artistId": 1482490088,
+      "artistName": "Jan Biniok",
       "genres": [
         "Productivité",
         "Outils de développement"
       ],
+      "price": 2.99,
+      "bundleId": "net.tampermonkey.SafariWebExt",
+      "minimumOsVersion": "15.0",
       "genreIds": [
         "6007",
         "6026"
       ],
-      "artistId": 1482490088,
-      "artistName": "Jan Biniok",
-      "price": 2.99,
-      "sellerName": "Jan Biniok",
+      "trackId": 6738342400,
+      "trackName": "Tampermonkey",
       "primaryGenreName": "Productivity",
       "primaryGenreId": 6007,
-      "isVppDeviceBasedLicensingEnabled": true,
+      "sellerName": "Jan Biniok",
       "releaseDate": "2024-11-18T08:00:00Z",
+      "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-10-09T01:03:22Z",
       "version": "5.6.6243",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Tampermonkey est une extension de navigateur très populaire, compatible avec tous les principaux navigateurs. \nIl vous permet de personnaliser et d'améliorer les pages web en utilisant des scripts utilisateur — de petits programmes JavaScript qui ajoutent ou modifient des fonctionnalités. \nCréez, gérez et exécutez facilement ces scripts sur n'importe quel site web avec Tampermonkey.",
-      "bundleId": "net.tampermonkey.SafariWebExt",
-      "releaseNotes": "Corrigé la fermeture du menu de l'éditeur lors du basculement\nCorrigé l'affichage des icônes des scripts et des sites dans le tableau de bord\nCorrigé l'enregistrement des fichiers d'export sur iOS\nCorrigé le traitement des URI data: pour @require",
       "userRatingCount": 9,
       "country": "FRA"
     },

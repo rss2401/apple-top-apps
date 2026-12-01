@@ -2,6 +2,23 @@
   "resultCount": 1,
   "results": [
     {
+      "isGameCenterEnabled": false,
+      "artistViewUrl": "https://apps.apple.com/us/developer/abraham-isaias-garcia-barragan/id6785658492?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/0f/6e/1d0f6e84-57f2-54ea-a826-2f78ed0eac2d/AppIcon-1x_U007epad-0-1-85-220-0.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/0f/6e/1d0f6e84-57f2-54ea-a826-2f78ed0eac2d/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
+      "kind": "software",
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/81/f5/0f81f5a6-be42-b4c9-a8ea-2ddf2d64c126/1.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/8f/85/408f8527-2bfe-14fe-86c4-d9064c8dd3e3/4.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/79/12/f97912fb-525e-5800-a5d3-daf7603264d7/3.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/e0/3a/ede03a49-c845-8d88-2c3b-79495b6e18ad/2.png/360x480bb.jpg"
+      ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/0f/6e/1d0f6e84-57f2-54ea-a826-2f78ed0eac2d/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/8f/5d/b88f5d22-7a7f-7d95-7957-0498998dc30f/IMG_1708.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/7c/a0/e87ca0d3-cc67-94c0-7d4a-2d61f752c4e6/IMG_1711.png/320x480bb.jpg",
@@ -10,23 +27,6 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/99/83/80998310-f802-e6d5-9be0-d1dfbdc05fbf/IMG_1714.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/4f/31/e64f31bc-cda5-6689-5a09-45a7092c3e49/IMG_1713.png/320x480bb.jpg"
       ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/81/f5/0f81f5a6-be42-b4c9-a8ea-2ddf2d64c126/1.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/8f/85/408f8527-2bfe-14fe-86c4-d9064c8dd3e3/4.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/79/12/f97912fb-525e-5800-a5d3-daf7603264d7/3.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/e0/3a/ede03a49-c845-8d88-2c3b-79495b6e18ad/2.png/360x480bb.jpg"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/0f/6e/1d0f6e84-57f2-54ea-a826-2f78ed0eac2d/AppIcon-1x_U007epad-0-1-85-220-0.png/60x60bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/0f/6e/1d0f6e84-57f2-54ea-a826-2f78ed0eac2d/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/0f/6e/1d0f6e84-57f2-54ea-a826-2f78ed0eac2d/AppIcon-1x_U007epad-0-1-85-220-0.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/us/developer/abraham-isaias-garcia-barragan/id6785658492?uo=4",
-      "isGameCenterEnabled": false,
-      "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -161,25 +161,13 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "userRatingCountForCurrentVersion": 12,
-      "trackViewUrl": "https://apps.apple.com/us/app/epicenterdsp-player/id6785658490?uo=4",
-      "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 5,
-      "averageUserRating": 5,
-      "trackCensoredName": "EpicenterDSP Player",
-      "languageCodesISO2A": [
-        "ES"
-      ],
-      "fileSizeBytes": "1989632",
-      "formattedPrice": "$9.99",
+      "currentVersionReleaseDate": "2026-10-26T16:32:11Z",
+      "averageUserRating": 4.69231,
       "contentAdvisoryRating": "4+",
       "price": 9.99,
-      "genres": [
-        "Music"
-      ],
-      "artistId": 6785658492,
+      "bundleId": "com.epicenterdsp.player",
       "artistName": "ABRAHAM ISAIAS GARCIA BARRAGAN",
-      "releaseDate": "2026-07-06T07:00:00Z",
+      "artistId": 6785658492,
       "genreIds": [
         "6011"
       ],
@@ -187,17 +175,29 @@
       "primaryGenreName": "Music",
       "primaryGenreId": 6011,
       "sellerName": "ABRAHAM ISAIAS GARCIA BARRAGAN",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-10-26T16:32:11Z",
       "releaseNotes": "FULL REBUILD APP",
+      "isVppDeviceBasedLicensingEnabled": true,
       "version": "12.0.0",
       "wrapperType": "software",
       "currency": "USD",
       "description": "EpicenterDSP Player is a music player designed for listeners who want deeper, more powerful bass from their local music.\n\nThe app uses real-time DSP processing to enhance low-frequency content and give your music more impact, especially on headphones, Bluetooth speakers, and car audio systems.\n\nKey features:\n• Local music playback\n• Real-time bass enhancement\n• DSP controls for shaping the sound\n• Designed for deep bass lovers\n• Works with headphones, Bluetooth speakers, and external audio systems\n• No account required\n\nEpicenterDSP Player is built for users who enjoy strong, deep, and customizable bass without needing external hardware.\n\nAudio processing is performed locally on your device. The app does not require a login account.",
-      "bundleId": "com.epicenterdsp.player",
+      "trackCensoredName": "EpicenterDSP Player",
+      "languageCodesISO2A": [
+        "ES"
+      ],
+      "fileSizeBytes": "1989632",
+      "formattedPrice": "$9.99",
+      "trackViewUrl": "https://apps.apple.com/us/app/epicenterdsp-player/id6785658490?uo=4",
+      "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 4.69231,
+      "userRatingCountForCurrentVersion": 13,
+      "releaseDate": "2026-07-06T07:00:00Z",
       "trackId": 6785658490,
       "trackName": "EpicenterDSP Player",
-      "userRatingCount": 12,
+      "genres": [
+        "Music"
+      ],
+      "userRatingCount": 13,
       "country": "USA"
     }
   ]

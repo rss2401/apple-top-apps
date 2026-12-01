@@ -2,10 +2,11 @@
   "resultCount": 1,
   "results": [
     {
-      "artistViewUrl": "https://apps.apple.com/de/developer/braintoss-b-v/id576226039?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/e1/9c/b5e19c8e-ebbe-ff40-a7de-b60fade7a44a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/e1/9c/b5e19c8e-ebbe-ff40-a7de-b60fade7a44a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -141,7 +142,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/97/dd/c197ddbc-ee21-1f3f-8017-6267b007e9e7/iOS__Scherm_2.png/320x480bb.jpg",
@@ -159,37 +159,40 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/40/c7/bf40c781-7048-e384-8c11-72d5c90b6dca/Simulator_Screenshot_-_iPad__U0028A16_U0029_-_2026-05-06_at_11.03.03.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/e1/9c/b5e19c8e-ebbe-ff40-a7de-b60fade7a44a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "contentAdvisoryRating": "4+",
-      "trackCensoredName": "Braintoss",
-      "trackViewUrl": "https://apps.apple.com/de/app/braintoss/id576226036?uo=4",
-      "averageUserRating": 3.43333,
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/d9/d7/b4d9d798-b16f-8d63-a936-fd5385e097d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/d9/d7/b4d9d798-b16f-8d63-a936-fd5385e097d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/d9/d7/b4d9d798-b16f-8d63-a936-fd5385e097d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/de/developer/braintoss-b-v/id576226039?uo=4",
+      "releaseNotes": "Subject prefix: any word now works, such as Work, and is used exactly as you type it.\n\nA note that starts with a title line keeps that title as its subject.\n\nLock Screen tiles keep showing the Braintoss mark after a restart or an iOS update.\n\nCalendar files made from a photo no longer get a made-up time.\n\nCarPlay: the waveform and the Undo line move again.",
+      "artistId": 576226039,
+      "artistName": "Braintoss B.V.",
       "genres": [
         "Produktivität",
         "Wirtschaft"
       ],
+      "price": 2.99,
+      "bundleId": "com.braintoss.braintoss",
+      "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6007",
         "6000"
       ],
-      "artistId": 576226039,
-      "artistName": "Braintoss B.V.",
-      "price": 2.99,
+      "minimumOsVersion": "16.6",
+      "releaseDate": "2013-01-09T19:41:39Z",
       "primaryGenreName": "Productivity",
       "primaryGenreId": 6007,
       "trackId": 576226036,
       "trackName": "Braintoss",
       "sellerName": "Braintoss B.V.",
-      "minimumOsVersion": "16.6",
-      "currentVersionReleaseDate": "2026-11-22T20:05:38Z",
-      "releaseNotes": "After Send: a big green Sent, with a small Undo under it and a thin line that shows how long you can still undo. Same on the Apple Watch.\n\nCarPlay: a soft chime instead of a spoken Sent, a moving waveform while it listens, Undo after sending, and a bigger New note button. Music pauses while you speak a note and resumes afterwards.\n\nVoice notes started with Siri or a Shortcut record again.\n\nLock Screen tiles show the Braintoss mark again after an iOS update.\n\nOn a Mac or iPad, the first-time tour no longer leaves the screen dark.\n\nFirst-time setup fits small iPhones and reads fully in Dutch.",
-      "version": "10.1.1",
+      "currentVersionReleaseDate": "2026-11-30T21:58:18Z",
+      "version": "10.1.2",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Braintoss captures a thought in seconds—type, speak, or photograph it—and sends it to your email or webhook destinations in one flow.\n\nWHAT YOU USE IT FOR\n• Voice notes transcribed and emailed\n• Photos of whiteboards, receipts, documents, or business cards—sent with a useful subject\n• Quick typed reminders and to-dos\n• Share from Safari, Mail, Photos, and other apps into Braintoss, then send where you want\n\nVERSION 10\nBraintoss 10 is rebuilt as a native iOS app with a modern capture screen, clearer Settings, and steadier delivery and retries. Long-press Send (or Edit in History) to choose destination, subject, and optional message body before sending. Share extension and Apple Watch work with Quick or Advanced modes. Dark mode on the main screen. Optional on-device speech and image analysis for captions; sending uses secure connections to Braintoss’s delivery service.\n\nPRIVACY, LOCAL-FIRST\nYour captures go to the destinations you configure. App Store builds ship with optional usage telemetry turned off by default. Optional Help & Support Debug Mode can add context to emails you choose to send to support; logs stay on your device unless you share them.\n\nLearn more: braintoss.app/support — Privacy: braintoss.app/privacy",
+      "averageUserRatingForCurrentVersion": 3.43333,
+      "sellerUrl": "https://braintoss.app",
+      "averageUserRating": 3.43333,
+      "trackCensoredName": "Braintoss",
       "languageCodesISO2A": [
         "NL",
         "EN",
@@ -197,15 +200,12 @@
         "DE",
         "ES"
       ],
-      "fileSizeBytes": "18834432",
+      "fileSizeBytes": "18830336",
       "formattedPrice": "2,99 €",
+      "contentAdvisoryRating": "4+",
       "userRatingCountForCurrentVersion": 30,
+      "trackViewUrl": "https://apps.apple.com/de/app/braintoss/id576226036?uo=4",
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 3.43333,
-      "sellerUrl": "https://braintoss.app",
-      "bundleId": "com.braintoss.braintoss",
-      "releaseDate": "2013-01-09T19:41:39Z",
-      "isVppDeviceBasedLicensingEnabled": true,
       "userRatingCount": 30,
       "country": "DEU"
     }

@@ -2,10 +2,11 @@
   "resultCount": 1,
   "results": [
     {
-      "artistViewUrl": "https://apps.apple.com/de/developer/marc-bonsels/id978458575?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/5f/4e/725f4e0c-1df1-ee43-e8d2-8c202c25c448/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/5f/4e/725f4e0c-1df1-ee43-e8d2-8c202c25c448/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -141,7 +142,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/9c/a4/c3/9ca4c300-6942-f952-c657-1badc431a359/b7d4ac8c-1188-4329-97d4-d30e6918b10f_grafik-00.png/406x228bb.png",
@@ -159,37 +159,40 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/c8/cd/56/c8cd56ce-03f8-20b9-d9b6-8b8bd1d25467/a4714702-52e8-49fa-b45b-436b1c7e9738_grafik-05.png/552x414bb.png"
       ],
       "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/5f/4e/725f4e0c-1df1-ee43-e8d2-8c202c25c448/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/5f/4e/725f4e0c-1df1-ee43-e8d2-8c202c25c448/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "contentAdvisoryRating": "4+",
-      "trackCensoredName": "SmartRace für Carrera Digital",
-      "trackViewUrl": "https://apps.apple.com/de/app/smartrace-f%C3%BCr-carrera-digital/id978458576?uo=4",
-      "averageUserRating": 4.62218,
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/5f/4e/725f4e0c-1df1-ee43-e8d2-8c202c25c448/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/de/developer/marc-bonsels/id978458575?uo=4",
+      "releaseNotes": "Behoben: Das Streckenrekord-Widget zeigte manchmal „NaN“ anstelle einer tatsächlichen Rundenzeit an.\nBehoben: Das Stint Timer-Widget lief manchmal weiter, obwohl es bereits vom Bildschirm entfernt worden war.",
+      "artistId": 978458575,
+      "artistName": "Marc Bonsels",
       "genres": [
         "Unterhaltung",
         "Sport"
       ],
+      "price": 11.99,
+      "bundleId": "com.trademarc.smartrace",
+      "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6016",
         "6004"
       ],
-      "artistId": 978458575,
-      "artistName": "Marc Bonsels",
-      "price": 11.99,
+      "minimumOsVersion": "15.0",
+      "releaseDate": "2015-04-14T07:28:30Z",
       "primaryGenreName": "Entertainment",
       "primaryGenreId": 6016,
       "trackId": 978458576,
       "trackName": "SmartRace für Carrera Digital",
       "sellerName": "Marc Bonsels",
-      "minimumOsVersion": "15.0",
       "currentVersionReleaseDate": "2026-11-30T09:39:20Z",
-      "releaseNotes": "Behoben: Das Streckenrekord-Widget zeigte manchmal „NaN“ anstelle einer tatsächlichen Rundenzeit an.\nBehoben: Das Stint Timer-Widget lief manchmal weiter, obwohl es bereits vom Bildschirm entfernt worden war.",
       "version": "9.0.1",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "SmartRace für Carrera Digital\n\nMit der SmartRace Race App für Carrera Digital holst Du Dir die Renn-Action direkt ins Wohnzimmer. Einfach Carrera AppConnect mit Deiner Bahn verbinden, SmartRace auf Deinem Smartphone oder Tablet starten und loslegen! SmartRace bietet Dir folgende Funktionen:\n\n* Übersichtlicher Rennmonitor mit allen wichtigen Daten aller Fahrer und Fahrzeuge.\n* Datenbank für Fahrer, Fahrzeuge und Strecken mit Fotos, vielen weiteren Daten und Erfassung persönlicher Rekorde.\n* Erfassung umfangreicher Statistiken aller gefahrenen Runden, Führungswechseln und Boxenstops in Rennen und Qualifyings.\n* Teilen, Versenden, Speichern und Drucken von Ergebnissen (abhängig von Drittanbieter-Apps).\n* Sprachausgabe mit Nennung des Fahrernamens bei wichtigen Ereignissen.\n* Zahlreiche Hintergrundsounds, um das Fahrerlebnis noch intensiver und realistischer zu machen.\n* Volle Unterstützung der Tankfunktion mit genauer Tankanzeige.\n* Einfache Einstellungen von Fahrzeugen per Schieberegler (Geschwindigkeit, Bremsverhalten, Größe des Tanks).\n* Einfache Zuweisung von Fahrern und Fahrzeugen zu Reglern per Drag & Drop.\n* Zuweisung von individuellen Farben zu jedem Regler zur einfachen Unterscheidung.\n* Viele Einstellmöglichkeiten für alle Bereiche der App.\n* Schneller und kostenloser Support bei jeglichen Fragen und Problemen.\n\nSmartRace und die enthaltene Sprachausgabe sind vollständig auf Deutsch verfügbar (Screenshots zeigen englische Version). Folgende Sprachen werden unterstützt:\n\n* Deutsch\n* Englisch\n* Französisch\n* Italienisch\n* Spanisch\n* Niederländisch\n\n——— In-App-Käufe und Abonnement ———\n\nMöglicherweise möchtest Du dem SmartRace Champions Club beitreten, um sofortigen Zugriff auf alle verfügbaren Add-Ons zu erhalten. Der SmartRace Champions Club ist als In-App-Abo verfügbar:\n\n- 1 Monat kostet 2,49€\n\nSolltest Du Dich dazu entschließen, dem SmartRace Champions Club beizutreten, wird der Kauf über dein iTunes-Konto belastet. Das Abonnement wird automatisch 24 Stunde vor dem Ablauf verlängert und Du kannst es jederzeit über Dein iTunes-Konto verwalten oder kündigen.\n\nMelde Dich bei Problemen mit SmartRace, Fragen oder Verbesserungsideen gerne jederzeit auf der Support-Plattform unter https://support.smartrace.de oder wende Dich per E-Mail an info@smartrace.de. SmartRace wird übrigens ständig weiterentwickelt und um neue, nützliche Funktionen ergänzt!\n\nSmartRace ist Kooperationspartner der ADAC RAVENOL 24h Nürburgring.\n\nCarrera®, Carrera Digital® und Carrera AppConnect® sind eingetragene Markenzeichen von Stadlbauer Marketing + Vertrieb GmbH. SmartRace ist kein offizielles Carrera-Produkt und in keiner Weise verbunden mit oder abhängig von Stadlbauer Marketing + Vertrieb GmbH.",
+      "averageUserRatingForCurrentVersion": 4.62218,
+      "sellerUrl": "https://www.smartrace.de",
+      "averageUserRating": 4.62218,
+      "trackCensoredName": "SmartRace für Carrera Digital",
       "languageCodesISO2A": [
         "CS",
         "NL",
@@ -203,13 +206,10 @@
       ],
       "fileSizeBytes": "75624448",
       "formattedPrice": "11,99 €",
+      "contentAdvisoryRating": "4+",
       "userRatingCountForCurrentVersion": 487,
+      "trackViewUrl": "https://apps.apple.com/de/app/smartrace-f%C3%BCr-carrera-digital/id978458576?uo=4",
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.62218,
-      "sellerUrl": "https://www.smartrace.de",
-      "bundleId": "com.trademarc.smartrace",
-      "releaseDate": "2015-04-14T07:28:30Z",
-      "isVppDeviceBasedLicensingEnabled": true,
       "userRatingCount": 487,
       "country": "DEU"
     }

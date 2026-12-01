@@ -3,14 +3,6 @@
   "results": [
     {
       "isGameCenterEnabled": false,
-      "advisories": [
-        "Selten/schwach ausgeprägt: Gebrauch von Alkohol, Tabak oder Drogen bzw. Verweise hierzu",
-        "Selten/schwach ausgeprägt: Szenen mit erotischen Anspielungen"
-      ],
-      "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/19/75/63197530-09b7-97e6-1fe7-3ada96b8138a/1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3d/01/d0/3d01d0ca-2853-b4d7-2355-eff5257d0c1f/2.png/320x480bb.jpg",
@@ -33,10 +25,13 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/f1/e2/d9f1e27c-96d2-635c-bbfc-c37a10ba5170/App_Store_73.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/1e/ed/9a1eed9b-cab9-b841-764e-1c9214774463/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/de/developer/joybuy/id1886355743?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/1e/ed/9a1eed9b-cab9-b841-764e-1c9214774463/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/1e/ed/9a1eed9b-cab9-b841-764e-1c9214774463/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/1e/ed/9a1eed9b-cab9-b841-764e-1c9214774463/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/de/developer/joybuy/id1886355743?uo=4",
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -171,35 +166,16 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "formattedPrice": "Gratis",
-      "fileSizeBytes": "125613056",
-      "averageUserRating": 4.85609,
-      "price": 0,
-      "genres": [
-        "Shopping"
+      "advisories": [
+        "Selten/schwach ausgeprägt: Gebrauch von Alkohol, Tabak oder Drogen bzw. Verweise hierzu",
+        "Selten/schwach ausgeprägt: Szenen mit erotischen Anspielungen"
       ],
-      "artistId": 1886355743,
-      "artistName": "Joybuy",
-      "currentVersionReleaseDate": "2026-11-21T00:08:22Z",
+      "kind": "software",
       "bundleId": "com.joybuy.jd",
-      "sellerName": "JINGDONG RETAIL (UK) LIMITED",
-      "releaseDate": "2025-03-10T07:00:00Z",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "genreIds": [
-        "6024"
-      ],
-      "primaryGenreName": "Shopping",
-      "primaryGenreId": 6024,
-      "trackId": 6740224837,
-      "trackName": "Joybuy-Don't just buy, Joybuy!",
       "releaseNotes": "Entdecke neue Funktionen und spare noch einfacher!\n\nVerbesserter Warenkorb: Verwalte Gratisgeschenke, Vorbestellungen mit Anzahlung, frische Lebensmittel und Zusatzservices.\n\nEinfacher bestellen: Adressvorschläge, Versicherungsoptionen und eine verbesserte Lieferverfolgung. Auch „Jetzt kaufen“ und der Checkout wurden optimiert.\n\niPhone Duo: Nutze Joybuy parallel zu anderen Apps im geteilten Bildschirm und wechsle einfacher zwischen Tabs.",
-      "version": "1.1.8",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Joybuy ist die europäische Online-Einzelhandelsmarke von JD.com, die Kunden ein schnelleres, bequemeres und kostengünstigeres Einkaufserlebnis bieten soll. Mit Lieferungen am selben oder nächsten Tag in ganz Deutschland kombiniert Joybuy Schnelligkeit, Zuverlässigkeit und Erschwinglichkeit, um den Bedürfnissen moderner Käufer gerecht zu werden.\n\nMit einem umfangreichen Sortiment an hochwertigen Produkten, wettbewerbsfähigen Preisen und kundenorientierten Dienstleistungen, darunter kostenloser Versand bei Erstbestellungen, exklusive Rabatte und ein 24/7-Live-Support, definiert Joybuy die Art und Weise, wie weltweit online eingekauft wird, neu.\n\n\nWeitere Informationen und exklusive Vorteile finden Sie unter joybuy.com oder folgen Sie uns auf:\nInstagram: @joybuy.de\nTikTok: @joybuydeutschland\nFacebook: @Joybuyde\nX: @Joybuy_DE\nYouTube: @Joybuyde\nRednote: @Joybuy\nWechat Official Account: @Joybuy",
-      "userRatingCountForCurrentVersion": 17789,
-      "trackContentRating": "12+",
-      "sellerUrl": "https://m.joybuy.de",
+      "averageUserRatingForCurrentVersion": 4.85562,
+      "averageUserRating": 4.85562,
+      "trackCensoredName": "Joybuy-Don't just buy, Joybuy!",
       "languageCodesISO2A": [
         "NL",
         "EN",
@@ -208,19 +184,66 @@
         "ZH",
         "ZH"
       ],
-      "averageUserRatingForCurrentVersion": 4.85609,
-      "trackCensoredName": "Joybuy-Don't just buy, Joybuy!",
-      "trackViewUrl": "https://apps.apple.com/de/app/joybuy-dont-just-buy-joybuy/id6740224837?uo=4",
+      "fileSizeBytes": "125613056",
+      "formattedPrice": "Gratis",
       "contentAdvisoryRating": "12+",
+      "sellerUrl": "https://m.joybuy.de",
+      "userRatingCountForCurrentVersion": 17919,
+      "trackViewUrl": "https://apps.apple.com/de/app/joybuy-dont-just-buy-joybuy/id6740224837?uo=4",
+      "trackContentRating": "12+",
+      "genres": [
+        "Shopping"
+      ],
+      "artistId": 1886355743,
+      "artistName": "Joybuy",
+      "price": 0,
+      "releaseDate": "2025-03-10T07:00:00Z",
+      "trackId": 6740224837,
+      "trackName": "Joybuy-Don't just buy, Joybuy!",
       "minimumOsVersion": "15.0",
-      "userRatingCount": 17789,
+      "genreIds": [
+        "6024"
+      ],
+      "primaryGenreName": "Shopping",
+      "primaryGenreId": 6024,
+      "sellerName": "JINGDONG RETAIL (UK) LIMITED",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-21T00:08:22Z",
+      "version": "1.1.8",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Joybuy ist die europäische Online-Einzelhandelsmarke von JD.com, die Kunden ein schnelleres, bequemeres und kostengünstigeres Einkaufserlebnis bieten soll. Mit Lieferungen am selben oder nächsten Tag in ganz Deutschland kombiniert Joybuy Schnelligkeit, Zuverlässigkeit und Erschwinglichkeit, um den Bedürfnissen moderner Käufer gerecht zu werden.\n\nMit einem umfangreichen Sortiment an hochwertigen Produkten, wettbewerbsfähigen Preisen und kundenorientierten Dienstleistungen, darunter kostenloser Versand bei Erstbestellungen, exklusive Rabatte und ein 24/7-Live-Support, definiert Joybuy die Art und Weise, wie weltweit online eingekauft wird, neu.\n\n\nWeitere Informationen und exklusive Vorteile finden Sie unter joybuy.com oder folgen Sie uns auf:\nInstagram: @joybuy.de\nTikTok: @joybuydeutschland\nFacebook: @Joybuyde\nX: @Joybuy_DE\nYouTube: @Joybuyde\nRednote: @Joybuy\nWechat Official Account: @Joybuy",
+      "userRatingCount": 17919,
       "country": "DEU"
     },
     {
-      "artistViewUrl": "https://apps.apple.com/fr/developer/joybuy/id1886355743?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/1e/ed/9a1eed9b-cab9-b841-764e-1c9214774463/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/1e/ed/9a1eed9b-cab9-b841-764e-1c9214774463/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/ec/29/8cec2951-2de1-38b3-c409-aa21c8b173d6/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/28/28/aa2828da-b58a-9258-ddce-a4857e89fc88/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/fe/08/90fe0884-d4c9-5e47-9dd6-518199cd3dca/3-B.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/60/49/56604992-cb2d-d55f-ef38-b183c2750c57/4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/d1/7c/6ad17c79-7f59-22cd-7a24-9590142dac74/5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/b8/61/56b8610a-ee5d-b703-e0c9-215b0980d35a/6.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/0c/00/ef0c0002-8191-1730-aaf6-73d9d6e6dc87/7.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/06/c8/8406c886-21cf-4ab8-149e-e087a89fc3b9/8.png/320x480bb.jpg"
+      ],
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/05/bd/a505bdff-6d49-abb1-426a-aa09d124e958/App_Store_57.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/a8/ad/eda8add0-e261-bafb-7971-34da68a58d30/App_Store_58.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/f1/19/d4f11968-45c3-73c9-b800-92ae671337f1/App_Store_96.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/a5/f9/58a5f965-8d19-63d8-ca42-af9407b41fa0/App_Store_97.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/b4/27/50b42770-4aee-f6fb-b918-31d6e91e1a42/App_Store_95.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/e1/50/63e1504c-87a5-6cd1-9426-d995ac1f0d1b/App_Store_59.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/a7/07/32a70737-3c48-61b6-e435-4654add9791e/App_Store_62.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/5b/d6/8c5bd6df-fab4-464c-1a3c-466ca0960a55/App_Store_98.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/b3/b1/c9b3b1cd-d79a-07a6-5aff-831d4f4d2f5f/App_Store_64.png/360x480bb.jpg"
+      ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/1e/ed/9a1eed9b-cab9-b841-764e-1c9214774463/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/1e/ed/9a1eed9b-cab9-b841-764e-1c9214774463/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/1e/ed/9a1eed9b-cab9-b841-764e-1c9214774463/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/fr/developer/joybuy/id1886355743?uo=4",
       "features": [
         "iosUniversal"
       ],
@@ -363,59 +386,10 @@
         "Scènes rares/modérées réservées aux adultes (suggestives)"
       ],
       "kind": "software",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/ec/29/8cec2951-2de1-38b3-c409-aa21c8b173d6/1.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/28/28/aa2828da-b58a-9258-ddce-a4857e89fc88/2.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/fe/08/90fe0884-d4c9-5e47-9dd6-518199cd3dca/3-B.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/60/49/56604992-cb2d-d55f-ef38-b183c2750c57/4.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/d1/7c/6ad17c79-7f59-22cd-7a24-9590142dac74/5.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/b8/61/56b8610a-ee5d-b703-e0c9-215b0980d35a/6.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/0c/00/ef0c0002-8191-1730-aaf6-73d9d6e6dc87/7.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/06/c8/8406c886-21cf-4ab8-149e-e087a89fc3b9/8.png/320x480bb.jpg"
-      ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/05/bd/a505bdff-6d49-abb1-426a-aa09d124e958/App_Store_57.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/a8/ad/eda8add0-e261-bafb-7971-34da68a58d30/App_Store_58.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/f1/19/d4f11968-45c3-73c9-b800-92ae671337f1/App_Store_96.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/a5/f9/58a5f965-8d19-63d8-ca42-af9407b41fa0/App_Store_97.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/b4/27/50b42770-4aee-f6fb-b918-31d6e91e1a42/App_Store_95.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/e1/50/63e1504c-87a5-6cd1-9426-d995ac1f0d1b/App_Store_59.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/a7/07/32a70737-3c48-61b6-e435-4654add9791e/App_Store_62.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/5b/d6/8c5bd6df-fab4-464c-1a3c-466ca0960a55/App_Store_98.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/b3/b1/c9b3b1cd-d79a-07a6-5aff-831d4f4d2f5f/App_Store_64.png/360x480bb.jpg"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/1e/ed/9a1eed9b-cab9-b841-764e-1c9214774463/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-      "trackCensoredName": "Joybuy-Don't just buy, Joybuy!",
-      "trackViewUrl": "https://apps.apple.com/fr/app/joybuy-dont-just-buy-joybuy/id6740224837?uo=4",
-      "contentAdvisoryRating": "12+",
-      "averageUserRating": 4.84959,
-      "releaseNotes": "De nouvelles façons d’acheter et d’économiser vous attendent !\n\nPanier amélioré — Gérez vos cadeaux, précommandes avec acompte, produits frais et services groupés.\nPaiement et suivi simplifiés — Suggestions d’adresse, assurance et nouvelle vue de suivi. Achat immédiat et offres cadeaux améliorés.\niPhone Duo mieux pris en charge — Écran partagé avec une autre app et changement d’onglet simplifié.",
-      "artistId": 1886355743,
-      "artistName": "Joybuy",
-      "genres": [
-        "Shopping"
-      ],
-      "price": 0,
-      "bundleId": "com.joybuy.jd",
-      "currentVersionReleaseDate": "2026-11-21T00:08:22Z",
-      "minimumOsVersion": "15.0",
-      "genreIds": [
-        "6024"
-      ],
-      "trackName": "Joybuy-Don't just buy, Joybuy!",
-      "trackId": 6740224837,
-      "releaseDate": "2025-03-10T07:00:00Z",
-      "primaryGenreName": "Shopping",
-      "primaryGenreId": 6024,
-      "sellerName": "JINGDONG RETAIL (UK) LIMITED",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "version": "1.1.8",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Joybuy est la plateforme européenne d'e-commerce en ligne de JD.com, née pour offrir aux consommateurs une expérience d’achat rapide, pratique et économique. Grâce à la livraison le jour même ou dès le lendemain en France, Joybuy allie rapidité, fiabilité et accessibilité pour répondre aux besoins des consommateurs modernes.\n\nAvec une riche offre de produits de qualité, des prix compétitifs et des services centrés sur le client — tels que la livraison gratuite sur la première commande, des promotions exclusives et une assistance disponible 24h/24 et 7j/7 — Joybuy est en train de redéfinir l'expérience d'achat en ligne.\n\nPour en savoir plus, rendez-vous sur joybuy.com ou suivez-nous sur :\nInstagram : @joybuyfrance\nTikTok : @joybuyfrance\nFacebook : @joybuyfrance\nYouTube : @Joybuyfrance\nRednote : @Joybuy\nCompte officiel WeChat : @Joybuy",
-      "averageUserRatingForCurrentVersion": 4.84959,
       "sellerUrl": "http://m.joybuy.fr/",
+      "averageUserRatingForCurrentVersion": 4.8492,
+      "averageUserRating": 4.8492,
+      "trackCensoredName": "Joybuy-Don't just buy, Joybuy!",
       "languageCodesISO2A": [
         "NL",
         "EN",
@@ -426,15 +400,45 @@
       ],
       "fileSizeBytes": "125613056",
       "formattedPrice": "Gratuit",
-      "userRatingCountForCurrentVersion": 11675,
+      "contentAdvisoryRating": "12+",
+      "userRatingCountForCurrentVersion": 11784,
+      "trackViewUrl": "https://apps.apple.com/fr/app/joybuy-dont-just-buy-joybuy/id6740224837?uo=4",
       "trackContentRating": "12+",
-      "userRatingCount": 11675,
+      "artistId": 1886355743,
+      "artistName": "Joybuy",
+      "genres": [
+        "Shopping"
+      ],
+      "price": 0,
+      "genreIds": [
+        "6024"
+      ],
+      "releaseDate": "2025-03-10T07:00:00Z",
+      "trackId": 6740224837,
+      "trackName": "Joybuy-Don't just buy, Joybuy!",
+      "primaryGenreName": "Shopping",
+      "primaryGenreId": 6024,
+      "sellerName": "JINGDONG RETAIL (UK) LIMITED",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-21T00:08:22Z",
+      "releaseNotes": "De nouvelles façons d’acheter et d’économiser vous attendent !\n\nPanier amélioré — Gérez vos cadeaux, précommandes avec acompte, produits frais et services groupés.\nPaiement et suivi simplifiés — Suggestions d’adresse, assurance et nouvelle vue de suivi. Achat immédiat et offres cadeaux améliorés.\niPhone Duo mieux pris en charge — Écran partagé avec une autre app et changement d’onglet simplifié.",
+      "version": "1.1.8",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Joybuy est la plateforme européenne d'e-commerce en ligne de JD.com, née pour offrir aux consommateurs une expérience d’achat rapide, pratique et économique. Grâce à la livraison le jour même ou dès le lendemain en France, Joybuy allie rapidité, fiabilité et accessibilité pour répondre aux besoins des consommateurs modernes.\n\nAvec une riche offre de produits de qualité, des prix compétitifs et des services centrés sur le client — tels que la livraison gratuite sur la première commande, des promotions exclusives et une assistance disponible 24h/24 et 7j/7 — Joybuy est en train de redéfinir l'expérience d'achat en ligne.\n\nPour en savoir plus, rendez-vous sur joybuy.com ou suivez-nous sur :\nInstagram : @joybuyfrance\nTikTok : @joybuyfrance\nFacebook : @joybuyfrance\nYouTube : @Joybuyfrance\nRednote : @Joybuy\nCompte officiel WeChat : @Joybuy",
+      "bundleId": "com.joybuy.jd",
+      "minimumOsVersion": "15.0",
+      "userRatingCount": 11784,
       "country": "FRA"
     },
     {
       "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
+      ],
+      "advisories": [
+        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
+        "Infrequent/Mild Mature/Suggestive Themes"
       ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
@@ -570,11 +574,17 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
-        "Infrequent/Mild Mature/Suggestive Themes"
-      ],
       "kind": "software",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/c2/0c/a9c20cbb-0d43-984e-8980-26fb9575f84c/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/89/10/68891004-3865-1367-d3bb-5ab6333324e7/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/ca/75/f2ca75b9-2715-982d-8070-88d819d170f2/3-B.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/36/00/2436008c-b9ca-f91f-9203-42047be21021/4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/bf/54/c1bf54f6-c3eb-ece6-cbba-f0a8ff18f1ea/5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/2d/ee/c32deed1-cd72-9578-81c5-656a7aa71171/6.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/4d/a7/444da7eb-1a78-5982-cc19-167bd5397bb6/7.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/e8/7d/1be87dc8-3ea8-569b-36b2-a86978d7f194/8.png/320x480bb.jpg"
+      ],
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/ca/7e/60ca7e01-45b9-6d20-89e3-f755278c4a96/App_Store_12.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/ba/17/c6ba176c-e201-fcd6-24fb-68682a11622e/App_Store_56.png/360x480bb.jpg",
@@ -591,48 +601,24 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/1e/ed/9a1eed9b-cab9-b841-764e-1c9214774463/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/1e/ed/9a1eed9b-cab9-b841-764e-1c9214774463/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/gb/developer/joybuy/id1886355743?uo=4",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/c2/0c/a9c20cbb-0d43-984e-8980-26fb9575f84c/1.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/89/10/68891004-3865-1367-d3bb-5ab6333324e7/2.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/ca/75/f2ca75b9-2715-982d-8070-88d819d170f2/3-B.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/36/00/2436008c-b9ca-f91f-9203-42047be21021/4.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/bf/54/c1bf54f6-c3eb-ece6-cbba-f0a8ff18f1ea/5.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/2d/ee/c32deed1-cd72-9578-81c5-656a7aa71171/6.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/4d/a7/444da7eb-1a78-5982-cc19-167bd5397bb6/7.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/e8/7d/1be87dc8-3ea8-569b-36b2-a86978d7f194/8.png/320x480bb.jpg"
-      ],
       "releaseNotes": "Explore what’s new and find more ways to shop and save!\n- Improved Shopping Cart — Easily manage free gifts, deposit pre-orders, fresh groceries and bundled services.\n- Easier Checkout & Order Tracking — Get address suggestions, add insurance and track deliveries in a new view. We’ve also improved Buy Now and checkout gift offers.\n- Better iPhone Duo Support — Use Joybuy alongside another app in split-screen mode and switch tabs more easily.",
-      "artistId": 1886355743,
-      "artistName": "Joybuy",
       "genres": [
         "Shopping"
       ],
       "price": 0,
+      "artistId": 1886355743,
+      "artistName": "Joybuy",
       "bundleId": "com.joybuy.jd",
-      "trackName": "Joybuy-Don't just buy, Joybuy!",
-      "trackId": 6740224837,
       "minimumOsVersion": "15.0",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "genreIds": [
-        "6024"
-      ],
-      "releaseDate": "2025-02-19T08:00:00Z",
-      "primaryGenreName": "Shopping",
-      "primaryGenreId": 6024,
-      "sellerName": "JINGDONG RETAIL (UK) LIMITED",
       "currentVersionReleaseDate": "2026-11-21T00:08:22Z",
+      "trackId": 6740224837,
+      "trackName": "Joybuy-Don't just buy, Joybuy!",
       "version": "1.1.8",
       "wrapperType": "software",
       "currency": "GBP",
       "description": "Joybuy is JD.com’s European full-category online retail brand designed to bring customers a faster, more convenient, and cost-effective shopping experience. Offering same-day and next-day delivery across the EU and UK, Joybuy combines speed, reliability, and affordability to meet the needs of modern shoppers. \nWith an extensive range of high-quality products, competitive prices, and customer-first services including free shipping on first orders, exclusive discounts, and 24/7 live support, Joybuy is redefining the way the world shops online. \n\nFor more information, visit joybuy.com or follow us on: \nInstagram: @joybuyuk @joybuy.de @joybuybenelux @joybuyfrance\nTikTok: @joybuyuk @joybuybenelux @joybuydeutschland @joybuyfrance\nFacebook: @JoybuyUnitedKingdom @joybuybenelux @joybuyde @joybuyfrance\nYouTube: @JoybuyUnitedKingdom @Joybuybenelux @Joybuyde @Joybuyfrance\nRednote: @Joybuy\nWechat Official Account: @Joybuy",
+      "averageUserRatingForCurrentVersion": 4.88401,
       "trackCensoredName": "Joybuy-Don't just buy, Joybuy!",
-      "fileSizeBytes": "125613056",
-      "formattedPrice": "Free",
-      "contentAdvisoryRating": "12+",
-      "userRatingCountForCurrentVersion": 15619,
-      "trackViewUrl": "https://apps.apple.com/gb/app/joybuy-dont-just-buy-joybuy/id6740224837?uo=4",
-      "trackContentRating": "12+",
-      "averageUserRating": 4.88399,
       "languageCodesISO2A": [
         "NL",
         "EN",
@@ -641,8 +627,22 @@
         "ZH",
         "ZH"
       ],
-      "averageUserRatingForCurrentVersion": 4.88399,
-      "userRatingCount": 15619,
+      "fileSizeBytes": "125613056",
+      "formattedPrice": "Free",
+      "contentAdvisoryRating": "12+",
+      "userRatingCountForCurrentVersion": 15734,
+      "trackViewUrl": "https://apps.apple.com/gb/app/joybuy-dont-just-buy-joybuy/id6740224837?uo=4",
+      "trackContentRating": "12+",
+      "averageUserRating": 4.88401,
+      "isVppDeviceBasedLicensingEnabled": true,
+      "sellerName": "JINGDONG RETAIL (UK) LIMITED",
+      "primaryGenreName": "Shopping",
+      "primaryGenreId": 6024,
+      "genreIds": [
+        "6024"
+      ],
+      "releaseDate": "2025-02-19T08:00:00Z",
+      "userRatingCount": 15734,
       "country": "GBR"
     }
   ]

@@ -2,6 +2,12 @@
   "resultCount": 1,
   "results": [
     {
+      "ipadScreenshotUrls": [],
+      "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/82/36/f08236e1-0a17-8f66-3851-7d7abcf8a201/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/82/36/f08236e1-0a17-8f66-3851-7d7abcf8a201/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/82/36/f08236e1-0a17-8f66-3851-7d7abcf8a201/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/cn/developer/%E6%99%9F%E8%B1%AA-%E6%9D%8E/id1880362300?uo=4",
       "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/a1/d0/80a1d041-92f7-5008-fede-a14aca1ba3a5/_U5fae_U4fe1_U56fe_U7247_20261031233932_144_65.png/320x480bb.jpg",
@@ -14,9 +20,6 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/79/70/bc7970de-b57b-9fad-258f-9ca6bd167b44/IMG_1356_2.PNG/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/77/95/9077952e-38d8-1bf5-2c17-07ad28f0146a/IMG_0406.PNG/320x480bb.jpg"
       ],
-      "ipadScreenshotUrls": [],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/f3/e1/eff3e170-aa00-cc5a-f96f-e0887671c680/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -147,17 +150,20 @@
         "iPadAir13M4Cellular-iPadAir13M4Cellular",
         "iPhone18Pro-iPhone18Pro",
         "iPhone18ProMax-iPhone18ProMax",
-        "iPhoneDuo-iPhoneDuo"
+        "iPhoneDuo-iPhoneDuo",
+        "iPadMiniA20Pro-iPadMiniA20Pro",
+        "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "features": [],
       "advisories": [
         "频繁/强烈的竞赛"
       ],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/cn/developer/%E6%99%9F%E8%B1%AA-%E6%9D%8E/id1880362300?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/f3/e1/eff3e170-aa00-cc5a-f96f-e0887671c680/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/f3/e1/eff3e170-aa00-cc5a-f96f-e0887671c680/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "releaseNotes": "优化圈速录制与计时体验，改善车手榜的显示和交互，并修复部分问题。\n优化了部分已知问题。",
+      "sellerUrl": "https://race-recorder-prod-7dpmv3c4700c9-1404147088.tcloudbaseapp.com/promo/index.html?v=20261031",
       "averageUserRatingForCurrentVersion": 5,
+      "averageUserRating": 5,
+      "trackCensoredName": "Race Recorder",
       "languageCodesISO2A": [
         "EN",
         "JA",
@@ -165,42 +171,38 @@
         "ZH",
         "ZH"
       ],
-      "fileSizeBytes": "90929152",
+      "fileSizeBytes": "136399872",
       "formattedPrice": "¥12.00",
-      "userRatingCountForCurrentVersion": 3,
+      "contentAdvisoryRating": "12+",
+      "userRatingCountForCurrentVersion": 4,
+      "trackViewUrl": "https://apps.apple.com/cn/app/race-recorder/id6760255621?uo=4",
       "trackContentRating": "12+",
-      "sellerUrl": "https://race-recorder-prod-7dpmv3c4700c9-1404147088.tcloudbaseapp.com/promo/index.html?v=20261031",
-      "sellerName": "晟豪 李",
+      "artistId": 1880362300,
+      "artistName": "晟豪 李",
       "genres": [
         "体育",
         "工具"
       ],
       "price": 12,
-      "artistId": 1880362300,
-      "artistName": "晟豪 李",
-      "minimumOsVersion": "15.0",
-      "releaseNotes": "优化快速调整秒差计算逻辑",
-      "trackId": 6760255621,
-      "trackName": "Race Recorder",
-      "releaseDate": "2026-04-06T07:00:00Z",
       "genreIds": [
         "6004",
         "6002"
       ],
+      "trackId": 6760255621,
+      "trackName": "Race Recorder",
+      "bundleId": "com.shenghaoli.race.recorder",
+      "sellerName": "晟豪 李",
       "primaryGenreName": "Sports",
       "primaryGenreId": 6004,
-      "currentVersionReleaseDate": "2026-11-02T00:24:01Z",
-      "version": "2.0.1",
+      "releaseDate": "2026-04-06T07:00:00Z",
+      "minimumOsVersion": "15.0",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-30T23:33:41Z",
+      "version": "2.0.14",
       "wrapperType": "software",
       "currency": "CNY",
       "description": "把过去的记录，变成这一次的对手。\n\nRace Recorder 让你在真实赛道上，与自己或其他车友录制的“影子”比赛，实时查看领先与落后。\n\n【影子挑战】\n挑战自己的最佳记录，也向其他车友的影子发起挑战。同一条赛道，这次能快多少？\n\n【快速挑战】\n在地图上选择历史路线，从任意位置快速开始新一场较量。\n\n【赛道社区】\n上传自己的赛道记录，等别人来挑战；也能挑战其他车友分享的赛道，在排行榜上比成绩。\n\n【赛道 P 房】\n创建私人挑战房，通过邀请码邀请朋友，挑战同一条赛道，比拼房间排行榜。\n\n【回放与分析】\n回看历史轨迹，查看速度、圈速与差距，为下一次挑战做准备。\n\n还支持赛道绘制、云端备份和挑战视频录制。\n\n仅限合法封闭赛道及经授权受控场地使用，禁止公共道路竞速。驾驶时请勿操作手机。\n\n使用条款（EULA）：\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "averageUserRating": 5,
-      "trackCensoredName": "Race Recorder",
-      "trackViewUrl": "https://apps.apple.com/cn/app/race-recorder/id6760255621?uo=4",
-      "contentAdvisoryRating": "12+",
-      "bundleId": "com.shenghaoli.race.recorder",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "userRatingCount": 3,
+      "userRatingCount": 4,
       "country": "CHN"
     }
   ]
