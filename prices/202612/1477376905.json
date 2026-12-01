@@ -2,8 +2,4198 @@
   "id": "1477376905",
   "name": "GitHub",
   "month": "202612",
-  "fetchedAt": "2026-12-01T20:07:22.046Z",
+  "fetchedAt": "2026-12-01T22:20:41.743Z",
   "storefronts": {
+    "ae": {
+      "currency": "AED",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "AED 14.99",
+          "amount": 14.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "AED 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "AED 149.99",
+          "amount": 149.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "AED 399.99",
+          "amount": 399.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:20.106Z"
+    },
+    "af": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:21.429Z"
+    },
+    "ag": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:22.897Z"
+    },
+    "ai": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:24.362Z"
+    },
+    "al": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 12.00",
+          "amount": 12
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 4.79",
+          "amount": 4.79
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 49.99",
+          "amount": 49.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 119.00",
+          "amount": 119
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:25.844Z"
+    },
+    "am": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 12.00",
+          "amount": 12
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 49.99",
+          "amount": 49.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 119.00",
+          "amount": 119
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:27.354Z"
+    },
+    "ao": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:28.862Z"
+    },
+    "ar": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:30.354Z"
+    },
+    "at": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:31.843Z"
+    },
+    "au": {
+      "currency": "AUD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "$6.49",
+          "amount": 6.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "$15.00",
+          "amount": 15
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$59.99",
+          "amount": 59.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$149.00",
+          "amount": 149
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:33.483Z"
+    },
+    "az": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 49.99",
+          "amount": 49.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:34.992Z"
+    },
+    "ba": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:36.464Z"
+    },
+    "bb": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 49.99",
+          "amount": 49.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 12.00",
+          "amount": 12
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:37.885Z"
+    },
+    "be": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:39.396Z"
+    },
+    "bf": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:41.061Z"
+    },
+    "bg": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "9,99 €",
+          "amount": 9.99
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "4,29 €",
+          "amount": 4.29
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,99 €",
+          "amount": 99.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:42.377Z"
+    },
+    "bh": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "$3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "$10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:43.835Z"
+    },
+    "bj": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 49.99",
+          "amount": 49.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:45.385Z"
+    },
+    "bm": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:46.872Z"
+    },
+    "bn": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:48.496Z"
+    },
+    "bo": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:49.843Z"
+    },
+    "br": {
+      "currency": "BRL",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "R$ 16,90",
+          "amount": 16.9
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "R$ 49,90",
+          "amount": 49.9
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "R$ 199,90",
+          "amount": 199.9
+        },
+        {
+          "name": "Copilot Max",
+          "price": "R$ 599,90",
+          "amount": 599.9
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:51.391Z"
+    },
+    "bs": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:52.896Z"
+    },
+    "bt": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:54.355Z"
+    },
+    "bw": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:55.895Z"
+    },
+    "by": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 12.00",
+          "amount": 12
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 49.99",
+          "amount": 49.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 119.00",
+          "amount": 119
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:57.361Z"
+    },
+    "bz": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:15:58.896Z"
+    },
+    "ca": {
+      "currency": "CAD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "$5.49",
+          "amount": 5.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "$14.00",
+          "amount": 14
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$49.99",
+          "amount": 49.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$129.00",
+          "amount": 129
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:00.444Z"
+    },
+    "cd": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:32.214Z"
+    },
+    "cg": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:33.522Z"
+    },
+    "ch": {
+      "currency": "CHF",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "CHF 4.50",
+          "amount": 4.5
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "CHF 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "CHF 40.00",
+          "amount": 40
+        },
+        {
+          "name": "Copilot Max",
+          "price": "CHF 100.00",
+          "amount": 100
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:35.065Z"
+    },
+    "ci": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "3,99 $US",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 $US",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "49,99 $US",
+          "amount": 49.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "119,00 $US",
+          "amount": 119
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:36.523Z"
+    },
+    "cl": {
+      "currency": "CLP",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "$2.900",
+          "amount": 2900
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "$9.990",
+          "amount": 9990
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$49.990",
+          "amount": 49990
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$99.990",
+          "amount": 99990
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:38.019Z"
+    },
+    "cm": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "3,99 $US",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "12,00 $US",
+          "amount": 12
+        },
+        {
+          "name": "Copilot Max",
+          "price": "119,00 $US",
+          "amount": 119
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "49,99 $US",
+          "amount": 49.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:39.494Z"
+    },
+    "cn": {
+      "available": false,
+      "fetchedAt": "2026-12-01T22:16:40.671Z"
+    },
+    "co": {
+      "currency": "COP",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "$ 16.900,00",
+          "amount": 16900
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "$ 59.900,00",
+          "amount": 59900
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$ 199.900,00",
+          "amount": 199900
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$ 499.900,00",
+          "amount": 499900
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:42.490Z"
+    },
+    "cr": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:43.995Z"
+    },
+    "cv": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:45.542Z"
+    },
+    "cy": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:47.052Z"
+    },
+    "cz": {
+      "currency": "CZK",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "109,00 Kč",
+          "amount": 109
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "249,00 Kč",
+          "amount": 249
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "999,00 Kč",
+          "amount": 999
+        },
+        {
+          "name": "Copilot Max",
+          "price": "2 790,00 Kč",
+          "amount": 2790
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:48.520Z"
+    },
+    "de": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:49.986Z"
+    },
+    "dk": {
+      "currency": "DKK",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "35,00 kr",
+          "amount": 35
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "89,00 kr",
+          "amount": 89
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "349,00 kr",
+          "amount": 349
+        },
+        {
+          "name": "Copilot Max",
+          "price": "899,00 kr",
+          "amount": 899
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:51.477Z"
+    },
+    "dm": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:53.019Z"
+    },
+    "do": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:54.524Z"
+    },
+    "dz": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "$99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "$10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "$3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:56.015Z"
+    },
+    "ec": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:57.514Z"
+    },
+    "ee": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:16:59.023Z"
+    },
+    "eg": {
+      "currency": "EGP",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "EGP 349.99",
+          "amount": 349.99
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "EGP 64.99",
+          "amount": 64.99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "EGP 1,999.99",
+          "amount": 1999.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "EGP 4,999.99",
+          "amount": 4999.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:00.544Z"
+    },
+    "es": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:01.984Z"
+    },
+    "fi": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:03.509Z"
+    },
+    "fj": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:04.971Z"
+    },
+    "fm": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:06.621Z"
+    },
+    "fr": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:08.009Z"
+    },
+    "ga": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:09.515Z"
+    },
+    "gb": {
+      "currency": "GBP",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "£3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "£10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "£39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "£99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:11.059Z"
+    },
+    "gd": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:12.528Z"
+    },
+    "ge": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 12.00",
+          "amount": 12
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 49.99",
+          "amount": 49.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:13.976Z"
+    },
+    "gh": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 12.00",
+          "amount": 12
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 49.99",
+          "amount": 49.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 119.00",
+          "amount": 119
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:15.559Z"
+    },
+    "gm": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:17.026Z"
+    },
+    "gr": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:18.514Z"
+    },
+    "gt": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:19.962Z"
+    },
+    "gw": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:21.510Z"
+    },
+    "gy": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:23.104Z"
+    },
+    "hk": {
+      "currency": "HKD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "HK$ 88.00",
+          "amount": 88
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "HK$ 33.00",
+          "amount": 33
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "HK$ 288.00",
+          "amount": 288
+        },
+        {
+          "name": "Copilot Max",
+          "price": "HK$ 788.00",
+          "amount": 788
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:24.622Z"
+    },
+    "hn": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:25.987Z"
+    },
+    "hr": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "4,38 €",
+          "amount": 4.38
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:27.527Z"
+    },
+    "hu": {
+      "currency": "HUF",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "HUF1,590.00",
+          "amount": 1590
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "HUF4,490.00",
+          "amount": 4490
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "HUF17,990.00",
+          "amount": 17990
+        },
+        {
+          "name": "Copilot Max",
+          "price": "HUF44,990.00",
+          "amount": 44990
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:29.013Z"
+    },
+    "id": {
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "Rp 169ribu",
+          "amount": 169
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "Rp 55ribu",
+          "amount": 55
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "Rp 699ribu",
+          "amount": 699
+        },
+        {
+          "name": "Copilot Max",
+          "price": "Rp 1,699juta",
+          "amount": 1699
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:30.557Z"
+    },
+    "ie": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "€4.49",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "€10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "€44.99",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "€99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:32.110Z"
+    },
+    "il": {
+      "currency": "ILS",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "₪13.90",
+          "amount": 13.9
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "₪34.90",
+          "amount": 34.9
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "₪149.90",
+          "amount": 149.9
+        },
+        {
+          "name": "Copilot Max",
+          "price": "₪349.90",
+          "amount": 349.9
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:33.531Z"
+    },
+    "in": {
+      "currency": "INR",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "₹ 999",
+          "amount": 999
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "₹ 349",
+          "amount": 349
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "₹ 3,999",
+          "amount": 3999
+        },
+        {
+          "name": "Copilot Max",
+          "price": "₹ 9,900",
+          "amount": 9900
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:35.103Z"
+    },
+    "iq": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "$3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "$10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:36.520Z"
+    },
+    "is": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 4.95",
+          "amount": 4.95
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 12.00",
+          "amount": 12
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 49.99",
+          "amount": 49.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:38.030Z"
+    },
+    "it": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:39.585Z"
+    },
+    "jm": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:41.171Z"
+    },
+    "jo": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "$3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "$10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:42.669Z"
+    },
+    "jp": {
+      "currency": "JPY",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "¥450",
+          "amount": 450
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "¥1,500",
+          "amount": 1500
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "¥6,000",
+          "amount": 6000
+        },
+        {
+          "name": "Copilot Max",
+          "price": "¥15,000",
+          "amount": 15000
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:44.046Z"
+    },
+    "ke": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 12.00",
+          "amount": 12
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 49.99",
+          "amount": 49.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 119.00",
+          "amount": 119
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:45.571Z"
+    },
+    "kg": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:47.061Z"
+    },
+    "kh": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:48.594Z"
+    },
+    "kn": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:50.061Z"
+    },
+    "kr": {
+      "currency": "KRW",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "￦5,500",
+          "amount": 5500
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "￦14,000",
+          "amount": 14000
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "￦55,000",
+          "amount": 55000
+        },
+        {
+          "name": "Copilot Max",
+          "price": "￦129,000",
+          "amount": 129000
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:51.559Z"
+    },
+    "kw": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "$3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "$10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:53.024Z"
+    },
+    "ky": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:54.516Z"
+    },
+    "kz": {
+      "currency": "KZT",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "1,550.00₸",
+          "amount": 1550
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "4,990.00₸",
+          "amount": 4990
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "19,990.00₸",
+          "amount": 19990
+        },
+        {
+          "name": "Copilot Max",
+          "price": "59,990.00₸",
+          "amount": 59990
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:56.090Z"
+    },
+    "la": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:57.496Z"
+    },
+    "lb": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "$3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "$10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:17:59.035Z"
+    },
+    "lc": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:00.502Z"
+    },
+    "lk": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:02.079Z"
+    },
+    "lr": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:03.565Z"
+    },
+    "lt": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:05.007Z"
+    },
+    "lu": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:06.502Z"
+    },
+    "lv": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:08.139Z"
+    },
+    "ly": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "$3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "$10.00",
+          "amount": 10
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:09.513Z"
+    },
+    "ma": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "$10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "$3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:11.192Z"
+    },
+    "md": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 12.00",
+          "amount": 12
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 49.99",
+          "amount": 49.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:43.235Z"
+    },
+    "me": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "39,99 €",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:44.435Z"
+    },
+    "mg": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:45.962Z"
+    },
+    "mk": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:47.399Z"
+    },
+    "ml": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:48.916Z"
+    },
+    "mm": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:50.367Z"
+    },
+    "mn": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:51.854Z"
+    },
+    "mo": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:53.347Z"
+    },
+    "mr": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "$10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "$3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:54.888Z"
+    },
+    "ms": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:56.473Z"
+    },
+    "mt": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:57.950Z"
+    },
+    "mu": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:18:59.368Z"
+    },
+    "mv": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:00.858Z"
+    },
+    "mw": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:02.358Z"
+    },
+    "mx": {
+      "currency": "MXN",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "$79.00",
+          "amount": 79
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "$199.00",
+          "amount": 199
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$899.00",
+          "amount": 899
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$1,999.00",
+          "amount": 1999
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:03.872Z"
+    },
+    "my": {
+      "currency": "MYR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "RM17.90",
+          "amount": 17.9
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "RM49.90",
+          "amount": 49.9
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "RM199.90",
+          "amount": 199.9
+        },
+        {
+          "name": "Copilot Max",
+          "price": "RM499.90",
+          "amount": 499.9
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:05.352Z"
+    },
+    "mz": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:06.911Z"
+    },
+    "na": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:08.352Z"
+    },
+    "ne": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:09.860Z"
+    },
+    "ng": {
+      "currency": "NGN",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "₦ 7,900.00",
+          "amount": 7900
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "₦ 1,400.00",
+          "amount": 1400
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "₦ 69,900.00",
+          "amount": 69900
+        },
+        {
+          "name": "Copilot Max",
+          "price": "₦ 149,900.00",
+          "amount": 149900
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:11.457Z"
+    },
+    "ni": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:12.907Z"
+    },
+    "nl": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "€ 4,49",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "€ 10,00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "€ 44,99",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "€ 99,00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:14.426Z"
+    },
+    "no": {
+      "currency": "NOK",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "45,00 kr",
+          "amount": 45
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "129,00 kr",
+          "amount": 129
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "499,00 kr",
+          "amount": 499
+        },
+        {
+          "name": "Copilot Max",
+          "price": "1.290,00 kr",
+          "amount": 1290
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:15.924Z"
+    },
+    "np": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 49.99",
+          "amount": 49.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:17.432Z"
+    },
+    "nr": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:18.912Z"
+    },
+    "nz": {
+      "currency": "NZD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "$7.49",
+          "amount": 7.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "$20.00",
+          "amount": 20
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$69.99",
+          "amount": 69.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$199.00",
+          "amount": 199
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:20.506Z"
+    },
+    "om": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "$3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "$10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:21.848Z"
+    },
+    "pa": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:23.548Z"
+    },
+    "pe": {
+      "currency": "PEN",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "S/ 13.90",
+          "amount": 13.9
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "S/ 39.90",
+          "amount": 39.9
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "S/ 179.90",
+          "amount": 179.9
+        },
+        {
+          "name": "Copilot Max",
+          "price": "S/ 399.90",
+          "amount": 399.9
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:24.962Z"
+    },
+    "pg": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:26.514Z"
+    },
+    "ph": {
+      "currency": "PHP",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "₱ 499.00",
+          "amount": 499
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "₱ 209.00",
+          "amount": 209
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "₱ 2,290.00",
+          "amount": 2290
+        },
+        {
+          "name": "Copilot Max",
+          "price": "₱ 5,990.00",
+          "amount": 5990
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:28.059Z"
+    },
+    "pk": {
+      "currency": "PKR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "Rs 620.00",
+          "amount": 620
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "Rs 2,900.00",
+          "amount": 2900
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "Rs 9,900.00",
+          "amount": 9900
+        },
+        {
+          "name": "Copilot Max",
+          "price": "Rs 24,900.00",
+          "amount": 24900
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:29.507Z"
+    },
+    "pl": {
+      "currency": "PLN",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "19,99 zł",
+          "amount": 19.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "49,99 zł",
+          "amount": 49.99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "199,99 zł",
+          "amount": 199.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "499,99 zł",
+          "amount": 499.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:30.883Z"
+    },
+    "pt": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:32.399Z"
+    },
+    "pw": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:34.008Z"
+    },
+    "py": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:35.390Z"
+    },
+    "qa": {
+      "currency": "QAR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "QAR 14.99",
+          "amount": 14.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "QAR 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "QAR 149.99",
+          "amount": 149.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "QAR 399.99",
+          "amount": 399.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:36.920Z"
+    },
+    "ro": {
+      "currency": "RON",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "20,99 lei",
+          "amount": 20.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "49,99 lei",
+          "amount": 49.99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "199,99 lei",
+          "amount": 199.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "499,99 lei",
+          "amount": 499.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:38.386Z"
+    },
+    "rs": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:39.950Z"
+    },
+    "ru": {
+      "currency": "RUB",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "299,00 ₽",
+          "amount": 299
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "899,00 ₽",
+          "amount": 899
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "3 490,00 ₽",
+          "amount": 3490
+        },
+        {
+          "name": "Copilot Max",
+          "price": "7 990,00 ₽",
+          "amount": 7990
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:41.406Z"
+    },
+    "rw": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:42.981Z"
+    },
+    "sa": {
+      "currency": "SAR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "SAR 15.99",
+          "amount": 15.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "SAR 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "SAR 179.99",
+          "amount": 179.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "SAR 399.99",
+          "amount": 399.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:44.401Z"
+    },
+    "sb": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:45.906Z"
+    },
+    "sc": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:47.450Z"
+    },
+    "se": {
+      "currency": "SEK",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "49,00 kr",
+          "amount": 49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "129,00 kr",
+          "amount": 129
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "499,00 kr",
+          "amount": 499
+        },
+        {
+          "name": "Copilot Max",
+          "price": "1 295,00 kr",
+          "amount": 1295
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:48.997Z"
+    },
+    "sg": {
+      "currency": "SGD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "S$ 5.98",
+          "amount": 5.98
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "S$ 14.98",
+          "amount": 14.98
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "S$ 59.98",
+          "amount": 59.98
+        },
+        {
+          "name": "Copilot Max",
+          "price": "S$ 149.98",
+          "amount": 149.98
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:50.389Z"
+    },
+    "si": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:51.887Z"
+    },
+    "sk": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:53.411Z"
+    },
+    "sl": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:54.895Z"
+    },
+    "sn": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 49.99",
+          "amount": 49.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:56.460Z"
+    },
+    "sr": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:57.903Z"
+    },
+    "st": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:19:59.371Z"
+    },
+    "sv": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:00.873Z"
+    },
+    "sz": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:02.471Z"
+    },
+    "tc": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:03.969Z"
+    },
+    "td": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:05.485Z"
+    },
+    "th": {
+      "currency": "THB",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "฿119.00",
+          "amount": 119
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "฿399.00",
+          "amount": 399
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "฿1,490.00",
+          "amount": 1490
+        },
+        {
+          "name": "Copilot Max",
+          "price": "฿3,990.00",
+          "amount": 3990
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:07.050Z"
+    },
+    "tj": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 12.00",
+          "amount": 12
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:08.603Z"
+    },
+    "tm": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:09.864Z"
+    },
+    "tn": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "$10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "$3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:11.645Z"
+    },
+    "to": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:13.025Z"
+    },
+    "tr": {
+      "currency": "TRY",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "₺26,99",
+          "amount": 26.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "₺299,99",
+          "amount": 299.99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "₺1.799,99",
+          "amount": 1799.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "₺3.999,99",
+          "amount": 3999.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:14.546Z"
+    },
+    "tt": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:15.889Z"
+    },
+    "tw": {
+      "currency": "TWD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "$130.00",
+          "amount": 130
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "$320.00",
+          "amount": 320
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$1,290.00",
+          "amount": 1290
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$2,990.00",
+          "amount": 2990
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:17.425Z"
+    },
+    "tz": {
+      "currency": "TZS",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "9,200.00 TZS",
+          "amount": 9200
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "29,900.00 TZS",
+          "amount": 29900
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "99,900.00 TZS",
+          "amount": 99900
+        },
+        {
+          "name": "Copilot Max",
+          "price": "299,900.00 TZS",
+          "amount": 299900
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:18.912Z"
+    },
+    "ua": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "3,99 USD",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "12,00 USD",
+          "amount": 12
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "49,99 USD",
+          "amount": 49.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "119,00 USD",
+          "amount": 119
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:20.453Z"
+    },
+    "ug": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 12.00",
+          "amount": 12
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 49.99",
+          "amount": 49.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:22.077Z"
+    },
     "us": {
       "currency": "USD",
       "items": [
@@ -28,7 +4218,319 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:07:22.046Z"
+      "fetchedAt": "2026-12-01T22:20:23.525Z"
+    },
+    "uy": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:24.918Z"
+    },
+    "uz": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:26.497Z"
+    },
+    "vc": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:27.995Z"
+    },
+    "ve": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:29.381Z"
+    },
+    "vg": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:30.946Z"
+    },
+    "vn": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "92.000đ",
+          "amount": 92000
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "249.000đ",
+          "amount": 249000
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "999.000đ",
+          "amount": 999000
+        },
+        {
+          "name": "Copilot Max",
+          "price": "2.999.000đ",
+          "amount": 2999000
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:32.496Z"
+    },
+    "vu": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Max",
+          "price": "USD 99.00",
+          "amount": 99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:33.874Z"
+    },
+    "xk": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "99,00 €",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:35.414Z"
+    },
+    "ye": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "$10.00",
+          "amount": 10
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "$3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "$39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "$99.00",
+          "amount": 99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:37.002Z"
+    },
+    "za": {
+      "currency": "ZAR",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "R69.99",
+          "amount": 69.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "R199.99",
+          "amount": 199.99
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "R799.99",
+          "amount": 799.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "R1,999.99",
+          "amount": 1999.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:38.414Z"
+    },
+    "zm": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Pro",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 49.99",
+          "amount": 49.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:39.869Z"
+    },
+    "zw": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Copilot Pro",
+          "price": "USD 12.00",
+          "amount": 12
+        },
+        {
+          "name": "GitHub Pro",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Copilot Max",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "Copilot Pro+",
+          "price": "USD 49.99",
+          "amount": 49.99
+        }
+      ],
+      "fetchedAt": "2026-12-01T22:20:41.743Z"
     }
   }
 }
