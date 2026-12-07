@@ -225,6 +225,9 @@
     },
     {
       "isGameCenterEnabled": false,
+      "features": [],
+      "advisories": [],
+      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/52/29/63522932-9c52-1321-408f-eb75de304d9c/en-67-1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/b7/9d/4fb79d18-e325-e35e-e397-91c82b101c70/en-67-2.png/320x480bb.jpg",
@@ -239,7 +242,6 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/2e/78/da2e788a-b787-4d2d-aad6-c90d0336ecf8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/2e/78/da2e788a-b787-4d2d-aad6-c90d0336ecf8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/de/developer/buzzle-partners-llp/id6820484297?uo=4",
-      "features": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -374,10 +376,27 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
-      "kind": "software",
-      "bundleId": "com.buzzle.teevy",
       "releaseNotes": "• Landschaften und Filme & Serien bleiben nie mehr auf einem schwarzen Bildschirm hängen.\n• Teevy fragt, bevor der USB-Player deines Fernsehers ausgeschaltet wird.\n• „Alles wie vorher“ sagt dir klar, was nicht zurückgekommen ist.\n• 30 neue TV-Modelle und 12 neue Marken werden erkannt.\n• Lautstärke-, Kanal- und Zurück-Tasten auf dem Teevy-Startbildschirm besser im Griff.\n• Ein leichterer Startbildschirm sowie viele Fehlerbehebungen.",
+      "artistId": 6820484297,
+      "artistName": "Buzzle Partners LLP",
+      "price": 0.99,
+      "bundleId": "com.buzzle.teevy",
+      "releaseDate": "2026-10-31T07:00:00Z",
+      "genreIds": [
+        "6002",
+        "6012"
+      ],
+      "minimumOsVersion": "16.4",
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
+      "sellerName": "Buzzle Partners LLP",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-20T18:39:57Z",
+      "version": "1.2.4",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Dein TV braucht ewig zum Starten, die Menüs ruckeln und der Startbildschirm ist voller Werbung? Teevy bringt ihn von deinem iPhone aus in wenigen Minuten wieder in Form, auch ganz ohne Technikkenntnisse.\n\nSO FUNKTIONIERT’S\n1. Teevy findet deinen TV in deinem Wi-Fi.\n2. Es führt dich Schritt für Schritt durch die Menüs deines Modells, um dein iPhone zuzulassen.\n3. Es zeigt dir, was es ändern wird. Du bestätigst, fertig.\n\nDAS MACHT TEEVY FÜR DICH\n• Ein schnellerer TV: Vorinstallierte Apps, die umsonst laufen, werden abgeschaltet. Nichts wird gelöscht.\n• Ein aufgeräumter Startbildschirm: Uhrzeit, Wetter und deine Apps auf einem schönen Hintergrund, ohne Werbung. Wähle Schwarz, Glas, Polarlicht, Landschaften oder dein eigenes Foto mit Mein Foto.\n• Eine Fernbedienung in der Hosentasche: Pfeile, OK, Zurück und Lautstärke, direkt vom iPhone.\n• 28 Sprachen, für die App und für den Startbildschirm deines TV.\n• Kein Risiko: Vor jeder Änderung wird ein Wiederherstellungspunkt erstellt, und „Alles wie vorher“ macht alles mit einem Tipp rückgängig.\n• Nach einem Update deines TV prüft Teevy, ob alles noch passt.\n\nFÜR WELCHE TVS?\nTVs und Boxen mit Android TV oder Google TV im selben Wi-Fi wie dein iPhone. Kein TV zur Hand? Probier den eingebauten Demo-TV aus.\n\nDEINE DATEN\nKein Konto, keine Werbung, kein Tracking. Alles läuft zwischen deinem iPhone und deinem TV ab: Nichts wird an unsere Server gesendet.\n\nTeevy ist weder mit Google noch mit TV-Herstellern verbunden. Android TV und Google TV sind Marken von Google LLC.",
+      "sellerUrl": "https://teevy.app/",
       "averageUserRatingForCurrentVersion": 5,
       "averageUserRating": 5,
       "trackCensoredName": "Teevy",
@@ -414,35 +433,16 @@
       "fileSizeBytes": "48838656",
       "formattedPrice": "0,99 €",
       "contentAdvisoryRating": "4+",
-      "sellerUrl": "https://teevy.app/",
-      "userRatingCountForCurrentVersion": 4,
+      "userRatingCountForCurrentVersion": 8,
       "trackViewUrl": "https://apps.apple.com/de/app/teevy/id6826690029?uo=4",
       "trackContentRating": "4+",
+      "trackName": "Teevy",
+      "trackId": 6826690029,
       "genres": [
         "Dienst­programme",
         "Lifestyle"
       ],
-      "artistId": 6820484297,
-      "artistName": "Buzzle Partners LLP",
-      "price": 0.99,
-      "releaseDate": "2026-10-31T07:00:00Z",
-      "trackId": 6826690029,
-      "trackName": "Teevy",
-      "minimumOsVersion": "16.4",
-      "genreIds": [
-        "6002",
-        "6012"
-      ],
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "sellerName": "Buzzle Partners LLP",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-20T18:39:57Z",
-      "version": "1.2.4",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Dein TV braucht ewig zum Starten, die Menüs ruckeln und der Startbildschirm ist voller Werbung? Teevy bringt ihn von deinem iPhone aus in wenigen Minuten wieder in Form, auch ganz ohne Technikkenntnisse.\n\nSO FUNKTIONIERT’S\n1. Teevy findet deinen TV in deinem Wi-Fi.\n2. Es führt dich Schritt für Schritt durch die Menüs deines Modells, um dein iPhone zuzulassen.\n3. Es zeigt dir, was es ändern wird. Du bestätigst, fertig.\n\nDAS MACHT TEEVY FÜR DICH\n• Ein schnellerer TV: Vorinstallierte Apps, die umsonst laufen, werden abgeschaltet. Nichts wird gelöscht.\n• Ein aufgeräumter Startbildschirm: Uhrzeit, Wetter und deine Apps auf einem schönen Hintergrund, ohne Werbung. Wähle Schwarz, Glas, Polarlicht, Landschaften oder dein eigenes Foto mit Mein Foto.\n• Eine Fernbedienung in der Hosentasche: Pfeile, OK, Zurück und Lautstärke, direkt vom iPhone.\n• 28 Sprachen, für die App und für den Startbildschirm deines TV.\n• Kein Risiko: Vor jeder Änderung wird ein Wiederherstellungspunkt erstellt, und „Alles wie vorher“ macht alles mit einem Tipp rückgängig.\n• Nach einem Update deines TV prüft Teevy, ob alles noch passt.\n\nFÜR WELCHE TVS?\nTVs und Boxen mit Android TV oder Google TV im selben Wi-Fi wie dein iPhone. Kein TV zur Hand? Probier den eingebauten Demo-TV aus.\n\nDEINE DATEN\nKein Konto, keine Werbung, kein Tracking. Alles läuft zwischen deinem iPhone und deinem TV ab: Nichts wird an unsere Server gesendet.\n\nTeevy ist weder mit Google noch mit TV-Herstellern verbunden. Android TV und Google TV sind Marken von Google LLC.",
-      "userRatingCount": 4,
+      "userRatingCount": 8,
       "country": "DEU"
     }
   ]

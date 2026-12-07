@@ -1,9 +1,65 @@
 {
   "id": "6777471316",
-  "name": "mise - meal planner",
+  "name": "mise – Essensplaner",
   "month": "202612",
-  "fetchedAt": "2026-12-01T20:05:17.924Z",
+  "fetchedAt": "2026-12-07T12:13:52.384Z",
   "storefronts": {
+    "de": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Yearly Subscription",
+          "price": "39,99 €",
+          "amount": 39.99
+        },
+        {
+          "name": "Yearly Membership",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "Yearly Subscription",
+          "price": "39,99 €",
+          "amount": 39.99
+        },
+        {
+          "name": "Yearly Subscription",
+          "price": "29,99 €",
+          "amount": 29.99
+        },
+        {
+          "name": "Yearly Subscription",
+          "price": "29,99 €",
+          "amount": 29.99
+        },
+        {
+          "name": "Yearly Membership",
+          "price": "34,99 €",
+          "amount": 34.99
+        },
+        {
+          "name": "Monthly Membership",
+          "price": "11,99 €",
+          "amount": 11.99
+        },
+        {
+          "name": "Yearly Membership",
+          "price": "59,99 €",
+          "amount": 59.99
+        },
+        {
+          "name": "Yearly Subscription",
+          "price": "34,99 €",
+          "amount": 34.99
+        },
+        {
+          "name": "Yearly Subscription",
+          "price": "34,99 €",
+          "amount": 34.99
+        }
+      ],
+      "fetchedAt": "2026-12-07T12:13:50.880Z"
+    },
     "gb": {
       "currency": "GBP",
       "items": [
@@ -11,6 +67,16 @@
           "name": "Yearly Subscription",
           "price": "£29.99",
           "amount": 29.99
+        },
+        {
+          "name": "Yearly Subscription",
+          "price": "£34.99",
+          "amount": 34.99
+        },
+        {
+          "name": "Yearly Subscription",
+          "price": "£24.99",
+          "amount": 24.99
         },
         {
           "name": "Yearly Membership",
@@ -46,19 +112,9 @@
           "name": "Yearly Subscription",
           "price": "£19.99",
           "amount": 19.99
-        },
-        {
-          "name": "Yearly Membership",
-          "price": "£29.99",
-          "amount": 29.99
-        },
-        {
-          "name": "Yearly Subscription",
-          "price": "£29.99",
-          "amount": 29.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:05:17.924Z"
+      "fetchedAt": "2026-12-07T12:13:52.384Z"
     }
   }
 }

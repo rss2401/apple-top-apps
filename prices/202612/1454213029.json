@@ -2,11 +2,16 @@
   "id": "1454213029",
   "name": "WeWard - L'app de Marche !",
   "month": "202612",
-  "fetchedAt": "2026-12-01T20:00:29.490Z",
+  "fetchedAt": "2026-12-07T12:17:39.372Z",
   "storefronts": {
     "fr": {
       "currency": "EUR",
       "items": [
+        {
+          "name": "Vintage Prestige pack",
+          "price": "5,99 €",
+          "amount": 5.99
+        },
         {
           "name": "25-card Pack",
           "price": "5,99 €",
@@ -28,24 +33,19 @@
           "amount": 0.99
         },
         {
-          "name": "Premium Mensuel",
-          "price": "4,49 €",
-          "amount": 4.49
-        },
-        {
           "name": "Vintage pack",
           "price": "3,99 €",
           "amount": 3.99
         },
         {
+          "name": "Premium Mensuel",
+          "price": "4,49 €",
+          "amount": 4.49
+        },
+        {
           "name": "Premium Annuel",
           "price": "32,99 €",
           "amount": 32.99
-        },
-        {
-          "name": "Vintage Prestige pack",
-          "price": "5,99 €",
-          "amount": 5.99
         },
         {
           "name": "4-Xp-Boost",
@@ -58,7 +58,7 @@
           "amount": 7.49
         }
       ],
-      "fetchedAt": "2026-12-01T20:00:29.490Z"
+      "fetchedAt": "2026-12-07T12:17:39.368Z"
     }
   }
 }

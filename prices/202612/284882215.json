@@ -2,8 +2,64 @@
   "id": "284882215",
   "name": "Facebook",
   "month": "202612",
-  "fetchedAt": "2026-12-01T19:44:21.246Z",
+  "fetchedAt": "2026-12-07T11:59:54.075Z",
   "storefronts": {
+    "de": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "45 Stars",
+          "price": "0,99 €",
+          "amount": 0.99
+        },
+        {
+          "name": "145 Stars",
+          "price": "2,99 €",
+          "amount": 2.99
+        },
+        {
+          "name": "99 Stars",
+          "price": "0,99 €",
+          "amount": 0.99
+        },
+        {
+          "name": "530 Stars",
+          "price": "9,99 €",
+          "amount": 9.99
+        },
+        {
+          "name": "1200 Stars",
+          "price": "22,99 €",
+          "amount": 22.99
+        },
+        {
+          "name": "310 Stars",
+          "price": "6,99 €",
+          "amount": 6.99
+        },
+        {
+          "name": "Supporter",
+          "price": "4,99 €",
+          "amount": 4.99
+        },
+        {
+          "name": "95 Stars",
+          "price": "1,99 €",
+          "amount": 1.99
+        },
+        {
+          "name": "29 Stars",
+          "price": "0,29 €",
+          "amount": 0.29
+        },
+        {
+          "name": "250 Stars",
+          "price": "5,99 €",
+          "amount": 5.99
+        }
+      ],
+      "fetchedAt": "2026-12-07T11:59:48.884Z"
+    },
     "fr": {
       "currency": "EUR",
       "items": [
@@ -58,7 +114,7 @@
           "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-12-01T19:44:18.474Z"
+      "fetchedAt": "2026-12-07T11:59:51.020Z"
     },
     "gb": {
       "currency": "GBP",
@@ -104,17 +160,17 @@
           "amount": 0.99
         },
         {
-          "name": "1200 Stars",
-          "price": "£19.99",
-          "amount": 19.99
-        },
-        {
           "name": "95 Stars",
           "price": "£1.99",
           "amount": 1.99
+        },
+        {
+          "name": "1200 Stars",
+          "price": "£19.99",
+          "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-01T19:44:19.689Z"
+      "fetchedAt": "2026-12-07T11:59:52.536Z"
     },
     "us": {
       "currency": "USD",
@@ -170,7 +226,7 @@
           "amount": 4.99
         }
       ],
-      "fetchedAt": "2026-12-01T19:44:21.246Z"
+      "fetchedAt": "2026-12-07T11:59:54.075Z"
     }
   }
 }

@@ -255,6 +255,16 @@
       "features": [
         "iosUniversal"
       ],
+      "advisories": [
+        "Infrequent/Mild Mature/Suggestive Themes",
+        "Infrequent/Mild Horror/Fear Themes",
+        "Infrequent/Mild Realistic Violence",
+        "Infrequent/Mild Sexual Content and Nudity",
+        "Infrequent/Mild Medical/Treatment Information",
+        "Infrequent/Mild Cartoon or Fantasy Violence",
+        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
+        "Infrequent/Mild Profanity or Crude Humor"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -389,16 +399,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "Infrequent/Mild Mature/Suggestive Themes",
-        "Infrequent/Mild Horror/Fear Themes",
-        "Infrequent/Mild Realistic Violence",
-        "Infrequent/Mild Sexual Content and Nudity",
-        "Infrequent/Mild Medical/Treatment Information",
-        "Infrequent/Mild Cartoon or Fantasy Violence",
-        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
-        "Infrequent/Mild Profanity or Crude Humor"
-      ],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/e1/c4/d1/e1c4d181-136b-8ad2-bb4e-1c73f608309c/c83afe2d-015a-456b-8f3f-b2ef15f83509_1_iphone55_1.Screen1_-_Catch_up_-_iPhone8.jpg/392x696bb.jpg",
@@ -421,33 +421,27 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/65/a3/b465a33d-80ca-13db-4010-062e660632e9/logo_google_news_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-0-0-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/65/a3/b465a33d-80ca-13db-4010-062e660632e9/logo_google_news_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-0-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/us/developer/google/id281956209?uo=4",
-      "artistId": 281956209,
-      "artistName": "Google",
-      "genres": [
-        "News"
-      ],
-      "price": 0,
-      "minimumOsVersion": "17.0",
-      "releaseNotes": "· Bug fixes and performance improvements",
-      "trackId": 459182288,
-      "trackName": "Google News",
       "genreIds": [
         "6009"
       ],
-      "releaseDate": "2011-12-08T20:27:43Z",
+      "artistId": 281956209,
+      "artistName": "Google",
+      "minimumOsVersion": "17.0",
       "primaryGenreName": "News",
       "primaryGenreId": 6009,
-      "sellerName": "Google LLC",
-      "isVppDeviceBasedLicensingEnabled": true,
+      "bundleId": "com.google.GoogleDigitalEditions",
       "currentVersionReleaseDate": "2026-11-23T20:36:29Z",
+      "releaseDate": "2011-12-08T20:27:43Z",
+      "trackId": 459182288,
+      "trackName": "Google News",
+      "releaseNotes": "· Bug fixes and performance improvements",
       "version": "5.123",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Google News is a personalized news aggregator that organizes and highlights what’s happening in the world so you can quickly catch up and discover more about the stories that matter to you.\n\nWith Google News, you’ll find:\n\nYOUR BRIEFING: It can be nearly impossible to keep up with every story you care about, Your Briefing makes it easy to stay in the know about what’s important and relevant in your world. It updates throughout the day to bring you the top local, national, and world headlines, plus personalized news tailored to your interests.\n\nLOCAL NEWS: Explore your community through stories and articles from news outlets in your local area. Customize and choose multiple locations so you can know what’s happening near you or wherever home is.\n\nFULL COVERAGE: Dive deeper into a story with multiple perspectives. The Full Coverage feature organizes everything online about a story, surfacing and highlighting coverage from different outlets and mediums. With just a tap, you’ll uncover how the story is unfolding and how everyone is reporting on it.\n\nSTORIES FOR YOU: The For You section delivers personalized news related to your interests. Take control and customize the articles you see by following the topics and sources you care about.\n\nACCESS FROM ANY DEVICE: Stay up to date on the news no matter where you are. Pair the Google News mobile app with our Desktop website, news.google.com, and enjoy your personalized content across all your devices.",
-      "averageUserRatingForCurrentVersion": 4.57172,
-      "bundleId": "com.google.GoogleDigitalEditions",
       "sellerUrl": "https://news.google.com/about/",
-      "averageUserRating": 4.57172,
+      "averageUserRatingForCurrentVersion": 4.57165,
+      "averageUserRating": 4.57165,
       "trackCensoredName": "Google News",
       "languageCodesISO2A": [
         "AF",
@@ -499,10 +493,16 @@
       "fileSizeBytes": "185420800",
       "formattedPrice": "Free",
       "contentAdvisoryRating": "12+",
-      "userRatingCountForCurrentVersion": 226132,
+      "userRatingCountForCurrentVersion": 226126,
       "trackViewUrl": "https://apps.apple.com/us/app/google-news/id459182288?uo=4",
       "trackContentRating": "12+",
-      "userRatingCount": 226132,
+      "sellerName": "Google LLC",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "price": 0,
+      "genres": [
+        "News"
+      ],
+      "userRatingCount": 226126,
       "country": "USA"
     }
   ]

@@ -388,7 +388,6 @@
       "country": "JPN"
     },
     {
-      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/66/b2/0066b2dd-e393-4efd-ee08-f830dd3b258b/German-1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/17/9a/d2179a28-a7b3-cf1b-b6ad-4d849806b325/German-2.png/320x480bb.jpg",
@@ -404,10 +403,9 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/ec/0e/b8ec0ef3-50ab-739f-2d37-0e956c6295c6/6-yours.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/ff/c7/52ffc7cb-79aa-742a-430f-eb0f95040847/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/0e/6d/330e6dfa-e7b1-9415-260f-fc2d50dade38/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
+      "advisories": [],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhoneXS-iPhoneXS",
@@ -507,11 +505,14 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "artistViewUrl": "https://apps.apple.com/de/developer/smashmelon-llc/id1895995887?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/ff/c7/52ffc7cb-79aa-742a-430f-eb0f95040847/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/ff/c7/52ffc7cb-79aa-742a-430f-eb0f95040847/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/0e/6d/330e6dfa-e7b1-9415-260f-fc2d50dade38/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/0e/6d/330e6dfa-e7b1-9415-260f-fc2d50dade38/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 4.44892,
       "sellerUrl": "https://whispernotes.app",
       "languageCodesISO2A": [
         "AR",
@@ -552,52 +553,44 @@
         "UK",
         "VI"
       ],
-      "fileSizeBytes": "696246272",
+      "fileSizeBytes": "700443648",
       "formattedPrice": "8,99 €",
-      "userRatingCountForCurrentVersion": 317,
+      "userRatingCountForCurrentVersion": 323,
       "trackContentRating": "4+",
+      "releaseNotes": "Die Sprachtastatur funktioniert jetzt direkt in der Tastatur: tippen, sprechen, fertig. Kein Wechsel mehr zur App und zurück (iOS 27). Außerdem erscheint der Text schneller, wenn du eine Aufnahme stoppst, und eine gelöschte Notiz lässt sich widerrufen.",
       "artistId": 1895995887,
-      "price": 8.99,
-      "sellerName": "SmashMelon LLC",
-      "minimumOsVersion": "18.0",
-      "genreIds": [
-        "6007",
-        "6002"
-      ],
-      "isVppDeviceBasedLicensingEnabled": true,
-      "releaseDate": "2023-04-04T07:00:00Z",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "trackId": 6447090616,
-      "trackName": "Whisper Notes: Sprache zu Text",
-      "currentVersionReleaseDate": "2026-11-20T21:33:12Z",
-      "version": "1.9.6",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Whisper Notes verwandelt Sprachmemos, Vorlesungen, Interviews und Meetings in präzisen Text mit Sprecher-Labels – 100 % offline auf deinem iPhone und iPad. Einmal kaufen, kein Abo. Über 70.000 Journalisten, Forscher und Profis vertrauen der App.\n\n■ Aufnehmen und importieren\n- Aufnahme über Sperrbildschirm, Widgets, Kontrollzentrum, Aktionstaste, Apple Watch oder per „Hey Siri“.\n- Import aus Dateien, Fotos oder Sprachmemos, auch mehrere auf einmal – oder teile aus WhatsApp und jeder anderen App.\n\n■ Transkribieren\n- Live-Transkription: Deine Worte erscheinen auf dem Bildschirm, während du sprichst – auf Deutsch und in 24 weiteren europäischen Sprachen.\n- Sprecher-Labels (Sprechererkennung) zeigen, wer was gesagt hat. Jeden Sprecher kannst du umbenennen.\n- Wähle dein lokales Modell: Parakeet, Whisper (OpenAI), SenseVoice oder Apple Speech unter iOS 26.\n- 99 Sprachen mit Whisper, automatisch erkannt – auch wenn Sprecher die Sprachen mischen.\n- Schnell und unbegrenzt: eine Stunde Audio in unter einer Minute mit Parakeet, und kein Limit, wie viel du aufnimmst oder importierst.\n\n■ Sprachtastatur\n- In jeder App diktieren: zur Tastatur von Whisper Notes wechseln, tippen und sprechen – die Worte werden eingegeben.\n- Funktioniert offline, auf Deutsch und in 24 weiteren europäischen Sprachen. Was du diktierst, wird nicht gespeichert.\n\n■ Bearbeiten und exportieren\n- Absatz doppelt antippen, um ein Wort zu korrigieren.\n- Export als TXT, Markdown oder SRT-Untertitel mit Zeitstempeln und Sprecher-Labels. Funktioniert auch mit Videos.\n- Jedes neue Transkript automatisch in Dateien oder iCloud Drive sichern.\n\n■ Privat von Grund auf\nDeine Aufnahmen und Transkripte verlassen nie dein Gerät. Aktiviere den Flugmodus, und Whisper Notes funktioniert genau gleich. Wichtig, wenn die Aufnahme ein Interview ist, ein Kundengespräch – oder etwas, das nie auf einen fremden Server gehört.\n\n■ Einmal kaufen\nKein Abo, keine In-App-Käufe, keine Werbung. Ein Kauf gilt für iPhone, iPad, Apple Watch und die Version im Mac App Store. Nicht zufrieden? Einstellungen → Rückerstattung beantragen.\n\n■ Kurz beantwortet\n\nFunktioniert Whisper Notes komplett offline?\nJa. Die Transkription läuft auf deinem iPhone oder iPad, also auch im Flugmodus. Das integrierte Parakeet-Modell deckt 25 europäische Sprachen ab, darunter Deutsch – offline ab dem ersten Start. Für andere Sprachen lädst du Whisper oder SenseVoice einmalig in der App herunter.\n\nUnterstützt Whisper Notes Live-Transkription?\nJa. Mit dem integrierten Parakeet-Modell erscheint der Text in Echtzeit während der Aufnahme, auf Deutsch und in 24 weiteren europäischen Sprachen. Wenn du stoppst, wird die gesamte Aufnahme noch einmal transkribiert, und daraus entsteht die fertige Notiz. Andere Sprachen werden nach dem Stoppen transkribiert.\n\nGibt es eine Sprachtastatur?\nJa. Füge die Tastatur von Whisper Notes hinzu, dann tippe und sprich in jeder App. Sie funktioniert offline in denselben 25 Sprachen.\n\nKann die App WhatsApp-Sprachnachrichten transkribieren?\nJa. Teile eine Sprachnachricht mit Whisper Notes, und sie wird offline transkribiert.\n\nErkennt die App Sprecher?\nJa. Tippe bei einer Notiz auf ⋯ → Sprecher erkennen, und jeder Abschnitt wird einem Sprecher zugeordnet, bei bis zu 8 Sprechern.\n\nWelches Modell eignet sich am besten für Chinesisch, Japanisch oder Koreanisch?\nSenseVoice, entwickelt für Chinesisch, Japanisch, Koreanisch und Kantonesisch.\n\nGibt es ein Zeitlimit?\nJede Aufnahme darf bis zu 24 Stunden lang sein.\n\nWelche iPhones werden unterstützt?\nWhisper Notes benötigt ein iPhone 12 oder neuer.\n\nDeine Notizen liegen nur auf deinem Gerät – löschst du die App, werden auch sie gelöscht. Exportiere, was dir wichtig ist.\n\nFragen? support@whispernotes.app · whispernotes.app",
-      "bundleId": "com.mazzystar.WhisperMemo",
-      "contentAdvisoryRating": "4+",
-      "trackCensoredName": "Whisper Notes: Sprache zu Text",
-      "trackViewUrl": "https://apps.apple.com/de/app/whisper-notes-sprache-zu-text/id6447090616?uo=4",
-      "averageUserRating": 4.43849,
-      "averageUserRatingForCurrentVersion": 4.43849,
-      "releaseNotes": "Mikrofon während der Aufnahme wechseln (auf den Gerätenamen unter REC tippen), „Übersetzen“ direkt im Menü ⋯ jeder Notiz, eine Sprachtastatur, die bis zu 60 Minuten bereit bleibt, „Automatisch löschen“ nur für das Audio, und mehr Stabilität.",
+      "artistName": "SmashMelon LLC",
       "genres": [
         "Produktivität",
         "Dienst­programme"
       ],
-      "artistName": "SmashMelon LLC",
-      "userRatingCount": 317,
+      "bundleId": "com.mazzystar.WhisperMemo",
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
+      "isVppDeviceBasedLicensingEnabled": true,
+      "genreIds": [
+        "6007",
+        "6002"
+      ],
+      "sellerName": "SmashMelon LLC",
+      "minimumOsVersion": "18.0",
+      "trackId": 6447090616,
+      "trackName": "Whisper Notes: Sprache zu Text",
+      "currentVersionReleaseDate": "2026-12-01T21:54:13Z",
+      "releaseDate": "2023-04-04T07:00:00Z",
+      "version": "1.9.7",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Whisper Notes verwandelt Sprachmemos, Vorlesungen, Interviews und Meetings live in präzisen Text mit Sprecher-Labels – 100 % offline auf deinem iPhone und iPad. Einmal kaufen, kein Abo. Über 70.000 Journalisten, Forscher und Profis vertrauen der App.\n\n■ Aufnehmen und importieren\n- Aufnahme über Sperrbildschirm, Widgets, Kontrollzentrum, Aktionstaste, Apple Watch oder per „Hey Siri“.\n- Import aus Dateien, Fotos oder Sprachmemos, auch mehrere auf einmal – oder teile aus WhatsApp und jeder anderen App.\n\n■ Transkribieren\n- Live-Transkription: Deine Worte erscheinen auf dem Bildschirm, während du sprichst – auf Deutsch und in 24 weiteren europäischen Sprachen.\n- Sprecher-Labels (Sprechererkennung) zeigen, wer was gesagt hat. Jeden Sprecher kannst du umbenennen.\n- Wähle dein lokales Modell: Parakeet, Whisper (OpenAI), SenseVoice oder Apple Speech unter iOS 26.\n- 99 Sprachen mit Whisper, automatisch erkannt – auch wenn Sprecher die Sprachen mischen.\n- Schnell und unbegrenzt: eine Stunde Audio in unter einer Minute mit Parakeet, und kein Limit, wie viel du aufnimmst oder importierst.\n\n■ Sprachtastatur\n- In jeder App diktieren: zur Tastatur von Whisper Notes wechseln, tippen und sprechen – die Worte werden eingegeben.\n- Funktioniert offline, auf Deutsch und in 24 weiteren europäischen Sprachen. Was du diktierst, wird nicht gespeichert.\n\n■ Abspielen, bearbeiten und exportieren\n- Satz antippen und ab dort abspielen, bis zu doppelt so schnell. In jeder Notiz suchen.\n- Absatz doppelt antippen, um ein Wort zu korrigieren.\n- Notizen in 20 Sprachen übersetzen, auf dem Gerät.\n- Export als TXT, Markdown oder SRT-Untertitel mit Zeitstempeln und Sprecher-Labels. Funktioniert auch mit Videos.\n- Jedes neue Transkript automatisch in Dateien oder iCloud Drive sichern.\n\n■ Apple Watch\n- Einmal auf der Apple Watch tippen und aufnehmen, auch ohne iPhone in der Nähe.\n- Aufnahmen gehen an dein iPhone und werden dort offline transkribiert.\n\n■ Privat und offline\nDeine Aufnahmen und Transkripte verlassen nie dein Gerät. Aktiviere den Flugmodus, und Whisper Notes funktioniert genau gleich. Wichtig, wenn die Aufnahme ein Interview ist, ein Kundengespräch – oder etwas, das nie auf einen fremden Server gehört.\n\n■ Einmal kaufen\nKein Abo, keine In-App-Käufe, keine Werbung. Ein Kauf gilt für iPhone, iPad, Apple Watch und die Version im Mac App Store. Nicht zufrieden? Einstellungen → Rückerstattung beantragen.\n\n■ Kurz beantwortet\n\nFunktioniert Whisper Notes komplett offline?\nJa. Die Transkription läuft auf deinem iPhone oder iPad, also auch im Flugmodus. Das integrierte Parakeet-Modell deckt 25 europäische Sprachen ab, darunter Deutsch – offline ab dem ersten Start. Für andere Sprachen lädst du Whisper oder SenseVoice einmalig in der App herunter.\n\nUnterstützt Whisper Notes Live-Transkription?\nJa. Mit dem integrierten Parakeet-Modell erscheint der Text in Echtzeit während der Aufnahme, auf Deutsch und in 24 weiteren europäischen Sprachen. Wenn du stoppst, wird die gesamte Aufnahme noch einmal transkribiert, und daraus entsteht die fertige Notiz. Andere Sprachen werden nach dem Stoppen transkribiert.\n\nKann ich mit der Apple Watch aufnehmen?\nJa. Einmal auf der Uhr tippen und aufnehmen. Die Aufnahme geht an dein iPhone und wird dort transkribiert.\n\nKann die App WhatsApp-Sprachnachrichten transkribieren?\nJa. Teile eine Sprachnachricht mit Whisper Notes, und sie wird offline transkribiert.\n\nErkennt die App Sprecher?\nJa. Tippe bei einer Notiz auf ⋯ → Sprecher erkennen, und jeder Abschnitt wird einem Sprecher zugeordnet, bei bis zu 8 Sprechern.\n\nGibt es ein Zeitlimit?\nJede Aufnahme darf bis zu 24 Stunden lang sein.\n\nWelche iPhones werden unterstützt?\nWhisper Notes benötigt ein iPhone 12 oder neuer.\n\nDeine Notizen liegen nur auf deinem Gerät – löschst du die App, werden auch sie gelöscht. Exportiere, was dir wichtig ist.\n\nFragen? support@whispernotes.app · whispernotes.app",
+      "trackCensoredName": "Whisper Notes: Sprache zu Text",
+      "trackViewUrl": "https://apps.apple.com/de/app/whisper-notes-sprache-zu-text/id6447090616?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.44892,
+      "price": 8.99,
+      "userRatingCount": 323,
       "country": "DEU"
     },
     {
-      "isGameCenterEnabled": false,
-      "artistViewUrl": "https://apps.apple.com/gb/developer/smashmelon-llc/id1895995887?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/ff/c7/52ffc7cb-79aa-742a-430f-eb0f95040847/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/ff/c7/52ffc7cb-79aa-742a-430f-eb0f95040847/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhoneXS-iPhoneXS",
@@ -697,7 +690,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "kind": "software",
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/5a/13/1f5a13f7-c1ee-d13c-fa16-47bd2005bc41/English-1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/3a/a4/d13aa4ba-1e55-4259-4de1-39ee9b61f29e/English-2.png/320x480bb.jpg",
@@ -713,38 +706,20 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/92/aa/4092aa9b-9b06-bb29-20da-346fdf0ff8ed/6-yours.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/ff/c7/52ffc7cb-79aa-742a-430f-eb0f95040847/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/0e/6d/330e6dfa-e7b1-9415-260f-fc2d50dade38/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/0e/6d/330e6dfa-e7b1-9415-260f-fc2d50dade38/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/0e/6d/330e6dfa-e7b1-9415-260f-fc2d50dade38/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/gb/developer/smashmelon-llc/id1895995887?uo=4",
+      "features": [
+        "iosUniversal"
+      ],
       "advisories": [],
-      "averageUserRating": 4.51724,
-      "releaseNotes": "Switch microphones while recording (tap the device name under REC), Translate right in each note's ⋯ menu, a voice keyboard that stays ready for up to 60 minutes, Auto Delete for audio only, and better stability.",
-      "trackCensoredName": "Whisper Notes - Speech to Text",
-      "trackViewUrl": "https://apps.apple.com/gb/app/whisper-notes-speech-to-text/id6447090616?uo=4",
-      "contentAdvisoryRating": "4+",
-      "genres": [
-        "Productivity",
-        "Utilities"
-      ],
-      "price": 7.99,
-      "releaseDate": "2023-04-04T07:00:00Z",
-      "bundleId": "com.mazzystar.WhisperMemo",
-      "currentVersionReleaseDate": "2026-11-20T21:33:12Z",
-      "trackId": 6447090616,
+      "kind": "software",
       "trackName": "Whisper Notes - Speech to Text",
-      "minimumOsVersion": "18.0",
-      "genreIds": [
-        "6007",
-        "6002"
-      ],
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "sellerName": "SmashMelon LLC",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "version": "1.9.6",
-      "wrapperType": "software",
-      "currency": "GBP",
-      "description": "Whisper Notes turns voice memos, lectures, interviews and meetings into accurate text with speaker labels, 100% offline on your iPhone and iPad. One-time purchase, no subscription. Trusted by 70,000+ journalists, researchers and professionals.\n\n■ Record and import\n- Record from the Lock Screen, widgets, Control Centre, the Action button, Apple Watch, or \"Hey Siri\".\n- Import from Files, Photos or Voice Memos, several at once, or share from WhatsApp and any other app.\n\n■ Transcribe\n- Live transcription: your words appear on screen as you speak, in English and 24 other European languages.\n- Speaker labels (speaker diarization) show who said what. Rename each speaker.\n- Choose your on-device model: Parakeet, Whisper (OpenAI), SenseVoice, or Apple Speech on iOS 26.\n- 99 languages through Whisper, detected automatically, even when speakers mix languages.\n- Fast and unlimited: an hour of audio in under a minute with Parakeet, and no cap on how much you record or import.\n\n■ Voice keyboard\n- Dictate into any app: switch to the Whisper Notes keyboard, tap and speak, and your words are typed in.\n- Works offline, in English and 24 other European languages. Nothing you dictate is saved.\n\n■ Edit and export\n- Double-tap any paragraph to fix a word.\n- Export TXT, Markdown or SRT subtitles with timestamps and speaker labels. Works for videos too.\n- Auto-save every new transcript to Files or iCloud Drive.\n\n■ Private by design\nYour recordings and transcripts never leave your device. Turn on airplane mode and Whisper Notes works exactly the same, which matters when the recording is an interview, a client meeting, or anything you wouldn't put on someone else's server.\n\n■ One-time purchase\nNo subscription, no in-app purchases, no ads. One purchase covers iPhone, iPad, Apple Watch and the Mac App Store version. Not satisfied? Settings → Request Refund.\n\n■ Quick answers\n\nDoes Whisper Notes work completely offline?\nYes. It transcribes on your iPhone or iPad, so it works in airplane mode. The built-in Parakeet model covers 25 European languages offline from the first launch; for other languages, download Whisper or SenseVoice once in the app.\n\nDoes Whisper Notes support live transcription?\nYes. With the built-in Parakeet model, text appears in real time as you record, in English and 24 other European languages. When you stop, the whole recording is transcribed again for the final note. Other languages are transcribed after you stop.\n\nIs there a voice typing keyboard?\nYes. Add the Whisper Notes keyboard, then tap and speak in any app. It works offline in the same 25 languages.\n\nCan it transcribe WhatsApp voice messages?\nYes. Share a voice message to Whisper Notes and it is transcribed offline.\n\nDoes it identify speakers?\nYes. Tap ⋯ on a note → Detect Speakers, and each passage is labelled by speaker, for up to 8 speakers.\n\nWhich model is best for Chinese, Japanese or Korean?\nSenseVoice, built for Chinese, Japanese, Korean and Cantonese.\n\nIs there a time limit?\nEach recording can be up to 24 hours long.\n\nWhich iPhones are supported?\nWhisper Notes needs iPhone 12 or newer.\n\nYour notes live only on your device, so deleting the app deletes them. Export what matters.\n\nQuestions? support@whispernotes.app · whispernotes.app",
+      "trackId": 6447090616,
       "sellerUrl": "https://whispernotes.app",
-      "averageUserRatingForCurrentVersion": 4.51724,
+      "averageUserRating": 4.52273,
+      "trackCensoredName": "Whisper Notes - Speech to Text",
       "languageCodesISO2A": [
         "AR",
         "BN",
@@ -784,13 +759,38 @@
         "UK",
         "VI"
       ],
-      "fileSizeBytes": "696246272",
+      "fileSizeBytes": "700443648",
       "formattedPrice": "£7.99",
-      "userRatingCountForCurrentVersion": 87,
+      "contentAdvisoryRating": "4+",
+      "userRatingCountForCurrentVersion": 88,
+      "trackViewUrl": "https://apps.apple.com/gb/app/whisper-notes-speech-to-text/id6447090616?uo=4",
       "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 4.52273,
       "artistId": 1895995887,
       "artistName": "SmashMelon LLC",
-      "userRatingCount": 87,
+      "genres": [
+        "Productivity",
+        "Utilities"
+      ],
+      "price": 7.99,
+      "bundleId": "com.mazzystar.WhisperMemo",
+      "minimumOsVersion": "18.0",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "sellerName": "SmashMelon LLC",
+      "currentVersionReleaseDate": "2026-12-01T21:54:13Z",
+      "releaseNotes": "The voice keyboard now works right inside the keyboard: tap, speak, done. No more jumping to the app and back (iOS 27). Text also shows up faster after you stop recording, and you can undo a deleted note.",
+      "releaseDate": "2023-04-04T07:00:00Z",
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
+      "version": "1.9.7",
+      "wrapperType": "software",
+      "currency": "GBP",
+      "description": "Whisper Notes turns voice memos, lectures, interviews and meetings into accurate text, live as you speak, with speaker labels, 100% offline on your iPhone and iPad. One-time purchase, no subscription. Trusted by 70,000+ journalists, researchers and professionals.\n\n■ Record and import\n- Record from the Lock Screen, widgets, Control Centre, the Action button, Apple Watch, or \"Hey Siri\".\n- Import from Files, Photos or Voice Memos, several at once, or share from WhatsApp and any other app.\n\n■ Transcribe\n- Live transcription: your words appear on screen as you speak, in English and 24 other European languages.\n- Speaker labels (speaker diarization) show who said what. Rename each speaker.\n- Choose your on-device model: Parakeet, Whisper (OpenAI), SenseVoice, or Apple Speech on iOS 26.\n- 99 languages through Whisper, detected automatically, even when speakers mix languages.\n- Fast and unlimited: an hour of audio in under a minute with Parakeet, and no cap on how much you record or import.\n\n■ Voice keyboard\n- Dictate into any app: switch to the Whisper Notes keyboard, tap and speak, and your words are typed in.\n- On iOS 27, it records inside the keyboard, without switching to the app.\n- Works offline, in English and 24 other European languages. Nothing you dictate is saved.\n\n■ Playback, edit and export\n- Tap any sentence to play from there, at up to 2× speed. Search inside any note.\n- Double-tap any paragraph to fix a word.\n- Translate a note into 20 languages, on device.\n- Export TXT, Markdown or SRT subtitles with timestamps and speaker labels. Works for videos too.\n- Auto-save every new transcript to Files or iCloud Drive.\n\n■ Apple Watch\n- Tap once on your Apple Watch to record, even without your iPhone nearby.\n- Recordings are sent to your iPhone and transcribed there, offline.\n\n■ Private and offline\nYour recordings and transcripts never leave your device. Turn on airplane mode and Whisper Notes works exactly the same, which matters when the recording is an interview, a client meeting, or anything you wouldn't put on someone else's server.\n\n■ One-time purchase\nNo subscription, no in-app purchases, no ads. One purchase covers iPhone, iPad, Apple Watch and the Mac App Store version. Not satisfied? Settings → Request Refund.\n\n■ Quick answers\n\nDoes Whisper Notes work completely offline?\nYes. It transcribes on your iPhone or iPad, so it works in airplane mode. The built-in Parakeet model covers 25 European languages offline from the first launch; for other languages, download Whisper or SenseVoice once in the app.\n\nDoes Whisper Notes support live transcription?\nYes. With the built-in Parakeet model, text appears in real time as you record, in English and 24 other European languages. When you stop, the whole recording is transcribed again for the final note. Other languages are transcribed after you stop.\n\nIs there a voice typing keyboard?\nYes. Add the Whisper Notes keyboard, then tap and speak in any app. It works offline in the same 25 languages.\n\nCan I record on Apple Watch?\nYes. Tap once on the watch to record. The recording is sent to your iPhone and transcribed there.\n\nCan it transcribe WhatsApp voice messages?\nYes. Share a voice message to Whisper Notes and it is transcribed offline.\n\nDoes it identify speakers?\nYes. Tap ⋯ on a note → Detect Speakers, and each passage is labelled by speaker, for up to 8 speakers.\n\nWhich model is best for Chinese, Japanese or Korean?\nSenseVoice, built for Chinese, Japanese, Korean and Cantonese.\n\nIs there a time limit?\nEach recording can be up to 24 hours long.\n\nWhich iPhones are supported?\nWhisper Notes needs iPhone 12 or newer.\n\nYour notes live only on your device, so deleting the app deletes them. Export what matters.\n\nQuestions? support@whispernotes.app · whispernotes.app",
+      "genreIds": [
+        "6007",
+        "6002"
+      ],
+      "userRatingCount": 88,
       "country": "GBR"
     },
     {
@@ -996,15 +996,12 @@
       "country": "CHN"
     },
     {
-      "isGameCenterEnabled": false,
-      "artistViewUrl": "https://apps.apple.com/us/developer/smashmelon-llc/id1895995887?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/ff/c7/52ffc7cb-79aa-742a-430f-eb0f95040847/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/ff/c7/52ffc7cb-79aa-742a-430f-eb0f95040847/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/5a/13/1f5a13f7-c1ee-d13c-fa16-47bd2005bc41/English-1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/3a/a4/d13aa4ba-1e55-4259-4de1-39ee9b61f29e/English-2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/a2/be/28a2bec0-26eb-8fe2-c05f-7416bde7b865/English-3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/06/be/f506be42-728e-0b5e-c607-31f902fc38ba/English-4.png/320x480bb.jpg"
       ],
-      "advisories": [],
-      "kind": "software",
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/73/16/c4731621-1c3a-081d-3a93-cf8c2e715af6/1-accurate.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/96/85/519685e2-d5ad-bfc4-0938-04cf718388ed/2-live.png/360x480bb.jpg",
@@ -1014,13 +1011,11 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/c4/a3/83c4a3e2-1429-6553-b30c-0ddbd5c8fba8/6-yours.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/ff/c7/52ffc7cb-79aa-742a-430f-eb0f95040847/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/5a/13/1f5a13f7-c1ee-d13c-fa16-47bd2005bc41/English-1.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/3a/a4/d13aa4ba-1e55-4259-4de1-39ee9b61f29e/English-2.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/a2/be/28a2bec0-26eb-8fe2-c05f-7416bde7b865/English-3.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/06/be/f506be42-728e-0b5e-c607-31f902fc38ba/English-4.png/320x480bb.jpg"
-      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/0e/6d/330e6dfa-e7b1-9415-260f-fc2d50dade38/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/0e/6d/330e6dfa-e7b1-9415-260f-fc2d50dade38/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/0e/6d/330e6dfa-e7b1-9415-260f-fc2d50dade38/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/us/developer/smashmelon-llc/id1895995887?uo=4",
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhoneXS-iPhoneXS",
@@ -1120,27 +1115,14 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "currentVersionReleaseDate": "2026-11-20T21:33:12Z",
-      "averageUserRating": 4.6779,
-      "contentAdvisoryRating": "4+",
-      "price": 7.99,
-      "bundleId": "com.mazzystar.WhisperMemo",
-      "artistName": "SmashMelon LLC",
-      "artistId": 1895995887,
-      "genreIds": [
-        "6007",
-        "6002"
+      "features": [
+        "iosUniversal"
       ],
-      "minimumOsVersion": "18.0",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "sellerName": "SmashMelon LLC",
-      "releaseNotes": "Switch microphones while recording (tap the device name under REC), Translate right in each note's ⋯ menu, a voice keyboard that stays ready for up to 60 minutes, Auto Delete for audio only, and better stability.",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "version": "1.9.6",
-      "wrapperType": "software",
-      "currency": "USD",
-      "description": "Whisper Notes turns voice memos, lectures, interviews and meetings into accurate text with speaker labels, 100% offline on your iPhone and iPad. One-time purchase, no subscription. Trusted by 70,000+ journalists, researchers and professionals.\n\n■ Record and import\n- Record from the Lock Screen, widgets, Control Center, the Action button, Apple Watch, or \"Hey Siri\".\n- Import from Files, Photos or Voice Memos, several at once, or share from WhatsApp and any other app.\n\n■ Transcribe\n- Live transcription: your words appear on screen as you speak, in English and 24 other European languages.\n- Speaker labels (speaker diarization) show who said what. Rename each speaker.\n- Choose your on-device model: Parakeet, Whisper (OpenAI), SenseVoice, or Apple Speech on iOS 26.\n- 99 languages through Whisper, detected automatically, even when speakers mix languages.\n- Fast and unlimited: an hour of audio in under a minute with Parakeet, and no cap on how much you record or import.\n\n■ Voice keyboard\n- Dictate into any app: switch to the Whisper Notes keyboard, tap and speak, and your words are typed in.\n- Works offline, in English and 24 other European languages. Nothing you dictate is saved.\n\n■ Edit and export\n- Double-tap any paragraph to fix a word.\n- Export TXT, Markdown or SRT subtitles with timestamps and speaker labels. Works for videos too.\n- Auto-save every new transcript to Files or iCloud Drive.\n\n■ Private by design\nYour recordings and transcripts never leave your device. Turn on airplane mode and Whisper Notes works exactly the same, which matters when the recording is an interview, a client meeting, or anything you wouldn't put on someone else's server.\n\n■ One-time purchase\nNo subscription, no in-app purchases, no ads. One purchase covers iPhone, iPad, Apple Watch and the Mac App Store version. Not satisfied? Settings → Request Refund.\n\n■ Quick answers\n\nDoes Whisper Notes work completely offline?\nYes. It transcribes on your iPhone or iPad, so it works in airplane mode. The built-in Parakeet model covers 25 European languages offline from the first launch; for other languages, download Whisper or SenseVoice once in the app.\n\nDoes Whisper Notes support live transcription?\nYes. With the built-in Parakeet model, text appears in real time as you record, in English and 24 other European languages. When you stop, the whole recording is transcribed again for the final note. Other languages are transcribed after you stop.\n\nIs there a voice typing keyboard?\nYes. Add the Whisper Notes keyboard, then tap and speak in any app. It works offline in the same 25 languages.\n\nCan it transcribe WhatsApp voice messages?\nYes. Share a voice message to Whisper Notes and it is transcribed offline.\n\nDoes it identify speakers?\nYes. Tap ⋯ on a note → Detect Speakers, and each passage is labeled by speaker, for up to 8 speakers.\n\nWhich model is best for Chinese, Japanese or Korean?\nSenseVoice, built for Chinese, Japanese, Korean and Cantonese.\n\nIs there a time limit?\nEach recording can be up to 24 hours long.\n\nWhich iPhones are supported?\nWhisper Notes needs iPhone 12 or newer.\n\nYour notes live only on your device, so deleting the app deletes them. Export what matters.\n\nQuestions? support@whispernotes.app · whispernotes.app",
+      "advisories": [],
+      "kind": "software",
+      "averageUserRatingForCurrentVersion": 4.68218,
+      "sellerUrl": "https://whispernotes.app",
+      "averageUserRating": 4.68218,
       "trackCensoredName": "Whisper Notes - Speech to Text",
       "languageCodesISO2A": [
         "AR",
@@ -1181,34 +1163,51 @@
         "UK",
         "VI"
       ],
-      "fileSizeBytes": "696246272",
+      "fileSizeBytes": "700443648",
       "formattedPrice": "$7.99",
+      "contentAdvisoryRating": "4+",
+      "userRatingCountForCurrentVersion": 752,
       "trackViewUrl": "https://apps.apple.com/us/app/whisper-notes-speech-to-text/id6447090616?uo=4",
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.6779,
-      "userRatingCountForCurrentVersion": 742,
-      "sellerUrl": "https://whispernotes.app",
-      "releaseDate": "2023-04-04T07:00:00Z",
+      "currentVersionReleaseDate": "2026-12-01T21:54:13Z",
+      "releaseNotes": "The voice keyboard now works right inside the keyboard: tap, speak, done. No more jumping to the app and back (iOS 27). Text also shows up faster after you stop recording, and you can undo a deleted note.",
+      "artistId": 1895995887,
+      "artistName": "SmashMelon LLC",
+      "price": 7.99,
+      "minimumOsVersion": "18.0",
+      "genreIds": [
+        "6007",
+        "6002"
+      ],
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
+      "sellerName": "SmashMelon LLC",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "version": "1.9.7",
+      "wrapperType": "software",
+      "currency": "USD",
+      "description": "Whisper Notes turns voice memos, lectures, interviews and meetings into accurate text, live as you speak, with speaker labels, 100% offline on your iPhone and iPad. One-time purchase, no subscription. Trusted by 70,000+ journalists, researchers and professionals.\n\n■ Record and import\n- Record from the Lock Screen, widgets, Control Center, the Action button, Apple Watch, or \"Hey Siri\".\n- Import from Files, Photos or Voice Memos, several at once, or share from WhatsApp and any other app.\n\n■ Transcribe\n- Live transcription: your words appear on screen as you speak, in English and 24 other European languages.\n- Speaker labels (speaker diarization) show who said what. Rename each speaker.\n- Choose your on-device model: Parakeet, Whisper (OpenAI), SenseVoice, or Apple Speech on iOS 26.\n- 99 languages through Whisper, detected automatically, even when speakers mix languages.\n- Fast and unlimited: an hour of audio in under a minute with Parakeet, and no cap on how much you record or import.\n\n■ Voice keyboard\n- Dictate into any app: switch to the Whisper Notes keyboard, tap and speak, and your words are typed in.\n- On iOS 27, it records inside the keyboard, without switching to the app.\n- Works offline, in English and 24 other European languages. Nothing you dictate is saved.\n\n■ Playback, edit and export\n- Tap any sentence to play from there, at up to 2× speed. Search inside any note.\n- Double-tap any paragraph to fix a word.\n- Translate a note into 20 languages, on device.\n- Export TXT, Markdown or SRT subtitles with timestamps and speaker labels. Works for videos too.\n- Auto-save every new transcript to Files or iCloud Drive.\n\n■ Apple Watch\n- Tap once on your Apple Watch to record, even without your iPhone nearby.\n- Recordings are sent to your iPhone and transcribed there, offline.\n\n■ Private and offline\nYour recordings and transcripts never leave your device. Turn on airplane mode and Whisper Notes works exactly the same, which matters when the recording is an interview, a client meeting, or anything you wouldn't put on someone else's server.\n\n■ One-time purchase\nNo subscription, no in-app purchases, no ads. One purchase covers iPhone, iPad, Apple Watch and the Mac App Store version. Not satisfied? Settings → Request Refund.\n\n■ Quick answers\n\nDoes Whisper Notes work completely offline?\nYes. It transcribes on your iPhone or iPad, so it works in airplane mode. The built-in Parakeet model covers 25 European languages offline from the first launch; for other languages, download Whisper or SenseVoice once in the app.\n\nDoes Whisper Notes support live transcription?\nYes. With the built-in Parakeet model, text appears in real time as you record, in English and 24 other European languages. When you stop, the whole recording is transcribed again for the final note. Other languages are transcribed after you stop.\n\nIs there a voice typing keyboard?\nYes. Add the Whisper Notes keyboard, then tap and speak in any app. It works offline in the same 25 languages.\n\nCan I record on Apple Watch?\nYes. Tap once on the watch to record. The recording is sent to your iPhone and transcribed there.\n\nCan it transcribe WhatsApp voice messages?\nYes. Share a voice message to Whisper Notes and it is transcribed offline.\n\nDoes it identify speakers?\nYes. Tap ⋯ on a note → Detect Speakers, and each passage is labeled by speaker, for up to 8 speakers.\n\nWhich model is best for Chinese, Japanese or Korean?\nSenseVoice, built for Chinese, Japanese, Korean and Cantonese.\n\nIs there a time limit?\nEach recording can be up to 24 hours long.\n\nWhich iPhones are supported?\nWhisper Notes needs iPhone 12 or newer.\n\nYour notes live only on your device, so deleting the app deletes them. Export what matters.\n\nQuestions? support@whispernotes.app · whispernotes.app",
       "trackId": 6447090616,
       "trackName": "Whisper Notes - Speech to Text",
+      "bundleId": "com.mazzystar.WhisperMemo",
       "genres": [
         "Productivity",
         "Utilities"
       ],
-      "userRatingCount": 742,
+      "releaseDate": "2023-04-04T07:00:00Z",
+      "userRatingCount": 752,
       "country": "USA"
     },
     {
-      "artistViewUrl": "https://apps.apple.com/fr/developer/smashmelon-llc/id1895995887?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/ff/c7/52ffc7cb-79aa-742a-430f-eb0f95040847/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/ff/c7/52ffc7cb-79aa-742a-430f-eb0f95040847/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/4a/f8/914af82d-7112-9684-2058-45c93d444b5d/French-1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/ec/c6/aaecc6f4-c850-3175-b631-00701c37b6f9/French-2.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/b2/0a/c0b20abc-b1ba-b457-ab86-930732e7f1b8/French-3.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/cb/f8/4dcbf822-2fe1-b7d4-5040-4b8611715987/French-4.png/320x480bb.jpg"
       ],
-      "isGameCenterEnabled": false,
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/3f/ef/cb3fef1d-ea7d-9868-9022-858a4cd5007f/1-accurate.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/d4/f7/5ad4f77b-4645-6e77-d40e-87374d55b38c/2-live.png/360x480bb.jpg",
@@ -1218,11 +1217,13 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/22/f8/e122f819-6666-2759-2413-45429a1ee7fb/6-yours.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/ff/c7/52ffc7cb-79aa-742a-430f-eb0f95040847/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/0e/6d/330e6dfa-e7b1-9415-260f-fc2d50dade38/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
       "advisories": [],
+      "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/fr/developer/smashmelon-llc/id1895995887?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/0e/6d/330e6dfa-e7b1-9415-260f-fc2d50dade38/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/0e/6d/330e6dfa-e7b1-9415-260f-fc2d50dade38/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhoneXS-iPhoneXS",
@@ -1322,14 +1323,8 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "kind": "software",
-      "trackCensoredName": "Whisper Notes: Parole en Texte",
-      "trackViewUrl": "https://apps.apple.com/fr/app/whisper-notes-parole-en-texte/id6447090616?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.34884,
-      "releaseNotes": "Changer de micro pendant l’enregistrement (touchez le nom de l’appareil sous REC), « Traduire » directement dans le menu ⋯ de chaque note, un clavier vocal qui reste prêt jusqu’à 60 minutes, suppression automatique de l’audio seul, et meilleure stabilité.",
+      "averageUserRatingForCurrentVersion": 4.36364,
       "sellerUrl": "https://whispernotes.app",
-      "averageUserRatingForCurrentVersion": 4.34884,
       "languageCodesISO2A": [
         "AR",
         "BN",
@@ -1369,36 +1364,41 @@
         "UK",
         "VI"
       ],
-      "fileSizeBytes": "696246272",
+      "fileSizeBytes": "700443648",
       "formattedPrice": "8,99 €",
-      "userRatingCountForCurrentVersion": 86,
+      "userRatingCountForCurrentVersion": 88,
       "trackContentRating": "4+",
-      "artistId": 1895995887,
       "artistName": "SmashMelon LLC",
+      "artistId": 1895995887,
       "genres": [
         "Productivité",
         "Utilitaires"
       ],
       "price": 8.99,
+      "bundleId": "com.mazzystar.WhisperMemo",
       "releaseDate": "2023-04-04T07:00:00Z",
+      "minimumOsVersion": "18.0",
       "genreIds": [
         "6007",
         "6002"
       ],
-      "trackName": "Whisper Notes: Parole en Texte",
-      "trackId": 6447090616,
       "primaryGenreName": "Productivity",
       "primaryGenreId": 6007,
-      "minimumOsVersion": "18.0",
-      "isVppDeviceBasedLicensingEnabled": true,
       "sellerName": "SmashMelon LLC",
-      "currentVersionReleaseDate": "2026-11-20T21:33:12Z",
-      "version": "1.9.6",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-12-01T21:54:13Z",
+      "releaseNotes": "Le clavier vocal fonctionne désormais directement dans le clavier : touchez, parlez, c’est fait. Plus besoin de passer par l’app et de revenir (iOS 27). Le texte apparaît aussi plus vite quand vous arrêtez l’enregistrement, et vous pouvez annuler la suppression d’une note.",
+      "version": "1.9.7",
       "wrapperType": "software",
       "currency": "EUR",
-      "description": "Whisper Notes transforme mémos vocaux, cours, interviews et réunions en texte précis avec étiquettes des intervenants, 100 % hors ligne sur votre iPhone et votre iPad. Un seul achat, sans abonnement. Plus de 70 000 journalistes, chercheurs et professionnels lui font confiance.\n\n■ Enregistrer et importer\n- Enregistrez depuis l’écran verrouillé, les widgets, le centre de contrôle, le bouton Action, l’Apple Watch ou avec « Dis Siri ».\n- Importez depuis Fichiers, Photos ou Dictaphone, plusieurs fichiers à la fois, ou partagez depuis WhatsApp et toute autre app.\n\n■ Transcrire\n- Transcription en direct : vos mots s’affichent à l’écran pendant que vous parlez, en français et dans 24 autres langues européennes.\n- Les étiquettes des intervenants (diarisation) montrent qui a dit quoi. Renommez chaque intervenant.\n- Choisissez votre modèle local : Parakeet, Whisper (OpenAI), SenseVoice ou Apple Speech sous iOS 26.\n- 99 langues avec Whisper, détectées automatiquement, même quand les intervenants mélangent les langues.\n- Rapide et illimité : une heure d’audio en moins d’une minute avec Parakeet, et aucun plafond sur ce que vous enregistrez ou importez.\n\n■ Clavier vocal\n- Dictez dans n’importe quelle app : passez au clavier Whisper Notes, touchez, parlez, et vos mots s’écrivent.\n- Fonctionne hors ligne, en français et dans 24 autres langues européennes. Rien de ce que vous dictez n’est conservé.\n\n■ Modifier et exporter\n- Touchez deux fois un paragraphe pour corriger un mot.\n- Exportez en TXT, Markdown ou sous-titres SRT, avec horodatage et étiquettes des intervenants. Fonctionne aussi avec les vidéos.\n- Enregistrez automatiquement chaque nouvelle transcription dans Fichiers ou iCloud Drive.\n\n■ Conçu pour la confidentialité\nVos enregistrements et transcriptions ne quittent jamais votre appareil. Activez le mode Avion : Whisper Notes fonctionne exactement de la même façon. Essentiel quand vous enregistrez une interview, un rendez-vous client ou tout ce que vous ne confieriez jamais au serveur d’un tiers.\n\n■ Un seul achat\nPas d’abonnement, pas d’achats intégrés, pas de publicité. Un seul achat couvre l’iPhone, l’iPad, l’Apple Watch et la version Mac App Store. Pas convaincu ? Paramètres → Demander un remboursement.\n\n■ Réponses rapides\n\nWhisper Notes fonctionne-t-il entièrement hors ligne ?\nOui. La transcription se fait sur votre iPhone ou iPad, donc aussi en mode Avion. Le modèle Parakeet intégré couvre 25 langues européennes, dont le français, hors ligne dès le premier lancement ; pour les autres langues, téléchargez Whisper ou SenseVoice une seule fois dans l’app.\n\nWhisper Notes propose-t-il la transcription en direct ?\nOui. Avec le modèle Parakeet intégré, le texte s’affiche en temps réel pendant l’enregistrement, en français et dans 24 autres langues européennes. À l’arrêt, tout l’enregistrement est transcrit à nouveau pour produire la note finale. Les autres langues sont transcrites à l’arrêt.\n\nY a-t-il un clavier vocal ?\nOui. Ajoutez le clavier Whisper Notes, puis touchez et parlez dans n’importe quelle app. Il fonctionne hors ligne dans les mêmes 25 langues.\n\nPeut-il transcrire les messages vocaux WhatsApp ?\nOui. Partagez un message vocal vers Whisper Notes : il est transcrit hors ligne.\n\nIdentifie-t-il les intervenants ?\nOui. Touchez ⋯ sur une note → Détecter les intervenants : chaque passage est attribué à un intervenant, jusqu’à 8 intervenants.\n\nQuel modèle choisir pour le chinois, le japonais ou le coréen ?\nSenseVoice, conçu pour le chinois, le japonais, le coréen et le cantonais.\n\nY a-t-il une limite de durée ?\nChaque enregistrement peut durer jusqu’à 24 heures.\n\nQuels iPhone sont compatibles ?\nWhisper Notes nécessite un iPhone 12 ou plus récent.\n\nVos notes sont stockées uniquement sur votre appareil : si vous supprimez l’app, elles sont supprimées aussi. Exportez ce qui compte.\n\nQuestions ? support@whispernotes.app · whispernotes.app",
-      "bundleId": "com.mazzystar.WhisperMemo",
-      "userRatingCount": 86,
+      "description": "Whisper Notes transforme mémos vocaux, cours, interviews et réunions en texte précis, en direct, avec étiquettes des intervenants, 100 % hors ligne sur votre iPhone et votre iPad. Un seul achat, sans abonnement. Plus de 70 000 journalistes, chercheurs et professionnels lui font confiance.\n\n■ Enregistrer et importer\n- Enregistrez depuis l’écran verrouillé, les widgets, le centre de contrôle, le bouton Action, l’Apple Watch ou avec « Dis Siri ».\n- Importez depuis Fichiers, Photos ou Dictaphone, plusieurs fichiers à la fois, ou partagez depuis WhatsApp et toute autre app.\n\n■ Transcrire\n- Transcription en direct : vos mots s’affichent à l’écran pendant que vous parlez, en français et dans 24 autres langues européennes.\n- Les étiquettes des intervenants (diarisation) montrent qui a dit quoi. Renommez chaque intervenant.\n- Choisissez votre modèle local : Parakeet, Whisper (OpenAI), SenseVoice ou Apple Speech sous iOS 26.\n- 99 langues avec Whisper, détectées automatiquement, même quand les intervenants mélangent les langues.\n- Rapide et illimité : une heure d’audio en moins d’une minute avec Parakeet, et aucun plafond sur ce que vous enregistrez ou importez.\n\n■ Clavier vocal\n- Dictez dans n’importe quelle app : passez au clavier Whisper Notes, touchez, parlez, et vos mots s’écrivent.\n- Fonctionne hors ligne, en français et dans 24 autres langues européennes. Rien de ce que vous dictez n’est conservé.\n\n■ Écouter, modifier et exporter\n- Touchez une phrase pour écouter à partir de là, jusqu’à 2× plus vite. Cherchez dans chaque note.\n- Touchez deux fois un paragraphe pour corriger un mot.\n- Traduisez une note en 20 langues, sur l’appareil.\n- Exportez en TXT, Markdown ou sous-titres SRT, avec horodatage et étiquettes des intervenants. Fonctionne aussi avec les vidéos.\n- Enregistrez automatiquement chaque nouvelle transcription dans Fichiers ou iCloud Drive.\n\n■ Apple Watch\n- Touchez une fois l’Apple Watch pour enregistrer, même sans iPhone à proximité.\n- Les enregistrements sont envoyés à l’iPhone, qui les transcrit hors ligne.\n\n■ Confidentiel et hors ligne\nVos enregistrements et transcriptions ne quittent jamais votre appareil. Activez le mode Avion : Whisper Notes fonctionne exactement de la même façon. Essentiel quand vous enregistrez une interview, un rendez-vous client ou tout ce que vous ne confieriez jamais au serveur d’un tiers.\n\n■ Un seul achat\nPas d’abonnement, pas d’achats intégrés, pas de publicité. Un seul achat couvre l’iPhone, l’iPad, l’Apple Watch et la version Mac App Store. Pas convaincu ? Paramètres → Demander un remboursement.\n\n■ Réponses rapides\n\nWhisper Notes fonctionne-t-il entièrement hors ligne ?\nOui. La transcription se fait sur votre iPhone ou iPad, donc aussi en mode Avion. Le modèle Parakeet intégré couvre 25 langues européennes, dont le français, hors ligne dès le premier lancement ; pour les autres langues, téléchargez Whisper ou SenseVoice une seule fois dans l’app.\n\nWhisper Notes propose-t-il la transcription en direct ?\nOui. Avec le modèle Parakeet intégré, le texte s’affiche en temps réel pendant l’enregistrement, en français et dans 24 autres langues européennes. À l’arrêt, tout l’enregistrement est transcrit à nouveau pour produire la note finale. Les autres langues sont transcrites à l’arrêt.\n\nPeut-il transcrire les messages vocaux WhatsApp ?\nOui. Partagez un message vocal vers Whisper Notes : il est transcrit hors ligne.\n\nIdentifie-t-il les intervenants ?\nOui. Touchez ⋯ sur une note → Détecter les intervenants : chaque passage est attribué à un intervenant, jusqu’à 8 intervenants.\n\nY a-t-il une limite de durée ?\nChaque enregistrement peut durer jusqu’à 24 heures.\n\nQuels iPhone sont compatibles ?\nWhisper Notes nécessite un iPhone 12 ou plus récent.\n\nVos notes sont stockées uniquement sur votre appareil : si vous supprimez l’app, elles sont supprimées aussi. Exportez ce qui compte.\n\nQuestions ? support@whispernotes.app · whispernotes.app",
+      "averageUserRating": 4.36364,
+      "contentAdvisoryRating": "4+",
+      "trackCensoredName": "Whisper Notes: Parole en Texte",
+      "trackViewUrl": "https://apps.apple.com/fr/app/whisper-notes-parole-en-texte/id6447090616?uo=4",
+      "trackId": 6447090616,
+      "trackName": "Whisper Notes: Parole en Texte",
+      "userRatingCount": 88,
       "country": "FRA"
     }
   ]

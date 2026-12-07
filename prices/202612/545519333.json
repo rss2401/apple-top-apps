@@ -2,8 +2,40 @@
   "id": "545519333",
   "name": "Amazon Prime Video",
   "month": "202612",
-  "fetchedAt": "2026-12-01T19:45:16.977Z",
+  "fetchedAt": "2026-12-07T11:54:28.202Z",
   "storefronts": {
+    "de": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Werbefrei",
+          "price": "2,99 €",
+          "amount": 2.99
+        }
+      ],
+      "fetchedAt": "2026-12-07T11:54:23.229Z"
+    },
+    "fr": {
+      "currency": "EUR",
+      "items": [],
+      "fetchedAt": "2026-12-07T11:54:24.428Z"
+    },
+    "gb": {
+      "currency": "GBP",
+      "items": [
+        {
+          "name": "Ad free",
+          "price": "£2.99",
+          "amount": 2.99
+        }
+      ],
+      "fetchedAt": "2026-12-07T11:54:25.947Z"
+    },
+    "jp": {
+      "currency": "JPY",
+      "items": [],
+      "fetchedAt": "2026-12-07T11:54:26.822Z"
+    },
     "us": {
       "currency": "USD",
       "items": [
@@ -13,7 +45,7 @@
           "amount": 2.99
         }
       ],
-      "fetchedAt": "2026-12-01T19:45:16.976Z"
+      "fetchedAt": "2026-12-07T11:54:28.195Z"
     }
   }
 }

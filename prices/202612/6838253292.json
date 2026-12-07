@@ -2,11 +2,37 @@
   "id": "6838253292",
   "name": "Drink the Ocean!",
   "month": "202612",
-  "fetchedAt": "2026-12-01T20:01:24.869Z",
+  "fetchedAt": "2026-12-07T12:18:07.776Z",
   "storefronts": {
+    "de": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Portable Selling Box",
+          "price": "1,99 €",
+          "amount": 1.99
+        },
+        {
+          "name": "Portable Outhouse",
+          "price": "1,99 €",
+          "amount": 1.99
+        },
+        {
+          "name": "Multiplayer",
+          "price": "2,99 €",
+          "amount": 2.99
+        }
+      ],
+      "fetchedAt": "2026-12-07T12:18:04.854Z"
+    },
     "gb": {
       "currency": "GBP",
       "items": [
+        {
+          "name": "Multiplayer",
+          "price": "£2.99",
+          "amount": 2.99
+        },
         {
           "name": "Portable Outhouse",
           "price": "£1.99",
@@ -16,14 +42,9 @@
           "name": "Portable Selling Box",
           "price": "£1.99",
           "amount": 1.99
-        },
-        {
-          "name": "Multiplayer",
-          "price": "£2.99",
-          "amount": 2.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:01:23.368Z"
+      "fetchedAt": "2026-12-07T12:18:06.301Z"
     },
     "us": {
       "currency": "USD",
@@ -34,17 +55,17 @@
           "amount": 1.99
         },
         {
-          "name": "Multiplayer",
-          "price": "$2.99",
-          "amount": 2.99
-        },
-        {
           "name": "Portable Selling Box",
           "price": "$1.99",
           "amount": 1.99
+        },
+        {
+          "name": "Multiplayer",
+          "price": "$2.99",
+          "amount": 2.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:01:24.869Z"
+      "fetchedAt": "2026-12-07T12:18:07.775Z"
     }
   }
 }

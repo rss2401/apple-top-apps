@@ -238,6 +238,16 @@
       "features": [
         "iosUniversal"
       ],
+      "advisories": [
+        "Infrequent/Mild Medical/Treatment Information",
+        "Infrequent/Mild Sexual Content and Nudity",
+        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
+        "Infrequent/Mild Realistic Violence",
+        "Infrequent/Mild Cartoon or Fantasy Violence",
+        "Infrequent/Mild Mature/Suggestive Themes",
+        "Infrequent/Mild Profanity or Crude Humor",
+        "Infrequent/Mild Horror/Fear Themes"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -372,16 +382,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "Infrequent/Mild Profanity or Crude Humor",
-        "Infrequent/Mild Sexual Content and Nudity",
-        "Infrequent/Mild Realistic Violence",
-        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
-        "Infrequent/Mild Cartoon or Fantasy Violence",
-        "Infrequent/Mild Mature/Suggestive Themes",
-        "Infrequent/Mild Medical/Treatment Information",
-        "Infrequent/Mild Horror/Fear Themes"
-      ],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/68/b5/7668b544-5fbd-da78-bcaa-065cd93cd826/APP_IPHONE_67-0.png/320x480bb.jpg",
@@ -400,38 +400,31 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/a5/3e/58a53e3b-69ba-a649-a39b-321db8afaebc/APP_IPAD_PRO_3GEN_129-5.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/82/2e/44822e27-097d-9c19-2385-ceffeb08fa69/PlayBooksApp-0-0-1x_U007epad-0-0-0-1-0-0-0-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/82/2e/44822e27-097d-9c19-2385-ceffeb08fa69/PlayBooksApp-0-0-1x_U007epad-0-0-0-1-0-0-0-0-0-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/82/2e/44822e27-097d-9c19-2385-ceffeb08fa69/PlayBooksApp-0-0-1x_U007epad-0-0-0-1-0-0-0-0-0-85-220.png/100x100bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/d8/d2/a3d8d215-b15c-7063-2893-5e4e00be84fa/PlayBooksApp-0-0-1x_U007epad-0-0-0-1-0-0-0-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/d8/d2/a3d8d215-b15c-7063-2893-5e4e00be84fa/PlayBooksApp-0-0-1x_U007epad-0-0-0-1-0-0-0-0-0-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/d8/d2/a3d8d215-b15c-7063-2893-5e4e00be84fa/PlayBooksApp-0-0-1x_U007epad-0-0-0-1-0-0-0-0-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/us/developer/google/id281956209?uo=4",
-      "artistId": 281956209,
-      "artistName": "Google",
-      "genres": [
-        "Books",
-        "Reference"
-      ],
-      "price": 0,
-      "minimumOsVersion": "26.0",
-      "releaseNotes": "Bug fixes and performance improvements.",
-      "trackId": 400989007,
-      "trackName": "Google Play Books & Audiobooks",
       "genreIds": [
         "6018",
         "6006"
       ],
-      "releaseDate": "2010-12-06T17:46:27Z",
+      "artistId": 281956209,
+      "artistName": "Google",
+      "minimumOsVersion": "26.0",
       "primaryGenreName": "Book",
       "primaryGenreId": 6018,
-      "sellerName": "Google LLC",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-11T23:23:08Z",
-      "version": "26.1106.00",
+      "bundleId": "com.google.GoogleBooks",
+      "currentVersionReleaseDate": "2026-12-02T01:54:04Z",
+      "releaseDate": "2010-12-06T17:46:27Z",
+      "trackId": 400989007,
+      "trackName": "Google Play Books & Audiobooks",
+      "releaseNotes": "Bug fixes and performance improvements.",
+      "version": "26.1120.00",
       "wrapperType": "software",
       "currency": "USD",
       "description": "All the books you love. On the page or out loud. Anywhere you are.\n\nDive into a world of stories with Google Play Books! Explore millions of ebooks, audiobooks, comics, and manga — all in one app.\n\nKey Features: \n• Your library, anywhere: Enjoy books on your phone, tablet, computer, or even in your car with CarPlay. Plus, you can download books to read offline.\n\n• Organize with shelves: Personalize your digital library with custom shelves to categorize your books by genre, author, or any theme you’d like.\n\n• Audio immersion: Enjoy a vast library of audiobooks with customizable playback speed, sleep timers, and bookmarking to enhance your listening experience.\n\n• Smart notes: Jot down notes while you read that sync with your Google Drive and can be shared for easy collaboration.\n\n• Kid–friendly reading tools: Let kids explore word definitions or listen to books aloud. Note: Reading tools are available in English only.\n\n• Immersive comics: Experience Bubble Zoom for a specialized comic and manga reading experience.\n\n• Hands–free reading: Control your audiobook with your voice using Siri.\n\n• Read your way: Customize your reading experience by adjusting the font, text size, brightness, and more.\n\n• Book insights: Get more out of your book with recaps and insights – right from your page. Note: Book insights is available in select English language titles.\n\nMillions of stories await on Google Play Books! Download now and start reading.",
-      "averageUserRatingForCurrentVersion": 4.41521,
-      "bundleId": "com.google.GoogleBooks",
       "sellerUrl": "https://play.google.com",
+      "averageUserRatingForCurrentVersion": 4.41521,
       "averageUserRating": 4.41521,
       "trackCensoredName": "Google Play Books & Audiobooks",
       "languageCodesISO2A": [
@@ -476,12 +469,19 @@
         "UK",
         "VI"
       ],
-      "fileSizeBytes": "79451136",
+      "fileSizeBytes": "78144512",
       "formattedPrice": "Free",
       "contentAdvisoryRating": "12+",
       "userRatingCountForCurrentVersion": 9653,
       "trackViewUrl": "https://apps.apple.com/us/app/google-play-books-audiobooks/id400989007?uo=4",
       "trackContentRating": "12+",
+      "sellerName": "Google LLC",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "price": 0,
+      "genres": [
+        "Books",
+        "Reference"
+      ],
       "userRatingCount": 9653,
       "country": "USA"
     }

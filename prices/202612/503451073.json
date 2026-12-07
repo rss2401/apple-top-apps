@@ -1,8 +1,8 @@
 {
   "id": "503451073",
-  "name": "Commerce B2B avec Alibaba",
+  "name": "Alibaba.com",
   "month": "202612",
-  "fetchedAt": "2026-12-01T19:54:12.586Z",
+  "fetchedAt": "2026-12-07T12:00:49.037Z",
   "storefronts": {
     "fr": {
       "currency": "EUR",
@@ -28,7 +28,59 @@
           "amount": 22.9
         }
       ],
-      "fetchedAt": "2026-12-01T19:54:12.586Z"
+      "fetchedAt": "2026-12-07T12:00:46.686Z"
+    },
+    "gb": {
+      "currency": "GBP",
+      "items": [
+        {
+          "name": "Pro (Monthly)",
+          "price": "£19.90",
+          "amount": 19.9
+        },
+        {
+          "name": "Elite (Annual)",
+          "price": "£990.00",
+          "amount": 990
+        },
+        {
+          "name": "Elite (Monthly)",
+          "price": "£99.00",
+          "amount": 99
+        },
+        {
+          "name": "Pro (Annual)",
+          "price": "£199.00",
+          "amount": 199
+        }
+      ],
+      "fetchedAt": "2026-12-07T12:00:47.762Z"
+    },
+    "us": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Pro (Monthly)",
+          "price": "$19.90",
+          "amount": 19.9
+        },
+        {
+          "name": "Elite (Monthly)",
+          "price": "$99.00",
+          "amount": 99
+        },
+        {
+          "name": "Elite (Annual)",
+          "price": "$990.00",
+          "amount": 990
+        },
+        {
+          "name": "Pro (Annual)",
+          "price": "$199.00",
+          "amount": 199
+        }
+      ],
+      "fetchedAt": "2026-12-07T12:00:49.037Z"
     }
   }
 }

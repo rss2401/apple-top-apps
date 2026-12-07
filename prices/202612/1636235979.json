@@ -2,8 +2,64 @@
   "id": "1636235979",
   "name": "ReelShort - Stream Drama & TV",
   "month": "202612",
-  "fetchedAt": "2026-12-01T19:53:45.816Z",
+  "fetchedAt": "2026-12-07T12:09:59.326Z",
   "storefronts": {
+    "de": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Subscription",
+          "price": "22,99 €",
+          "amount": 22.99
+        },
+        {
+          "name": "One-time Purchase",
+          "price": "9,99 €",
+          "amount": 9.99
+        },
+        {
+          "name": "One-time Purchase",
+          "price": "5,99 €",
+          "amount": 5.99
+        },
+        {
+          "name": "Subscription",
+          "price": "17,99 €",
+          "amount": 17.99
+        },
+        {
+          "name": "Subscription",
+          "price": "19,99 €",
+          "amount": 19.99
+        },
+        {
+          "name": "Subscription",
+          "price": "19,99 €",
+          "amount": 19.99
+        },
+        {
+          "name": " One-time Purchase",
+          "price": "22,99 €",
+          "amount": 22.99
+        },
+        {
+          "name": "One-time Purchase",
+          "price": "5,99 €",
+          "amount": 5.99
+        },
+        {
+          "name": "Weekly Subscription",
+          "price": "22,99 €",
+          "amount": 22.99
+        },
+        {
+          "name": "Weekly Subscription",
+          "price": "19,99 €",
+          "amount": 19.99
+        }
+      ],
+      "fetchedAt": "2026-12-07T12:09:53.582Z"
+    },
     "fr": {
       "currency": "EUR",
       "items": [
@@ -43,11 +99,6 @@
           "amount": 22.99
         },
         {
-          "name": "Weekly Subscription",
-          "price": "19,99 €",
-          "amount": 19.99
-        },
-        {
           "name": "Subscription",
           "price": "6,99 €",
           "amount": 6.99
@@ -56,9 +107,70 @@
           "name": "One-time Purchase",
           "price": "5,99 €",
           "amount": 5.99
+        },
+        {
+          "name": "Weekly Subscription",
+          "price": "19,99 €",
+          "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-01T19:53:44.153Z"
+      "fetchedAt": "2026-12-07T12:09:55.075Z"
+    },
+    "gb": {
+      "currency": "GBP",
+      "items": [
+        {
+          "name": "Subscription",
+          "price": "£19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "One-time Purchase",
+          "price": "£4.99",
+          "amount": 4.99
+        },
+        {
+          "name": "One-time Purchase",
+          "price": "£9.99",
+          "amount": 9.99
+        },
+        {
+          "name": "Subscription",
+          "price": "£19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "Subscription",
+          "price": "£19.99",
+          "amount": 19.99
+        },
+        {
+          "name": " One-time Purchase",
+          "price": "£19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "One-time Purchase",
+          "price": "£4.99",
+          "amount": 4.99
+        },
+        {
+          "name": "One-time Purchase",
+          "price": "£0.99",
+          "amount": 0.99
+        },
+        {
+          "name": "Weekly Subscription",
+          "price": "£22.99",
+          "amount": 22.99
+        },
+        {
+          "name": "Weekly Subscription",
+          "price": "£19.99",
+          "amount": 19.99
+        }
+      ],
+      "fetchedAt": "2026-12-07T12:09:56.684Z"
     },
     "jp": {
       "currency": "JPY",
@@ -104,17 +216,73 @@
           "amount": 2500
         },
         {
-          "name": "Subscription",
+          "name": "Weekly Subscription",
           "price": "¥2,500",
           "amount": 2500
         },
         {
-          "name": "One-time Purchase",
-          "price": "¥800",
-          "amount": 800
+          "name": "Subscription",
+          "price": "¥2,500",
+          "amount": 2500
         }
       ],
-      "fetchedAt": "2026-12-01T19:53:45.816Z"
+      "fetchedAt": "2026-12-07T12:09:58.041Z"
+    },
+    "us": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Subscription",
+          "price": "$19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "One-time Purchase",
+          "price": "$4.99",
+          "amount": 4.99
+        },
+        {
+          "name": "One-time Purchase",
+          "price": "$9.99",
+          "amount": 9.99
+        },
+        {
+          "name": " One-time Purchase",
+          "price": "$19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "Subscription",
+          "price": "$19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "Subscription",
+          "price": "$19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "One-time Purchase",
+          "price": "$4.99",
+          "amount": 4.99
+        },
+        {
+          "name": " One-time Purchase",
+          "price": "$29.99",
+          "amount": 29.99
+        },
+        {
+          "name": "One-time Purchase",
+          "price": "$14.99",
+          "amount": 14.99
+        },
+        {
+          "name": "One-time Purchase",
+          "price": "$24.99",
+          "amount": 24.99
+        }
+      ],
+      "fetchedAt": "2026-12-07T12:09:59.320Z"
     }
   }
 }

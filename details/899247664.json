@@ -229,6 +229,10 @@
     },
     {
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -364,7 +368,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/f8/29/36f82993-fed2-39ef-4124-d480cfafeca4/TestFlight-iPhone6p9-iOS26-GEOS-Wrapper_01.png/320x480bb.jpg",
@@ -381,43 +384,32 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/cc/23/73cc23c0-d928-b4ac-c295-c0587d851c79/TestFlight-iPadPro13M4-iOS26-GEOS-Wrapper_05.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/ed/fb/b3edfb91-3ac2-080e-f4a1-49b5f93c7f31/AppIcon-0-1x_U007epad-0-1-0-P3-85-220-0.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "artistViewUrl": "https://apps.apple.com/us/developer/apple/id284417353?mt=12&uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/ed/fb/b3edfb91-3ac2-080e-f4a1-49b5f93c7f31/AppIcon-0-1x_U007epad-0-1-0-P3-85-220-0.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/ed/fb/b3edfb91-3ac2-080e-f4a1-49b5f93c7f31/AppIcon-0-1x_U007epad-0-1-0-P3-85-220-0.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/ed/fb/b3edfb91-3ac2-080e-f4a1-49b5f93c7f31/AppIcon-0-1x_U007epad-0-1-0-P3-85-220-0.png/100x100bb.jpg",
-      "artistId": 284417353,
-      "artistName": "Apple",
-      "genres": [
-        "Developer Tools"
-      ],
-      "price": 0,
-      "trackId": 899247664,
-      "trackName": "TestFlight",
-      "releaseDate": "2014-07-23T19:48:08Z",
-      "primaryGenreName": "Developer Tools",
-      "primaryGenreId": 6026,
-      "sellerName": "Apple Inc.",
-      "isVppDeviceBasedLicensingEnabled": true,
+      "artistViewUrl": "https://apps.apple.com/us/developer/apple/id284417353?mt=12&uo=4",
       "genreIds": [
         "6026"
       ],
+      "artistId": 284417353,
+      "artistName": "Apple",
       "minimumOsVersion": "16.0",
+      "primaryGenreName": "Developer Tools",
+      "primaryGenreId": 6026,
+      "bundleId": "com.apple.TestFlight",
       "currentVersionReleaseDate": "2026-10-22T16:40:36Z",
+      "releaseDate": "2014-07-23T19:48:08Z",
+      "trackId": 899247664,
+      "trackName": "TestFlight",
       "releaseNotes": "With this update, TestFlight includes:\n• Support for iPhone Duo.\n• Stability improvements and bug fixes.",
       "version": "4.4.1",
       "wrapperType": "software",
       "currency": "USD",
       "description": "TestFlight makes it easy to test beta versions of apps and App Clips to provide valuable feedback to developers before they release their apps on the App Store. Developers can invite testers through email or a public link.\n\nWhen you test a beta app or App Clip, Apple collects and sends crash logs, usage information, and any feedback you submit to the developer. The developer may use this information to improve their app and related products. Apple may use crash logs and usage information to improve our products and services.\n\nFor instructions on installation, testing, and feedback submission and for details on how your data is handled, see testflight.apple.com.",
       "sellerUrl": "https://developer.apple.com/testflight/",
-      "bundleId": "com.apple.TestFlight",
-      "contentAdvisoryRating": "12+",
+      "averageUserRatingForCurrentVersion": 4.74529,
       "averageUserRating": 4.74529,
       "trackCensoredName": "TestFlight",
-      "trackViewUrl": "https://apps.apple.com/us/app/testflight/id899247664?uo=4",
-      "averageUserRatingForCurrentVersion": 4.74529,
       "languageCodesISO2A": [
         "AR",
         "BN",
@@ -466,9 +458,17 @@
       ],
       "fileSizeBytes": "22933504",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 794455,
+      "contentAdvisoryRating": "12+",
+      "userRatingCountForCurrentVersion": 794830,
+      "trackViewUrl": "https://apps.apple.com/us/app/testflight/id899247664?uo=4",
       "trackContentRating": "12+",
-      "userRatingCount": 794455,
+      "sellerName": "Apple Inc.",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "price": 0,
+      "genres": [
+        "Developer Tools"
+      ],
+      "userRatingCount": 794830,
       "country": "USA"
     },
     {

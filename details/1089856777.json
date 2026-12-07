@@ -202,6 +202,14 @@
       "userRatingCount": 311
     },
     {
+      "isGameCenterEnabled": false,
+      "advisories": [
+        "Scènes rares/modérées réservées aux adultes (suggestives)",
+        "Scènes fréquentes/intenses de contenu à caractère médical",
+        "Scènes rares/modérées de consommation ou de référence à l’alcool, au tabac ou à la drogue",
+        "Accès au Web non contrôlé."
+      ],
+      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/94/2f/67942f06-2405-3772-2d82-992c76bcfdc2/01.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/ec/38/49ec3844-ea00-e12e-0f67-84da364b3cf1/02.png/320x480bb.jpg",
@@ -225,9 +233,6 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/10/b8/fd10b876-1aa8-1e87-6b7c-2bf910de00f7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/10/b8/fd10b876-1aa8-1e87-6b7c-2bf910de00f7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/fr/developer/julie-violet/id1089856776?uo=4",
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -362,18 +367,27 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "isGameCenterEnabled": false,
-      "advisories": [
-        "Scènes rares/modérées réservées aux adultes (suggestives)",
-        "Scènes fréquentes/intenses de contenu à caractère médical",
-        "Scènes rares/modérées de consommation ou de référence à l’alcool, au tabac ou à la drogue",
-        "Accès au Web non contrôlé."
+      "features": [
+        "iosUniversal"
       ],
-      "kind": "software",
-      "sellerUrl": "https://www.fiches-ide.fr/application/",
-      "averageUserRating": 5,
-      "averageUserRatingForCurrentVersion": 5,
       "releaseNotes": "MISE A JOUR V 4.0.0\n\nFiches IDE fait peau neuve ! Cette version 4.0 est une refonte complète de l'app.\n\n• Nouvel accueil : retrouve d'un coup d'œil ton défi du jour et tes révisions à faire.\n• Mes révisions : un carnet d'erreurs et de la révision espacée, pour revoir au bon moment ce que tu as raté.\n• Rappel quotidien, à l'heure que tu choisis.\n• Mode sombre, pour réviser le soir.\n• Un espace IADE pour les infirmiers anesthésistes.\n• Réglage de la taille du texte des fiches.\n• Une app plus rapide, plus légère et entièrement hors ligne.\n\nMerci de réviser avec Fiches IDE. Une remarque, une erreur dans une fiche ? Écris-nous depuis les Réglages de l'app.",
+      "bundleId": "dev.romainbulot.com.ficheside",
+      "genres": [
+        "Éducation",
+        "Forme et santé"
+      ],
+      "price": 5.99,
+      "primaryGenreName": "Education",
+      "primaryGenreId": 6017,
+      "sellerName": "Julie Violet",
+      "releaseDate": "2016-03-10T00:04:35Z",
+      "minimumOsVersion": "16.4",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-20T21:27:51Z",
+      "version": "4.0.0",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Fiches IDE, c'est l'application de révision des étudiants en soins infirmiers (IFSI) et des professionnels, reprise du site fiches-ide.fr. Tout le contenu est embarqué : tu révises partout, même sans connexion, sans publicité et sans créer de compte. Le paiement est unique à l'achat de l'application, et aucun abonnement n'est proposé.\n\nAPPRENDRE\n• Près de 500 fiches de cours claires, classées par UE (ancien et nouveau référentiel) et par semestre\n• Les pathologies classées par spécialité, les médicaments par famille, les normes biologiques\n• 110 schémas d'anatomie légendés, agrandissables, avec leur version muette pour t'entraîner\n• Un espace IADE : aides cognitives de gestion de crise, cours, médicaments de l'anesthésie\n• Un dictionnaire médical de plus de 49 000 termes, dans la même recherche que les fiches\n\nS'ENTRAÎNER\n• Plus de 200 quiz corrigés, avec une explication pour chaque proposition\n• Plus de 350 flashcards question / réponse, par UE\n• Plus de 500 annales d'examens d'IFSI, avec leur corrigé\n• Des calculs de dose corrigés pas à pas\n• Les schémas muets à compléter\n\nRÉVISER MALIN\n• Le défi du jour : une question chaque jour, et une série à ne pas casser\n• Mes révisions : un carnet d'erreurs et de la révision espacée, pour revoir ce que tu as raté au bon moment\n• Un rappel quotidien, à l'heure de ton choix\n• Tes favoris et l'historique de tes consultations\n\nPENSÉE POUR TOI\n• 100 % hors ligne : tout est dans l'app, rien ne dépend d'une connexion\n• Sans publicité, sans tracking, aucune donnée collectée\n• Mode sombre pour réviser le soir\n• Réglage de la taille du texte des fiches\n• Une app rapide et sobre, aux couleurs du site\n\nRessources en plus : un coin lecture de livres conseillés, des exemples de TFE et un répertoire de professionnels volontaires pour t'aider.\n\nFiches IDE accompagne tous les étudiants en soins infirmiers, du premier semestre au diplôme, ainsi que les infirmiers diplômés et les futurs IADE. Les fiches sont rédigées par une infirmière anesthésiste titulaire d'un master de pédagogie en santé, et publiées sur fiches-ide.fr.\n\nLes fiches ne remplacent ni les cours de ta formation, ni les protocoles de ton service, ni un avis médical.",
       "trackCensoredName": "Fiches IDE",
       "languageCodesISO2A": [
         "EN"
@@ -384,31 +398,17 @@
       "userRatingCountForCurrentVersion": 6,
       "trackViewUrl": "https://apps.apple.com/fr/app/fiches-ide/id1089856777?uo=4",
       "trackContentRating": "17+",
-      "artistId": 1089856776,
-      "artistName": "Julie Violet",
-      "genres": [
-        "Éducation",
-        "Forme et santé"
-      ],
-      "price": 5.99,
-      "bundleId": "dev.romainbulot.com.ficheside",
-      "minimumOsVersion": "16.4",
+      "averageUserRatingForCurrentVersion": 5,
+      "averageUserRating": 5,
+      "sellerUrl": "https://www.fiches-ide.fr/application/",
       "genreIds": [
         "6017",
         "6013"
       ],
       "trackId": 1089856777,
       "trackName": "Fiches IDE",
-      "primaryGenreName": "Education",
-      "primaryGenreId": 6017,
-      "sellerName": "Julie Violet",
-      "releaseDate": "2016-03-10T00:04:35Z",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-20T21:27:51Z",
-      "version": "4.0.0",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Fiches IDE, c'est l'application de révision des étudiants en soins infirmiers (IFSI) et des professionnels, reprise du site fiches-ide.fr. Tout le contenu est embarqué : tu révises partout, même sans connexion, sans publicité et sans créer de compte. Le paiement est unique à l'achat de l'application, et aucun abonnement n'est proposé.\n\nAPPRENDRE\n• Près de 500 fiches de cours claires, classées par UE (ancien et nouveau référentiel) et par semestre\n• Les pathologies classées par spécialité, les médicaments par famille, les normes biologiques\n• 110 schémas d'anatomie légendés, agrandissables, avec leur version muette pour t'entraîner\n• Un espace IADE : aides cognitives de gestion de crise, cours, médicaments de l'anesthésie\n• Un dictionnaire médical de plus de 49 000 termes, dans la même recherche que les fiches\n\nS'ENTRAÎNER\n• Plus de 200 quiz corrigés, avec une explication pour chaque proposition\n• Plus de 350 flashcards question / réponse, par UE\n• Plus de 500 annales d'examens d'IFSI, avec leur corrigé\n• Des calculs de dose corrigés pas à pas\n• Les schémas muets à compléter\n\nRÉVISER MALIN\n• Le défi du jour : une question chaque jour, et une série à ne pas casser\n• Mes révisions : un carnet d'erreurs et de la révision espacée, pour revoir ce que tu as raté au bon moment\n• Un rappel quotidien, à l'heure de ton choix\n• Tes favoris et l'historique de tes consultations\n\nPENSÉE POUR TOI\n• 100 % hors ligne : tout est dans l'app, rien ne dépend d'une connexion\n• Sans publicité, sans tracking, aucune donnée collectée\n• Mode sombre pour réviser le soir\n• Réglage de la taille du texte des fiches\n• Une app rapide et sobre, aux couleurs du site\n\nRessources en plus : un coin lecture de livres conseillés, des exemples de TFE et un répertoire de professionnels volontaires pour t'aider.\n\nFiches IDE accompagne tous les étudiants en soins infirmiers, du premier semestre au diplôme, ainsi que les infirmiers diplômés et les futurs IADE. Les fiches sont rédigées par une infirmière anesthésiste titulaire d'un master de pédagogie en santé, et publiées sur fiches-ide.fr.\n\nLes fiches ne remplacent ni les cours de ta formation, ni les protocoles de ton service, ni un avis médical.",
+      "artistId": 1089856776,
+      "artistName": "Julie Violet",
       "userRatingCount": 6,
       "country": "FRA"
     }

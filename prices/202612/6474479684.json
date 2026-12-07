@@ -2,20 +2,20 @@
   "id": "6474479684",
   "name": "Spark - Ren'Py 小说们",
   "month": "202612",
-  "fetchedAt": "2026-12-01T19:36:01.482Z",
+  "fetchedAt": "2026-12-07T11:51:16.007Z",
   "storefronts": {
     "cn": {
       "currency": "CNY",
       "items": [
         {
-          "name": "Small Tip",
-          "price": "¥22.00",
-          "amount": 22
-        },
-        {
           "name": "Monthly Sponsor",
           "price": "¥38.00",
           "amount": 38
+        },
+        {
+          "name": "Small Tip",
+          "price": "¥22.00",
+          "amount": 22
         },
         {
           "name": "Yearly Sponsor",
@@ -33,7 +33,38 @@
           "amount": 38
         }
       ],
-      "fetchedAt": "2026-12-01T19:36:01.481Z"
+      "fetchedAt": "2026-12-07T11:51:14.575Z"
+    },
+    "fr": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Monthly Sponsor",
+          "price": "6,99 €",
+          "amount": 6.99
+        },
+        {
+          "name": "Yearly Sponsor",
+          "price": "22,99 €",
+          "amount": 22.99
+        },
+        {
+          "name": "Large Tip",
+          "price": "9,99 €",
+          "amount": 9.99
+        },
+        {
+          "name": "Medium Tip",
+          "price": "5,99 €",
+          "amount": 5.99
+        },
+        {
+          "name": "Small Tip",
+          "price": "2,99 €",
+          "amount": 2.99
+        }
+      ],
+      "fetchedAt": "2026-12-07T11:51:16.007Z"
     }
   }
 }

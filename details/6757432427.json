@@ -2,7 +2,18 @@
   "resultCount": 2,
   "results": [
     {
+      "appletvScreenshotUrls": [],
       "isGameCenterEnabled": false,
+      "artistViewUrl": "https://apps.apple.com/us/developer/base44/id1874966377?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/66/53/9b66535c-acfd-50dd-5aa6-1227cabd12ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/66/53/9b66535c-acfd-50dd-5aa6-1227cabd12ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/34/08/1b3408c8-1cb1-94e4-0834-72f4cef91467/iPad_Apple_screenshots_-_5.jpg/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/98/90/90989079-c50f-ce2c-161f-6000da17c9ed/iPad_Apple_screenshots_-_9.jpg/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/90/5e/15905e7b-178c-426d-f927-b15a71bc0c80/iPad_Apple_screenshots_-_13.jpg/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/de/e4/50dee45e-fe59-3380-ea78-99114e8d71f6/iPad_Apple_screenshots_-_14.jpg/360x480bb.jpg"
+      ],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/66/53/9b66535c-acfd-50dd-5aa6-1227cabd12ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -139,11 +150,14 @@
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "advisories": [
+        "Unrestricted Web Access",
         "Infrequent/Mild Horror/Fear Themes",
-        "Infrequent/Mild Profanity or Crude Humor",
-        "Unrestricted Web Access"
+        "Infrequent/Mild Profanity or Crude Humor"
       ],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/5f/03/865f034e-bd89-15e9-b128-375d8f2e55c0/Cover.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/16/f5/8616f540-472e-aa77-a7bf-429177653fe1/iPhone_6.9_Apple_-_9.png/320x480bb.jpg",
@@ -154,72 +168,85 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/97/96/049796a6-6c47-91b0-7bda-19489a482deb/iPhone_6.9_Apple_-_36.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/9c/8f/209c8f2a-5cb4-f290-6771-ea75e23601b9/iPhone_6.9_Apple_-_37.png/320x480bb.jpg"
       ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/34/08/1b3408c8-1cb1-94e4-0834-72f4cef91467/iPad_Apple_screenshots_-_5.jpg/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/98/90/90989079-c50f-ce2c-161f-6000da17c9ed/iPad_Apple_screenshots_-_9.jpg/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/90/5e/15905e7b-178c-426d-f927-b15a71bc0c80/iPad_Apple_screenshots_-_13.jpg/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/de/e4/50dee45e-fe59-3380-ea78-99114e8d71f6/iPad_Apple_screenshots_-_14.jpg/360x480bb.jpg"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/ea/0c/01ea0c2e-ab01-716b-851c-3e70061c6399/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "artistViewUrl": "https://apps.apple.com/us/developer/base44/id1874966377?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/ea/0c/01ea0c2e-ab01-716b-851c-3e70061c6399/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/ea/0c/01ea0c2e-ab01-716b-851c-3e70061c6399/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "artistId": 1874966377,
-      "artistName": "Base44",
-      "genres": [
-        "Productivity",
-        "Utilities"
-      ],
-      "price": 0,
-      "trackId": 6757432427,
-      "trackName": "Base44: Build with AI",
-      "releaseDate": "2026-04-10T07:00:00Z",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "sellerName": "BASE44 LTD",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "genreIds": [
-        "6007",
-        "6002"
-      ],
-      "minimumOsVersion": "16.4",
-      "currentVersionReleaseDate": "2026-11-24T18:35:52Z",
-      "releaseNotes": "Bug fixes, performance improvements and a smoother experience across Base44. Thanks for building with us!",
-      "version": "3.12.0",
-      "wrapperType": "software",
-      "currency": "USD",
-      "description": "Base44 is an AI-powered builder that lets you create fully functional software using just your words in minutes. No code required.\n\nBuild at the speed of thought: Describe your idea in plain language and watch it turn into working software with interface, backend, data models, and logic generated in real time. No setup or infrastructure required - Base44 handles the technology so you can focus on your ideas.\n\nManage everything in one place: Invite teammates, track analytics and user activity, control access, connect a custom domain, and more.\n\nGo from idea to something live instantly: Publish in one click and share it with your community or customers.\n\nDesign it your way: Customize colors, fonts, layouts, and visuals to shape the look and feel.\n\nBuild smarter with AI chat: Refine and expand your project with an intelligent assistant that suggests next steps, automations, and integrations.\n\nStart faster with templates: Browse ready-to-use templates from the community and customize them for your needs.\n\nIf you can describe it, you can build it - with Base44.",
-      "bundleId": "com.base44.ios",
-      "contentAdvisoryRating": "17+",
-      "averageUserRating": 3.10112,
-      "trackCensoredName": "Base44: Build with AI",
-      "trackViewUrl": "https://apps.apple.com/us/app/base44-build-with-ai/id6757432427?uo=4",
-      "averageUserRatingForCurrentVersion": 3.10112,
       "languageCodesISO2A": [
         "EN",
         "FR",
         "DE",
         "HU",
         "JA",
+        "PL",
         "PT",
         "ES"
       ],
-      "fileSizeBytes": "85556224",
+      "fileSizeBytes": "87670784",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 89,
+      "userRatingCountForCurrentVersion": 123,
       "trackContentRating": "17+",
-      "userRatingCount": 89,
+      "contentAdvisoryRating": "17+",
+      "trackCensoredName": "Base44: Build with AI",
+      "trackViewUrl": "https://apps.apple.com/us/app/base44-build-with-ai/id6757432427?uo=4",
+      "averageUserRating": 3.55285,
+      "price": 0,
+      "artistId": 1874966377,
+      "artistName": "Base44",
+      "trackId": 6757432427,
+      "trackName": "Base44: Build with AI",
+      "bundleId": "com.base44.ios",
+      "minimumOsVersion": "16.4",
+      "genreIds": [
+        "6007",
+        "6002"
+      ],
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
+      "sellerName": "BASE44 LTD",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-12-03T10:19:14Z",
+      "releaseNotes": "Bug fixes, performance improvements and a smoother experience across Base44. Thanks for building with us!",
+      "version": "3.15.0",
+      "wrapperType": "software",
+      "currency": "USD",
+      "description": "Base44 is a no-code AI platform for building apps, websites and AI agents. Describe what you need in plain words and it builds the screens, data, logins and logic in minutes.\n\nBUILD BY CHATTING\nType or say your idea and watch it take shape. Ask for changes the same way: a new page, a different look, another feature.\n\nAPPS AND WEBSITES\nBuild a client tracker, a booking page, a dashboard, an online store or a website for your business. Design, hosting and security are included.\n\nLIVE IN ONE TAP\nPublish and get a link to share with customers, your team or your community. Add your own domain when you are ready.\n\nSUPERAGENTS THAT WORK FOR YOU\nAdd AI agents that run tasks for you, on a schedule or whenever you ask, and connect them to the tools you already use.\n\nSTART FROM A TEMPLATE\nBrowse templates built by the community and make one your own.\n\nCONNECT YOUR TOOLS\nLink Google Workspace, Slack and more, with no keys or setup to manage.\n\nRUN IT FROM YOUR PHONE\nInvite teammates, control who has access, and follow visits and activity with built-in analytics.\n\nIf you can describe it, you can build it.",
+      "averageUserRatingForCurrentVersion": 3.55285,
+      "releaseDate": "2026-04-10T07:00:00Z",
+      "genres": [
+        "Productivity",
+        "Utilities"
+      ],
+      "userRatingCount": 123,
       "country": "USA"
     },
     {
       "features": [
         "iosUniversal"
       ],
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/34/08/1b3408c8-1cb1-94e4-0834-72f4cef91467/iPad_Apple_screenshots_-_5.jpg/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/98/90/90989079-c50f-ce2c-161f-6000da17c9ed/iPad_Apple_screenshots_-_9.jpg/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/90/5e/15905e7b-178c-426d-f927-b15a71bc0c80/iPad_Apple_screenshots_-_13.jpg/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/de/e4/50dee45e-fe59-3380-ea78-99114e8d71f6/iPad_Apple_screenshots_-_14.jpg/360x480bb.jpg"
+      ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/66/53/9b66535c-acfd-50dd-5aa6-1227cabd12ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/66/53/9b66535c-acfd-50dd-5aa6-1227cabd12ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/66/53/9b66535c-acfd-50dd-5aa6-1227cabd12ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/cn/developer/base44/id1874966377?uo=4",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/5f/03/865f034e-bd89-15e9-b128-375d8f2e55c0/Cover.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/16/f5/8616f540-472e-aa77-a7bf-429177653fe1/iPhone_6.9_Apple_-_9.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/d4/5c/1cd45ca4-dae3-33a8-7d3b-43d205fc53b3/iPhone_6.9_Apple_-_41.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/9e/d5/a69ed5a5-54a7-b515-17aa-8a4889a050b0/iPhone_6.9_Apple_-_33.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/68/dc/1868dcc8-4ae6-1b24-2b50-5bf8592fb893/iPhone_6.9_Apple_-_34.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/1e/c6/581ec6e4-384d-e417-7882-159e6fa87eaf/iPhone_6.9_Apple_-_38.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/97/96/049796a6-6c47-91b0-7bda-19489a482deb/iPhone_6.9_Apple_-_36.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/9c/8f/209c8f2a-5cb4-f290-6771-ea75e23601b9/iPhone_6.9_Apple_-_37.png/320x480bb.jpg"
+      ],
       "isGameCenterEnabled": false,
+      "advisories": [
+        "无限制网页访问",
+        "偶尔/轻微的惊悚或恐怖题材",
+        "偶尔/轻微的亵渎或低俗幽默"
+      ],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -355,61 +382,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "偶尔/轻微的惊悚或恐怖题材",
-        "偶尔/轻微的亵渎或低俗幽默",
-        "无限制网页访问"
-      ],
       "kind": "software",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/5f/03/865f034e-bd89-15e9-b128-375d8f2e55c0/Cover.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/16/f5/8616f540-472e-aa77-a7bf-429177653fe1/iPhone_6.9_Apple_-_9.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/d4/5c/1cd45ca4-dae3-33a8-7d3b-43d205fc53b3/iPhone_6.9_Apple_-_41.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/9e/d5/a69ed5a5-54a7-b515-17aa-8a4889a050b0/iPhone_6.9_Apple_-_33.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/68/dc/1868dcc8-4ae6-1b24-2b50-5bf8592fb893/iPhone_6.9_Apple_-_34.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/1e/c6/581ec6e4-384d-e417-7882-159e6fa87eaf/iPhone_6.9_Apple_-_38.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/97/96/049796a6-6c47-91b0-7bda-19489a482deb/iPhone_6.9_Apple_-_36.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/9c/8f/209c8f2a-5cb4-f290-6771-ea75e23601b9/iPhone_6.9_Apple_-_37.png/320x480bb.jpg"
-      ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/34/08/1b3408c8-1cb1-94e4-0834-72f4cef91467/iPad_Apple_screenshots_-_5.jpg/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/98/90/90989079-c50f-ce2c-161f-6000da17c9ed/iPad_Apple_screenshots_-_9.jpg/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/90/5e/15905e7b-178c-426d-f927-b15a71bc0c80/iPad_Apple_screenshots_-_13.jpg/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/de/e4/50dee45e-fe59-3380-ea78-99114e8d71f6/iPad_Apple_screenshots_-_14.jpg/360x480bb.jpg"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/ea/0c/01ea0c2e-ab01-716b-851c-3e70061c6399/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/ea/0c/01ea0c2e-ab01-716b-851c-3e70061c6399/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/ea/0c/01ea0c2e-ab01-716b-851c-3e70061c6399/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/cn/developer/base44/id1874966377?uo=4",
-      "bundleId": "com.base44.ios",
-      "artistId": 1874966377,
-      "artistName": "Base44",
-      "genres": [
-        "效率",
-        "工具"
-      ],
-      "price": 0,
-      "genreIds": [
-        "6007",
-        "6002"
-      ],
-      "releaseDate": "2026-04-10T07:00:00Z",
-      "sellerName": "BASE44 LTD",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "minimumOsVersion": "16.4",
-      "trackId": 6757432427,
-      "trackName": "Base44: Build with AI",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-24T18:35:52Z",
-      "releaseNotes": "Bug fixes, performance improvements and a smoother experience across Base44. Thanks for building with us!",
-      "version": "3.12.0",
-      "wrapperType": "software",
-      "currency": "CNY",
-      "description": "Base44 is an AI-powered builder that lets you create fully functional software using just your words in minutes. No code required.\n\nBuild at the speed of thought: Describe your idea in plain language and watch it turn into working software with interface, backend, data models, and logic generated in real time. No setup or infrastructure required - Base44 handles the technology so you can focus on your ideas.\n\nManage everything in one place: Invite teammates, track analytics and user activity, control access, connect a custom domain, and more.\n\nGo from idea to something live instantly: Publish in one click and share it with your community or customers.\n\nDesign it your way: Customize colors, fonts, layouts, and visuals to shape the look and feel.\n\nBuild smarter with AI chat: Refine and expand your project with an intelligent assistant that suggests next steps, automations, and integrations.\n\nStart faster with templates: Browse ready-to-use templates from the community and customize them for your needs.\n\nIf you can describe it, you can build it - with Base44.",
-      "trackViewUrl": "https://apps.apple.com/cn/app/base44-build-with-ai/id6757432427?uo=4",
-      "trackContentRating": "17+",
       "averageUserRating": 0,
       "trackCensoredName": "Base44: Build with AI",
       "languageCodesISO2A": [
@@ -418,14 +391,43 @@
         "DE",
         "HU",
         "JA",
+        "PL",
         "PT",
         "ES"
       ],
-      "fileSizeBytes": "85556224",
+      "fileSizeBytes": "87670784",
       "formattedPrice": "免费",
       "contentAdvisoryRating": "17+",
       "userRatingCountForCurrentVersion": 0,
+      "trackViewUrl": "https://apps.apple.com/cn/app/base44-build-with-ai/id6757432427?uo=4",
+      "trackContentRating": "17+",
       "averageUserRatingForCurrentVersion": 0,
+      "bundleId": "com.base44.ios",
+      "genres": [
+        "效率",
+        "工具"
+      ],
+      "isVppDeviceBasedLicensingEnabled": true,
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
+      "sellerName": "BASE44 LTD",
+      "trackName": "Base44: Build with AI",
+      "trackId": 6757432427,
+      "genreIds": [
+        "6007",
+        "6002"
+      ],
+      "minimumOsVersion": "16.4",
+      "currentVersionReleaseDate": "2026-12-03T10:19:14Z",
+      "releaseNotes": "Bug fixes, performance improvements and a smoother experience across Base44. Thanks for building with us!",
+      "version": "3.15.0",
+      "wrapperType": "software",
+      "currency": "CNY",
+      "description": "Base44 is a no-code AI platform for building apps, websites and AI agents. Describe what you need in plain words and it builds the screens, data, logins and logic in minutes.\n\nBUILD BY CHATTING\nType or say your idea and watch it take shape. Ask for changes the same way: a new page, a different look, another feature.\n\nAPPS AND WEBSITES\nBuild a client tracker, a booking page, a dashboard, an online store or a website for your business. Design, hosting and security are included.\n\nLIVE IN ONE TAP\nPublish and get a link to share with customers, your team or your community. Add your own domain when you are ready.\n\nSUPERAGENTS THAT WORK FOR YOU\nAdd AI agents that run tasks for you, on a schedule or whenever you ask, and connect them to the tools you already use.\n\nSTART FROM A TEMPLATE\nBrowse templates built by the community and make one your own.\n\nCONNECT YOUR TOOLS\nLink Google Workspace, Slack and more, with no keys or setup to manage.\n\nRUN IT FROM YOUR PHONE\nInvite teammates, control who has access, and follow visits and activity with built-in analytics.\n\nIf you can describe it, you can build it.",
+      "releaseDate": "2026-04-10T07:00:00Z",
+      "price": 0,
+      "artistId": 1874966377,
+      "artistName": "Base44",
       "userRatingCount": 0,
       "country": "CHN"
     }

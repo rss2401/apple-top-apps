@@ -2,10 +2,6 @@
   "resultCount": 1,
   "results": [
     {
-      "isGameCenterEnabled": false,
-      "advisories": [],
-      "kind": "software",
-      "features": [],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/f4/d4/46f4d4d4-eca9-70ed-3ca5-0f20d050c270/5.5__Display_class__1242_x_2208_px_DACH.jpg/392x696bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/b7/a2/7cb7a2da-5d54-bf13-afaf-e4506bdb9f51/Products.png/392x696bb.png",
@@ -20,9 +16,8 @@
       "ipadScreenshotUrls": [],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/63/6a/d1636a84-ce6b-a4f2-0693-3a790d0f21cc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/de/developer/flaconi-gmbh/id1449590460?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/63/6a/d1636a84-ce6b-a4f2-0693-3a790d0f21cc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/63/6a/d1636a84-ce6b-a4f2-0693-3a790d0f21cc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
+      "features": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -157,37 +152,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "formattedPrice": "Gratis",
-      "fileSizeBytes": "129547264",
-      "averageUserRating": 4.77525,
-      "price": 0,
-      "genres": [
-        "Shopping",
-        "Lifestyle"
-      ],
-      "artistId": 1449590460,
-      "artistName": "Flaconi GMBH",
-      "currentVersionReleaseDate": "2026-11-13T13:48:27Z",
-      "bundleId": "de.flaconi.flaconi",
-      "sellerName": "Flaconi GMBH",
-      "releaseDate": "2020-12-14T08:00:00Z",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "genreIds": [
-        "6024",
-        "6012"
-      ],
-      "primaryGenreName": "Shopping",
-      "primaryGenreId": 6024,
-      "trackId": 1476536126,
-      "trackName": "flaconi: Der Beauty-Onlineshop",
-      "releaseNotes": "Die Black Week kommt bald! Freu dich auf unsere größten Deals des Jahres – direkt in der App. Jetzt updaten, damit du nichts verpasst.  Außerdem haben wir Fehler behoben und die Performance verbessert.",
-      "version": "7.2.2",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Wir revolutionieren dein Beauty-Shopping-Erlebnis mit der flaconi Shopping App. Entdecke die angesagtesten Produkte auf deinem Smartphone oder Tablet und lass dich von den Trends der Saison inspirieren. Du hast die Möglichkeit, aus über 1.000 Marken und mehr als 55.000 Produkten zu wählen und deine perfekten Beauty-Helden zu finden. Egal, ob Make-up, Pflegeprodukte oder dein Lieblingsduft – deine Bestellung ist in kürzester Zeit bei dir und du kannst sie innerhalb von 120 Tagen kostenlos zurücksenden.\n\nMach dein Beauty-Shopping zu einem echten Erlebnis mit flaconi. Lade dir jetzt die App herunter und tauche ein in die Welt der Schönheit!",
-      "userRatingCountForCurrentVersion": 47471,
-      "trackContentRating": "4+",
-      "sellerUrl": "https://www.flaconi.de/",
+      "advisories": [],
+      "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/de/developer/flaconi-gmbh/id1449590460?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/63/6a/d1636a84-ce6b-a4f2-0693-3a790d0f21cc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/63/6a/d1636a84-ce6b-a4f2-0693-3a790d0f21cc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "languageCodesISO2A": [
         "CS",
         "DA",
@@ -204,12 +173,43 @@
         "ES",
         "SV"
       ],
-      "averageUserRatingForCurrentVersion": 4.77525,
+      "fileSizeBytes": "129547264",
+      "formattedPrice": "Gratis",
+      "userRatingCountForCurrentVersion": 48240,
+      "trackContentRating": "4+",
+      "releaseNotes": "Die Black Week kommt bald! Freu dich auf unsere größten Deals des Jahres – direkt in der App. Jetzt updaten, damit du nichts verpasst.  Außerdem haben wir Fehler behoben und die Performance verbessert.",
+      "averageUserRatingForCurrentVersion": 4.77453,
+      "sellerUrl": "https://www.flaconi.de/",
+      "genres": [
+        "Shopping",
+        "Lifestyle"
+      ],
+      "trackName": "flaconi: Der Beauty-Onlineshop",
+      "minimumOsVersion": "16.0",
+      "trackId": 1476536126,
+      "primaryGenreName": "Shopping",
+      "primaryGenreId": 6024,
+      "genreIds": [
+        "6024",
+        "6012"
+      ],
+      "sellerName": "Flaconi GMBH",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-13T13:48:27Z",
+      "version": "7.2.2",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Wir revolutionieren dein Beauty-Shopping-Erlebnis mit der flaconi Shopping App. Entdecke die angesagtesten Produkte auf deinem Smartphone oder Tablet und lass dich von den Trends der Saison inspirieren. Du hast die Möglichkeit, aus über 1.000 Marken und mehr als 55.000 Produkten zu wählen und deine perfekten Beauty-Helden zu finden. Egal, ob Make-up, Pflegeprodukte oder dein Lieblingsduft – deine Bestellung ist in kürzester Zeit bei dir und du kannst sie innerhalb von 120 Tagen kostenlos zurücksenden.\n\nMach dein Beauty-Shopping zu einem echten Erlebnis mit flaconi. Lade dir jetzt die App herunter und tauche ein in die Welt der Schönheit!",
+      "bundleId": "de.flaconi.flaconi",
       "trackCensoredName": "flaconi: Der Beauty-Onlineshop",
       "trackViewUrl": "https://apps.apple.com/de/app/flaconi-der-beauty-onlineshop/id1476536126?uo=4",
       "contentAdvisoryRating": "4+",
-      "minimumOsVersion": "16.0",
-      "userRatingCount": 47471,
+      "averageUserRating": 4.77436,
+      "price": 0,
+      "artistId": 1449590460,
+      "artistName": "Flaconi GMBH",
+      "releaseDate": "2020-12-14T08:00:00Z",
+      "userRatingCount": 48240,
       "country": "DEU"
     }
   ]

@@ -233,6 +233,9 @@
       "userRatingCount": 6
     },
     {
+      "isGameCenterEnabled": false,
+      "advisories": [],
+      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/17/24/2c/17242c56-d356-706c-f481-b0186d54fe87/pr_source.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/e1/61/d7/e161d7aa-5541-2ea5-bfd6-6e86f7e1f211/pr_source.png/392x696bb.png",
@@ -252,9 +255,6 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/6c/13/bc/6c13bc3c-ba98-beef-af2d-3f05bfbce6ae/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.jpeg/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/6c/13/bc/6c13bc3c-ba98-beef-af2d-3f05bfbce6ae/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.jpeg/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/fr/developer/arcature/id1193055046?uo=4",
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "iPad2Wifi-iPad2Wifi",
         "iPad23G-iPad23G",
@@ -427,13 +427,27 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "isGameCenterEnabled": false,
-      "advisories": [],
-      "kind": "software",
-      "sellerUrl": "https://www.dicobatonline.fr",
-      "averageUserRating": 4.375,
-      "averageUserRatingForCurrentVersion": 4.375,
+      "features": [
+        "iosUniversal"
+      ],
       "releaseNotes": "- Compatibilité iOS13\n- Optimisation des performances\n- Ajout d'un bouton de réinitialisation des réglages\n- Mise à jour du lien vers le site d'Arcature",
+      "bundleId": "fr.arcature.visualterms.visuelbat",
+      "genres": [
+        "Références",
+        "Livres"
+      ],
+      "price": 9.99,
+      "primaryGenreName": "Reference",
+      "primaryGenreId": 6006,
+      "sellerName": "ARCATURE",
+      "releaseDate": "2017-03-08T18:27:42Z",
+      "minimumOsVersion": "9.3",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2019-09-14T14:46:35Z",
+      "version": "1.1",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Dictionnaire visuel de la construction et de l’architecture\n\nAVEC VISUALTERMS :\n- Accédez à des milliers de dessins légendés, classés par thèmes. Retrouvez en un instant un mot précis ou une technique de construction. \n- Zoomez à volonté dans les illustrations. Naviguez très facilement sur tous vos écrans.\n- Approfondissez vos connaissances grâce aux centaines de notes et commentaires.\n- Consultez VisualTerms hors connexion, partout, même sur un chantier isolé.\n\nVISUALTERMS POUR QUI ?\n- Vous êtes un professionnel ? VisualTerms est un aide-mémoire précieux : utilisez toujours le mot juste dans vos échanges… et expliquez par l’image les différents procédés de construction. \n- Vous êtes étudiant ? VisualTerms est l'outil pédagogique idéal pour apprendre rapidement les fondamentaux de la construction, sans vous plonger dans de longs textes. \n- Vous êtes bricoleur ou vous avez un projet de construction ? Enrichissez votre vocabulaire technique pour devenir plus « pro » et pour bien comprendre tous les spécialistes.\n\nLA TRADUCTION PAR L’IMAGE\nSi vous devez travailler dans une autre langue, VisualTerms se transforme en un outil de traduction révolutionnaire, par l’image : versions ANGLAISE et ESPAGNOLE intégrées.\n\nMISES A JOUR GRATUITES\nVisualTerms est très complet, mais la construction évolue constamment : téléchargez gratuitement les mises à jour de contenus à venir !\n\nN.B. : VisualTerms est le nouveau nom de l'application VisuelBat.",
       "trackCensoredName": "VisualTerms construction",
       "languageCodesISO2A": [
         "FR"
@@ -444,31 +458,17 @@
       "userRatingCountForCurrentVersion": 8,
       "trackViewUrl": "https://apps.apple.com/fr/app/visualterms-construction/id1193055047?uo=4",
       "trackContentRating": "4+",
-      "artistId": 1193055046,
-      "artistName": "Arcature",
-      "genres": [
-        "Références",
-        "Livres"
-      ],
-      "price": 9.99,
-      "bundleId": "fr.arcature.visualterms.visuelbat",
-      "minimumOsVersion": "9.3",
+      "averageUserRatingForCurrentVersion": 4.375,
+      "averageUserRating": 4.375,
+      "sellerUrl": "https://www.dicobatonline.fr",
       "genreIds": [
         "6006",
         "6018"
       ],
       "trackId": 1193055047,
       "trackName": "VisualTerms construction",
-      "primaryGenreName": "Reference",
-      "primaryGenreId": 6006,
-      "sellerName": "ARCATURE",
-      "releaseDate": "2017-03-08T18:27:42Z",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2019-09-14T14:46:35Z",
-      "version": "1.1",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Dictionnaire visuel de la construction et de l’architecture\n\nAVEC VISUALTERMS :\n- Accédez à des milliers de dessins légendés, classés par thèmes. Retrouvez en un instant un mot précis ou une technique de construction. \n- Zoomez à volonté dans les illustrations. Naviguez très facilement sur tous vos écrans.\n- Approfondissez vos connaissances grâce aux centaines de notes et commentaires.\n- Consultez VisualTerms hors connexion, partout, même sur un chantier isolé.\n\nVISUALTERMS POUR QUI ?\n- Vous êtes un professionnel ? VisualTerms est un aide-mémoire précieux : utilisez toujours le mot juste dans vos échanges… et expliquez par l’image les différents procédés de construction. \n- Vous êtes étudiant ? VisualTerms est l'outil pédagogique idéal pour apprendre rapidement les fondamentaux de la construction, sans vous plonger dans de longs textes. \n- Vous êtes bricoleur ou vous avez un projet de construction ? Enrichissez votre vocabulaire technique pour devenir plus « pro » et pour bien comprendre tous les spécialistes.\n\nLA TRADUCTION PAR L’IMAGE\nSi vous devez travailler dans une autre langue, VisualTerms se transforme en un outil de traduction révolutionnaire, par l’image : versions ANGLAISE et ESPAGNOLE intégrées.\n\nMISES A JOUR GRATUITES\nVisualTerms est très complet, mais la construction évolue constamment : téléchargez gratuitement les mises à jour de contenus à venir !\n\nN.B. : VisualTerms est le nouveau nom de l'application VisuelBat.",
+      "artistId": 1193055046,
+      "artistName": "Arcature",
       "userRatingCount": 8,
       "country": "FRA"
     }

@@ -441,11 +441,14 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/46/40/b04640ba-e221-7a78-7f89-fa07238048e2/06_ipad_config-6.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/b4/cc/e5b4cc0a-81df-bd1b-c97d-0616ae63bd50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/b4/cc/e5b4cc0a-81df-bd1b-c97d-0616ae63bd50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/b4/cc/e5b4cc0a-81df-bd1b-c97d-0616ae63bd50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/jp/developer/rtd/id1804158489?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/b4/cc/e5b4cc0a-81df-bd1b-c97d-0616ae63bd50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/b4/cc/e5b4cc0a-81df-bd1b-c97d-0616ae63bd50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -581,20 +584,9 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
-      "kind": "software",
       "advisories": [],
-      "releaseNotes": "10.2では、iPhone Duoに対応しました。\n\n- iPhone Duoを開いている時も閉じている時も、それぞれに合わせたレイアウトで表示されます。\n- 高ISOでの色を改善：ISOブーストで撮影した写真も自然な色を保ちます。\n- より信頼性の高いフォーカスシステム。\n- 大きな写真ライブラリでのパフォーマンスを改善。\n- その他の修正と改善。",
-      "genreIds": [
-        "6008",
-        "6002"
-      ],
+      "kind": "software",
       "averageUserRatingForCurrentVersion": 4.27011,
-      "sellerUrl": "http://www.nightcapcamera.com",
-      "averageUserRating": 4.27011,
-      "trackCensoredName": "NightCap カメラ：長時間露光",
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -611,31 +603,39 @@
       ],
       "fileSizeBytes": "10586112",
       "formattedPrice": "¥500",
-      "contentAdvisoryRating": "4+",
       "userRatingCountForCurrentVersion": 659,
-      "trackViewUrl": "https://apps.apple.com/jp/app/nightcap-%E3%82%AB%E3%83%A1%E3%83%A9-%E9%95%B7%E6%99%82%E9%96%93%E9%9C%B2%E5%85%89/id754105884?uo=4",
       "trackContentRating": "4+",
-      "genres": [
-        "写真／ビデオ",
-        "ユーティリティ"
-      ],
+      "sellerUrl": "http://www.nightcapcamera.com",
+      "trackCensoredName": "NightCap カメラ：長時間露光",
+      "trackViewUrl": "https://apps.apple.com/jp/app/nightcap-%E3%82%AB%E3%83%A1%E3%83%A9-%E9%95%B7%E6%99%82%E9%96%93%E9%9C%B2%E5%85%89/id754105884?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.27011,
+      "currentVersionReleaseDate": "2026-10-27T13:54:36Z",
+      "releaseNotes": "10.2では、iPhone Duoに対応しました。\n\n- iPhone Duoを開いている時も閉じている時も、それぞれに合わせたレイアウトで表示されます。\n- 高ISOでの色を改善：ISOブーストで撮影した写真も自然な色を保ちます。\n- より信頼性の高いフォーカスシステム。\n- 大きな写真ライブラリでのパフォーマンスを改善。\n- その他の修正と改善。",
       "artistId": 1804158489,
       "artistName": "RTD",
-      "minimumOsVersion": "18.6",
+      "price": 500,
       "bundleId": "com.interealtime.LightBoost",
+      "minimumOsVersion": "18.6",
+      "genreIds": [
+        "6008",
+        "6002"
+      ],
       "releaseDate": "2013-12-12T08:00:00Z",
-      "isVppDeviceBasedLicensingEnabled": true,
       "trackName": "NightCap カメラ：長時間露光",
       "trackId": 754105884,
       "primaryGenreName": "Photo & Video",
       "primaryGenreId": 6008,
+      "sellerName": "RTD",
+      "isVppDeviceBasedLicensingEnabled": true,
       "version": "10.2",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "星の軌跡や、美しく滑らかな滝を撮影しましょう。 流星が尾を引く瞬間や、光跡を残す車の流れを捉えてください。 そして、光がほとんどない場所でも、鮮明で詳細な写真が撮れます。 買い切りなので、サブスクリプションは不要です。\n\n天体写真\nカメラを自動的に設定してくれる4つのモード。\n- 星の軌跡：頭上で星が円を描く様子を眺めましょう\n- 流星：流れ星の自動撮影\n- ISS：上空を通過する国際宇宙ステーション\n- 星：星空と天の川\n- バージョン10の新機能：オーロラ、オーロラを撮影するためのタイムラプスモード\n\n長時間露光\nシャッターを数秒から数分間開いたままにすると、動きが光跡となります。\n- 長時間露光：動きによるブレが生じるか、あるいは静止していればより鮮明な写真になります\n- 光跡：夜間の車のライト、花火、ライトペインティング\n- どちらもタイムラプス撮影に対応しており、最大4K解像度で速度調整が可能です\n\n低照度\n- カメラの標準範囲を最大4倍まで拡大できるISO感度ブースト\n- ライトブースト\n- ノイズリダクション\n- ナイトモードのビデオとタイムラプス\n\n手持ち\nバージョン10の新機能。 NightCapは撮影中に各フレームを安定させて位置を合わせるため、長時間露光でも三脚は不要です。\n\n手動制御\n- スワイプして露出、ISO、ピント、ホワイトバランスを調整\n- iPhone 16以降のカメラコントロール\n- 最大16倍にズーム\n- 白黒モード\n\nインターバル撮影機能、セルフタイマー、そしてライブプレビューやリモート操作に対応したApple Watch用アプリも搭載しています。",
-      "price": 500,
-      "sellerName": "RTD",
-      "currentVersionReleaseDate": "2026-10-27T13:54:36Z",
+      "genres": [
+        "写真／ビデオ",
+        "ユーティリティ"
+      ],
       "userRatingCount": 659,
       "country": "JPN"
     },
@@ -856,15 +856,6 @@
       "country": "USA"
     },
     {
-      "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
-      "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/de/developer/rtd/id1804158489?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/b4/cc/e5b4cc0a-81df-bd1b-c97d-0616ae63bd50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/b4/cc/e5b4cc0a-81df-bd1b-c97d-0616ae63bd50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/18/00/cc1800f7-8265-4589-0b32-ee68a1e8991f/01_iphone_config-1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/2d/97/372d976c-d8a4-f69f-0290-0288c0790451/02_iphone_config-2.png/320x480bb.jpg",
@@ -883,6 +874,8 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/b4/cc/e5b4cc0a-81df-bd1b-c97d-0616ae63bd50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -1018,34 +1011,14 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "releaseNotes": "10.2 unterstützt das iPhone Duo.\n\n- NightCap passt sich dem iPhone Duo an, ob geöffnet oder geschlossen, mit einem eigenen Layout für beides.\n- Bessere Farben bei hohen ISO-Werten: Aufnahmen mit ISO-Verstärkung behalten ihre natürlichen Farben.\n- Ein zuverlässigeres Fokussystem.\n- Bessere Leistung bei großen Fotomediatheken.\n- Weitere Fehlerbehebungen und Verbesserungen.",
-      "artistId": 1804158489,
-      "artistName": "RTD",
-      "genres": [
-        "Foto und Video",
-        "Dienst­programme"
+      "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/de/developer/rtd/id1804158489?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/b4/cc/e5b4cc0a-81df-bd1b-c97d-0616ae63bd50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/b4/cc/e5b4cc0a-81df-bd1b-c97d-0616ae63bd50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "features": [
+        "iosUniversal"
       ],
-      "price": 2.99,
-      "bundleId": "com.interealtime.LightBoost",
-      "genreIds": [
-        "6008",
-        "6002"
-      ],
-      "minimumOsVersion": "18.6",
-      "primaryGenreName": "Photo & Video",
-      "primaryGenreId": 6008,
-      "releaseDate": "2013-12-12T08:00:00Z",
-      "sellerName": "RTD",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-10-27T13:54:36Z",
-      "version": "10.2",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Fotografieren Sie Sternspuren oder atemberaubende, sanft fließende Wasserfälle. Fangen Sie einen Meteor mitten in seiner Flugbahn oder den Verkehr mit seinen Lichtspuren ein. Machen Sie klare, detailreiche Fotos selbst bei extrem wenig Licht. Einmaliger Kauf, kein Abonnement.\n\nASTROFOTOGRAFIE\nVier Modi, die die Kamera automatisch für Sie konfigurieren.\n- Sternspuren: Beobachten Sie, wie die Sterne am Himmel Kreise zeichnen\n- Meteore: automatisches Einfangen von Sternschnuppen\n- ISS: die Internationale Raumstation im Vorbeiflug\n- Sterne: Sternenhimmel und die Milchstraße\n- Neu in Version 10: Polarlicht, ein Zeitraffermodus für Nord- und Südlichter\n\nLANGZEITBELICHTUNG\nHalten Sie den Verschluss für Sekunden oder Minuten offen, und aus Bewegung wird Licht.\n- Langzeitbelichtung: Bewegungsunschärfe oder ein schärferes Bild, wenn Sie stillhalten\n- Lichtspuren: Verkehr bei Nacht, Feuerwerk, Lichtmalerei\n- Beides auch im Zeitraffer, bis zu 4K mit einstellbarer Geschwindigkeit\n\nWENIG LICHT\n- ISO-Boost für eine bis zu 4-fache Erweiterung des Standard-ISO-Bereichs der Kamera\n- Lichtverstärkung\n- Körnigkeitsreduzierung\n- Nachtmodus für Videos und Zeitrafferaufnahmen\n\nAUS DER HAND\nNeu in Version 10. NightCap stabilisiert und richtet jedes Einzelbild während der Aufnahme aus: Sie benötigen für Langzeitbelichtungen kein Stativ mehr.\n\nMANUELLE STEUERUNG\n- Wischen Sie, um Belichtung, ISO, Fokus und Weißabgleich anzupassen\n- Kamerasteuerung auf iPhone 16 und neueren Modellen\n- Zoom bis zu 16-fach\n- Schwarzweißmodus\n\nBietet außerdem einen Intervallprogrammierer, Selbstauslöser sowie eine Apple Watch-App mit Live-Vorschau und Fernsteuerung.",
-      "trackCensoredName": "NightCap Kamera",
-      "trackViewUrl": "https://apps.apple.com/de/app/nightcap-kamera/id754105884?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.33165,
+      "sellerUrl": "http://www.nightcapcamera.com",
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -1065,9 +1038,36 @@
       "userRatingCountForCurrentVersion": 594,
       "trackContentRating": "4+",
       "averageUserRatingForCurrentVersion": 4.33165,
-      "sellerUrl": "http://www.nightcapcamera.com",
+      "genres": [
+        "Foto und Video",
+        "Dienst­programme"
+      ],
+      "price": 2.99,
+      "isVppDeviceBasedLicensingEnabled": true,
+      "sellerName": "RTD",
+      "releaseDate": "2013-12-12T08:00:00Z",
+      "genreIds": [
+        "6008",
+        "6002"
+      ],
       "trackId": 754105884,
       "trackName": "NightCap Kamera",
+      "primaryGenreName": "Photo & Video",
+      "primaryGenreId": 6008,
+      "currentVersionReleaseDate": "2026-10-27T13:54:36Z",
+      "releaseNotes": "10.2 unterstützt das iPhone Duo.\n\n- NightCap passt sich dem iPhone Duo an, ob geöffnet oder geschlossen, mit einem eigenen Layout für beides.\n- Bessere Farben bei hohen ISO-Werten: Aufnahmen mit ISO-Verstärkung behalten ihre natürlichen Farben.\n- Ein zuverlässigeres Fokussystem.\n- Bessere Leistung bei großen Fotomediatheken.\n- Weitere Fehlerbehebungen und Verbesserungen.",
+      "version": "10.2",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Fotografieren Sie Sternspuren oder atemberaubende, sanft fließende Wasserfälle. Fangen Sie einen Meteor mitten in seiner Flugbahn oder den Verkehr mit seinen Lichtspuren ein. Machen Sie klare, detailreiche Fotos selbst bei extrem wenig Licht. Einmaliger Kauf, kein Abonnement.\n\nASTROFOTOGRAFIE\nVier Modi, die die Kamera automatisch für Sie konfigurieren.\n- Sternspuren: Beobachten Sie, wie die Sterne am Himmel Kreise zeichnen\n- Meteore: automatisches Einfangen von Sternschnuppen\n- ISS: die Internationale Raumstation im Vorbeiflug\n- Sterne: Sternenhimmel und die Milchstraße\n- Neu in Version 10: Polarlicht, ein Zeitraffermodus für Nord- und Südlichter\n\nLANGZEITBELICHTUNG\nHalten Sie den Verschluss für Sekunden oder Minuten offen, und aus Bewegung wird Licht.\n- Langzeitbelichtung: Bewegungsunschärfe oder ein schärferes Bild, wenn Sie stillhalten\n- Lichtspuren: Verkehr bei Nacht, Feuerwerk, Lichtmalerei\n- Beides auch im Zeitraffer, bis zu 4K mit einstellbarer Geschwindigkeit\n\nWENIG LICHT\n- ISO-Boost für eine bis zu 4-fache Erweiterung des Standard-ISO-Bereichs der Kamera\n- Lichtverstärkung\n- Körnigkeitsreduzierung\n- Nachtmodus für Videos und Zeitrafferaufnahmen\n\nAUS DER HAND\nNeu in Version 10. NightCap stabilisiert und richtet jedes Einzelbild während der Aufnahme aus: Sie benötigen für Langzeitbelichtungen kein Stativ mehr.\n\nMANUELLE STEUERUNG\n- Wischen Sie, um Belichtung, ISO, Fokus und Weißabgleich anzupassen\n- Kamerasteuerung auf iPhone 16 und neueren Modellen\n- Zoom bis zu 16-fach\n- Schwarzweißmodus\n\nBietet außerdem einen Intervallprogrammierer, Selbstauslöser sowie eine Apple Watch-App mit Live-Vorschau und Fernsteuerung.",
+      "averageUserRating": 4.33165,
+      "trackCensoredName": "NightCap Kamera",
+      "trackViewUrl": "https://apps.apple.com/de/app/nightcap-kamera/id754105884?uo=4",
+      "contentAdvisoryRating": "4+",
+      "bundleId": "com.interealtime.LightBoost",
+      "minimumOsVersion": "18.6",
+      "artistId": 1804158489,
+      "artistName": "RTD",
       "userRatingCount": 594,
       "country": "DEU"
     },
@@ -1303,11 +1303,11 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/e2/a6/e1e2a646-c4bd-b8aa-0d2e-f28e5c7bfef3/06_ipad_config-6.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/b4/cc/e5b4cc0a-81df-bd1b-c97d-0616ae63bd50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/b4/cc/e5b4cc0a-81df-bd1b-c97d-0616ae63bd50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/b4/cc/e5b4cc0a-81df-bd1b-c97d-0616ae63bd50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/gb/developer/rtd/id1804158489?uo=4",
       "isGameCenterEnabled": false,
+      "artistViewUrl": "https://apps.apple.com/gb/developer/rtd/id1804158489?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/b4/cc/e5b4cc0a-81df-bd1b-c97d-0616ae63bd50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/b4/cc/e5b4cc0a-81df-bd1b-c97d-0616ae63bd50/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
       "features": [
         "iosUniversal"
       ],
@@ -1448,11 +1448,8 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "userRatingCountForCurrentVersion": 860,
-      "averageUserRating": 4.36512,
-      "trackCensoredName": "NightCap Camera: Long Exposure",
-      "averageUserRatingForCurrentVersion": 4.36512,
       "sellerUrl": "https://nightcapcamera.com",
+      "averageUserRatingForCurrentVersion": 4.36512,
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -1469,24 +1466,26 @@
       ],
       "fileSizeBytes": "10586112",
       "formattedPrice": "£2.99",
-      "contentAdvisoryRating": "4+",
-      "trackViewUrl": "https://apps.apple.com/gb/app/nightcap-camera-long-exposure/id754105884?uo=4",
+      "userRatingCountForCurrentVersion": 860,
       "trackContentRating": "4+",
+      "releaseNotes": "10.2 adds support for iPhone Duo.\n\n- NightCap adapts to iPhone Duo open or closed, with a layout built for each.\n- Improved color at high ISO: shots taken with ISO Boost keep their natural color.\n- A more reliable focus system.\n- Improved performance with large photo libraries.\n- Other fixes and improvements.",
+      "trackCensoredName": "NightCap Camera: Long Exposure",
+      "trackViewUrl": "https://apps.apple.com/gb/app/nightcap-camera-long-exposure/id754105884?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.36512,
       "artistId": 1804158489,
-      "genres": [
-        "Photo & Video",
-        "Utilities"
-      ],
       "artistName": "RTD",
       "price": 2.99,
+      "genreIds": [
+        "6008",
+        "6002"
+      ],
+      "minimumOsVersion": "18.6",
       "primaryGenreName": "Photo & Video",
       "primaryGenreId": 6008,
-      "releaseDate": "2013-12-12T08:00:00Z",
-      "minimumOsVersion": "18.6",
       "sellerName": "RTD",
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-10-27T13:54:36Z",
-      "releaseNotes": "10.2 adds support for iPhone Duo.\n\n- NightCap adapts to iPhone Duo open or closed, with a layout built for each.\n- Improved color at high ISO: shots taken with ISO Boost keep their natural color.\n- A more reliable focus system.\n- Improved performance with large photo libraries.\n- Other fixes and improvements.",
       "version": "10.2",
       "wrapperType": "software",
       "currency": "GBP",
@@ -1494,9 +1493,10 @@
       "bundleId": "com.interealtime.LightBoost",
       "trackId": 754105884,
       "trackName": "NightCap Camera: Long Exposure",
-      "genreIds": [
-        "6008",
-        "6002"
+      "releaseDate": "2013-12-12T08:00:00Z",
+      "genres": [
+        "Photo & Video",
+        "Utilities"
       ],
       "userRatingCount": 860,
       "country": "GBR"

@@ -1,8 +1,8 @@
 {
   "id": "564730202",
-  "name": "Money Manager (Remove Ads)",
+  "name": "らくな家計簿 (広告除去)",
   "month": "202612",
-  "fetchedAt": "2026-12-01T20:00:04.090Z",
+  "fetchedAt": "2026-12-07T12:06:44.269Z",
   "storefronts": {
     "de": {
       "currency": "EUR",
@@ -35,6 +35,22 @@
         }
       ],
       "fetchedAt": "2026-12-01T20:00:04.089Z"
+    },
+    "jp": {
+      "currency": "JPY",
+      "items": [
+        {
+          "name": "1 Year Subscription",
+          "price": "¥2,300",
+          "amount": 2300
+        },
+        {
+          "name": "1 Month Subscription",
+          "price": "¥280",
+          "amount": 280
+        }
+      ],
+      "fetchedAt": "2026-12-07T12:06:44.265Z"
     }
   }
 }

@@ -2,13 +2,6 @@
   "resultCount": 2,
   "results": [
     {
-      "isGameCenterEnabled": false,
-      "artistViewUrl": "https://apps.apple.com/gb/developer/stefan-almqvist/id1896346636?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/28/10/5c2810c0-67db-bbb0-5731-7e36498fcb76/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/28/10/5c2810c0-67db-bbb0-5731-7e36498fcb76/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "iPhone6s-iPhone6s",
         "iPhone6sPlus-iPhone6sPlus",
@@ -129,7 +122,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "kind": "software",
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/e0/c5/87e0c53f-5251-e4e0-40b8-f8e922db399a/thumb_01.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/6a/14/5f6a1482-f6f0-7061-4284-2e552bb40929/thumb_02.png/320x480bb.jpg",
@@ -147,38 +140,20 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/37/a8/3337a8df-4879-6a6d-2c72-f1e61d83e9c1/ipad_03.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/28/10/5c2810c0-67db-bbb0-5731-7e36498fcb76/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/28/10/5c2810c0-67db-bbb0-5731-7e36498fcb76/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/28/10/5c2810c0-67db-bbb0-5731-7e36498fcb76/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/gb/developer/stefan-almqvist/id1896346636?uo=4",
+      "features": [
+        "iosUniversal"
+      ],
       "advisories": [],
-      "averageUserRating": 0,
-      "releaseNotes": "• The Elizabeth line in London: the whole line on the map, from Reading and Heathrow to Abbey Wood and Shenfield, and in AR wherever it runs underground.\n• Christmas trains! From 1 December to 6 January, every train in AR becomes a team of reindeer pulling Santa's sleigh, as long as the train and in its line's colour. Switch them on early, or off, on each city's start screen.\n• Disruptions on the map: closed stretches are greyed out, closed stations get a \"!\" you can tap, and a button lists every line that isn't running normally, in the operator's own words.\n• Station names on the map when you zoom in, and a station search.\n• Train dots show which way they're heading, even when standing, and a train's card lists its next stops with times.\n• Steadier AR: trains are placed once your position is accurate, corrections glide into place instead of jumping, and after a break AR finds where you are again.\n• The buttons stay in the same place on every screen.\n• Made for iPhone Duo: the buttons stand in the status bar's column on every screen, and ride mode keeps the train in the middle.\n• Each widget keeps its own city, clock and nearby station.\n• Cities update themselves: when a city's data changes, only the changed files download.\n• Permission prompts and the widget gallery follow your iPhone's language: English, French, Swedish or Japanese.\n• Fixes: Paris's closest-station list no longer shows a train twice, widgets find your location more reliably, and the locating card is translated in full.",
-      "trackCensoredName": "Subwhere AR",
-      "trackViewUrl": "https://apps.apple.com/gb/app/subwhere-ar/id6767013763?uo=4",
-      "contentAdvisoryRating": "4+",
-      "genres": [
-        "Travel",
-        "Entertainment"
-      ],
-      "price": 1.99,
-      "releaseDate": "2026-07-07T07:00:00Z",
-      "bundleId": "com.appland.subwhere",
-      "currentVersionReleaseDate": "2026-11-30T08:41:06Z",
-      "trackId": 6767013763,
+      "kind": "software",
       "trackName": "Subwhere AR",
-      "minimumOsVersion": "18.6",
-      "genreIds": [
-        "6003",
-        "6016"
-      ],
-      "primaryGenreName": "Travel",
-      "primaryGenreId": 6003,
-      "sellerName": "Stefan Almqvist",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "version": "2.0.1",
-      "wrapperType": "software",
-      "currency": "GBP",
-      "description": "Hold up your phone above ground in London, Paris, Stockholm or Tokyo and see the metro moving beneath your feet.\n\nSubwhere places the trains under the city in augmented reality. Tilt your phone toward the ground and watch them glide in real time through the tunnels below you. From anywhere, the live map shows them moving.\n\nFour cities in one app, all included: \n\n• London: all 11 Tube lines, from TfL's live arrival predictions \n• Paris: all 16 Métro lines, from Île-de-France Mobilités' real-time predictions \n• Stockholm: all seven T-bana lines, from SL's timetable and live delays \n• Tokyo: all 13 subway lines. Toei's four are live; Tokyo Metro publishes no live train positions, so its nine follow the timetable and are marked as scheduled\n• AR view: the trains through the ground, at their real length, car by car, in their line's colour \n• Track depths reconstructed station by station from published figures \n• Tap a train: line, destination, speed, depth and distance from you \n• Station signs high over every station near you, with platform depths, and track ribbons in each line's colour \n• Camera stabilisation for a steadier picture \n• Ride mode: follow a single train along its run \n• Live map of each city's whole network, from anywhere \n• Next departures from your nearest station, and Home Screen and Lock Screen widgets for it or a station you pin \n• In English, French, Swedish and Japanese \n• Each city downloads the first time you open it, so the app stays small\n\nAR works above ground, where your phone can recognize the buildings around you. Underground, switch to the live map.\n\nNo account, no ads, no tracking.\n\nStep outside, look down, and see the city move!\n\nSubwhere is made by Aesboe AB, an independent developer in Sweden.\n\nSubwhere is not an official app and isn't affiliated with or endorsed by the transport operators or data providers. Each city's data sources are listed in the app, under Data & Attribution behind the info button.",
+      "trackId": 6767013763,
       "sellerUrl": "https://www.aesboe.com",
-      "averageUserRatingForCurrentVersion": 0,
+      "averageUserRating": 0,
+      "trackCensoredName": "Subwhere AR",
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -186,11 +161,36 @@
         "SV"
       ],
       "fileSizeBytes": "11830272",
-      "formattedPrice": "£1.99",
+      "formattedPrice": "£3.99",
+      "contentAdvisoryRating": "4+",
       "userRatingCountForCurrentVersion": 0,
+      "trackViewUrl": "https://apps.apple.com/gb/app/subwhere-ar/id6767013763?uo=4",
       "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 0,
       "artistId": 1896346636,
       "artistName": "Stefan Almqvist",
+      "genres": [
+        "Travel",
+        "Entertainment"
+      ],
+      "price": 3.99,
+      "bundleId": "com.appland.subwhere",
+      "minimumOsVersion": "18.6",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "sellerName": "Stefan Almqvist",
+      "currentVersionReleaseDate": "2026-11-30T08:41:06Z",
+      "releaseNotes": "• The Elizabeth line in London: the whole line on the map, from Reading and Heathrow to Abbey Wood and Shenfield, and in AR wherever it runs underground.\n• Christmas trains! From 1 December to 6 January, every train in AR becomes a team of reindeer pulling Santa's sleigh, as long as the train and in its line's colour. Switch them on early, or off, on each city's start screen.\n• Disruptions on the map: closed stretches are greyed out, closed stations get a \"!\" you can tap, and a button lists every line that isn't running normally, in the operator's own words.\n• Station names on the map when you zoom in, and a station search.\n• Train dots show which way they're heading, even when standing, and a train's card lists its next stops with times.\n• Steadier AR: trains are placed once your position is accurate, corrections glide into place instead of jumping, and after a break AR finds where you are again.\n• The buttons stay in the same place on every screen.\n• Made for iPhone Duo: the buttons stand in the status bar's column on every screen, and ride mode keeps the train in the middle.\n• Each widget keeps its own city, clock and nearby station.\n• Cities update themselves: when a city's data changes, only the changed files download.\n• Permission prompts and the widget gallery follow your iPhone's language: English, French, Swedish or Japanese.\n• Fixes: Paris's closest-station list no longer shows a train twice, widgets find your location more reliably, and the locating card is translated in full.",
+      "releaseDate": "2026-07-07T07:00:00Z",
+      "primaryGenreName": "Travel",
+      "primaryGenreId": 6003,
+      "version": "2.0.1",
+      "wrapperType": "software",
+      "currency": "GBP",
+      "description": "Hold up your phone above ground in London, Paris, Stockholm or Tokyo and see the metro moving beneath your feet.\n\nSubwhere places the trains under the city in augmented reality. Tilt your phone toward the ground and watch them glide in real time through the tunnels below you. From anywhere, the live map shows them moving.\n\nFour cities in one app, all included: \n\n• London: all 11 Tube lines, from TfL's live arrival predictions \n• Paris: all 16 Métro lines, from Île-de-France Mobilités' real-time predictions \n• Stockholm: all seven T-bana lines, from SL's timetable and live delays \n• Tokyo: all 13 subway lines. Toei's four are live; Tokyo Metro publishes no live train positions, so its nine follow the timetable and are marked as scheduled\n• AR view: the trains through the ground, at their real length, car by car, in their line's colour \n• Track depths reconstructed station by station from published figures \n• Tap a train: line, destination, speed, depth and distance from you \n• Station signs high over every station near you, with platform depths, and track ribbons in each line's colour \n• Camera stabilisation for a steadier picture \n• Ride mode: follow a single train along its run \n• Live map of each city's whole network, from anywhere \n• Next departures from your nearest station, and Home Screen and Lock Screen widgets for it or a station you pin \n• In English, French, Swedish and Japanese \n• Each city downloads the first time you open it, so the app stays small\n\nAR works above ground, where your phone can recognize the buildings around you. Underground, switch to the live map.\n\nNo account, no ads, no tracking.\n\nStep outside, look down, and see the city move!\n\nSubwhere is made by Aesboe AB, an independent developer in Sweden.\n\nSubwhere is not an official app and isn't affiliated with or endorsed by the transport operators or data providers. Each city's data sources are listed in the app, under Data & Attribution behind the info button.",
+      "genreIds": [
+        "6003",
+        "6016"
+      ],
       "userRatingCount": 0,
       "country": "GBR"
     },

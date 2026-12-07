@@ -2,7 +2,7 @@
   "id": "1241909999",
   "name": "WorkOutDoors",
   "month": "202612",
-  "fetchedAt": "2026-12-01T19:46:58.916Z",
+  "fetchedAt": "2026-12-07T12:03:10.992Z",
   "storefronts": {
     "de": {
       "currency": "EUR",
@@ -33,11 +33,16 @@
           "amount": 22.99
         }
       ],
-      "fetchedAt": "2026-12-01T19:46:54.412Z"
+      "fetchedAt": "2026-12-07T12:03:08.016Z"
     },
     "fr": {
       "currency": "EUR",
       "items": [
+        {
+          "name": "Tip",
+          "price": "0,99 €",
+          "amount": 0.99
+        },
         {
           "name": "Generous Tip",
           "price": "1,99 €",
@@ -47,11 +52,6 @@
           "name": "Very Generous Tip",
           "price": "5,99 €",
           "amount": 5.99
-        },
-        {
-          "name": "Tip",
-          "price": "0,99 €",
-          "amount": 0.99
         },
         {
           "name": "Massive Tip",
@@ -64,7 +64,7 @@
           "amount": 22.99
         }
       ],
-      "fetchedAt": "2026-12-01T19:46:55.979Z"
+      "fetchedAt": "2026-12-07T12:03:09.553Z"
     },
     "gb": {
       "currency": "GBP",
@@ -126,7 +126,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-01T19:46:58.915Z"
+      "fetchedAt": "2026-12-07T12:03:10.991Z"
     }
   }
 }

@@ -2,8 +2,176 @@
   "id": "363590051",
   "name": "Netflix",
   "month": "202612",
-  "fetchedAt": "2026-12-01T19:37:05.705Z",
+  "fetchedAt": "2026-12-07T11:52:22.490Z",
   "storefronts": {
+    "de": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Netflix Standard",
+          "price": "15,99 €",
+          "amount": 15.99
+        },
+        {
+          "name": "Netflix Premium",
+          "price": "21,99 €",
+          "amount": 21.99
+        },
+        {
+          "name": "2 Geräte gleichzeitig",
+          "price": "15,99 €",
+          "amount": 15.99
+        },
+        {
+          "name": "Netflix 2 Screens - Unlimited Streaming",
+          "price": "15,99 €",
+          "amount": 15.99
+        },
+        {
+          "name": "Netflix 2 Geräte – Unbegrenztes Streaming",
+          "price": "15,99 €",
+          "amount": 15.99
+        },
+        {
+          "name": "Netflix 4 Geräte – Unbegrenztes Streaming",
+          "price": "21,99 €",
+          "amount": 21.99
+        },
+        {
+          "name": "Netflix 2 Geräte – Unbegrenztes Streaming",
+          "price": "15,99 €",
+          "amount": 15.99
+        },
+        {
+          "name": "Netflix 4 Screens - Unlimited Streaming",
+          "price": "21,99 €",
+          "amount": 21.99
+        },
+        {
+          "name": "Netflix 4 Geräte – Unbegrenztes Streaming",
+          "price": "21,99 €",
+          "amount": 21.99
+        },
+        {
+          "name": "4 Geräte gleichzeitig",
+          "price": "21,99 €",
+          "amount": 21.99
+        }
+      ],
+      "fetchedAt": "2026-12-07T11:52:16.371Z"
+    },
+    "fr": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Netflix Standard",
+          "price": "14,99 €",
+          "amount": 14.99
+        },
+        {
+          "name": "Netflix Premium",
+          "price": "21,99 €",
+          "amount": 21.99
+        },
+        {
+          "name": "2 écrans à la fois",
+          "price": "14,99 €",
+          "amount": 14.99
+        },
+        {
+          "name": "Netflix 2 écrans - Streaming illimité",
+          "price": "14,99 €",
+          "amount": 14.99
+        },
+        {
+          "name": "Netflix 2 écrans - Streaming illimité",
+          "price": "14,99 €",
+          "amount": 14.99
+        },
+        {
+          "name": "Netflix 4 écrans - Streaming illimité",
+          "price": "21,99 €",
+          "amount": 21.99
+        },
+        {
+          "name": "Netflix 2 écrans - Diffusion illimitée",
+          "price": "14,99 €",
+          "amount": 14.99
+        },
+        {
+          "name": "Netflix 4 écrans - Streaming illimité",
+          "price": "21,99 €",
+          "amount": 21.99
+        },
+        {
+          "name": "Netflix 4 écrans - Diffusion illimitée",
+          "price": "21,99 €",
+          "amount": 21.99
+        },
+        {
+          "name": "4 écrans à la fois",
+          "price": "21,99 €",
+          "amount": 21.99
+        }
+      ],
+      "fetchedAt": "2026-12-07T11:52:18.200Z"
+    },
+    "gb": {
+      "currency": "GBP",
+      "items": [
+        {
+          "name": "Netflix",
+          "price": "£13.99",
+          "amount": 13.99
+        },
+        {
+          "name": "Netflix 2S Plan",
+          "price": "£13.99",
+          "amount": 13.99
+        },
+        {
+          "name": "Netflix Standard",
+          "price": "£13.99",
+          "amount": 13.99
+        },
+        {
+          "name": "Netflix Premium",
+          "price": "£20.99",
+          "amount": 20.99
+        },
+        {
+          "name": "Netflix 2 Screens - Unlimited Streaming",
+          "price": "£13.99",
+          "amount": 13.99
+        },
+        {
+          "name": "Netflix 4 Screens - Unlimited Streaming",
+          "price": "£20.99",
+          "amount": 20.99
+        },
+        {
+          "name": "Netflix 2 Screens - Unlimited Streaming",
+          "price": "£13.99",
+          "amount": 13.99
+        },
+        {
+          "name": "Netflix 4S Plan",
+          "price": "£20.99",
+          "amount": 20.99
+        },
+        {
+          "name": "Netflix 2 Screens - Unlimited Streaming",
+          "price": "£13.99",
+          "amount": 13.99
+        },
+        {
+          "name": "Netflix 4 Screens - Unlimited Streaming",
+          "price": "£20.99",
+          "amount": 20.99
+        }
+      ],
+      "fetchedAt": "2026-12-07T11:52:19.428Z"
+    },
     "jp": {
       "currency": "JPY",
       "items": [
@@ -58,7 +226,7 @@
           "amount": 1190
         }
       ],
-      "fetchedAt": "2026-12-01T19:37:04.789Z"
+      "fetchedAt": "2026-12-07T11:52:20.874Z"
     },
     "us": {
       "currency": "USD",
@@ -114,7 +282,7 @@
           "amount": 26.99
         }
       ],
-      "fetchedAt": "2026-12-01T19:37:05.704Z"
+      "fetchedAt": "2026-12-07T11:52:22.490Z"
     }
   }
 }

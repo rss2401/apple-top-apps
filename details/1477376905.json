@@ -2,7 +2,18 @@
   "resultCount": 1,
   "results": [
     {
+      "appletvScreenshotUrls": [],
       "isGameCenterEnabled": false,
+      "artistViewUrl": "https://apps.apple.com/us/developer/github/id429758986?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/f2/72/16f272fc-409b-b52b-f788-a85bb36869b4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/f2/72/16f272fc-409b-b52b-f788-a85bb36869b4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/9e/a1/929ea175-59d3-936f-bcf4-d29bf883d636/iPad_Pro_13-inch__U0028M4_U0029-0-Home.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/04/db/4904db96-a31d-02a5-cd54-d288e2e9d285/iPad_Pro_13-inch__U0028M4_U0029-1-Inbox.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/8c/a0/1f8ca0cc-e4c0-ad94-d597-8784e2b19d2f/iPad_Pro_13-inch__U0028M4_U0029-2-PullRequest.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/d6/53/a5d653b0-6751-8162-938f-c1b0b9e491a7/iPad_Pro_13-inch__U0028M4_U0029-3-FilesChanged.png/360x480bb.jpg"
+      ],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/f2/72/16f272fc-409b-b52b-f788-a85bb36869b4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -139,58 +150,15 @@
       ],
       "advisories": [],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/7f/b9/897fb905-77c5-838d-e684-e5c155cf6191/iPhone_17_Pro_Max-0-Home.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/6d/bf/5d6dbf80-c92a-da4f-68f1-cc38d333226c/iPhone_17_Pro_Max-1-Inbox.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/0d/7c/0a0d7c22-a8ea-467e-108c-b89d42d9534d/iPhone_17_Pro_Max-2-PullRequest.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/2a/f0/f22af0c8-52c5-9170-fc66-4683c6237ad2/iPhone_17_Pro_Max-3-FilesChanged.png/320x480bb.jpg"
       ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/9e/a1/929ea175-59d3-936f-bcf4-d29bf883d636/iPad_Pro_13-inch__U0028M4_U0029-0-Home.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/04/db/4904db96-a31d-02a5-cd54-d288e2e9d285/iPad_Pro_13-inch__U0028M4_U0029-1-Inbox.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/8c/a0/1f8ca0cc-e4c0-ad94-d597-8784e2b19d2f/iPad_Pro_13-inch__U0028M4_U0029-2-PullRequest.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/d6/53/a5d653b0-6751-8162-938f-c1b0b9e491a7/iPad_Pro_13-inch__U0028M4_U0029-3-FilesChanged.png/360x480bb.jpg"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/f1/e8/72f1e84f-6be8-b7d8-907e-66884841a5a5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "artistViewUrl": "https://apps.apple.com/us/developer/github/id429758986?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/f1/e8/72f1e84f-6be8-b7d8-907e-66884841a5a5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/f1/e8/72f1e84f-6be8-b7d8-907e-66884841a5a5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "artistId": 429758986,
-      "artistName": "GitHub",
-      "genres": [
-        "Developer Tools",
-        "Productivity"
-      ],
-      "price": 0,
-      "trackId": 1477376905,
-      "trackName": "GitHub",
-      "releaseDate": "2020-03-17T07:00:00Z",
-      "primaryGenreName": "Developer Tools",
-      "primaryGenreId": 6026,
-      "sellerName": "GitHub",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "genreIds": [
-        "6026",
-        "6007"
-      ],
-      "minimumOsVersion": "17.0",
-      "currentVersionReleaseDate": "2026-11-30T18:32:19Z",
-      "releaseNotes": "What's new:\n\n- Choose a model and its reasoning effort from a single picker in Copilot sessions.\n- Keep your model choice in sync with your other Copilot clients before you send a message.\n- Reset your Copilot home feed filters to their defaults with one tap.\n\nBug fixes:\n\n- Menus for issues, discussions, comments, and code show the right icons.",
-      "version": "1.286.0",
-      "wrapperType": "software",
-      "currency": "USD",
-      "description": "There’s a lot you can do on GitHub that doesn’t require a complex development environment – like sharing feedback on a design discussion, or reviewing a few lines of code. GitHub for iOS lets you move work forward wherever you are. Stay in touch with your team, triage issues, and even merge, right from the app. We’re making these tasks easy for you to perform, no matter where you work, with a beautifully native experience.\n\nYou can use GitHub for iOS to:\n\n• Browse your latest notifications\n• Read, react, and reply to Issues and Pull Requests\n• Review and merge Pull Requests\n• Organize Issues with labels, assignees, projects, and more\n• Browse your files and code\n• Discover new and trending repositories\n\n———\n\nTerms of Service: https://docs.github.com/en/github/site-policy/github-terms-of-service\nPrivacy Policy: https://docs.github.com/en/github/site-policy/github-privacy-statement",
-      "sellerUrl": "http://github.com/mobile",
-      "bundleId": "com.github.stormbreaker.prod",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.8324,
-      "trackCensoredName": "GitHub",
-      "trackViewUrl": "https://apps.apple.com/us/app/github/id1477376905?uo=4",
-      "averageUserRatingForCurrentVersion": 4.8324,
       "languageCodesISO2A": [
         "EN",
         "DE",
@@ -200,11 +168,43 @@
         "ZH",
         "ES"
       ],
-      "fileSizeBytes": "188971008",
+      "fileSizeBytes": "189870080",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 40787,
+      "userRatingCountForCurrentVersion": 41102,
       "trackContentRating": "4+",
-      "userRatingCount": 40787,
+      "contentAdvisoryRating": "4+",
+      "trackCensoredName": "GitHub",
+      "trackViewUrl": "https://apps.apple.com/us/app/github/id1477376905?uo=4",
+      "averageUserRating": 4.83295,
+      "price": 0,
+      "artistId": 429758986,
+      "artistName": "GitHub",
+      "sellerUrl": "http://github.com/mobile",
+      "trackId": 1477376905,
+      "trackName": "GitHub",
+      "bundleId": "com.github.stormbreaker.prod",
+      "minimumOsVersion": "17.0",
+      "genreIds": [
+        "6026",
+        "6007"
+      ],
+      "primaryGenreName": "Developer Tools",
+      "primaryGenreId": 6026,
+      "sellerName": "GitHub",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-12-03T17:34:17Z",
+      "releaseNotes": "What's new:\n\n• On iPhone Duo, select notifications while keeping the Inbox list in view and mark as done within reach.\n\nBug fixes:\n\n• Stay on the same screen after signing in with single sign-on.\n• GitHub Projects created by deleted accounts appear in project lists and open correctly.\n• Pull request links show the single sign-on screen instead of loading indefinitely when sign-in is required.",
+      "version": "1.287.0",
+      "wrapperType": "software",
+      "currency": "USD",
+      "description": "There’s a lot you can do on GitHub that doesn’t require a complex development environment – like sharing feedback on a design discussion, or reviewing a few lines of code. GitHub for iOS lets you move work forward wherever you are. Stay in touch with your team, triage issues, and even merge, right from the app. We’re making these tasks easy for you to perform, no matter where you work, with a beautifully native experience.\n\nYou can use GitHub for iOS to:\n\n• Browse your latest notifications\n• Read, react, and reply to Issues and Pull Requests\n• Review and merge Pull Requests\n• Organize Issues with labels, assignees, projects, and more\n• Browse your files and code\n• Discover new and trending repositories\n\n———\n\nTerms of Service: https://docs.github.com/en/github/site-policy/github-terms-of-service\nPrivacy Policy: https://docs.github.com/en/github/site-policy/github-privacy-statement",
+      "averageUserRatingForCurrentVersion": 4.83295,
+      "releaseDate": "2020-03-17T07:00:00Z",
+      "genres": [
+        "Developer Tools",
+        "Productivity"
+      ],
+      "userRatingCount": 41102,
       "country": "USA"
     }
   ]

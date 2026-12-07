@@ -2,8 +2,120 @@
   "id": "6793744610",
   "name": "2AM CAM",
   "month": "202612",
-  "fetchedAt": "2026-12-01T19:57:48.904Z",
+  "fetchedAt": "2026-12-07T12:15:01.589Z",
   "storefronts": {
+    "de": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "64 GB · Monthly",
+          "price": "1,99 €",
+          "amount": 1.99
+        },
+        {
+          "name": "64 GB · Annual",
+          "price": "22,99 €",
+          "amount": 22.99
+        },
+        {
+          "name": "128 GB · Monthly",
+          "price": "2,99 €",
+          "amount": 2.99
+        },
+        {
+          "name": "512 GB · Annual",
+          "price": "99,99 €",
+          "amount": 99.99
+        },
+        {
+          "name": "256 GB · Annual",
+          "price": "59,99 €",
+          "amount": 59.99
+        },
+        {
+          "name": "128 GB · Annual",
+          "price": "34,99 €",
+          "amount": 34.99
+        },
+        {
+          "name": "256 GB · Monthly",
+          "price": "5,99 €",
+          "amount": 5.99
+        },
+        {
+          "name": "512 GB · Monthly",
+          "price": "9,99 €",
+          "amount": 9.99
+        },
+        {
+          "name": "1 TB · Annual",
+          "price": "179,99 €",
+          "amount": 179.99
+        },
+        {
+          "name": "1 TB · Monthly",
+          "price": "17,99 €",
+          "amount": 17.99
+        }
+      ],
+      "fetchedAt": "2026-12-07T12:14:57.086Z"
+    },
+    "fr": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "64 GB · Monthly",
+          "price": "1,99 €",
+          "amount": 1.99
+        },
+        {
+          "name": "64 GB · Annual",
+          "price": "22,99 €",
+          "amount": 22.99
+        },
+        {
+          "name": "128 GB · Monthly",
+          "price": "2,99 €",
+          "amount": 2.99
+        },
+        {
+          "name": "512 GB · Annual",
+          "price": "99,99 €",
+          "amount": 99.99
+        },
+        {
+          "name": "256 GB · Annual",
+          "price": "59,99 €",
+          "amount": 59.99
+        },
+        {
+          "name": "128 GB · Annual",
+          "price": "34,99 €",
+          "amount": 34.99
+        },
+        {
+          "name": "256 GB · Monthly",
+          "price": "5,99 €",
+          "amount": 5.99
+        },
+        {
+          "name": "512 GB · Monthly",
+          "price": "9,99 €",
+          "amount": 9.99
+        },
+        {
+          "name": "1 TB · Annual",
+          "price": "179,99 €",
+          "amount": 179.99
+        },
+        {
+          "name": "1 TB · Monthly",
+          "price": "17,99 €",
+          "amount": 17.99
+        }
+      ],
+      "fetchedAt": "2026-12-07T12:14:58.605Z"
+    },
     "gb": {
       "currency": "GBP",
       "items": [
@@ -58,7 +170,7 @@
           "amount": 14.99
         }
       ],
-      "fetchedAt": "2026-12-01T19:57:47.732Z"
+      "fetchedAt": "2026-12-07T12:15:00.055Z"
     },
     "us": {
       "currency": "USD",
@@ -74,14 +186,19 @@
           "amount": 2.99
         },
         {
-          "name": "512 GB · Monthly",
-          "price": "$8.99",
-          "amount": 8.99
-        },
-        {
           "name": "64 GB · Annual",
           "price": "$19.99",
           "amount": 19.99
+        },
+        {
+          "name": "1 TB · Monthly",
+          "price": "$14.99",
+          "amount": 14.99
+        },
+        {
+          "name": "512 GB · Monthly",
+          "price": "$8.99",
+          "amount": 8.99
         },
         {
           "name": "256 GB · Monthly",
@@ -92,11 +209,6 @@
           "name": "128 GB · Annual",
           "price": "$29.99",
           "amount": 29.99
-        },
-        {
-          "name": "1 TB · Monthly",
-          "price": "$14.99",
-          "amount": 14.99
         },
         {
           "name": "256 GB · Annual",
@@ -114,7 +226,7 @@
           "amount": 149.99
         }
       ],
-      "fetchedAt": "2026-12-01T19:57:48.904Z"
+      "fetchedAt": "2026-12-07T12:15:01.588Z"
     }
   }
 }

@@ -237,6 +237,7 @@
       "features": [
         "iosUniversal"
       ],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -371,7 +372,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/ee/3e/94ee3e83-ef1f-594c-f960-ae149aa309c7/a3bee918-7c60-47ec-8647-408f34c61af5_GTV_iOS_5.5__1242x2208_Screen_1.png/392x696bb.png",
@@ -390,35 +390,28 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/68/c3/6c68c3d5-2151-af9a-f08b-0ed76ed210ad/logo_google_tv_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-0-0-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/68/c3/6c68c3d5-2151-af9a-f08b-0ed76ed210ad/logo_google_tv_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-0-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/us/developer/google/id281956209?uo=4",
-      "artistId": 281956209,
-      "artistName": "Google",
-      "genres": [
-        "Entertainment",
-        "Photo & Video"
-      ],
-      "price": 0,
-      "minimumOsVersion": "17.0",
-      "releaseNotes": "* Bug fixes and performance improvements",
-      "trackId": 746894884,
-      "trackName": "Google TV: Watch Movies & TV",
       "genreIds": [
         "6016",
         "6008"
       ],
-      "releaseDate": "2014-01-15T21:29:12Z",
+      "artistId": 281956209,
+      "artistName": "Google",
+      "minimumOsVersion": "17.0",
       "primaryGenreName": "Entertainment",
       "primaryGenreId": 6016,
-      "sellerName": "Google LLC",
-      "isVppDeviceBasedLicensingEnabled": true,
+      "bundleId": "com.google.Movies",
       "currentVersionReleaseDate": "2026-06-12T07:51:46Z",
+      "releaseDate": "2014-01-15T21:29:12Z",
+      "trackId": 746894884,
+      "trackName": "Google TV: Watch Movies & TV",
+      "releaseNotes": "* Bug fixes and performance improvements",
       "version": "3.33.00001",
       "wrapperType": "software",
       "currency": "USD",
       "description": "The Google TV app, previously Play Movies & TV, makes it easy to find and enjoy the entertainment you love from across your apps, all in one place. With Google TV, you'll be able to:\n\nFind what to watch next\nBrowse movies and TV episodes from across your streaming apps, all in one place and organized into topics and genres. Discover new things with recommendations based on what you love and what’s trending across the services you already have access to. Search for titles to see which apps are streaming them.\n\nCreate a list for all your discoveries\nAdd interesting shows and movies to your Watchlist to keep track of your new discoveries and view them later. The Watchlist is shared across your devices, so you can even add to your Watchlist from your TV or phone and laptop through Search on any browser.\n\nTake your favorites on-the-go\nYour recommendations, Library and Watchlist go with you wherever you go, whether it is out the front door or just to the other room. Start streaming right on your mobile device, or download your previously purchased entertainment from your Library to watch when you're not connected.\n\nUse your phone as your Google TV / Android TV remote\nWith a remote built right into the app, you can find something great to watch even when the couch has eaten your remote. And you can use your phone’s keyboard to quickly type complicated passwords, movie names or search terms on your Google TV or other Android TV OS device\n\nLearn more about Google TV: https://tv.google",
-      "averageUserRatingForCurrentVersion": 4.29112,
-      "bundleId": "com.google.Movies",
       "sellerUrl": "https://tv.google",
-      "averageUserRating": 4.29112,
+      "averageUserRatingForCurrentVersion": 4.28845,
+      "averageUserRating": 4.28845,
       "trackCensoredName": "Google TV: Watch Movies & TV",
       "languageCodesISO2A": [
         "AF",
@@ -463,10 +456,17 @@
       "fileSizeBytes": "73864192",
       "formattedPrice": "Free",
       "contentAdvisoryRating": "12+",
-      "userRatingCountForCurrentVersion": 4912,
+      "userRatingCountForCurrentVersion": 4916,
       "trackViewUrl": "https://apps.apple.com/us/app/google-tv-watch-movies-tv/id746894884?uo=4",
       "trackContentRating": "12+",
-      "userRatingCount": 4912,
+      "sellerName": "Google LLC",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "price": 0,
+      "genres": [
+        "Entertainment",
+        "Photo & Video"
+      ],
+      "userRatingCount": 4916,
       "country": "USA"
     }
   ]
