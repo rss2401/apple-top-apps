@@ -2,7 +2,7 @@
   "id": "6767085653",
   "name": "Grok Build",
   "month": "202612",
-  "fetchedAt": "2026-12-07T12:23:36.777Z",
+  "fetchedAt": "2026-12-07T14:21:50.246Z",
   "storefronts": {
     "ae": {
       "currency": "AED",
@@ -18,14 +18,14 @@
           "amount": 119.99
         },
         {
-          "name": "Ultra",
-          "price": "AED 999.99",
-          "amount": 999.99
-        },
-        {
           "name": "Pro+",
           "price": "AED 299.99",
           "amount": 299.99
+        },
+        {
+          "name": "Ultra",
+          "price": "AED 999.99",
+          "amount": 999.99
         },
         {
           "name": "X Super",
@@ -48,7 +48,7 @@
           "amount": 1199.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:09:56.937Z"
+      "fetchedAt": "2026-12-07T14:17:29.791Z"
     },
     "af": {
       "currency": "USD",
@@ -94,7 +94,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:09:58.360Z"
+      "fetchedAt": "2026-12-07T14:17:31.064Z"
     },
     "ag": {
       "currency": "USD",
@@ -140,7 +140,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:09:59.928Z"
+      "fetchedAt": "2026-12-07T14:17:32.733Z"
     },
     "ai": {
       "currency": "USD",
@@ -186,7 +186,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:01.376Z"
+      "fetchedAt": "2026-12-07T14:17:34.150Z"
     },
     "al": {
       "currency": "USD",
@@ -232,11 +232,21 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:03.014Z"
+      "fetchedAt": "2026-12-07T14:17:35.676Z"
     },
     "am": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Ultra",
+          "price": "USD 299.99",
+          "amount": 299.99
+        },
+        {
+          "name": "Pro+",
+          "price": "USD 99.99",
+          "amount": 99.99
+        },
         {
           "name": "X Premium",
           "price": "USD 40.00",
@@ -246,11 +256,6 @@
           "name": "Pro",
           "price": "USD 29.99",
           "amount": 29.99
-        },
-        {
-          "name": "Pro+",
-          "price": "USD 99.99",
-          "amount": 99.99
         },
         {
           "name": "Advanced Commerce",
@@ -271,14 +276,9 @@
           "name": "X Ultra",
           "price": "USD 259.99",
           "amount": 259.99
-        },
-        {
-          "name": "Ultra",
-          "price": "USD 299.99",
-          "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:04.383Z"
+      "fetchedAt": "2026-12-07T14:17:37.262Z"
     },
     "ao": {
       "currency": "USD",
@@ -324,30 +324,35 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:05.870Z"
+      "fetchedAt": "2026-12-07T14:17:39.339Z"
     },
     "ar": {
       "currency": "USD",
       "items": [
-        {
-          "name": "Pro",
-          "price": "USD 25.99",
-          "amount": 25.99
-        },
         {
           "name": "X Premium",
           "price": "USD 30.00",
           "amount": 30
         },
         {
-          "name": "X Ultra",
-          "price": "USD 259.99",
-          "amount": 259.99
+          "name": "Pro",
+          "price": "USD 25.99",
+          "amount": 25.99
+        },
+        {
+          "name": "X Super",
+          "price": "USD 129.99",
+          "amount": 129.99
         },
         {
           "name": "Pro+",
           "price": "USD 77.99",
           "amount": 77.99
+        },
+        {
+          "name": "X Ultra",
+          "price": "USD 259.99",
+          "amount": 259.99
         },
         {
           "name": "Ultra",
@@ -363,37 +368,32 @@
           "name": "X Premium",
           "price": "USD 300.00",
           "amount": 300
-        },
-        {
-          "name": "X Super",
-          "price": "USD 129.99",
-          "amount": 129.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:07.392Z"
+      "fetchedAt": "2026-12-07T14:17:40.077Z"
     },
     "at": {
       "currency": "EUR",
       "items": [
-        {
-          "name": "X Premium",
-          "price": "35,00 €",
-          "amount": 35
-        },
         {
           "name": "Pro",
           "price": "29,99 €",
           "amount": 29.99
         },
         {
-          "name": "Pro+",
-          "price": "89,99 €",
-          "amount": 89.99
-        },
-        {
           "name": "Ultra",
           "price": "299,99 €",
           "amount": 299.99
+        },
+        {
+          "name": "X Premium",
+          "price": "35,00 €",
+          "amount": 35
+        },
+        {
+          "name": "Pro+",
+          "price": "89,99 €",
+          "amount": 89.99
         },
         {
           "name": "X Super",
@@ -416,7 +416,7 @@
           "amount": 219.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:08.956Z"
+      "fetchedAt": "2026-12-07T14:17:41.699Z"
     },
     "au": {
       "currency": "AUD",
@@ -442,14 +442,14 @@
           "amount": 399.99
         },
         {
-          "name": "X Ultra",
-          "price": "$359.99",
-          "amount": 359.99
-        },
-        {
           "name": "X Super",
           "price": "$179.99",
           "amount": 179.99
+        },
+        {
+          "name": "X Ultra",
+          "price": "$359.99",
+          "amount": 359.99
         },
         {
           "name": "Advanced Commerce",
@@ -462,20 +462,20 @@
           "amount": 519.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:10.407Z"
+      "fetchedAt": "2026-12-07T14:17:43.441Z"
     },
     "az": {
       "currency": "USD",
       "items": [
         {
-          "name": "X Premium",
-          "price": "USD 35.00",
-          "amount": 35
-        },
-        {
           "name": "Pro",
           "price": "USD 29.99",
           "amount": 29.99
+        },
+        {
+          "name": "X Premium",
+          "price": "USD 35.00",
+          "amount": 35
         },
         {
           "name": "Advanced Commerce",
@@ -508,7 +508,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:11.909Z"
+      "fetchedAt": "2026-12-07T14:17:44.817Z"
     },
     "ba": {
       "currency": "EUR",
@@ -554,7 +554,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:13.430Z"
+      "fetchedAt": "2026-12-07T14:17:46.494Z"
     },
     "bb": {
       "currency": "USD",
@@ -600,7 +600,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:14.902Z"
+      "fetchedAt": "2026-12-07T14:17:47.823Z"
     },
     "be": {
       "currency": "EUR",
@@ -621,6 +621,11 @@
           "amount": 89.99
         },
         {
+          "name": "X Super",
+          "price": "114,99 €",
+          "amount": 114.99
+        },
+        {
           "name": "X Ultra",
           "price": "219,99 €",
           "amount": 219.99
@@ -639,14 +644,9 @@
           "name": "X Premium",
           "price": "349,00 €",
           "amount": 349
-        },
-        {
-          "name": "X Super",
-          "price": "114,99 €",
-          "amount": 114.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:16.560Z"
+      "fetchedAt": "2026-12-07T14:17:49.271Z"
     },
     "bf": {
       "currency": "USD",
@@ -692,7 +692,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:17.894Z"
+      "fetchedAt": "2026-12-07T14:17:50.720Z"
     },
     "bg": {
       "currency": "EUR",
@@ -738,7 +738,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:19.454Z"
+      "fetchedAt": "2026-12-07T14:17:52.562Z"
     },
     "bh": {
       "currency": "USD",
@@ -784,7 +784,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:20.944Z"
+      "fetchedAt": "2026-12-07T14:17:53.681Z"
     },
     "bj": {
       "currency": "USD",
@@ -830,7 +830,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:22.445Z"
+      "fetchedAt": "2026-12-07T14:17:55.216Z"
     },
     "bm": {
       "currency": "USD",
@@ -876,7 +876,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:23.903Z"
+      "fetchedAt": "2026-12-07T14:17:56.737Z"
     },
     "bn": {
       "currency": "USD",
@@ -922,7 +922,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:25.534Z"
+      "fetchedAt": "2026-12-07T14:17:58.472Z"
     },
     "bo": {
       "currency": "USD",
@@ -968,7 +968,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:26.889Z"
+      "fetchedAt": "2026-12-07T14:17:59.868Z"
     },
     "br": {
       "currency": "BRL",
@@ -984,11 +984,6 @@
           "amount": 179.9
         },
         {
-          "name": "X Super",
-          "price": "R$ 669,90",
-          "amount": 669.9
-        },
-        {
           "name": "X Ultra",
           "price": "R$ 1.299,90",
           "amount": 1299.9
@@ -999,6 +994,16 @@
           "amount": 499.9
         },
         {
+          "name": "X Super",
+          "price": "R$ 669,90",
+          "amount": 669.9
+        },
+        {
+          "name": "X Premium",
+          "price": "R$ 1.699,00",
+          "amount": 1699
+        },
+        {
           "name": "Ultra",
           "price": "R$ 1.799,90",
           "amount": 1799.9
@@ -1007,14 +1012,9 @@
           "name": "Advanced Commerce",
           "price": "R$ 6,90",
           "amount": 6.9
-        },
-        {
-          "name": "X Premium",
-          "price": "R$ 1.699,00",
-          "amount": 1699
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:28.425Z"
+      "fetchedAt": "2026-12-07T14:18:01.111Z"
     },
     "bs": {
       "currency": "USD",
@@ -1060,7 +1060,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:29.913Z"
+      "fetchedAt": "2026-12-07T14:18:03.163Z"
     },
     "bt": {
       "currency": "USD",
@@ -1106,7 +1106,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:31.385Z"
+      "fetchedAt": "2026-12-07T14:18:05.212Z"
     },
     "bw": {
       "currency": "USD",
@@ -1152,7 +1152,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:32.878Z"
+      "fetchedAt": "2026-12-07T14:18:06.108Z"
     },
     "by": {
       "currency": "USD",
@@ -1198,7 +1198,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:34.402Z"
+      "fetchedAt": "2026-12-07T14:18:07.480Z"
     },
     "bz": {
       "currency": "USD",
@@ -1244,7 +1244,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:35.895Z"
+      "fetchedAt": "2026-12-07T14:18:08.811Z"
     },
     "ca": {
       "currency": "CAD",
@@ -1290,7 +1290,7 @@
           "amount": 419.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:37.385Z"
+      "fetchedAt": "2026-12-07T14:18:10.396Z"
     },
     "cd": {
       "currency": "USD",
@@ -1336,7 +1336,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:38.865Z"
+      "fetchedAt": "2026-12-07T14:18:12.118Z"
     },
     "cg": {
       "currency": "USD",
@@ -1382,25 +1382,30 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:40.412Z"
+      "fetchedAt": "2026-12-07T14:18:13.332Z"
     },
     "ch": {
       "currency": "CHF",
       "items": [
-        {
-          "name": "X Premium",
-          "price": "CHF 30.00",
-          "amount": 30
-        },
         {
           "name": "Pro",
           "price": "CHF 22.00",
           "amount": 22
         },
         {
+          "name": "X Premium",
+          "price": "CHF 30.00",
+          "amount": 30
+        },
+        {
           "name": "Pro+",
           "price": "CHF 70.00",
           "amount": 70
+        },
+        {
+          "name": "X Ultra",
+          "price": "CHF 215.00",
+          "amount": 215
         },
         {
           "name": "X Super",
@@ -1421,14 +1426,9 @@
           "name": "X Premium",
           "price": "CHF 300.00",
           "amount": 300
-        },
-        {
-          "name": "X Ultra",
-          "price": "CHF 215.00",
-          "amount": 215
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:41.905Z"
+      "fetchedAt": "2026-12-07T14:18:16.118Z"
     },
     "ci": {
       "currency": "USD",
@@ -1474,7 +1474,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:43.420Z"
+      "fetchedAt": "2026-12-07T14:18:16.997Z"
     },
     "cl": {
       "currency": "CLP",
@@ -1485,14 +1485,14 @@
           "amount": 34990
         },
         {
-          "name": "Pro+",
-          "price": "$79.990",
-          "amount": 79990
-        },
-        {
           "name": "Pro",
           "price": "$29.990",
           "amount": 29990
+        },
+        {
+          "name": "Pro+",
+          "price": "$79.990",
+          "amount": 79990
         },
         {
           "name": "Advanced Commerce",
@@ -1520,20 +1520,20 @@
           "amount": 299990
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:44.885Z"
+      "fetchedAt": "2026-12-07T14:18:18.415Z"
     },
     "cm": {
       "currency": "USD",
       "items": [
         {
-          "name": "Pro",
-          "price": "29,99 $US",
-          "amount": 29.99
-        },
-        {
           "name": "X Premium",
           "price": "40,00 $US",
           "amount": 40
+        },
+        {
+          "name": "Pro",
+          "price": "29,99 $US",
+          "amount": 29.99
         },
         {
           "name": "Pro+",
@@ -1566,7 +1566,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:46.432Z"
+      "fetchedAt": "2026-12-07T14:18:19.996Z"
     },
     "cn": {
       "available": false,
@@ -1576,14 +1576,14 @@
       "currency": "COP",
       "items": [
         {
-          "name": "Pro",
-          "price": "$ 119.900,00",
-          "amount": 119900
-        },
-        {
           "name": "X Premium",
           "price": "$ 129.900,00",
           "amount": 129900
+        },
+        {
+          "name": "Pro",
+          "price": "$ 119.900,00",
+          "amount": 119900
         },
         {
           "name": "Advanced Commerce",
@@ -1616,7 +1616,7 @@
           "amount": 1199900
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:49.406Z"
+      "fetchedAt": "2026-12-07T14:18:21.554Z"
     },
     "cr": {
       "currency": "USD",
@@ -1662,7 +1662,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:50.910Z"
+      "fetchedAt": "2026-12-07T14:18:23.061Z"
     },
     "cv": {
       "currency": "USD",
@@ -1708,7 +1708,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:52.511Z"
+      "fetchedAt": "2026-12-07T14:18:24.366Z"
     },
     "cy": {
       "currency": "EUR",
@@ -1754,7 +1754,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:53.871Z"
+      "fetchedAt": "2026-12-07T14:18:25.977Z"
     },
     "cz": {
       "currency": "CZK",
@@ -1800,7 +1800,7 @@
           "amount": 6990
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:55.394Z"
+      "fetchedAt": "2026-12-07T14:18:27.546Z"
     },
     "de": {
       "currency": "EUR",
@@ -1816,24 +1816,24 @@
           "amount": 35
         },
         {
-          "name": "X Super",
-          "price": "114,99 €",
-          "amount": 114.99
-        },
-        {
           "name": "Pro+",
           "price": "89,99 €",
           "amount": 89.99
         },
         {
-          "name": "X Premium",
-          "price": "349,00 €",
-          "amount": 349
+          "name": "X Super",
+          "price": "114,99 €",
+          "amount": 114.99
         },
         {
           "name": "Ultra",
           "price": "299,99 €",
           "amount": 299.99
+        },
+        {
+          "name": "X Premium",
+          "price": "349,00 €",
+          "amount": 349
         },
         {
           "name": "X Ultra",
@@ -1846,7 +1846,7 @@
           "amount": 0.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:56.955Z"
+      "fetchedAt": "2026-12-07T14:18:28.949Z"
     },
     "dk": {
       "currency": "DKK",
@@ -1857,6 +1857,11 @@
           "amount": 229
         },
         {
+          "name": "Ultra",
+          "price": "2.299,00 kr",
+          "amount": 2299
+        },
+        {
           "name": "Pro+",
           "price": "699,00 kr",
           "amount": 699
@@ -1865,11 +1870,6 @@
           "name": "X Premium",
           "price": "265,00 kr",
           "amount": 265
-        },
-        {
-          "name": "Ultra",
-          "price": "2.299,00 kr",
-          "amount": 2299
         },
         {
           "name": "Advanced Commerce",
@@ -1892,7 +1892,7 @@
           "amount": 1679
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:58.397Z"
+      "fetchedAt": "2026-12-07T14:18:30.250Z"
     },
     "dm": {
       "currency": "USD",
@@ -1938,7 +1938,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:59.979Z"
+      "fetchedAt": "2026-12-07T14:18:31.959Z"
     },
     "do": {
       "currency": "USD",
@@ -1984,7 +1984,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:01.397Z"
+      "fetchedAt": "2026-12-07T14:18:33.427Z"
     },
     "dz": {
       "currency": "USD",
@@ -2030,7 +2030,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:02.919Z"
+      "fetchedAt": "2026-12-07T14:18:34.796Z"
     },
     "ec": {
       "currency": "USD",
@@ -2076,20 +2076,20 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:04.413Z"
+      "fetchedAt": "2026-12-07T14:18:36.389Z"
     },
     "ee": {
       "currency": "EUR",
       "items": [
         {
-          "name": "X Premium",
-          "price": "35,00 €",
-          "amount": 35
-        },
-        {
           "name": "Pro",
           "price": "29,99 €",
           "amount": 29.99
+        },
+        {
+          "name": "X Premium",
+          "price": "35,00 €",
+          "amount": 35
         },
         {
           "name": "Pro+",
@@ -2122,7 +2122,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:05.871Z"
+      "fetchedAt": "2026-12-07T14:18:37.833Z"
     },
     "eg": {
       "currency": "EGP",
@@ -2168,20 +2168,25 @@
           "amount": 12999.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:07.434Z"
+      "fetchedAt": "2026-12-07T14:18:39.340Z"
     },
     "es": {
       "currency": "EUR",
       "items": [
         {
+          "name": "Pro",
+          "price": "29,99 €",
+          "amount": 29.99
+        },
+        {
           "name": "X Premium",
           "price": "35,00 €",
           "amount": 35
         },
         {
-          "name": "Pro",
-          "price": "29,99 €",
-          "amount": 29.99
+          "name": "X Super",
+          "price": "114,99 €",
+          "amount": 114.99
         },
         {
           "name": "Pro+",
@@ -2204,22 +2209,22 @@
           "amount": 349
         },
         {
-          "name": "X Super",
-          "price": "114,99 €",
-          "amount": 114.99
-        },
-        {
           "name": "X Ultra",
           "price": "219,99 €",
           "amount": 219.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:08.905Z"
+      "fetchedAt": "2026-12-07T14:18:41.176Z"
     },
     "fi": {
       "currency": "EUR",
       "items": [
         {
+          "name": "Pro",
+          "price": "29,99 €",
+          "amount": 29.99
+        },
+        {
           "name": "X Premium",
           "price": "35,00 €",
           "amount": 35
@@ -2228,11 +2233,6 @@
           "name": "Pro+",
           "price": "89,99 €",
           "amount": 89.99
-        },
-        {
-          "name": "Pro",
-          "price": "29,99 €",
-          "amount": 29.99
         },
         {
           "name": "Ultra",
@@ -2260,7 +2260,7 @@
           "amount": 219.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:10.447Z"
+      "fetchedAt": "2026-12-07T14:18:42.443Z"
     },
     "fj": {
       "currency": "USD",
@@ -2306,7 +2306,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:11.932Z"
+      "fetchedAt": "2026-12-07T14:18:44.206Z"
     },
     "fm": {
       "currency": "USD",
@@ -2352,7 +2352,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:13.457Z"
+      "fetchedAt": "2026-12-07T14:18:45.363Z"
     },
     "fr": {
       "currency": "EUR",
@@ -2368,24 +2368,24 @@
           "amount": 35
         },
         {
-          "name": "Ultra",
-          "price": "299,99 €",
-          "amount": 299.99
-        },
-        {
           "name": "Pro+",
           "price": "89,99 €",
           "amount": 89.99
         },
         {
-          "name": "X Super",
-          "price": "114,99 €",
-          "amount": 114.99
+          "name": "Ultra",
+          "price": "299,99 €",
+          "amount": 299.99
         },
         {
           "name": "X Ultra",
           "price": "219,99 €",
           "amount": 219.99
+        },
+        {
+          "name": "X Super",
+          "price": "114,99 €",
+          "amount": 114.99
         },
         {
           "name": "Advanced Commerce",
@@ -2398,7 +2398,7 @@
           "amount": 349
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:45.779Z"
+      "fetchedAt": "2026-12-07T14:18:46.895Z"
     },
     "ga": {
       "currency": "USD",
@@ -2444,7 +2444,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:47.374Z"
+      "fetchedAt": "2026-12-07T14:18:48.419Z"
     },
     "gb": {
       "currency": "GBP",
@@ -2465,19 +2465,9 @@
           "amount": 79.99
         },
         {
-          "name": "Ultra",
-          "price": "£249.99",
-          "amount": 249.99
-        },
-        {
           "name": "X Super",
           "price": "£100.00",
           "amount": 100
-        },
-        {
-          "name": "X Premium",
-          "price": "£300.00",
-          "amount": 300
         },
         {
           "name": "X Ultra",
@@ -2485,12 +2475,22 @@
           "amount": 194.99
         },
         {
+          "name": "Ultra",
+          "price": "£249.99",
+          "amount": 249.99
+        },
+        {
+          "name": "X Premium",
+          "price": "£300.00",
+          "amount": 300
+        },
+        {
           "name": "Advanced Commerce",
           "price": "£0.99",
           "amount": 0.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:48.206Z"
+      "fetchedAt": "2026-12-07T14:18:49.854Z"
     },
     "gd": {
       "currency": "USD",
@@ -2536,20 +2536,20 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:49.586Z"
+      "fetchedAt": "2026-12-07T14:18:51.425Z"
     },
     "ge": {
       "currency": "USD",
       "items": [
         {
-          "name": "X Premium",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
           "name": "Pro",
           "price": "USD 29.99",
           "amount": 29.99
+        },
+        {
+          "name": "X Premium",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "Pro+",
@@ -2582,7 +2582,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:51.052Z"
+      "fetchedAt": "2026-12-07T14:18:52.903Z"
     },
     "gh": {
       "currency": "USD",
@@ -2628,7 +2628,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:52.565Z"
+      "fetchedAt": "2026-12-07T14:18:54.310Z"
     },
     "gm": {
       "currency": "USD",
@@ -2674,20 +2674,20 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:54.161Z"
+      "fetchedAt": "2026-12-07T14:18:56.032Z"
     },
     "gr": {
       "currency": "EUR",
       "items": [
         {
-          "name": "Pro",
-          "price": "29,99 €",
-          "amount": 29.99
-        },
-        {
           "name": "X Premium",
           "price": "35,00 €",
           "amount": 35
+        },
+        {
+          "name": "Pro",
+          "price": "29,99 €",
+          "amount": 29.99
         },
         {
           "name": "Pro+",
@@ -2720,7 +2720,7 @@
           "amount": 219.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:55.621Z"
+      "fetchedAt": "2026-12-07T14:18:57.134Z"
     },
     "gt": {
       "currency": "USD",
@@ -2766,7 +2766,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:57.115Z"
+      "fetchedAt": "2026-12-07T14:18:58.804Z"
     },
     "gw": {
       "currency": "USD",
@@ -2812,7 +2812,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:11:58.713Z"
+      "fetchedAt": "2026-12-07T14:19:00.467Z"
     },
     "gy": {
       "currency": "USD",
@@ -2858,7 +2858,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:00.293Z"
+      "fetchedAt": "2026-12-07T14:19:01.929Z"
     },
     "hk": {
       "currency": "HKD",
@@ -2904,7 +2904,7 @@
           "amount": 8
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:01.690Z"
+      "fetchedAt": "2026-12-07T14:19:03.437Z"
     },
     "hn": {
       "currency": "USD",
@@ -2950,7 +2950,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:03.182Z"
+      "fetchedAt": "2026-12-07T14:19:04.838Z"
     },
     "hr": {
       "currency": "EUR",
@@ -2996,20 +2996,20 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:04.586Z"
+      "fetchedAt": "2026-12-07T14:19:06.449Z"
     },
     "hu": {
       "currency": "HUF",
       "items": [
         {
-          "name": "Pro",
-          "price": "HUF11,990.00",
-          "amount": 11990
-        },
-        {
           "name": "X Premium",
           "price": "HUF14,990.00",
           "amount": 14990
+        },
+        {
+          "name": "Pro",
+          "price": "HUF11,990.00",
+          "amount": 11990
         },
         {
           "name": "Pro+",
@@ -3042,7 +3042,7 @@
           "amount": 119990
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:06.442Z"
+      "fetchedAt": "2026-12-07T14:19:07.883Z"
     },
     "id": {
       "currency": "IDR",
@@ -3053,14 +3053,14 @@
           "amount": 399
         },
         {
-          "name": "X Premium",
-          "price": "Rp 589ribu",
-          "amount": 589
-        },
-        {
           "name": "Pro+",
           "price": "Rp 1,299juta",
           "amount": 1299
+        },
+        {
+          "name": "X Premium",
+          "price": "Rp 589ribu",
+          "amount": 589
         },
         {
           "name": "X Premium",
@@ -3088,7 +3088,7 @@
           "amount": 4499
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:07.582Z"
+      "fetchedAt": "2026-12-07T14:19:09.412Z"
     },
     "ie": {
       "currency": "EUR",
@@ -3109,14 +3109,14 @@
           "amount": 219.99
         },
         {
-          "name": "X Super",
-          "price": "€114.99",
-          "amount": 114.99
-        },
-        {
           "name": "Pro+",
           "price": "€89.99",
           "amount": 89.99
+        },
+        {
+          "name": "X Super",
+          "price": "€114.99",
+          "amount": 114.99
         },
         {
           "name": "Advanced Commerce",
@@ -3134,7 +3134,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:09.073Z"
+      "fetchedAt": "2026-12-07T14:19:10.802Z"
     },
     "il": {
       "currency": "ILS",
@@ -3155,6 +3155,11 @@
           "amount": 299.9
         },
         {
+          "name": "Ultra",
+          "price": "₪999.90",
+          "amount": 999.9
+        },
+        {
           "name": "X Premium",
           "price": "₪999.90",
           "amount": 999.9
@@ -3163,11 +3168,6 @@
           "name": "X Super",
           "price": "₪384.90",
           "amount": 384.9
-        },
-        {
-          "name": "Ultra",
-          "price": "₪999.90",
-          "amount": 999.9
         },
         {
           "name": "Advanced Commerce",
@@ -3180,7 +3180,7 @@
           "amount": 789.9
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:10.585Z"
+      "fetchedAt": "2026-12-07T14:19:12.176Z"
     },
     "in": {
       "currency": "INR",
@@ -3196,14 +3196,14 @@
           "amount": 3399
         },
         {
-          "name": "X Super",
-          "price": "₹ 12,399",
-          "amount": 12399
-        },
-        {
           "name": "Pro+",
           "price": "₹ 7,900",
           "amount": 7900
+        },
+        {
+          "name": "X Super",
+          "price": "₹ 12,399",
+          "amount": 12399
         },
         {
           "name": "Ultra",
@@ -3226,20 +3226,20 @@
           "amount": 19900
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:12.023Z"
+      "fetchedAt": "2026-12-07T14:19:14.041Z"
     },
     "iq": {
       "currency": "USD",
       "items": [
         {
-          "name": "Pro",
-          "price": "$25.99",
-          "amount": 25.99
-        },
-        {
           "name": "X Premium",
           "price": "$30.00",
           "amount": 30
+        },
+        {
+          "name": "Pro",
+          "price": "$25.99",
+          "amount": 25.99
         },
         {
           "name": "Advanced Commerce",
@@ -3272,7 +3272,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:13.620Z"
+      "fetchedAt": "2026-12-07T14:19:15.270Z"
     },
     "is": {
       "currency": "USD",
@@ -3318,7 +3318,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:15.147Z"
+      "fetchedAt": "2026-12-07T14:19:17.091Z"
     },
     "it": {
       "currency": "EUR",
@@ -3364,7 +3364,7 @@
           "amount": 0.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:16.565Z"
+      "fetchedAt": "2026-12-07T14:19:18.217Z"
     },
     "jm": {
       "currency": "USD",
@@ -3410,7 +3410,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:18.085Z"
+      "fetchedAt": "2026-12-07T14:19:19.768Z"
     },
     "jo": {
       "currency": "USD",
@@ -3456,7 +3456,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:19.630Z"
+      "fetchedAt": "2026-12-07T14:19:21.463Z"
     },
     "jp": {
       "currency": "JPY",
@@ -3502,7 +3502,7 @@
           "amount": 52800
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:21.235Z"
+      "fetchedAt": "2026-12-07T14:19:22.849Z"
     },
     "ke": {
       "currency": "USD",
@@ -3548,16 +3548,11 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:22.584Z"
+      "fetchedAt": "2026-12-07T14:19:24.369Z"
     },
     "kg": {
       "currency": "USD",
       "items": [
-        {
-          "name": "Pro",
-          "price": "USD 29.99",
-          "amount": 29.99
-        },
         {
           "name": "X Premium",
           "price": "USD 34.00",
@@ -3567,6 +3562,11 @@
           "name": "Pro+",
           "price": "USD 89.99",
           "amount": 89.99
+        },
+        {
+          "name": "Pro",
+          "price": "USD 29.99",
+          "amount": 29.99
         },
         {
           "name": "Advanced Commerce",
@@ -3594,11 +3594,16 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:24.289Z"
+      "fetchedAt": "2026-12-07T14:19:25.967Z"
     },
     "kh": {
       "currency": "USD",
       "items": [
+        {
+          "name": "X Premium",
+          "price": "USD 33.00",
+          "amount": 33
+        },
         {
           "name": "Pro",
           "price": "USD 29.99",
@@ -3608,11 +3613,6 @@
           "name": "Pro+",
           "price": "USD 89.99",
           "amount": 89.99
-        },
-        {
-          "name": "X Premium",
-          "price": "USD 33.00",
-          "amount": 33
         },
         {
           "name": "Advanced Commerce",
@@ -3640,7 +3640,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:25.620Z"
+      "fetchedAt": "2026-12-07T14:19:27.302Z"
     },
     "kn": {
       "currency": "USD",
@@ -3686,7 +3686,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:27.128Z"
+      "fetchedAt": "2026-12-07T14:19:29.271Z"
     },
     "kr": {
       "currency": "KRW",
@@ -3702,24 +3702,24 @@
           "amount": 44000
         },
         {
-          "name": "X Premium",
-          "price": "￦480,000",
-          "amount": 480000
-        },
-        {
           "name": "X Ultra",
           "price": "￦350,000",
           "amount": 350000
         },
         {
-          "name": "X Super",
-          "price": "￦175,000",
-          "amount": 175000
+          "name": "X Premium",
+          "price": "￦480,000",
+          "amount": 480000
         },
         {
           "name": "Pro+",
           "price": "￦129,000",
           "amount": 129000
+        },
+        {
+          "name": "X Super",
+          "price": "￦175,000",
+          "amount": 175000
         },
         {
           "name": "Ultra",
@@ -3732,7 +3732,7 @@
           "amount": 1100
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:28.675Z"
+      "fetchedAt": "2026-12-07T14:19:30.291Z"
     },
     "kw": {
       "currency": "USD",
@@ -3748,14 +3748,14 @@
           "amount": 25.99
         },
         {
-          "name": "Ultra",
-          "price": "$259.99",
-          "amount": 259.99
-        },
-        {
           "name": "Pro+",
           "price": "$77.99",
           "amount": 77.99
+        },
+        {
+          "name": "Ultra",
+          "price": "$259.99",
+          "amount": 259.99
         },
         {
           "name": "Advanced Commerce",
@@ -3778,7 +3778,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:30.298Z"
+      "fetchedAt": "2026-12-07T14:19:31.815Z"
     },
     "ky": {
       "currency": "USD",
@@ -3824,7 +3824,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:31.628Z"
+      "fetchedAt": "2026-12-07T14:19:33.565Z"
     },
     "kz": {
       "currency": "KZT",
@@ -3845,14 +3845,14 @@
           "amount": 59990
         },
         {
-          "name": "Ultra",
-          "price": "149,990.00₸",
-          "amount": 149990
-        },
-        {
           "name": "Pro+",
           "price": "49,990.00₸",
           "amount": 49990
+        },
+        {
+          "name": "Ultra",
+          "price": "149,990.00₸",
+          "amount": 149990
         },
         {
           "name": "Advanced Commerce",
@@ -3870,7 +3870,7 @@
           "amount": 114990
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:33.160Z"
+      "fetchedAt": "2026-12-07T14:19:34.966Z"
     },
     "la": {
       "currency": "USD",
@@ -3916,11 +3916,16 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:34.582Z"
+      "fetchedAt": "2026-12-07T14:19:36.258Z"
     },
     "lb": {
       "currency": "USD",
       "items": [
+        {
+          "name": "X Premium",
+          "price": "$30.00",
+          "amount": 30
+        },
         {
           "name": "Pro",
           "price": "$25.99",
@@ -3935,11 +3940,6 @@
           "name": "X Premium",
           "price": "$300.00",
           "amount": 300
-        },
-        {
-          "name": "X Premium",
-          "price": "$30.00",
-          "amount": 30
         },
         {
           "name": "X Super",
@@ -3962,7 +3962,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:36.219Z"
+      "fetchedAt": "2026-12-07T14:19:37.743Z"
     },
     "lc": {
       "currency": "USD",
@@ -4008,7 +4008,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:37.663Z"
+      "fetchedAt": "2026-12-07T14:19:39.275Z"
     },
     "lk": {
       "currency": "USD",
@@ -4054,7 +4054,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:39.070Z"
+      "fetchedAt": "2026-12-07T14:19:41.175Z"
     },
     "lr": {
       "currency": "USD",
@@ -4100,7 +4100,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:40.602Z"
+      "fetchedAt": "2026-12-07T14:19:42.364Z"
     },
     "lt": {
       "currency": "EUR",
@@ -4111,14 +4111,14 @@
           "amount": 29.99
         },
         {
-          "name": "Pro+",
-          "price": "89,99 €",
-          "amount": 89.99
-        },
-        {
           "name": "X Premium",
           "price": "35,00 €",
           "amount": 35
+        },
+        {
+          "name": "Pro+",
+          "price": "89,99 €",
+          "amount": 89.99
         },
         {
           "name": "Advanced Commerce",
@@ -4146,7 +4146,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:42.137Z"
+      "fetchedAt": "2026-12-07T14:19:44.036Z"
     },
     "lu": {
       "currency": "EUR",
@@ -4192,7 +4192,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:43.652Z"
+      "fetchedAt": "2026-12-07T14:19:45.625Z"
     },
     "lv": {
       "currency": "EUR",
@@ -4238,7 +4238,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:45.181Z"
+      "fetchedAt": "2026-12-07T14:19:46.895Z"
     },
     "ly": {
       "currency": "USD",
@@ -4284,16 +4284,11 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:46.636Z"
+      "fetchedAt": "2026-12-07T14:19:48.458Z"
     },
     "ma": {
       "currency": "USD",
       "items": [
-        {
-          "name": "X Premium",
-          "price": "$36.00",
-          "amount": 36
-        },
         {
           "name": "Pro",
           "price": "$25.99",
@@ -4303,6 +4298,11 @@
           "name": "Pro+",
           "price": "$77.99",
           "amount": 77.99
+        },
+        {
+          "name": "X Premium",
+          "price": "$36.00",
+          "amount": 36
         },
         {
           "name": "Advanced Commerce",
@@ -4330,7 +4330,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:48.140Z"
+      "fetchedAt": "2026-12-07T14:19:49.957Z"
     },
     "md": {
       "currency": "USD",
@@ -4376,7 +4376,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:49.645Z"
+      "fetchedAt": "2026-12-07T14:19:51.481Z"
     },
     "me": {
       "currency": "EUR",
@@ -4422,7 +4422,7 @@
           "amount": 249.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:51.139Z"
+      "fetchedAt": "2026-12-07T14:19:53.091Z"
     },
     "mg": {
       "currency": "USD",
@@ -4468,7 +4468,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:52.707Z"
+      "fetchedAt": "2026-12-07T14:19:54.470Z"
     },
     "mk": {
       "currency": "USD",
@@ -4514,7 +4514,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:54.197Z"
+      "fetchedAt": "2026-12-07T14:19:55.721Z"
     },
     "ml": {
       "currency": "USD",
@@ -4560,20 +4560,20 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:55.675Z"
+      "fetchedAt": "2026-12-07T14:19:57.230Z"
     },
     "mm": {
       "currency": "USD",
       "items": [
         {
-          "name": "Pro",
-          "price": "USD 25.99",
-          "amount": 25.99
-        },
-        {
           "name": "X Premium",
           "price": "USD 30.00",
           "amount": 30
+        },
+        {
+          "name": "Pro",
+          "price": "USD 25.99",
+          "amount": 25.99
         },
         {
           "name": "Pro+",
@@ -4606,7 +4606,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:57.158Z"
+      "fetchedAt": "2026-12-07T14:19:58.595Z"
     },
     "mn": {
       "currency": "USD",
@@ -4652,7 +4652,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:12:58.650Z"
+      "fetchedAt": "2026-12-07T14:20:00.289Z"
     },
     "mo": {
       "currency": "USD",
@@ -4698,7 +4698,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:00.262Z"
+      "fetchedAt": "2026-12-07T14:20:01.698Z"
     },
     "mr": {
       "currency": "USD",
@@ -4744,7 +4744,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:01.628Z"
+      "fetchedAt": "2026-12-07T14:20:03.343Z"
     },
     "ms": {
       "currency": "USD",
@@ -4790,7 +4790,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:03.276Z"
+      "fetchedAt": "2026-12-07T14:20:04.883Z"
     },
     "mt": {
       "currency": "EUR",
@@ -4836,7 +4836,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:04.801Z"
+      "fetchedAt": "2026-12-07T14:20:06.292Z"
     },
     "mu": {
       "currency": "USD",
@@ -4882,7 +4882,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:06.084Z"
+      "fetchedAt": "2026-12-07T14:20:07.943Z"
     },
     "mv": {
       "currency": "USD",
@@ -4928,7 +4928,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:07.621Z"
+      "fetchedAt": "2026-12-07T14:20:09.307Z"
     },
     "mw": {
       "currency": "USD",
@@ -4974,30 +4974,35 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:09.135Z"
+      "fetchedAt": "2026-12-07T14:20:10.699Z"
     },
     "mx": {
       "currency": "MXN",
       "items": [
-        {
-          "name": "Pro",
-          "price": "$599.00",
-          "amount": 599
-        },
         {
           "name": "X Premium",
           "price": "$709.00",
           "amount": 709
         },
         {
-          "name": "X Super",
-          "price": "$2,199.00",
-          "amount": 2199
-        },
-        {
           "name": "Pro+",
           "price": "$1,799.00",
           "amount": 1799
+        },
+        {
+          "name": "Pro",
+          "price": "$599.00",
+          "amount": 599
+        },
+        {
+          "name": "Ultra",
+          "price": "$5,999.00",
+          "amount": 5999
+        },
+        {
+          "name": "X Super",
+          "price": "$2,199.00",
+          "amount": 2199
         },
         {
           "name": "Advanced Commerce",
@@ -5013,14 +5018,9 @@
           "name": "X Ultra",
           "price": "$4,399.00",
           "amount": 4399
-        },
-        {
-          "name": "Ultra",
-          "price": "$5,999.00",
-          "amount": 5999
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:10.735Z"
+      "fetchedAt": "2026-12-07T14:20:12.168Z"
     },
     "my": {
       "currency": "MYR",
@@ -5036,14 +5036,14 @@
           "amount": 144.9
         },
         {
-          "name": "X Super",
-          "price": "RM529.90",
-          "amount": 529.9
-        },
-        {
           "name": "Pro+",
           "price": "RM349.90",
           "amount": 349.9
+        },
+        {
+          "name": "X Super",
+          "price": "RM529.90",
+          "amount": 529.9
         },
         {
           "name": "Ultra",
@@ -5066,7 +5066,7 @@
           "amount": 1049.9
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:12.581Z"
+      "fetchedAt": "2026-12-07T14:20:13.960Z"
     },
     "mz": {
       "currency": "USD",
@@ -5112,7 +5112,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:13.674Z"
+      "fetchedAt": "2026-12-07T14:20:15.500Z"
     },
     "na": {
       "currency": "USD",
@@ -5158,7 +5158,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:15.242Z"
+      "fetchedAt": "2026-12-07T14:20:16.872Z"
     },
     "ne": {
       "currency": "USD",
@@ -5204,20 +5204,20 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:46.781Z"
+      "fetchedAt": "2026-12-07T14:20:18.354Z"
     },
     "ng": {
       "currency": "NGN",
       "items": [
         {
-          "name": "Pro",
-          "price": "₦ 39,900.00",
-          "amount": 39900
-        },
-        {
           "name": "X Premium",
           "price": "₦ 49,900.00",
           "amount": 49900
+        },
+        {
+          "name": "Pro",
+          "price": "₦ 39,900.00",
+          "amount": 39900
         },
         {
           "name": "Pro+",
@@ -5250,7 +5250,7 @@
           "amount": 399900
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:48.415Z"
+      "fetchedAt": "2026-12-07T14:20:19.825Z"
     },
     "ni": {
       "currency": "USD",
@@ -5296,7 +5296,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:49.948Z"
+      "fetchedAt": "2026-12-07T14:20:21.290Z"
     },
     "nl": {
       "currency": "EUR",
@@ -5310,6 +5310,11 @@
           "name": "X Premium",
           "price": "€ 35,00",
           "amount": 35
+        },
+        {
+          "name": "X Premium",
+          "price": "€ 349,00",
+          "amount": 349
         },
         {
           "name": "Pro+",
@@ -5332,17 +5337,12 @@
           "amount": 0.99
         },
         {
-          "name": "X Premium",
-          "price": "€ 349,00",
-          "amount": 349
-        },
-        {
           "name": "X Ultra",
           "price": "€ 219,99",
           "amount": 219.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:51.502Z"
+      "fetchedAt": "2026-12-07T14:20:22.765Z"
     },
     "no": {
       "currency": "NOK",
@@ -5388,7 +5388,7 @@
           "amount": 2399
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:52.914Z"
+      "fetchedAt": "2026-12-07T14:20:24.558Z"
     },
     "np": {
       "currency": "USD",
@@ -5434,7 +5434,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:54.431Z"
+      "fetchedAt": "2026-12-07T14:20:25.746Z"
     },
     "nr": {
       "currency": "USD",
@@ -5480,11 +5480,16 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:55.910Z"
+      "fetchedAt": "2026-12-07T14:20:27.240Z"
     },
     "nz": {
       "currency": "NZD",
       "items": [
+        {
+          "name": "X Premium",
+          "price": "$59.99",
+          "amount": 59.99
+        },
         {
           "name": "Pro",
           "price": "$49.99",
@@ -5511,11 +5516,6 @@
           "amount": 599.99
         },
         {
-          "name": "X Premium",
-          "price": "$59.99",
-          "amount": 59.99
-        },
-        {
           "name": "X Super",
           "price": "$224.99",
           "amount": 224.99
@@ -5526,7 +5526,7 @@
           "amount": 449.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:57.470Z"
+      "fetchedAt": "2026-12-07T14:20:28.759Z"
     },
     "om": {
       "currency": "USD",
@@ -5572,7 +5572,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:13:58.904Z"
+      "fetchedAt": "2026-12-07T14:20:30.542Z"
     },
     "pa": {
       "currency": "USD",
@@ -5618,7 +5618,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:00.452Z"
+      "fetchedAt": "2026-12-07T14:20:31.809Z"
     },
     "pe": {
       "currency": "PEN",
@@ -5664,7 +5664,7 @@
           "amount": 1199.9
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:01.933Z"
+      "fetchedAt": "2026-12-07T14:20:33.245Z"
     },
     "pg": {
       "currency": "USD",
@@ -5710,7 +5710,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:03.402Z"
+      "fetchedAt": "2026-12-07T14:20:34.800Z"
     },
     "ph": {
       "currency": "PHP",
@@ -5756,7 +5756,7 @@
           "amount": 15990
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:04.891Z"
+      "fetchedAt": "2026-12-07T14:20:36.303Z"
     },
     "pk": {
       "currency": "PKR",
@@ -5802,7 +5802,7 @@
           "amount": 69900
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:06.440Z"
+      "fetchedAt": "2026-12-07T14:20:37.815Z"
     },
     "pl": {
       "currency": "PLN",
@@ -5818,14 +5818,14 @@
           "amount": 149.99
         },
         {
-          "name": "X Super",
-          "price": "499,99 zł",
-          "amount": 499.99
-        },
-        {
           "name": "Pro+",
           "price": "349,99 zł",
           "amount": 349.99
+        },
+        {
+          "name": "X Super",
+          "price": "499,99 zł",
+          "amount": 499.99
         },
         {
           "name": "Ultra",
@@ -5848,7 +5848,7 @@
           "amount": 979.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:07.873Z"
+      "fetchedAt": "2026-12-07T14:20:39.293Z"
     },
     "pt": {
       "currency": "EUR",
@@ -5859,14 +5859,14 @@
           "amount": 29.99
         },
         {
-          "name": "X Premium",
-          "price": "35,00 €",
-          "amount": 35
-        },
-        {
           "name": "Pro+",
           "price": "89,99 €",
           "amount": 89.99
+        },
+        {
+          "name": "X Premium",
+          "price": "35,00 €",
+          "amount": 35
         },
         {
           "name": "Ultra",
@@ -5894,7 +5894,7 @@
           "amount": 219.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:09.413Z"
+      "fetchedAt": "2026-12-07T14:20:40.837Z"
     },
     "pw": {
       "currency": "USD",
@@ -5940,7 +5940,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:10.900Z"
+      "fetchedAt": "2026-12-07T14:20:42.367Z"
     },
     "py": {
       "currency": "USD",
@@ -5986,20 +5986,20 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:12.385Z"
+      "fetchedAt": "2026-12-07T14:20:43.817Z"
     },
     "qa": {
       "currency": "QAR",
       "items": [
         {
-          "name": "Pro",
-          "price": "QAR 99.99",
-          "amount": 99.99
-        },
-        {
           "name": "X Premium",
           "price": "QAR 109.99",
           "amount": 109.99
+        },
+        {
+          "name": "Pro",
+          "price": "QAR 99.99",
+          "amount": 99.99
         },
         {
           "name": "Advanced Commerce",
@@ -6032,7 +6032,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:14.009Z"
+      "fetchedAt": "2026-12-07T14:20:45.658Z"
     },
     "ro": {
       "currency": "RON",
@@ -6078,7 +6078,7 @@
           "amount": 1499.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:15.408Z"
+      "fetchedAt": "2026-12-07T14:20:46.780Z"
     },
     "rs": {
       "currency": "EUR",
@@ -6124,7 +6124,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:17.160Z"
+      "fetchedAt": "2026-12-07T14:20:48.394Z"
     },
     "ru": {
       "currency": "RUB",
@@ -6170,7 +6170,7 @@
           "amount": 22990
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:18.476Z"
+      "fetchedAt": "2026-12-07T14:20:49.751Z"
     },
     "rw": {
       "currency": "USD",
@@ -6216,7 +6216,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:19.878Z"
+      "fetchedAt": "2026-12-07T14:20:51.320Z"
     },
     "sa": {
       "currency": "SAR",
@@ -6262,7 +6262,7 @@
           "amount": 969.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:21.398Z"
+      "fetchedAt": "2026-12-07T14:20:52.749Z"
     },
     "sb": {
       "currency": "USD",
@@ -6308,7 +6308,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:23.024Z"
+      "fetchedAt": "2026-12-07T14:20:54.217Z"
     },
     "sc": {
       "currency": "USD",
@@ -6354,7 +6354,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:24.400Z"
+      "fetchedAt": "2026-12-07T14:20:55.919Z"
     },
     "se": {
       "currency": "SEK",
@@ -6400,20 +6400,20 @@
           "amount": 2499
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:25.965Z"
+      "fetchedAt": "2026-12-07T14:20:57.589Z"
     },
     "sg": {
       "currency": "SGD",
       "items": [
         {
-          "name": "X Premium",
-          "price": "S$ 43.98",
-          "amount": 43.98
-        },
-        {
           "name": "Pro",
           "price": "S$ 39.98",
           "amount": 39.98
+        },
+        {
+          "name": "X Premium",
+          "price": "S$ 43.98",
+          "amount": 43.98
         },
         {
           "name": "Pro+",
@@ -6421,14 +6421,14 @@
           "amount": 99.98
         },
         {
-          "name": "X Super",
-          "price": "S$ 164.98",
-          "amount": 164.98
-        },
-        {
           "name": "Ultra",
           "price": "S$ 399.98",
           "amount": 399.98
+        },
+        {
+          "name": "X Super",
+          "price": "S$ 164.98",
+          "amount": 164.98
         },
         {
           "name": "Advanced Commerce",
@@ -6446,7 +6446,7 @@
           "amount": 334.98
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:27.575Z"
+      "fetchedAt": "2026-12-07T14:20:58.772Z"
     },
     "si": {
       "currency": "EUR",
@@ -6492,11 +6492,16 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:28.981Z"
+      "fetchedAt": "2026-12-07T14:21:00.249Z"
     },
     "sk": {
       "currency": "EUR",
       "items": [
+        {
+          "name": "X Ultra",
+          "price": "219,99 €",
+          "amount": 219.99
+        },
         {
           "name": "X Premium",
           "price": "35,00 €",
@@ -6523,11 +6528,6 @@
           "amount": 114.99
         },
         {
-          "name": "X Ultra",
-          "price": "219,99 €",
-          "amount": 219.99
-        },
-        {
           "name": "Pro+",
           "price": "89,99 €",
           "amount": 89.99
@@ -6538,7 +6538,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:30.830Z"
+      "fetchedAt": "2026-12-07T14:21:01.700Z"
     },
     "sl": {
       "currency": "USD",
@@ -6584,20 +6584,20 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:32.012Z"
+      "fetchedAt": "2026-12-07T14:21:03.536Z"
     },
     "sn": {
       "currency": "USD",
       "items": [
         {
-          "name": "X Premium",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
           "name": "Pro",
           "price": "USD 29.99",
           "amount": 29.99
+        },
+        {
+          "name": "X Premium",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "Advanced Commerce",
@@ -6630,7 +6630,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:33.389Z"
+      "fetchedAt": "2026-12-07T14:21:04.798Z"
     },
     "sr": {
       "currency": "USD",
@@ -6676,7 +6676,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:34.849Z"
+      "fetchedAt": "2026-12-07T14:21:06.882Z"
     },
     "st": {
       "currency": "USD",
@@ -6722,7 +6722,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:36.396Z"
+      "fetchedAt": "2026-12-07T14:21:07.792Z"
     },
     "sv": {
       "currency": "USD",
@@ -6768,7 +6768,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:37.950Z"
+      "fetchedAt": "2026-12-07T14:21:09.589Z"
     },
     "sz": {
       "currency": "USD",
@@ -6814,7 +6814,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:39.384Z"
+      "fetchedAt": "2026-12-07T14:21:10.829Z"
     },
     "tc": {
       "currency": "USD",
@@ -6860,7 +6860,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:41.005Z"
+      "fetchedAt": "2026-12-07T14:21:12.559Z"
     },
     "td": {
       "currency": "USD",
@@ -6906,7 +6906,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:42.418Z"
+      "fetchedAt": "2026-12-07T14:21:13.826Z"
     },
     "th": {
       "currency": "THB",
@@ -6927,14 +6927,14 @@
           "amount": 4250
         },
         {
-          "name": "X Ultra",
-          "price": "฿8,600.00",
-          "amount": 8600
-        },
-        {
           "name": "Pro+",
           "price": "฿2,990.00",
           "amount": 2990
+        },
+        {
+          "name": "X Ultra",
+          "price": "฿8,600.00",
+          "amount": 8600
         },
         {
           "name": "Ultra",
@@ -6952,7 +6952,7 @@
           "amount": 10790
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:43.876Z"
+      "fetchedAt": "2026-12-07T14:21:15.542Z"
     },
     "tj": {
       "currency": "USD",
@@ -6998,7 +6998,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:45.385Z"
+      "fetchedAt": "2026-12-07T14:21:16.713Z"
     },
     "tm": {
       "currency": "USD",
@@ -7044,7 +7044,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:46.951Z"
+      "fetchedAt": "2026-12-07T14:21:18.318Z"
     },
     "tn": {
       "currency": "USD",
@@ -7090,7 +7090,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:48.424Z"
+      "fetchedAt": "2026-12-07T14:21:19.731Z"
     },
     "to": {
       "currency": "USD",
@@ -7136,7 +7136,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:49.898Z"
+      "fetchedAt": "2026-12-07T14:21:21.218Z"
     },
     "tr": {
       "currency": "TRY",
@@ -7157,14 +7157,14 @@
           "amount": 3999.99
         },
         {
-          "name": "Ultra",
-          "price": "₺14.999,99",
-          "amount": 14999.99
-        },
-        {
           "name": "X Ultra",
           "price": "₺12.499,99",
           "amount": 12499.99
+        },
+        {
+          "name": "Ultra",
+          "price": "₺14.999,99",
+          "amount": 14999.99
         },
         {
           "name": "X Super",
@@ -7182,7 +7182,7 @@
           "amount": 17499.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:51.482Z"
+      "fetchedAt": "2026-12-07T14:21:23.124Z"
     },
     "tt": {
       "currency": "USD",
@@ -7228,7 +7228,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:52.913Z"
+      "fetchedAt": "2026-12-07T14:21:24.230Z"
     },
     "tw": {
       "currency": "TWD",
@@ -7249,14 +7249,14 @@
           "amount": 2490
         },
         {
-          "name": "X Super",
-          "price": "$4,090.00",
-          "amount": 4090
-        },
-        {
           "name": "Ultra",
           "price": "$8,990.00",
           "amount": 8990
+        },
+        {
+          "name": "X Super",
+          "price": "$4,090.00",
+          "amount": 4090
         },
         {
           "name": "X Ultra",
@@ -7274,11 +7274,16 @@
           "amount": 10900
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:54.532Z"
+      "fetchedAt": "2026-12-07T14:21:26.304Z"
     },
     "tz": {
       "currency": "TZS",
       "items": [
+        {
+          "name": "Pro",
+          "price": "69,900.00 TZS",
+          "amount": 69900
+        },
         {
           "name": "X Premium",
           "price": "93,900.00 TZS",
@@ -7305,11 +7310,6 @@
           "amount": 679900
         },
         {
-          "name": "Pro",
-          "price": "69,900.00 TZS",
-          "amount": 69900
-        },
-        {
           "name": "Pro+",
           "price": "229,900.00 TZS",
           "amount": 229900
@@ -7320,7 +7320,7 @@
           "amount": 699900
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:55.885Z"
+      "fetchedAt": "2026-12-07T14:21:27.379Z"
     },
     "ua": {
       "currency": "USD",
@@ -7366,7 +7366,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:57.360Z"
+      "fetchedAt": "2026-12-07T14:21:28.829Z"
     },
     "ug": {
       "currency": "USD",
@@ -7412,7 +7412,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:14:58.859Z"
+      "fetchedAt": "2026-12-07T14:21:31.365Z"
     },
     "us": {
       "currency": "USD",
@@ -7458,20 +7458,25 @@
           "amount": 0.99
         }
       ],
-      "fetchedAt": "2026-12-07T12:23:36.771Z"
+      "fetchedAt": "2026-12-07T14:21:32.050Z"
     },
     "uy": {
       "currency": "USD",
       "items": [
         {
-          "name": "Pro+",
-          "price": "USD 77.99",
-          "amount": 77.99
+          "name": "X Premium",
+          "price": "USD 37.00",
+          "amount": 37
         },
         {
           "name": "Pro",
           "price": "USD 25.99",
           "amount": 25.99
+        },
+        {
+          "name": "Pro+",
+          "price": "USD 77.99",
+          "amount": 77.99
         },
         {
           "name": "Advanced Commerce",
@@ -7482,11 +7487,6 @@
           "name": "X Premium",
           "price": "USD 369.99",
           "amount": 369.99
-        },
-        {
-          "name": "X Premium",
-          "price": "USD 37.00",
-          "amount": 37
         },
         {
           "name": "X Super",
@@ -7504,7 +7504,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:15:02.117Z"
+      "fetchedAt": "2026-12-07T14:21:33.581Z"
     },
     "uz": {
       "currency": "USD",
@@ -7550,7 +7550,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:15:03.422Z"
+      "fetchedAt": "2026-12-07T14:21:35.134Z"
     },
     "vc": {
       "currency": "USD",
@@ -7596,7 +7596,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:15:05.011Z"
+      "fetchedAt": "2026-12-07T14:21:36.782Z"
     },
     "ve": {
       "currency": "USD",
@@ -7642,7 +7642,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:15:06.348Z"
+      "fetchedAt": "2026-12-07T14:21:38.300Z"
     },
     "vg": {
       "currency": "USD",
@@ -7688,7 +7688,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:15:07.934Z"
+      "fetchedAt": "2026-12-07T14:21:39.720Z"
     },
     "vn": {
       "currency": "VND",
@@ -7734,40 +7734,15 @@
           "amount": 6699000
         }
       ],
-      "fetchedAt": "2026-12-01T22:15:09.561Z"
+      "fetchedAt": "2026-12-07T14:21:41.348Z"
     },
     "vu": {
       "currency": "USD",
       "items": [
         {
-          "name": "Advanced Commerce",
-          "price": "USD 0.99",
-          "amount": 0.99
-        },
-        {
-          "name": "X Premium",
-          "price": "USD 300.00",
-          "amount": 300
-        },
-        {
-          "name": "X Premium",
-          "price": "USD 30.00",
-          "amount": 30
-        },
-        {
-          "name": "X Super",
-          "price": "USD 129.99",
-          "amount": 129.99
-        },
-        {
-          "name": "X Ultra",
+          "name": "Ultra",
           "price": "USD 259.99",
           "amount": 259.99
-        },
-        {
-          "name": "Pro",
-          "price": "USD 25.99",
-          "amount": 25.99
         },
         {
           "name": "Pro+",
@@ -7775,12 +7750,37 @@
           "amount": 77.99
         },
         {
-          "name": "Ultra",
+          "name": "Pro",
+          "price": "USD 25.99",
+          "amount": 25.99
+        },
+        {
+          "name": "X Ultra",
           "price": "USD 259.99",
           "amount": 259.99
+        },
+        {
+          "name": "X Super",
+          "price": "USD 129.99",
+          "amount": 129.99
+        },
+        {
+          "name": "X Premium",
+          "price": "USD 30.00",
+          "amount": 30
+        },
+        {
+          "name": "X Premium",
+          "price": "USD 300.00",
+          "amount": 300
+        },
+        {
+          "name": "Advanced Commerce",
+          "price": "USD 0.99",
+          "amount": 0.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:15:10.876Z"
+      "fetchedAt": "2026-12-07T14:21:42.651Z"
     },
     "xk": {
       "currency": "EUR",
@@ -7826,7 +7826,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:15:12.402Z"
+      "fetchedAt": "2026-12-07T14:21:44.736Z"
     },
     "ye": {
       "currency": "USD",
@@ -7872,7 +7872,7 @@
           "amount": 259.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:15:13.901Z"
+      "fetchedAt": "2026-12-07T14:21:46.033Z"
     },
     "za": {
       "currency": "ZAR",
@@ -7918,7 +7918,7 @@
           "amount": 4199.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:15:15.424Z"
+      "fetchedAt": "2026-12-07T14:21:47.115Z"
     },
     "zm": {
       "currency": "USD",
@@ -7964,7 +7964,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:15:16.889Z"
+      "fetchedAt": "2026-12-07T14:21:48.925Z"
     },
     "zw": {
       "currency": "USD",
@@ -8010,7 +8010,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:15:18.411Z"
+      "fetchedAt": "2026-12-07T14:21:50.246Z"
     }
   }
 }

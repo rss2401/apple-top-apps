@@ -2,7 +2,7 @@
   "id": "1665024375",
   "name": "Runway: AI视频图片生成",
   "month": "202612",
-  "fetchedAt": "2026-12-07T12:22:56.320Z",
+  "fetchedAt": "2026-12-07T12:46:10.179Z",
   "storefronts": {
     "ae": {
       "currency": "AED",
@@ -43,22 +43,22 @@
           "amount": 399.99
         },
         {
-          "name": "Max - Monthly",
-          "price": "AED 399.99",
-          "amount": 399.99
-        },
-        {
           "name": "Unlimited - Monthly",
           "price": "AED 399.99",
           "amount": 399.99
         },
         {
-          "name": "11,000 Credits",
+          "name": "Max - Monthly",
           "price": "AED 399.99",
           "amount": 399.99
+        },
+        {
+          "name": "Standard - Yearly",
+          "price": "AED 599.99",
+          "amount": 599.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:24:41.177Z"
+      "fetchedAt": "2026-12-07T12:41:15.102Z"
     },
     "af": {
       "currency": "USD",
@@ -114,7 +114,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:24:42.638Z"
+      "fetchedAt": "2026-12-07T12:41:16.539Z"
     },
     "ag": {
       "currency": "USD",
@@ -125,14 +125,14 @@
           "amount": 14.99
         },
         {
-          "name": "2000 Generation  Credits",
-          "price": "USD 20.00",
-          "amount": 20
-        },
-        {
           "name": "1000 Generation Credits",
           "price": "USD 10.00",
           "amount": 10
+        },
+        {
+          "name": "2000 Generation  Credits",
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "3000 Generation  Credits",
@@ -170,7 +170,7 @@
           "amount": 75
         }
       ],
-      "fetchedAt": "2026-12-01T20:24:44.152Z"
+      "fetchedAt": "2026-12-07T12:41:18.030Z"
     },
     "ai": {
       "currency": "USD",
@@ -226,7 +226,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:24:45.621Z"
+      "fetchedAt": "2026-12-07T12:41:19.515Z"
     },
     "al": {
       "currency": "USD",
@@ -252,24 +252,24 @@
           "amount": 39
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
-          "name": "10000 Generation Credits",
-          "price": "USD 119.00",
-          "amount": 119
-        },
-        {
           "name": "4000 Credits",
           "price": "USD 50.00",
           "amount": 50
         },
         {
+          "name": "Max - Monthly",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
           "name": "Standard - Yearly",
           "price": "USD 179.99",
           "amount": 179.99
+        },
+        {
+          "name": "3000 Generation  Credits",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "1500 Generation Credits",
@@ -282,7 +282,7 @@
           "amount": 60
         }
       ],
-      "fetchedAt": "2026-12-01T20:24:47.169Z"
+      "fetchedAt": "2026-12-07T12:41:21.022Z"
     },
     "am": {
       "currency": "USD",
@@ -303,6 +303,11 @@
           "amount": 25
         },
         {
+          "name": "Pro - Monthly",
+          "price": "USD 39.00",
+          "amount": 39
+        },
+        {
           "name": "4000 Credits",
           "price": "USD 50.00",
           "amount": 50
@@ -311,11 +316,6 @@
           "name": "3000 Generation  Credits",
           "price": "USD 40.00",
           "amount": 40
-        },
-        {
-          "name": "Pro - Monthly",
-          "price": "USD 39.00",
-          "amount": 39
         },
         {
           "name": "1500 Generation Credits",
@@ -328,17 +328,17 @@
           "amount": 179.99
         },
         {
-          "name": "Max - Monthly",
+          "name": "Unlimited - Monthly",
           "price": "USD 119.00",
           "amount": 119
         },
         {
-          "name": "Unlimited - Monthly",
+          "name": "Max - Monthly",
           "price": "USD 119.00",
           "amount": 119
         }
       ],
-      "fetchedAt": "2026-12-01T20:24:48.608Z"
+      "fetchedAt": "2026-12-07T12:41:22.651Z"
     },
     "ao": {
       "currency": "USD",
@@ -394,7 +394,7 @@
           "amount": 75
         }
       ],
-      "fetchedAt": "2026-12-01T20:24:50.167Z"
+      "fetchedAt": "2026-12-07T12:41:24.352Z"
     },
     "ar": {
       "currency": "USD",
@@ -420,19 +420,14 @@
           "amount": 35
         },
         {
-          "name": "Standard - Yearly",
-          "price": "USD 143.99",
-          "amount": 143.99
-        },
-        {
           "name": "3000 Generation  Credits",
           "price": "USD 30.00",
           "amount": 30
         },
         {
-          "name": "Unlimited - Monthly",
-          "price": "USD 95.00",
-          "amount": 95
+          "name": "Standard - Yearly",
+          "price": "USD 143.99",
+          "amount": 143.99
         },
         {
           "name": "Max - Monthly",
@@ -440,17 +435,22 @@
           "amount": 95
         },
         {
-          "name": "7500 Credits",
-          "price": "USD 75.00",
-          "amount": 75
-        },
-        {
           "name": "4000 Credits",
           "price": "USD 40.00",
           "amount": 40
+        },
+        {
+          "name": "Unlimited - Monthly",
+          "price": "USD 95.00",
+          "amount": 95
+        },
+        {
+          "name": "1500 Generation Credits",
+          "price": "USD 15.00",
+          "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-01T20:24:51.692Z"
+      "fetchedAt": "2026-12-07T12:41:25.608Z"
     },
     "at": {
       "currency": "EUR",
@@ -486,11 +486,6 @@
           "amount": 35
         },
         {
-          "name": "Max - Monthly",
-          "price": "99,00 €",
-          "amount": 99
-        },
-        {
           "name": "Standard - Yearly",
           "price": "149,99 €",
           "amount": 149.99
@@ -501,12 +496,17 @@
           "amount": 17
         },
         {
+          "name": "Unlimited - Monthly",
+          "price": "99,00 €",
+          "amount": 99
+        },
+        {
           "name": "10000 Generation Credits",
           "price": "100,00 €",
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-01T20:24:53.120Z"
+      "fetchedAt": "2026-12-07T12:41:27.060Z"
     },
     "au": {
       "currency": "AUD",
@@ -527,14 +527,14 @@
           "amount": 30
         },
         {
-          "name": "4000 Credits",
-          "price": "$60.00",
-          "amount": 60
-        },
-        {
           "name": "Pro - Monthly",
           "price": "$59.00",
           "amount": 59
+        },
+        {
+          "name": "4000 Credits",
+          "price": "$60.00",
+          "amount": 60
         },
         {
           "name": "3000 Generation  Credits",
@@ -542,9 +542,9 @@
           "amount": 50
         },
         {
-          "name": "11,000 Credits",
-          "price": "$149.99",
-          "amount": 149.99
+          "name": "10000 Generation Credits",
+          "price": "$150.00",
+          "amount": 150
         },
         {
           "name": "Max - Monthly",
@@ -552,9 +552,9 @@
           "amount": 149
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "$150.00",
-          "amount": 150
+          "name": "11,000 Credits",
+          "price": "$149.99",
+          "amount": 149.99
         },
         {
           "name": "Standard - Yearly",
@@ -562,7 +562,7 @@
           "amount": 229.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:24:54.642Z"
+      "fetchedAt": "2026-12-07T12:41:28.583Z"
     },
     "az": {
       "currency": "USD",
@@ -588,6 +588,11 @@
           "amount": 35
         },
         {
+          "name": "4000 Credits",
+          "price": "USD 50.00",
+          "amount": 50
+        },
+        {
           "name": "1500 Generation Credits",
           "price": "USD 19.00",
           "amount": 19
@@ -596,11 +601,6 @@
           "name": "3000 Generation  Credits",
           "price": "USD 40.00",
           "amount": 40
-        },
-        {
-          "name": "4000 Credits",
-          "price": "USD 50.00",
-          "amount": 50
         },
         {
           "name": "10000 Generation Credits",
@@ -618,7 +618,7 @@
           "amount": 179.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:24:56.114Z"
+      "fetchedAt": "2026-12-07T12:41:30.055Z"
     },
     "ba": {
       "currency": "EUR",
@@ -674,7 +674,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:24:57.678Z"
+      "fetchedAt": "2026-12-07T12:41:31.582Z"
     },
     "bb": {
       "currency": "USD",
@@ -690,14 +690,14 @@
           "amount": 12
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
           "name": "2000 Generation  Credits",
           "price": "USD 25.00",
           "amount": 25
+        },
+        {
+          "name": "3000 Generation  Credits",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "Pro - Monthly",
@@ -730,7 +730,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:24:59.134Z"
+      "fetchedAt": "2026-12-07T12:41:33.071Z"
     },
     "be": {
       "currency": "EUR",
@@ -756,6 +756,11 @@
           "amount": 39
         },
         {
+          "name": "3000 Generation  Credits",
+          "price": "35,00 €",
+          "amount": 35
+        },
+        {
           "name": "4000 Credits",
           "price": "45,00 €",
           "amount": 45
@@ -766,27 +771,22 @@
           "amount": 149.99
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "35,00 €",
-          "amount": 35
-        },
-        {
           "name": "10000 Generation Credits",
           "price": "100,00 €",
           "amount": 100
         },
         {
+          "name": "Max - Monthly",
+          "price": "99,00 €",
+          "amount": 99
+        },
+        {
           "name": "1500 Generation Credits",
           "price": "17,00 €",
           "amount": 17
-        },
-        {
-          "name": "Unlimited - Monthly",
-          "price": "99,00 €",
-          "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:00.655Z"
+      "fetchedAt": "2026-12-07T12:41:34.535Z"
     },
     "bf": {
       "currency": "USD",
@@ -797,14 +797,14 @@
           "amount": 10
         },
         {
-          "name": "2000 Generation  Credits",
-          "price": "USD 20.00",
-          "amount": 20
-        },
-        {
           "name": "Standard - Monthly",
           "price": "USD 14.99",
           "amount": 14.99
+        },
+        {
+          "name": "2000 Generation  Credits",
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "Pro - Monthly",
@@ -842,7 +842,7 @@
           "amount": 74.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:02.116Z"
+      "fetchedAt": "2026-12-07T12:41:36.122Z"
     },
     "bg": {
       "currency": "EUR",
@@ -868,26 +868,6 @@
           "amount": 39.99
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "35,00 €",
-          "amount": 35
-        },
-        {
-          "name": "4000 Credits",
-          "price": "45,00 €",
-          "amount": 45
-        },
-        {
-          "name": "1500 Generation Credits",
-          "price": "17,00 €",
-          "amount": 17
-        },
-        {
-          "name": "Standard - Yearly",
-          "price": "149,99 €",
-          "amount": 149.99
-        },
-        {
           "name": "Unlimited - Monthly",
           "price": "99,99 €",
           "amount": 99.99
@@ -896,9 +876,29 @@
           "name": "Max - Monthly",
           "price": "99,00 €",
           "amount": 99
+        },
+        {
+          "name": "1500 Generation Credits",
+          "price": "17,00 €",
+          "amount": 17
+        },
+        {
+          "name": "3000 Generation  Credits",
+          "price": "35,00 €",
+          "amount": 35
+        },
+        {
+          "name": "Standard - Yearly",
+          "price": "149,99 €",
+          "amount": 149.99
+        },
+        {
+          "name": "4000 Credits",
+          "price": "45,00 €",
+          "amount": 45
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:03.632Z"
+      "fetchedAt": "2026-12-07T12:41:37.526Z"
     },
     "bh": {
       "currency": "USD",
@@ -919,14 +919,14 @@
           "amount": 22
         },
         {
-          "name": "4000 Credits",
-          "price": "$40.00",
-          "amount": 40
-        },
-        {
           "name": "Pro - Monthly",
           "price": "$39.00",
           "amount": 39
+        },
+        {
+          "name": "4000 Credits",
+          "price": "$40.00",
+          "amount": 40
         },
         {
           "name": "3000 Generation  Credits",
@@ -954,7 +954,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:05.182Z"
+      "fetchedAt": "2026-12-07T12:41:39.031Z"
     },
     "bj": {
       "currency": "USD",
@@ -1010,20 +1010,20 @@
           "amount": 50
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:06.643Z"
+      "fetchedAt": "2026-12-07T12:41:40.573Z"
     },
     "bm": {
       "currency": "USD",
       "items": [
         {
-          "name": "Standard - Monthly",
-          "price": "USD 14.99",
-          "amount": 14.99
-        },
-        {
           "name": "Pro - Monthly",
           "price": "USD 35.00",
           "amount": 35
+        },
+        {
+          "name": "Standard - Monthly",
+          "price": "USD 14.99",
+          "amount": 14.99
         },
         {
           "name": "1000 Generation Credits",
@@ -1066,7 +1066,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:08.171Z"
+      "fetchedAt": "2026-12-07T12:41:42.145Z"
     },
     "bn": {
       "currency": "USD",
@@ -1122,30 +1122,30 @@
           "amount": 75
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:09.733Z"
+      "fetchedAt": "2026-12-07T12:41:43.585Z"
     },
     "bo": {
       "currency": "USD",
       "items": [
-        {
-          "name": "Standard - Monthly",
-          "price": "USD 14.99",
-          "amount": 14.99
-        },
         {
           "name": "1000 Generation Credits",
           "price": "USD 10.00",
           "amount": 10
         },
         {
-          "name": "Pro - Monthly",
-          "price": "USD 35.00",
-          "amount": 35
+          "name": "Standard - Monthly",
+          "price": "USD 14.99",
+          "amount": 14.99
         },
         {
           "name": "2000 Generation  Credits",
           "price": "USD 20.00",
           "amount": 20
+        },
+        {
+          "name": "Pro - Monthly",
+          "price": "USD 35.00",
+          "amount": 35
         },
         {
           "name": "4000 Credits",
@@ -1178,7 +1178,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:11.154Z"
+      "fetchedAt": "2026-12-07T12:41:45.092Z"
     },
     "br": {
       "currency": "BRL",
@@ -1209,17 +1209,17 @@
           "amount": 249.9
         },
         {
-          "name": "Standard - Yearly",
-          "price": "R$ 999,90",
-          "amount": 999.9
-        },
-        {
           "name": "3000 Generation  Credits",
           "price": "R$ 199,90",
           "amount": 199.9
         },
         {
-          "name": "Max - Monthly",
+          "name": "Standard - Yearly",
+          "price": "R$ 999,90",
+          "amount": 999.9
+        },
+        {
+          "name": "10000 Generation Credits",
           "price": "R$ 599,90",
           "amount": 599.9
         },
@@ -1229,12 +1229,12 @@
           "amount": 99.9
         },
         {
-          "name": "10000 Generation Credits",
+          "name": "Max - Monthly",
           "price": "R$ 599,90",
           "amount": 599.9
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:12.681Z"
+      "fetchedAt": "2026-12-07T12:41:46.543Z"
     },
     "bs": {
       "currency": "USD",
@@ -1290,20 +1290,20 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:14.149Z"
+      "fetchedAt": "2026-12-07T12:41:48.105Z"
     },
     "bt": {
       "currency": "USD",
       "items": [
         {
-          "name": "Standard - Monthly",
-          "price": "USD 14.99",
-          "amount": 14.99
-        },
-        {
           "name": "2000 Generation  Credits",
           "price": "USD 20.00",
           "amount": 20
+        },
+        {
+          "name": "Standard - Monthly",
+          "price": "USD 14.99",
+          "amount": 14.99
         },
         {
           "name": "4000 Credits",
@@ -1346,7 +1346,7 @@
           "amount": 25
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:15.673Z"
+      "fetchedAt": "2026-12-07T12:41:49.576Z"
     },
     "bw": {
       "currency": "USD",
@@ -1363,8 +1363,8 @@
         },
         {
           "name": "2000 Generation  Credits",
-          "price": "USD 20.00",
-          "amount": 20
+          "price": "USD 22.00",
+          "amount": 22
         },
         {
           "name": "12,000 Credits",
@@ -1373,8 +1373,8 @@
         },
         {
           "name": "8,250 Credits",
-          "price": "USD 74.99",
-          "amount": 74.99
+          "price": "USD 79.99",
+          "amount": 79.99
         },
         {
           "name": "11,000 Credits",
@@ -1383,18 +1383,18 @@
         },
         {
           "name": "7,875 Credits",
-          "price": "USD 74.99",
-          "amount": 74.99
+          "price": "USD 79.99",
+          "amount": 79.99
         },
         {
           "name": "7500 Credits",
-          "price": "USD 75.00",
-          "amount": 75
+          "price": "USD 79.00",
+          "amount": 79
         },
         {
           "name": "2500 Credits",
-          "price": "USD 25.00",
-          "amount": 25
+          "price": "USD 29.00",
+          "amount": 29
         },
         {
           "name": "4000 Credits",
@@ -1402,7 +1402,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:17.116Z"
+      "fetchedAt": "2026-12-07T12:41:51.093Z"
     },
     "by": {
       "currency": "USD",
@@ -1458,7 +1458,7 @@
           "amount": 119.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:18.619Z"
+      "fetchedAt": "2026-12-07T12:41:52.550Z"
     },
     "bz": {
       "currency": "USD",
@@ -1514,7 +1514,7 @@
           "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:20.136Z"
+      "fetchedAt": "2026-12-07T12:41:54.213Z"
     },
     "ca": {
       "currency": "CAD",
@@ -1535,14 +1535,14 @@
           "amount": 25
         },
         {
-          "name": "Pro - Monthly",
-          "price": "$49.00",
-          "amount": 49
-        },
-        {
           "name": "4000 Credits",
           "price": "$50.00",
           "amount": 50
+        },
+        {
+          "name": "Pro - Monthly",
+          "price": "$49.00",
+          "amount": 49
         },
         {
           "name": "3000 Generation  Credits",
@@ -1550,14 +1550,14 @@
           "amount": 40
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "$129.00",
-          "amount": 129
-        },
-        {
           "name": "Standard - Yearly",
           "price": "$199.99",
           "amount": 199.99
+        },
+        {
+          "name": "Max - Monthly",
+          "price": "$129.00",
+          "amount": 129
         },
         {
           "name": "Unlimited - Monthly",
@@ -1565,12 +1565,12 @@
           "amount": 129
         },
         {
-          "name": "Max - Monthly",
+          "name": "10000 Generation Credits",
           "price": "$129.00",
           "amount": 129
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:21.847Z"
+      "fetchedAt": "2026-12-07T12:41:55.762Z"
     },
     "cd": {
       "currency": "USD",
@@ -1581,19 +1581,19 @@
           "amount": 14.99
         },
         {
-          "name": "1000 Generation Credits",
-          "price": "USD 10.00",
-          "amount": 10
-        },
-        {
           "name": "2000 Generation  Credits",
           "price": "USD 20.00",
           "amount": 20
         },
         {
-          "name": "4000 Credits",
-          "price": "USD 40.00",
-          "amount": 40
+          "name": "1000 Generation Credits",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Standard - Yearly",
+          "price": "USD 143.99",
+          "amount": 143.99
         },
         {
           "name": "Pro - Monthly",
@@ -1601,9 +1601,9 @@
           "amount": 35
         },
         {
-          "name": "Standard - Yearly",
-          "price": "USD 143.99",
-          "amount": 143.99
+          "name": "4000 Credits",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "10000 Generation Credits",
@@ -1626,7 +1626,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:23.176Z"
+      "fetchedAt": "2026-12-07T12:41:57.099Z"
     },
     "cg": {
       "currency": "USD",
@@ -1682,7 +1682,7 @@
           "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:24.648Z"
+      "fetchedAt": "2026-12-07T12:41:58.586Z"
     },
     "ch": {
       "currency": "CHF",
@@ -1703,6 +1703,11 @@
           "amount": 18
         },
         {
+          "name": "3000 Generation  Credits",
+          "price": "CHF 25.00",
+          "amount": 25
+        },
+        {
           "name": "Pro - Monthly",
           "price": "CHF 35.00",
           "amount": 35
@@ -1713,19 +1718,9 @@
           "amount": 35
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "CHF 25.00",
-          "amount": 25
-        },
-        {
           "name": "Standard - Yearly",
           "price": "CHF 120.00",
           "amount": 120
-        },
-        {
-          "name": "10000 Generation Credits",
-          "price": "CHF 90.00",
-          "amount": 90
         },
         {
           "name": "1500 Generation Credits",
@@ -1733,25 +1728,30 @@
           "amount": 14
         },
         {
+          "name": "10000 Generation Credits",
+          "price": "CHF 90.00",
+          "amount": 90
+        },
+        {
           "name": "Unlimited - Monthly",
           "price": "CHF 100.00",
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:26.138Z"
+      "fetchedAt": "2026-12-07T12:42:00.002Z"
     },
     "ci": {
       "currency": "USD",
       "items": [
         {
-          "name": "1000 Generation Credits",
-          "price": "12,00 $US",
-          "amount": 12
-        },
-        {
           "name": "Standard - Monthly",
           "price": "17,99 $US",
           "amount": 17.99
+        },
+        {
+          "name": "1000 Generation Credits",
+          "price": "12,00 $US",
+          "amount": 12
         },
         {
           "name": "2000 Generation  Credits",
@@ -1764,14 +1764,14 @@
           "amount": 35
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "40,00 $US",
-          "amount": 40
-        },
-        {
           "name": "Unlimited - Monthly",
           "price": "95,00 $US",
           "amount": 95
+        },
+        {
+          "name": "3000 Generation  Credits",
+          "price": "40,00 $US",
+          "amount": 40
         },
         {
           "name": "Standard - Yearly",
@@ -1794,7 +1794,7 @@
           "amount": 119
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:27.659Z"
+      "fetchedAt": "2026-12-07T12:42:01.610Z"
     },
     "cl": {
       "currency": "CLP",
@@ -1820,14 +1820,14 @@
           "amount": 29990
         },
         {
-          "name": "Standard - Yearly",
-          "price": "$149.990",
-          "amount": 149990
-        },
-        {
           "name": "3000 Generation  Credits",
           "price": "$34.990",
           "amount": 34990
+        },
+        {
+          "name": "Standard - Yearly",
+          "price": "$149.990",
+          "amount": 149990
         },
         {
           "name": "1500 Generation Credits",
@@ -1850,7 +1850,7 @@
           "amount": 49990
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:29.148Z"
+      "fetchedAt": "2026-12-07T12:42:03.046Z"
     },
     "cm": {
       "currency": "USD",
@@ -1861,24 +1861,24 @@
           "amount": 17.99
         },
         {
-          "name": "1000 Generation Credits",
-          "price": "12,00 $US",
-          "amount": 12
-        },
-        {
-          "name": "Max - Monthly",
-          "price": "119,00 $US",
-          "amount": 119
-        },
-        {
           "name": "Pro - Monthly",
           "price": "39,00 $US",
           "amount": 39
         },
         {
+          "name": "1000 Generation Credits",
+          "price": "12,00 $US",
+          "amount": 12
+        },
+        {
           "name": "2000 Generation  Credits",
           "price": "25,00 $US",
           "amount": 25
+        },
+        {
+          "name": "Max - Monthly",
+          "price": "119,00 $US",
+          "amount": 119
         },
         {
           "name": "3000 Generation  Credits",
@@ -1906,7 +1906,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:30.640Z"
+      "fetchedAt": "2026-12-07T12:42:04.545Z"
     },
     "cn": {
       "currency": "CNY",
@@ -1962,7 +1962,7 @@
           "amount": 698
         }
       ],
-      "fetchedAt": "2026-12-07T12:22:54.877Z"
+      "fetchedAt": "2026-12-07T12:42:05.969Z"
     },
     "co": {
       "currency": "COP",
@@ -1974,13 +1974,13 @@
         },
         {
           "name": "1000 Generation Credits",
-          "price": "$ 49.900,00",
-          "amount": 49900
+          "price": "$ 39.900,00",
+          "amount": 39900
         },
         {
           "name": "2000 Generation  Credits",
-          "price": "$ 99.900,00",
-          "amount": 99900
+          "price": "$ 79.900,00",
+          "amount": 79900
         },
         {
           "name": "Pro - Monthly",
@@ -1989,23 +1989,8 @@
         },
         {
           "name": "3000 Generation  Credits",
-          "price": "$ 129.900,00",
-          "amount": 129900
-        },
-        {
-          "name": "Standard - Yearly",
-          "price": "$ 699.900,00",
-          "amount": 699900
-        },
-        {
-          "name": "4000 Credits",
-          "price": "$ 199.900,00",
-          "amount": 199900
-        },
-        {
-          "name": "1500 Generation Credits",
-          "price": "$ 69.900,00",
-          "amount": 69900
+          "price": "$ 99.900,00",
+          "amount": 99900
         },
         {
           "name": "Unlimited - Monthly",
@@ -2013,12 +1998,27 @@
           "amount": 499900
         },
         {
-          "name": "2500 Credits",
-          "price": "$ 119.900,00",
-          "amount": 119900
+          "name": "Standard - Yearly",
+          "price": "$ 699.900,00",
+          "amount": 699900
+        },
+        {
+          "name": "10000 Generation Credits",
+          "price": "$ 399.900,00",
+          "amount": 399900
+        },
+        {
+          "name": "1500 Generation Credits",
+          "price": "$ 59.900,00",
+          "amount": 59900
+        },
+        {
+          "name": "4000 Credits",
+          "price": "$ 149.900,00",
+          "amount": 149900
         }
       ],
-      "fetchedAt": "2026-12-01T20:25:33.639Z"
+      "fetchedAt": "2026-12-07T12:42:07.592Z"
     },
     "cr": {
       "currency": "USD",
@@ -2039,14 +2039,19 @@
           "amount": 20
         },
         {
+          "name": "Pro - Monthly",
+          "price": "USD 35.00",
+          "amount": 35
+        },
+        {
           "name": "3000 Generation  Credits",
           "price": "USD 30.00",
           "amount": 30
         },
         {
-          "name": "Pro - Monthly",
-          "price": "USD 35.00",
-          "amount": 35
+          "name": "4000 Credits",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "Unlimited - Monthly",
@@ -2064,17 +2069,12 @@
           "amount": 15
         },
         {
-          "name": "4000 Credits",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
           "name": "Max - Monthly",
           "price": "USD 95.00",
           "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:05.314Z"
+      "fetchedAt": "2026-12-07T12:42:09.062Z"
     },
     "cv": {
       "currency": "USD",
@@ -2130,7 +2130,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:06.747Z"
+      "fetchedAt": "2026-12-07T12:42:10.807Z"
     },
     "cy": {
       "currency": "EUR",
@@ -2156,14 +2156,24 @@
           "amount": 39
         },
         {
-          "name": "Unlimited - Monthly",
-          "price": "99,00 €",
-          "amount": 99
+          "name": "3000 Generation  Credits",
+          "price": "35,00 €",
+          "amount": 35
         },
         {
           "name": "10000 Generation Credits",
           "price": "100,00 €",
           "amount": 100
+        },
+        {
+          "name": "Pro - Yearly",
+          "price": "399,99 €",
+          "amount": 399.99
+        },
+        {
+          "name": "Unlimited - Monthly",
+          "price": "99,00 €",
+          "amount": 99
         },
         {
           "name": "1500 Generation Credits",
@@ -2174,19 +2184,9 @@
           "name": "Standard - Yearly",
           "price": "149,99 €",
           "amount": 149.99
-        },
-        {
-          "name": "4000 Credits",
-          "price": "45,00 €",
-          "amount": 45
-        },
-        {
-          "name": "3000 Generation  Credits",
-          "price": "35,00 €",
-          "amount": 35
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:08.215Z"
+      "fetchedAt": "2026-12-07T12:42:12.055Z"
     },
     "cz": {
       "currency": "CZK",
@@ -2207,19 +2207,14 @@
           "amount": 499
         },
         {
-          "name": "4000 Credits",
-          "price": "999,00 Kč",
-          "amount": 999
-        },
-        {
           "name": "Pro - Monthly",
           "price": "999,00 Kč",
           "amount": 999
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "799,00 Kč",
-          "amount": 799
+          "name": "4000 Credits",
+          "price": "999,00 Kč",
+          "amount": 999
         },
         {
           "name": "1500 Generation Credits",
@@ -2227,22 +2222,27 @@
           "amount": 399
         },
         {
+          "name": "7500 Credits",
+          "price": "1 990,00 Kč",
+          "amount": 1990
+        },
+        {
+          "name": "3000 Generation  Credits",
+          "price": "799,00 Kč",
+          "amount": 799
+        },
+        {
           "name": "Standard - Yearly",
           "price": "3 990,00 Kč",
           "amount": 3990
         },
         {
-          "name": "Unlimited - Monthly",
-          "price": "2 490,00 Kč",
-          "amount": 2490
-        },
-        {
-          "name": "5000 Generation  Credits",
-          "price": "1 290,00 Kč",
-          "amount": 1290
+          "name": "10000 Generation Credits",
+          "price": "2 790,00 Kč",
+          "amount": 2790
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:09.755Z"
+      "fetchedAt": "2026-12-07T12:42:13.563Z"
     },
     "de": {
       "currency": "EUR",
@@ -2298,7 +2298,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:11.256Z"
+      "fetchedAt": "2026-12-07T12:42:15.114Z"
     },
     "dk": {
       "currency": "DKK",
@@ -2324,14 +2324,14 @@
           "amount": 299
         },
         {
-          "name": "4000 Credits",
-          "price": "349,00 kr",
-          "amount": 349
-        },
-        {
           "name": "3000 Generation  Credits",
           "price": "249,00 kr",
           "amount": 249
+        },
+        {
+          "name": "4000 Credits",
+          "price": "349,00 kr",
+          "amount": 349
         },
         {
           "name": "1500 Generation Credits",
@@ -2354,7 +2354,7 @@
           "amount": 1299
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:12.758Z"
+      "fetchedAt": "2026-12-07T12:42:16.556Z"
     },
     "dm": {
       "currency": "USD",
@@ -2410,7 +2410,7 @@
           "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:14.313Z"
+      "fetchedAt": "2026-12-07T12:42:18.205Z"
     },
     "do": {
       "currency": "USD",
@@ -2431,9 +2431,9 @@
           "amount": 20
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "USD 30.00",
-          "amount": 30
+          "name": "4000 Credits",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "Pro - Monthly",
@@ -2441,19 +2441,19 @@
           "amount": 35
         },
         {
-          "name": "Standard - Yearly",
-          "price": "USD 143.99",
-          "amount": 143.99
-        },
-        {
-          "name": "4000 Credits",
-          "price": "USD 40.00",
-          "amount": 40
+          "name": "3000 Generation  Credits",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "Unlimited - Monthly",
           "price": "USD 95.00",
           "amount": 95
+        },
+        {
+          "name": "Standard - Yearly",
+          "price": "USD 143.99",
+          "amount": 143.99
         },
         {
           "name": "1500 Generation Credits",
@@ -2466,7 +2466,7 @@
           "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:15.746Z"
+      "fetchedAt": "2026-12-07T12:42:19.582Z"
     },
     "dz": {
       "currency": "USD",
@@ -2477,14 +2477,14 @@
           "amount": 14.99
         },
         {
-          "name": "1000 Generation Credits",
-          "price": "$10.00",
-          "amount": 10
-        },
-        {
           "name": "2000 Generation  Credits",
           "price": "$20.00",
           "amount": 20
+        },
+        {
+          "name": "1000 Generation Credits",
+          "price": "$10.00",
+          "amount": 10
         },
         {
           "name": "Pro - Monthly",
@@ -2522,7 +2522,7 @@
           "amount": 74.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:17.212Z"
+      "fetchedAt": "2026-12-07T12:42:21.144Z"
     },
     "ec": {
       "currency": "USD",
@@ -2533,19 +2533,14 @@
           "amount": 14.99
         },
         {
-          "name": "2000 Generation  Credits",
-          "price": "USD 20.00",
-          "amount": 20
-        },
-        {
           "name": "1000 Generation Credits",
           "price": "USD 10.00",
           "amount": 10
         },
         {
-          "name": "Pro - Monthly",
-          "price": "USD 35.00",
-          "amount": 35
+          "name": "2000 Generation  Credits",
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "3000 Generation  Credits",
@@ -2553,14 +2548,19 @@
           "amount": 30
         },
         {
+          "name": "Pro - Monthly",
+          "price": "USD 35.00",
+          "amount": 35
+        },
+        {
+          "name": "Max - Monthly",
+          "price": "USD 95.00",
+          "amount": 95
+        },
+        {
           "name": "Standard - Yearly",
           "price": "USD 143.99",
           "amount": 143.99
-        },
-        {
-          "name": "4000 Credits",
-          "price": "USD 40.00",
-          "amount": 40
         },
         {
           "name": "Unlimited - Monthly",
@@ -2568,35 +2568,30 @@
           "amount": 95
         },
         {
+          "name": "4000 Credits",
+          "price": "USD 40.00",
+          "amount": 40
+        },
+        {
           "name": "5000 Generation  Credits",
           "price": "USD 50.00",
           "amount": 50
-        },
-        {
-          "name": "Max - Monthly",
-          "price": "USD 95.00",
-          "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:18.825Z"
+      "fetchedAt": "2026-12-07T12:42:22.657Z"
     },
     "ee": {
       "currency": "EUR",
       "items": [
-        {
-          "name": "Standard - Monthly",
-          "price": "17,99 €",
-          "amount": 17.99
-        },
         {
           "name": "1000 Generation Credits",
           "price": "10,00 €",
           "amount": 10
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "100,00 €",
-          "amount": 100
+          "name": "Standard - Monthly",
+          "price": "17,99 €",
+          "amount": 17.99
         },
         {
           "name": "2000 Generation  Credits",
@@ -2609,9 +2604,14 @@
           "amount": 39
         },
         {
-          "name": "12,000 Credits",
-          "price": "99,99 €",
-          "amount": 99.99
+          "name": "1500 Generation Credits",
+          "price": "17,00 €",
+          "amount": 17
+        },
+        {
+          "name": "10000 Generation Credits",
+          "price": "100,00 €",
+          "amount": 100
         },
         {
           "name": "4000 Credits",
@@ -2624,17 +2624,17 @@
           "amount": 35
         },
         {
-          "name": "1500 Generation Credits",
-          "price": "17,00 €",
-          "amount": 17
-        },
-        {
           "name": "Standard - Yearly",
           "price": "149,99 €",
           "amount": 149.99
+        },
+        {
+          "name": "Unlimited - Monthly",
+          "price": "99,00 €",
+          "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:20.314Z"
+      "fetchedAt": "2026-12-07T12:42:24.040Z"
     },
     "eg": {
       "currency": "EGP",
@@ -2646,8 +2646,13 @@
         },
         {
           "name": "1000 Generation Credits",
-          "price": "EGP 499.99",
-          "amount": 499.99
+          "price": "EGP 599.99",
+          "amount": 599.99
+        },
+        {
+          "name": "2000 Generation  Credits",
+          "price": "EGP 1,199.99",
+          "amount": 1199.99
         },
         {
           "name": "Pro - Monthly",
@@ -2655,9 +2660,9 @@
           "amount": 1999.99
         },
         {
-          "name": "2000 Generation  Credits",
-          "price": "EGP 999.99",
-          "amount": 999.99
+          "name": "4000 Credits",
+          "price": "EGP 2,499.99",
+          "amount": 2499.99
         },
         {
           "name": "Unlimited - Monthly",
@@ -2665,14 +2670,9 @@
           "amount": 2999.99
         },
         {
-          "name": "4000 Credits",
-          "price": "EGP 1,999.99",
-          "amount": 1999.99
-        },
-        {
-          "name": "3000 Generation  Credits",
-          "price": "EGP 1,499.99",
-          "amount": 1499.99
+          "name": "10000 Generation Credits",
+          "price": "EGP 5,999.99",
+          "amount": 5999.99
         },
         {
           "name": "Max - Monthly",
@@ -2680,17 +2680,17 @@
           "amount": 4999.99
         },
         {
-          "name": "1500 Generation Credits",
-          "price": "EGP 799.99",
-          "amount": 799.99
+          "name": "3000 Generation  Credits",
+          "price": "EGP 1,999.99",
+          "amount": 1999.99
         },
         {
-          "name": "Standard - Yearly",
-          "price": "EGP 7,999.99",
-          "amount": 7999.99
+          "name": "1500 Generation Credits",
+          "price": "EGP 999.99",
+          "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:21.824Z"
+      "fetchedAt": "2026-12-07T12:42:25.572Z"
     },
     "es": {
       "currency": "EUR",
@@ -2731,9 +2731,9 @@
           "amount": 149.99
         },
         {
-          "name": "Unlimited - Monthly",
-          "price": "99,00 €",
-          "amount": 99
+          "name": "10000 Generation Credits",
+          "price": "100,00 €",
+          "amount": 100
         },
         {
           "name": "Max - Monthly",
@@ -2741,12 +2741,12 @@
           "amount": 99
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "100,00 €",
-          "amount": 100
+          "name": "Unlimited - Monthly",
+          "price": "99,00 €",
+          "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:23.214Z"
+      "fetchedAt": "2026-12-07T12:42:27.049Z"
     },
     "fi": {
       "currency": "EUR",
@@ -2767,6 +2767,11 @@
           "amount": 22
         },
         {
+          "name": "3000 Generation  Credits",
+          "price": "35,00 €",
+          "amount": 35
+        },
+        {
           "name": "Pro - Monthly",
           "price": "39,00 €",
           "amount": 39
@@ -2782,9 +2787,9 @@
           "amount": 99
         },
         {
-          "name": "4000 Credits",
-          "price": "45,00 €",
-          "amount": 45
+          "name": "10000 Generation Credits",
+          "price": "100,00 €",
+          "amount": 100
         },
         {
           "name": "Standard - Yearly",
@@ -2792,17 +2797,12 @@
           "amount": 149.99
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "35,00 €",
-          "amount": 35
-        },
-        {
-          "name": "1500 Generation Credits",
-          "price": "17,00 €",
-          "amount": 17
+          "name": "4000 Credits",
+          "price": "45,00 €",
+          "amount": 45
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:24.778Z"
+      "fetchedAt": "2026-12-07T12:42:29.294Z"
     },
     "fj": {
       "currency": "USD",
@@ -2858,7 +2858,7 @@
           "amount": 74.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:26.350Z"
+      "fetchedAt": "2026-12-07T12:42:30.063Z"
     },
     "fm": {
       "currency": "USD",
@@ -2914,7 +2914,7 @@
           "amount": 909.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:27.737Z"
+      "fetchedAt": "2026-12-07T12:42:31.552Z"
     },
     "fr": {
       "currency": "EUR",
@@ -2945,11 +2945,6 @@
           "amount": 35
         },
         {
-          "name": "Max - Monthly",
-          "price": "99,00 €",
-          "amount": 99
-        },
-        {
           "name": "4000 Credits",
           "price": "45,00 €",
           "amount": 45
@@ -2960,17 +2955,22 @@
           "amount": 100
         },
         {
-          "name": "Standard - Yearly",
-          "price": "149,99 €",
-          "amount": 149.99
+          "name": "Max - Monthly",
+          "price": "99,00 €",
+          "amount": 99
         },
         {
           "name": "Unlimited - Monthly",
           "price": "99,00 €",
           "amount": 99
+        },
+        {
+          "name": "Standard - Yearly",
+          "price": "149,99 €",
+          "amount": 149.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:29.233Z"
+      "fetchedAt": "2026-12-07T12:42:32.776Z"
     },
     "ga": {
       "currency": "USD",
@@ -3026,7 +3026,7 @@
           "amount": 74.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:30.708Z"
+      "fetchedAt": "2026-12-07T12:42:34.600Z"
     },
     "gb": {
       "currency": "GBP",
@@ -3067,14 +3067,14 @@
           "amount": 100
         },
         {
-          "name": "1500 Generation Credits",
-          "price": "£15.00",
-          "amount": 15
-        },
-        {
           "name": "Standard - Yearly",
           "price": "£149.99",
           "amount": 149.99
+        },
+        {
+          "name": "1500 Generation Credits",
+          "price": "£15.00",
+          "amount": 15
         },
         {
           "name": "Unlimited - Monthly",
@@ -3082,11 +3082,16 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:32.312Z"
+      "fetchedAt": "2026-12-07T12:42:36.505Z"
     },
     "gd": {
       "currency": "USD",
       "items": [
+        {
+          "name": "1000 Generation Credits",
+          "price": "USD 10.00",
+          "amount": 10
+        },
         {
           "name": "Standard - Monthly",
           "price": "USD 14.99",
@@ -3131,14 +3136,9 @@
           "name": "4000 Credits",
           "price": "USD 40.00",
           "amount": 40
-        },
-        {
-          "name": "Max - Monthly",
-          "price": "USD 95.00",
-          "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:33.683Z"
+      "fetchedAt": "2026-12-07T12:42:37.689Z"
     },
     "ge": {
       "currency": "USD",
@@ -3164,27 +3164,27 @@
           "amount": 39
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
-          "name": "Max - Monthly",
-          "price": "USD 119.00",
-          "amount": 119
-        },
-        {
           "name": "1500 Generation Credits",
           "price": "USD 19.00",
           "amount": 19
         },
         {
-          "name": "4000 Credits",
-          "price": "USD 50.00",
-          "amount": 50
+          "name": "5000 Generation  Credits",
+          "price": "USD 60.00",
+          "amount": 60
+        },
+        {
+          "name": "3000 Generation  Credits",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "Unlimited - Monthly",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "Max - Monthly",
           "price": "USD 119.00",
           "amount": 119
         },
@@ -3194,7 +3194,7 @@
           "amount": 179.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:35.241Z"
+      "fetchedAt": "2026-12-07T12:42:39.056Z"
     },
     "gh": {
       "currency": "USD",
@@ -3210,14 +3210,14 @@
           "amount": 12
         },
         {
-          "name": "2000 Generation  Credits",
-          "price": "USD 25.00",
-          "amount": 25
-        },
-        {
           "name": "Pro - Monthly",
           "price": "USD 39.00",
           "amount": 39
+        },
+        {
+          "name": "2000 Generation  Credits",
+          "price": "USD 25.00",
+          "amount": 25
         },
         {
           "name": "Standard - Yearly",
@@ -3250,7 +3250,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:36.687Z"
+      "fetchedAt": "2026-12-07T12:42:40.577Z"
     },
     "gm": {
       "currency": "USD",
@@ -3306,7 +3306,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:38.193Z"
+      "fetchedAt": "2026-12-07T12:42:42.152Z"
     },
     "gr": {
       "currency": "EUR",
@@ -3327,9 +3327,19 @@
           "amount": 22
         },
         {
+          "name": "3000 Generation  Credits",
+          "price": "35,00 €",
+          "amount": 35
+        },
+        {
           "name": "Pro - Monthly",
           "price": "39,00 €",
           "amount": 39
+        },
+        {
+          "name": "Max - Monthly",
+          "price": "99,00 €",
+          "amount": 99
         },
         {
           "name": "4000 Credits",
@@ -3337,19 +3347,9 @@
           "amount": 45
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "35,00 €",
-          "amount": 35
-        },
-        {
           "name": "Standard - Yearly",
           "price": "149,99 €",
           "amount": 149.99
-        },
-        {
-          "name": "Max - Monthly",
-          "price": "99,00 €",
-          "amount": 99
         },
         {
           "name": "1500 Generation Credits",
@@ -3362,7 +3362,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:39.740Z"
+      "fetchedAt": "2026-12-07T12:42:43.646Z"
     },
     "gt": {
       "currency": "USD",
@@ -3383,14 +3383,19 @@
           "amount": 20
         },
         {
+          "name": "4000 Credits",
+          "price": "USD 40.00",
+          "amount": 40
+        },
+        {
           "name": "Pro - Monthly",
           "price": "USD 35.00",
           "amount": 35
         },
         {
-          "name": "4000 Credits",
-          "price": "USD 40.00",
-          "amount": 40
+          "name": "Max - Monthly",
+          "price": "USD 95.00",
+          "amount": 95
         },
         {
           "name": "1500 Generation Credits",
@@ -3408,17 +3413,12 @@
           "amount": 30
         },
         {
-          "name": "Max - Monthly",
-          "price": "USD 95.00",
-          "amount": 95
-        },
-        {
           "name": "Pro - Yearly",
           "price": "USD 334.99",
           "amount": 334.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:41.280Z"
+      "fetchedAt": "2026-12-07T12:42:45.096Z"
     },
     "gw": {
       "currency": "USD",
@@ -3474,15 +3474,15 @@
           "amount": 909.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:42.713Z"
+      "fetchedAt": "2026-12-07T12:42:46.564Z"
     },
     "gy": {
       "currency": "USD",
       "items": [
         {
-          "name": "1000 Generation Credits",
-          "price": "USD 10.00",
-          "amount": 10
+          "name": "Standard - Monthly",
+          "price": "USD 14.99",
+          "amount": 14.99
         },
         {
           "name": "2000 Generation  Credits",
@@ -3490,9 +3490,9 @@
           "amount": 20
         },
         {
-          "name": "Standard - Monthly",
-          "price": "USD 14.99",
-          "amount": 14.99
+          "name": "1000 Generation Credits",
+          "price": "USD 10.00",
+          "amount": 10
         },
         {
           "name": "4000 Credits",
@@ -3530,7 +3530,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:44.201Z"
+      "fetchedAt": "2026-12-07T12:42:48.084Z"
     },
     "hk": {
       "currency": "HKD",
@@ -3556,9 +3556,9 @@
           "amount": 288
         },
         {
-          "name": "4000 Credits",
-          "price": "HK$ 288.00",
-          "amount": 288
+          "name": "Max - Monthly",
+          "price": "HK$ 688.00",
+          "amount": 688
         },
         {
           "name": "Unlimited - Monthly",
@@ -3566,9 +3566,9 @@
           "amount": 688
         },
         {
-          "name": "Max - Monthly",
-          "price": "HK$ 688.00",
-          "amount": 688
+          "name": "4000 Credits",
+          "price": "HK$ 288.00",
+          "amount": 288
         },
         {
           "name": "3000 Generation  Credits",
@@ -3576,17 +3576,17 @@
           "amount": 228
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "HK$ 788.00",
-          "amount": 788
-        },
-        {
           "name": "Standard - Yearly",
           "price": "HK$ 1,188.00",
           "amount": 1188
+        },
+        {
+          "name": "10000 Generation Credits",
+          "price": "HK$ 788.00",
+          "amount": 788
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:45.797Z"
+      "fetchedAt": "2026-12-07T12:42:49.689Z"
     },
     "hn": {
       "currency": "USD",
@@ -3597,19 +3597,19 @@
           "amount": 14.99
         },
         {
-          "name": "2000 Generation  Credits",
-          "price": "USD 20.00",
-          "amount": 20
-        },
-        {
           "name": "1000 Generation Credits",
           "price": "USD 10.00",
           "amount": 10
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "USD 30.00",
-          "amount": 30
+          "name": "2000 Generation  Credits",
+          "price": "USD 20.00",
+          "amount": 20
+        },
+        {
+          "name": "4000 Credits",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "Pro - Monthly",
@@ -3627,9 +3627,9 @@
           "amount": 143.99
         },
         {
-          "name": "4000 Credits",
-          "price": "USD 40.00",
-          "amount": 40
+          "name": "3000 Generation  Credits",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "Unlimited - Monthly",
@@ -3642,7 +3642,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:47.357Z"
+      "fetchedAt": "2026-12-07T12:42:51.122Z"
     },
     "hr": {
       "currency": "EUR",
@@ -3668,6 +3668,11 @@
           "amount": 22
         },
         {
+          "name": "11,000 Credits",
+          "price": "99,99 €",
+          "amount": 99.99
+        },
+        {
           "name": "3000 Generation  Credits",
           "price": "35,00 €",
           "amount": 35
@@ -3691,14 +3696,9 @@
           "name": "10000 Generation Credits",
           "price": "100,00 €",
           "amount": 100
-        },
-        {
-          "name": "1500 Generation Credits",
-          "price": "17,00 €",
-          "amount": 17
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:48.746Z"
+      "fetchedAt": "2026-12-07T12:42:52.584Z"
     },
     "hu": {
       "currency": "HUF",
@@ -3714,24 +3714,24 @@
           "amount": 4490
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "HUF12,990.00",
-          "amount": 12990
-        },
-        {
           "name": "2000 Generation  Credits",
           "price": "HUF8,990.00",
           "amount": 8990
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "HUF44,990.00",
-          "amount": 44990
+          "name": "3000 Generation  Credits",
+          "price": "HUF12,990.00",
+          "amount": 12990
         },
         {
           "name": "Pro - Monthly",
           "price": "HUF14,990.00",
           "amount": 14990
+        },
+        {
+          "name": "10000 Generation Credits",
+          "price": "HUF44,990.00",
+          "amount": 44990
         },
         {
           "name": "7500 Credits",
@@ -3744,17 +3744,17 @@
           "amount": 39990
         },
         {
-          "name": "4000 Credits",
-          "price": "HUF17,990.00",
-          "amount": 17990
-        },
-        {
           "name": "1500 Generation Credits",
           "price": "HUF6,990.00",
           "amount": 6990
+        },
+        {
+          "name": "Standard - Yearly",
+          "price": "HUF59,990.00",
+          "amount": 59990
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:50.254Z"
+      "fetchedAt": "2026-12-07T12:42:54.072Z"
     },
     "id": {
       "currency": "IDR",
@@ -3775,12 +3775,12 @@
           "amount": 399
         },
         {
-          "name": "3000 Generation  Credits",
+          "name": "Pro - Monthly",
           "price": "Rp 599ribu",
           "amount": 599
         },
         {
-          "name": "Pro - Monthly",
+          "name": "3000 Generation  Credits",
           "price": "Rp 599ribu",
           "amount": 599
         },
@@ -3790,14 +3790,14 @@
           "amount": 299
         },
         {
-          "name": "4000 Credits",
-          "price": "Rp 799ribu",
-          "amount": 799
-        },
-        {
           "name": "Unlimited - Monthly",
           "price": "Rp 1,699juta",
           "amount": 1699
+        },
+        {
+          "name": "Standard - Yearly",
+          "price": "Rp 2,499juta",
+          "amount": 2499
         },
         {
           "name": "Max - Monthly",
@@ -3805,12 +3805,12 @@
           "amount": 1699
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "Rp 1,999juta",
-          "amount": 1999
+          "name": "4000 Credits",
+          "price": "Rp 799ribu",
+          "amount": 799
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:51.848Z"
+      "fetchedAt": "2026-12-07T12:42:55.541Z"
     },
     "ie": {
       "currency": "EUR",
@@ -3841,19 +3841,9 @@
           "amount": 35
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "€100.00",
-          "amount": 100
-        },
-        {
           "name": "4000 Credits",
           "price": "€45.00",
           "amount": 45
-        },
-        {
-          "name": "1500 Generation Credits",
-          "price": "€17.00",
-          "amount": 17
         },
         {
           "name": "Standard - Yearly",
@@ -3864,9 +3854,19 @@
           "name": "Max - Monthly",
           "price": "€99.00",
           "amount": 99
+        },
+        {
+          "name": "1500 Generation Credits",
+          "price": "€17.00",
+          "amount": 17
+        },
+        {
+          "name": "Unlimited - Monthly",
+          "price": "€99.00",
+          "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:53.229Z"
+      "fetchedAt": "2026-12-07T12:42:57.116Z"
     },
     "il": {
       "currency": "ILS",
@@ -3922,7 +3922,7 @@
           "amount": 349.9
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:54.711Z"
+      "fetchedAt": "2026-12-07T12:42:58.562Z"
     },
     "in": {
       "currency": "INR",
@@ -3958,27 +3958,27 @@
           "amount": 2999
         },
         {
-          "name": "Max - Monthly",
-          "price": "₹ 9,900",
-          "amount": 9900
-        },
-        {
-          "name": "10000 Generation Credits",
-          "price": "₹ 9,900",
-          "amount": 9900
-        },
-        {
           "name": "1500 Generation Credits",
           "price": "₹ 1,499",
           "amount": 1499
         },
         {
+          "name": "Max - Monthly",
+          "price": "₹ 9,900",
+          "amount": 9900
+        },
+        {
           "name": "Unlimited - Monthly",
           "price": "₹ 9,900",
           "amount": 9900
+        },
+        {
+          "name": "Standard - Yearly",
+          "price": "₹ 14,900",
+          "amount": 14900
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:56.449Z"
+      "fetchedAt": "2026-12-07T12:43:00.270Z"
     },
     "iq": {
       "currency": "USD",
@@ -4014,11 +4014,6 @@
           "amount": 95
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "$100.00",
-          "amount": 100
-        },
-        {
           "name": "1500 Generation Credits",
           "price": "$15.00",
           "amount": 15
@@ -4032,13 +4027,23 @@
           "name": "4000 Credits",
           "price": "$40.00",
           "amount": 40
+        },
+        {
+          "name": "Max - Monthly",
+          "price": "$95.00",
+          "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:57.746Z"
+      "fetchedAt": "2026-12-07T12:43:01.580Z"
     },
     "is": {
       "currency": "USD",
       "items": [
+        {
+          "name": "2000 Generation  Credits",
+          "price": "USD 25.00",
+          "amount": 25
+        },
         {
           "name": "Standard - Monthly",
           "price": "USD 17.99",
@@ -4050,19 +4055,14 @@
           "amount": 12
         },
         {
-          "name": "2000 Generation  Credits",
-          "price": "USD 25.00",
-          "amount": 25
+          "name": "Pro - Monthly",
+          "price": "USD 39.00",
+          "amount": 39
         },
         {
           "name": "4000 Credits",
           "price": "USD 50.00",
           "amount": 50
-        },
-        {
-          "name": "Pro - Monthly",
-          "price": "USD 39.00",
-          "amount": 39
         },
         {
           "name": "1500 Generation Credits",
@@ -4090,7 +4090,7 @@
           "amount": 119
         }
       ],
-      "fetchedAt": "2026-12-01T20:26:59.326Z"
+      "fetchedAt": "2026-12-07T12:43:03.067Z"
     },
     "it": {
       "currency": "EUR",
@@ -4131,9 +4131,9 @@
           "amount": 149.99
         },
         {
-          "name": "1500 Generation Credits",
-          "price": "17,00 €",
-          "amount": 17
+          "name": "10000 Generation Credits",
+          "price": "100,00 €",
+          "amount": 100
         },
         {
           "name": "Unlimited - Monthly",
@@ -4141,12 +4141,12 @@
           "amount": 99
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "100,00 €",
-          "amount": 100
+          "name": "1500 Generation Credits",
+          "price": "17,00 €",
+          "amount": 17
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:00.890Z"
+      "fetchedAt": "2026-12-07T12:43:04.284Z"
     },
     "jm": {
       "currency": "USD",
@@ -4167,9 +4167,9 @@
           "amount": 100
         },
         {
-          "name": "2000 Generation  Credits",
-          "price": "USD 20.00",
-          "amount": 20
+          "name": "7500 Credits",
+          "price": "USD 75.00",
+          "amount": 75
         },
         {
           "name": "3000 Generation  Credits",
@@ -4177,9 +4177,19 @@
           "amount": 30
         },
         {
+          "name": "2000 Generation  Credits",
+          "price": "USD 20.00",
+          "amount": 20
+        },
+        {
           "name": "Pro - Monthly",
           "price": "USD 35.00",
           "amount": 35
+        },
+        {
+          "name": "Standard - Yearly",
+          "price": "USD 143.99",
+          "amount": 143.99
         },
         {
           "name": "4000 Credits",
@@ -4190,19 +4200,9 @@
           "name": "1500 Generation Credits",
           "price": "USD 15.00",
           "amount": 15
-        },
-        {
-          "name": "Standard - Yearly",
-          "price": "USD 143.99",
-          "amount": 143.99
-        },
-        {
-          "name": "5000 Generation  Credits",
-          "price": "USD 50.00",
-          "amount": 50
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:02.321Z"
+      "fetchedAt": "2026-12-07T12:43:06.103Z"
     },
     "jo": {
       "currency": "USD",
@@ -4228,6 +4228,11 @@
           "amount": 35
         },
         {
+          "name": "Max - Monthly",
+          "price": "$95.00",
+          "amount": 95
+        },
+        {
           "name": "3000 Generation  Credits",
           "price": "$30.00",
           "amount": 30
@@ -4243,22 +4248,17 @@
           "amount": 95
         },
         {
-          "name": "4000 Credits",
-          "price": "$40.00",
-          "amount": 40
-        },
-        {
           "name": "Standard - Yearly",
           "price": "$143.99",
           "amount": 143.99
         },
         {
-          "name": "Max - Monthly",
-          "price": "$95.00",
-          "amount": 95
+          "name": "10000 Generation Credits",
+          "price": "$100.00",
+          "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:03.834Z"
+      "fetchedAt": "2026-12-07T12:43:07.609Z"
     },
     "jp": {
       "currency": "JPY",
@@ -4289,19 +4289,14 @@
           "amount": 14000
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "¥5,000",
-          "amount": 5000
-        },
-        {
           "name": "4000 Credits",
           "price": "¥6,000",
           "amount": 6000
         },
         {
-          "name": "Max - Monthly",
-          "price": "¥15,000",
-          "amount": 15000
+          "name": "3000 Generation  Credits",
+          "price": "¥5,000",
+          "amount": 5000
         },
         {
           "name": "Standard - Yearly",
@@ -4309,12 +4304,17 @@
           "amount": 22000
         },
         {
-          "name": "10000 Generation Credits",
+          "name": "Max - Monthly",
           "price": "¥15,000",
           "amount": 15000
+        },
+        {
+          "name": "1500 Generation Credits",
+          "price": "¥2,500",
+          "amount": 2500
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:05.237Z"
+      "fetchedAt": "2026-12-07T12:43:09.060Z"
     },
     "ke": {
       "currency": "USD",
@@ -4333,6 +4333,11 @@
           "name": "2000 Generation  Credits",
           "price": "USD 25.00",
           "amount": 25
+        },
+        {
+          "name": "Max - Monthly",
+          "price": "USD 119.00",
+          "amount": 119
         },
         {
           "name": "3000 Generation  Credits",
@@ -4363,14 +4368,9 @@
           "name": "Standard - Yearly",
           "price": "USD 179.99",
           "amount": 179.99
-        },
-        {
-          "name": "2500 Credits",
-          "price": "USD 29.00",
-          "amount": 29
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:06.709Z"
+      "fetchedAt": "2026-12-07T12:43:10.632Z"
     },
     "kg": {
       "currency": "USD",
@@ -4386,6 +4386,11 @@
           "amount": 10
         },
         {
+          "name": "4000 Credits",
+          "price": "USD 40.00",
+          "amount": 40
+        },
+        {
           "name": "2000 Generation  Credits",
           "price": "USD 22.00",
           "amount": 22
@@ -4396,9 +4401,9 @@
           "amount": 39
         },
         {
-          "name": "Max - Monthly",
-          "price": "USD 99.00",
-          "amount": 99
+          "name": "3000 Generation  Credits",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "Standard - Yearly",
@@ -4406,14 +4411,9 @@
           "amount": 149.99
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "USD 30.00",
-          "amount": 30
-        },
-        {
-          "name": "4000 Credits",
-          "price": "USD 40.00",
-          "amount": 40
+          "name": "Max - Monthly",
+          "price": "USD 99.00",
+          "amount": 99
         },
         {
           "name": "1500 Generation Credits",
@@ -4426,7 +4426,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:08.231Z"
+      "fetchedAt": "2026-12-07T12:43:12.118Z"
     },
     "kh": {
       "currency": "USD",
@@ -4442,24 +4442,19 @@
           "amount": 10
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "USD 100.00",
-          "amount": 100
-        },
-        {
           "name": "Pro - Monthly",
           "price": "USD 39.00",
           "amount": 39
         },
         {
+          "name": "10000 Generation Credits",
+          "price": "USD 100.00",
+          "amount": 100
+        },
+        {
           "name": "2000 Generation  Credits",
           "price": "USD 22.00",
           "amount": 22
-        },
-        {
-          "name": "Max - Monthly",
-          "price": "USD 99.00",
-          "amount": 99
         },
         {
           "name": "Unlimited - Monthly",
@@ -4480,9 +4475,14 @@
           "name": "4000 Credits",
           "price": "USD 40.00",
           "amount": 40
+        },
+        {
+          "name": "Max - Monthly",
+          "price": "USD 99.00",
+          "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:09.861Z"
+      "fetchedAt": "2026-12-07T12:43:13.648Z"
     },
     "kn": {
       "currency": "USD",
@@ -4538,7 +4538,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:11.268Z"
+      "fetchedAt": "2026-12-07T12:43:15.237Z"
     },
     "kr": {
       "currency": "KRW",
@@ -4569,9 +4569,9 @@
           "amount": 49000
         },
         {
-          "name": "4000 Credits",
-          "price": "￦66,000",
-          "amount": 66000
+          "name": "Max - Monthly",
+          "price": "￦129,000",
+          "amount": 129000
         },
         {
           "name": "Unlimited - Monthly",
@@ -4579,14 +4579,14 @@
           "amount": 129000
         },
         {
+          "name": "4000 Credits",
+          "price": "￦66,000",
+          "amount": 66000
+        },
+        {
           "name": "Standard - Yearly",
           "price": "￦229,000",
           "amount": 229000
-        },
-        {
-          "name": "Max - Monthly",
-          "price": "￦129,000",
-          "amount": 129000
         },
         {
           "name": "1500 Generation Credits",
@@ -4594,7 +4594,7 @@
           "amount": 25000
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:12.737Z"
+      "fetchedAt": "2026-12-07T12:43:16.692Z"
     },
     "kw": {
       "currency": "USD",
@@ -4625,14 +4625,14 @@
           "amount": 30
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "$100.00",
-          "amount": 100
-        },
-        {
           "name": "4000 Credits",
           "price": "$40.00",
           "amount": 40
+        },
+        {
+          "name": "10000 Generation Credits",
+          "price": "$100.00",
+          "amount": 100
         },
         {
           "name": "Unlimited - Monthly",
@@ -4650,7 +4650,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:14.263Z"
+      "fetchedAt": "2026-12-07T12:43:18.118Z"
     },
     "ky": {
       "currency": "USD",
@@ -4706,7 +4706,7 @@
           "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:15.738Z"
+      "fetchedAt": "2026-12-07T12:43:19.586Z"
     },
     "kz": {
       "currency": "KZT",
@@ -4732,19 +4732,14 @@
           "amount": 17990
         },
         {
-          "name": "11,000 Credits",
-          "price": "59,990.00₸",
-          "amount": 59990
-        },
-        {
           "name": "4000 Credits",
           "price": "22,990.00₸",
           "amount": 22990
         },
         {
-          "name": "Standard - Yearly",
-          "price": "79,990.00₸",
-          "amount": 79990
+          "name": "11,000 Credits",
+          "price": "59,990.00₸",
+          "amount": 59990
         },
         {
           "name": "10000 Generation Credits",
@@ -4757,12 +4752,17 @@
           "amount": 49990
         },
         {
+          "name": "Standard - Yearly",
+          "price": "79,990.00₸",
+          "amount": 79990
+        },
+        {
           "name": "3000 Generation  Credits",
           "price": "17,990.00₸",
           "amount": 17990
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:17.235Z"
+      "fetchedAt": "2026-12-07T12:43:21.051Z"
     },
     "la": {
       "currency": "USD",
@@ -4818,7 +4818,7 @@
           "amount": 79
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:18.763Z"
+      "fetchedAt": "2026-12-07T12:43:22.658Z"
     },
     "lb": {
       "currency": "USD",
@@ -4844,14 +4844,24 @@
           "amount": 35
         },
         {
+          "name": "4000 Credits",
+          "price": "$40.00",
+          "amount": 40
+        },
+        {
           "name": "3000 Generation  Credits",
           "price": "$30.00",
           "amount": 30
         },
         {
-          "name": "4000 Credits",
-          "price": "$40.00",
-          "amount": 40
+          "name": "Pro - Yearly",
+          "price": "$334.99",
+          "amount": 334.99
+        },
+        {
+          "name": "1500 Generation Credits",
+          "price": "$15.00",
+          "amount": 15
         },
         {
           "name": "Unlimited - Monthly",
@@ -4862,19 +4872,9 @@
           "name": "Max - Monthly",
           "price": "$95.00",
           "amount": 95
-        },
-        {
-          "name": "1500 Generation Credits",
-          "price": "$15.00",
-          "amount": 15
-        },
-        {
-          "name": "Standard - Yearly",
-          "price": "$143.99",
-          "amount": 143.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:20.275Z"
+      "fetchedAt": "2026-12-07T12:43:24.068Z"
     },
     "lc": {
       "currency": "USD",
@@ -4885,14 +4885,14 @@
           "amount": 14.99
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "USD 30.00",
-          "amount": 30
-        },
-        {
           "name": "1000 Generation Credits",
           "price": "USD 10.00",
           "amount": 10
+        },
+        {
+          "name": "3000 Generation  Credits",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "12,000 Credits",
@@ -4930,7 +4930,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:21.719Z"
+      "fetchedAt": "2026-12-07T12:43:25.647Z"
     },
     "lk": {
       "currency": "USD",
@@ -4946,14 +4946,19 @@
           "amount": 10
         },
         {
-          "name": "2000 Generation  Credits",
-          "price": "USD 20.00",
-          "amount": 20
+          "name": "Unlimited - Monthly",
+          "price": "USD 95.00",
+          "amount": 95
         },
         {
           "name": "Pro - Monthly",
           "price": "USD 35.00",
           "amount": 35
+        },
+        {
+          "name": "2000 Generation  Credits",
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "Max - Monthly",
@@ -4964,11 +4969,6 @@
           "name": "3000 Generation  Credits",
           "price": "USD 30.00",
           "amount": 30
-        },
-        {
-          "name": "Unlimited - Monthly",
-          "price": "USD 95.00",
-          "amount": 95
         },
         {
           "name": "1500 Generation Credits",
@@ -4986,7 +4986,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:23.283Z"
+      "fetchedAt": "2026-12-07T12:43:27.130Z"
     },
     "lr": {
       "currency": "USD",
@@ -5002,14 +5002,14 @@
           "amount": 10
         },
         {
-          "name": "2000 Generation  Credits",
-          "price": "USD 20.00",
-          "amount": 20
-        },
-        {
           "name": "4000 Credits",
           "price": "USD 40.00",
           "amount": 40
+        },
+        {
+          "name": "2000 Generation  Credits",
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "Pro - Monthly",
@@ -5042,7 +5042,7 @@
           "amount": 74.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:24.748Z"
+      "fetchedAt": "2026-12-07T12:43:28.643Z"
     },
     "lt": {
       "currency": "EUR",
@@ -5068,12 +5068,22 @@
           "amount": 39
         },
         {
+          "name": "3000 Generation  Credits",
+          "price": "35,00 €",
+          "amount": 35
+        },
+        {
+          "name": "4000 Credits",
+          "price": "45,00 €",
+          "amount": 45
+        },
+        {
           "name": "Standard - Yearly",
           "price": "149,99 €",
           "amount": 149.99
         },
         {
-          "name": "Max - Monthly",
+          "name": "Unlimited - Monthly",
           "price": "99,00 €",
           "amount": 99
         },
@@ -5083,22 +5093,12 @@
           "amount": 17
         },
         {
-          "name": "Unlimited - Monthly",
+          "name": "Max - Monthly",
           "price": "99,00 €",
           "amount": 99
-        },
-        {
-          "name": "4000 Credits",
-          "price": "45,00 €",
-          "amount": 45
-        },
-        {
-          "name": "3000 Generation  Credits",
-          "price": "35,00 €",
-          "amount": 35
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:26.327Z"
+      "fetchedAt": "2026-12-07T12:43:30.150Z"
     },
     "lu": {
       "currency": "EUR",
@@ -5124,6 +5124,16 @@
           "amount": 45
         },
         {
+          "name": "Pro - Monthly",
+          "price": "39,00 €",
+          "amount": 39
+        },
+        {
+          "name": "10000 Generation Credits",
+          "price": "100,00 €",
+          "amount": 100
+        },
+        {
           "name": "3000 Generation  Credits",
           "price": "35,00 €",
           "amount": 35
@@ -5134,11 +5144,6 @@
           "amount": 149.99
         },
         {
-          "name": "Pro - Monthly",
-          "price": "39,00 €",
-          "amount": 39
-        },
-        {
           "name": "Unlimited - Monthly",
           "price": "99,00 €",
           "amount": 99
@@ -5147,14 +5152,9 @@
           "name": "1500 Generation Credits",
           "price": "17,00 €",
           "amount": 17
-        },
-        {
-          "name": "5000 Generation  Credits",
-          "price": "60,00 €",
-          "amount": 60
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:27.587Z"
+      "fetchedAt": "2026-12-07T12:43:31.617Z"
     },
     "lv": {
       "currency": "EUR",
@@ -5175,14 +5175,14 @@
           "amount": 22
         },
         {
-          "name": "4000 Credits",
-          "price": "45,00 €",
-          "amount": 45
-        },
-        {
           "name": "Pro - Monthly",
           "price": "39,00 €",
           "amount": 39
+        },
+        {
+          "name": "4000 Credits",
+          "price": "45,00 €",
+          "amount": 45
         },
         {
           "name": "Standard - Yearly",
@@ -5210,20 +5210,20 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:29.253Z"
+      "fetchedAt": "2026-12-07T12:43:33.185Z"
     },
     "ly": {
       "currency": "USD",
       "items": [
         {
-          "name": "1000 Generation Credits",
-          "price": "$10.00",
-          "amount": 10
-        },
-        {
           "name": "Standard - Monthly",
           "price": "$14.99",
           "amount": 14.99
+        },
+        {
+          "name": "1000 Generation Credits",
+          "price": "$10.00",
+          "amount": 10
         },
         {
           "name": "Max - Monthly",
@@ -5266,7 +5266,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:30.845Z"
+      "fetchedAt": "2026-12-07T12:43:34.778Z"
     },
     "ma": {
       "currency": "USD",
@@ -5287,19 +5287,19 @@
           "amount": 25
         },
         {
-          "name": "Pro - Monthly",
-          "price": "$35.00",
-          "amount": 35
-        },
-        {
           "name": "10000 Generation Credits",
           "price": "$119.00",
           "amount": 119
         },
         {
-          "name": "4000 Credits",
-          "price": "$50.00",
-          "amount": 50
+          "name": "Pro - Monthly",
+          "price": "$35.00",
+          "amount": 35
+        },
+        {
+          "name": "3000 Generation  Credits",
+          "price": "$40.00",
+          "amount": 40
         },
         {
           "name": "5000 Generation  Credits",
@@ -5312,17 +5312,17 @@
           "amount": 143.99
         },
         {
+          "name": "4000 Credits",
+          "price": "$50.00",
+          "amount": 50
+        },
+        {
           "name": "1500 Generation Credits",
           "price": "$19.00",
           "amount": 19
-        },
-        {
-          "name": "Unlimited - Monthly",
-          "price": "$95.00",
-          "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:32.257Z"
+      "fetchedAt": "2026-12-07T12:43:36.099Z"
     },
     "md": {
       "currency": "USD",
@@ -5338,14 +5338,14 @@
           "amount": 12
         },
         {
-          "name": "Pro - Monthly",
-          "price": "USD 39.00",
-          "amount": 39
-        },
-        {
           "name": "2000 Generation  Credits",
           "price": "USD 25.00",
           "amount": 25
+        },
+        {
+          "name": "Pro - Monthly",
+          "price": "USD 39.00",
+          "amount": 39
         },
         {
           "name": "1500 Generation Credits",
@@ -5378,7 +5378,7 @@
           "amount": 119.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:33.729Z"
+      "fetchedAt": "2026-12-07T12:43:37.583Z"
     },
     "me": {
       "currency": "EUR",
@@ -5392,6 +5392,11 @@
           "name": "1000 Generation Credits",
           "price": "10,00 €",
           "amount": 10
+        },
+        {
+          "name": "3000 Generation  Credits",
+          "price": "30,00 €",
+          "amount": 30
         },
         {
           "name": "2000 Generation  Credits",
@@ -5419,11 +5424,6 @@
           "amount": 89
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "30,00 €",
-          "amount": 30
-        },
-        {
           "name": "12,000 Credits",
           "price": "99,99 €",
           "amount": 99.99
@@ -5434,7 +5434,7 @@
           "amount": 69.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:35.248Z"
+      "fetchedAt": "2026-12-07T12:43:39.097Z"
     },
     "mg": {
       "currency": "USD",
@@ -5445,14 +5445,19 @@
           "amount": 10
         },
         {
-          "name": "Pro - Monthly",
-          "price": "USD 35.00",
-          "amount": 35
-        },
-        {
           "name": "Standard - Monthly",
           "price": "USD 14.99",
           "amount": 14.99
+        },
+        {
+          "name": "3000 Generation  Credits",
+          "price": "USD 30.00",
+          "amount": 30
+        },
+        {
+          "name": "Pro - Monthly",
+          "price": "USD 35.00",
+          "amount": 35
         },
         {
           "name": "2000 Generation  Credits",
@@ -5483,14 +5488,9 @@
           "name": "7,875 Credits",
           "price": "USD 74.99",
           "amount": 74.99
-        },
-        {
-          "name": "7500 Credits",
-          "price": "USD 75.00",
-          "amount": 75
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:36.753Z"
+      "fetchedAt": "2026-12-07T12:43:40.584Z"
     },
     "mk": {
       "currency": "USD",
@@ -5506,14 +5506,14 @@
           "amount": 10
         },
         {
-          "name": "Pro - Monthly",
-          "price": "USD 35.00",
-          "amount": 35
-        },
-        {
           "name": "2000 Generation  Credits",
           "price": "USD 20.00",
           "amount": 20
+        },
+        {
+          "name": "Pro - Monthly",
+          "price": "USD 35.00",
+          "amount": 35
         },
         {
           "name": "Unlimited - Monthly",
@@ -5546,20 +5546,20 @@
           "amount": 74.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:38.246Z"
+      "fetchedAt": "2026-12-07T12:43:42.168Z"
     },
     "ml": {
       "currency": "USD",
       "items": [
         {
-          "name": "1000 Generation Credits",
-          "price": "USD 10.00",
-          "amount": 10
-        },
-        {
           "name": "Standard - Monthly",
           "price": "USD 14.99",
           "amount": 14.99
+        },
+        {
+          "name": "1000 Generation Credits",
+          "price": "USD 10.00",
+          "amount": 10
         },
         {
           "name": "2000 Generation  Credits",
@@ -5602,7 +5602,7 @@
           "amount": 74.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:39.737Z"
+      "fetchedAt": "2026-12-07T12:43:43.558Z"
     },
     "mm": {
       "currency": "USD",
@@ -5613,14 +5613,14 @@
           "amount": 14.99
         },
         {
-          "name": "1000 Generation Credits",
-          "price": "USD 10.00",
-          "amount": 10
-        },
-        {
           "name": "Pro - Monthly",
           "price": "USD 35.00",
           "amount": 35
+        },
+        {
+          "name": "1000 Generation Credits",
+          "price": "USD 10.00",
+          "amount": 10
         },
         {
           "name": "12,000 Credits",
@@ -5658,7 +5658,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:41.218Z"
+      "fetchedAt": "2026-12-07T12:43:45.119Z"
     },
     "mn": {
       "currency": "USD",
@@ -5674,16 +5674,6 @@
           "amount": 10
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "USD 100.00",
-          "amount": 100
-        },
-        {
-          "name": "Pro - Monthly",
-          "price": "USD 35.00",
-          "amount": 35
-        },
-        {
           "name": "Max - Monthly",
           "price": "USD 95.00",
           "amount": 95
@@ -5694,14 +5684,24 @@
           "amount": 20
         },
         {
+          "name": "Pro - Monthly",
+          "price": "USD 35.00",
+          "amount": 35
+        },
+        {
+          "name": "3000 Generation  Credits",
+          "price": "USD 30.00",
+          "amount": 30
+        },
+        {
+          "name": "10000 Generation Credits",
+          "price": "USD 100.00",
+          "amount": 100
+        },
+        {
           "name": "Unlimited - Monthly",
           "price": "USD 95.00",
           "amount": 95
-        },
-        {
-          "name": "4000 Credits",
-          "price": "USD 40.00",
-          "amount": 40
         },
         {
           "name": "Standard - Yearly",
@@ -5709,12 +5709,12 @@
           "amount": 143.99
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "USD 30.00",
-          "amount": 30
+          "name": "1500 Generation Credits",
+          "price": "USD 15.00",
+          "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:42.718Z"
+      "fetchedAt": "2026-12-07T12:43:46.562Z"
     },
     "mo": {
       "currency": "USD",
@@ -5723,11 +5723,6 @@
           "name": "Standard - Monthly",
           "price": "USD 14.99",
           "amount": 14.99
-        },
-        {
-          "name": "Pro - Monthly",
-          "price": "USD 35.00",
-          "amount": 35
         },
         {
           "name": "2000 Generation  Credits",
@@ -5743,6 +5738,11 @@
           "name": "3000 Generation  Credits",
           "price": "USD 30.00",
           "amount": 30
+        },
+        {
+          "name": "Pro - Monthly",
+          "price": "USD 35.00",
+          "amount": 35
         },
         {
           "name": "Standard - Yearly",
@@ -5770,7 +5770,7 @@
           "amount": 74.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:44.229Z"
+      "fetchedAt": "2026-12-07T12:43:48.065Z"
     },
     "mr": {
       "currency": "USD",
@@ -5826,7 +5826,7 @@
           "amount": 25
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:45.751Z"
+      "fetchedAt": "2026-12-07T12:43:49.627Z"
     },
     "ms": {
       "currency": "USD",
@@ -5882,7 +5882,7 @@
           "amount": 909.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:47.355Z"
+      "fetchedAt": "2026-12-07T12:43:51.117Z"
     },
     "mt": {
       "currency": "EUR",
@@ -5898,6 +5898,11 @@
           "amount": 10
         },
         {
+          "name": "Pro - Monthly",
+          "price": "39,00 €",
+          "amount": 39
+        },
+        {
           "name": "2000 Generation  Credits",
           "price": "22,00 €",
           "amount": 22
@@ -5906,11 +5911,6 @@
           "name": "Standard - Yearly",
           "price": "149,99 €",
           "amount": 149.99
-        },
-        {
-          "name": "Pro - Monthly",
-          "price": "39,00 €",
-          "amount": 39
         },
         {
           "name": "1500 Generation Credits",
@@ -5938,7 +5938,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:48.725Z"
+      "fetchedAt": "2026-12-07T12:43:52.586Z"
     },
     "mu": {
       "currency": "USD",
@@ -5994,7 +5994,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:50.276Z"
+      "fetchedAt": "2026-12-07T12:43:54.097Z"
     },
     "mv": {
       "currency": "USD",
@@ -6050,7 +6050,7 @@
           "amount": 74.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:51.723Z"
+      "fetchedAt": "2026-12-07T12:43:55.616Z"
     },
     "mw": {
       "currency": "USD",
@@ -6106,7 +6106,7 @@
           "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:53.251Z"
+      "fetchedAt": "2026-12-07T12:43:57.170Z"
     },
     "mx": {
       "currency": "MXN",
@@ -6132,24 +6132,19 @@
           "amount": 799
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "$599.00",
-          "amount": 599
-        },
-        {
           "name": "4000 Credits",
           "price": "$899.00",
           "amount": 899
         },
         {
+          "name": "3000 Generation  Credits",
+          "price": "$599.00",
+          "amount": 599
+        },
+        {
           "name": "Standard - Yearly",
           "price": "$2,999.00",
           "amount": 2999
-        },
-        {
-          "name": "Unlimited - Monthly",
-          "price": "$1,999.00",
-          "amount": 1999
         },
         {
           "name": "1500 Generation Credits",
@@ -6160,9 +6155,14 @@
           "name": "10000 Generation Credits",
           "price": "$1,999.00",
           "amount": 1999
+        },
+        {
+          "name": "Unlimited - Monthly",
+          "price": "$1,999.00",
+          "amount": 1999
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:54.937Z"
+      "fetchedAt": "2026-12-07T12:43:58.817Z"
     },
     "my": {
       "currency": "MYR",
@@ -6178,6 +6178,11 @@
           "amount": 49.9
         },
         {
+          "name": "2000 Generation  Credits",
+          "price": "RM99.90",
+          "amount": 99.9
+        },
+        {
           "name": "Pro - Monthly",
           "price": "RM149.90",
           "amount": 149.9
@@ -6188,27 +6193,22 @@
           "amount": 129.9
         },
         {
-          "name": "2000 Generation  Credits",
-          "price": "RM99.90",
-          "amount": 99.9
-        },
-        {
           "name": "4000 Credits",
           "price": "RM199.90",
           "amount": 199.9
         },
         {
-          "name": "1500 Generation Credits",
-          "price": "RM69.90",
-          "amount": 69.9
-        },
-        {
-          "name": "Standard - Yearly",
-          "price": "RM699.90",
-          "amount": 699.9
+          "name": "5000 Generation  Credits",
+          "price": "RM229.90",
+          "amount": 229.9
         },
         {
           "name": "Unlimited - Monthly",
+          "price": "RM399.90",
+          "amount": 399.9
+        },
+        {
+          "name": "Max - Monthly",
           "price": "RM399.90",
           "amount": 399.9
         },
@@ -6218,30 +6218,30 @@
           "amount": 499.9
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:56.217Z"
+      "fetchedAt": "2026-12-07T12:44:00.076Z"
     },
     "mz": {
       "currency": "USD",
       "items": [
-        {
-          "name": "Standard - Monthly",
-          "price": "USD 14.99",
-          "amount": 14.99
-        },
         {
           "name": "1000 Generation Credits",
           "price": "USD 10.00",
           "amount": 10
         },
         {
-          "name": "2000 Generation  Credits",
-          "price": "USD 20.00",
-          "amount": 20
+          "name": "Standard - Monthly",
+          "price": "USD 14.99",
+          "amount": 14.99
         },
         {
           "name": "1500 Generation Credits",
           "price": "USD 15.00",
           "amount": 15
+        },
+        {
+          "name": "2000 Generation  Credits",
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "Pro - Monthly",
@@ -6274,7 +6274,7 @@
           "amount": 74.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:57.753Z"
+      "fetchedAt": "2026-12-07T12:44:01.838Z"
     },
     "na": {
       "currency": "USD",
@@ -6290,6 +6290,11 @@
           "amount": 10
         },
         {
+          "name": "Max - Monthly",
+          "price": "USD 95.00",
+          "amount": 95
+        },
+        {
           "name": "2000 Generation  Credits",
           "price": "USD 20.00",
           "amount": 20
@@ -6303,11 +6308,6 @@
           "name": "4000 Credits",
           "price": "USD 40.00",
           "amount": 40
-        },
-        {
-          "name": "Max - Monthly",
-          "price": "USD 95.00",
-          "amount": 95
         },
         {
           "name": "Pro - Monthly",
@@ -6330,7 +6330,7 @@
           "amount": 74.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:27:59.218Z"
+      "fetchedAt": "2026-12-07T12:44:03.117Z"
     },
     "ne": {
       "currency": "USD",
@@ -6386,7 +6386,7 @@
           "amount": 75
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:00.763Z"
+      "fetchedAt": "2026-12-07T12:44:04.607Z"
     },
     "ng": {
       "currency": "NGN",
@@ -6417,9 +6417,9 @@
           "amount": 59900
         },
         {
-          "name": "1500 Generation Credits",
-          "price": "₦ 24,900.00",
-          "amount": 24900
+          "name": "3000 Generation  Credits",
+          "price": "₦ 49,900.00",
+          "amount": 49900
         },
         {
           "name": "Standard - Yearly",
@@ -6427,14 +6427,14 @@
           "amount": 229900
         },
         {
+          "name": "1500 Generation Credits",
+          "price": "₦ 24,900.00",
+          "amount": 24900
+        },
+        {
           "name": "Max - Monthly",
           "price": "₦ 149,900.00",
           "amount": 149900
-        },
-        {
-          "name": "3000 Generation  Credits",
-          "price": "₦ 49,900.00",
-          "amount": 49900
         },
         {
           "name": "4000 Credits",
@@ -6442,7 +6442,7 @@
           "amount": 69900
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:02.266Z"
+      "fetchedAt": "2026-12-07T12:44:06.160Z"
     },
     "ni": {
       "currency": "USD",
@@ -6453,9 +6453,19 @@
           "amount": 14.99
         },
         {
-          "name": "Max - Monthly",
-          "price": "USD 95.00",
-          "amount": 95
+          "name": "Pro - Monthly",
+          "price": "USD 35.00",
+          "amount": 35
+        },
+        {
+          "name": "2000 Generation  Credits",
+          "price": "USD 20.00",
+          "amount": 20
+        },
+        {
+          "name": "7,875 Credits",
+          "price": "USD 74.99",
+          "amount": 74.99
         },
         {
           "name": "1000 Generation Credits",
@@ -6463,9 +6473,9 @@
           "amount": 10
         },
         {
-          "name": "Pro - Monthly",
-          "price": "USD 35.00",
-          "amount": 35
+          "name": "Max - Monthly",
+          "price": "USD 95.00",
+          "amount": 95
         },
         {
           "name": "Standard - Yearly",
@@ -6483,22 +6493,12 @@
           "amount": 40
         },
         {
-          "name": "2000 Generation  Credits",
-          "price": "USD 20.00",
-          "amount": 20
-        },
-        {
           "name": "10000 Generation Credits",
           "price": "USD 100.00",
           "amount": 100
-        },
-        {
-          "name": "12,000 Credits",
-          "price": "USD 99.99",
-          "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:34.258Z"
+      "fetchedAt": "2026-12-07T12:44:07.625Z"
     },
     "nl": {
       "currency": "EUR",
@@ -6519,14 +6519,14 @@
           "amount": 22
         },
         {
-          "name": "Pro - Monthly",
-          "price": "€ 39,00",
-          "amount": 39
-        },
-        {
           "name": "4000 Credits",
           "price": "€ 45,00",
           "amount": 45
+        },
+        {
+          "name": "Pro - Monthly",
+          "price": "€ 39,00",
+          "amount": 39
         },
         {
           "name": "3000 Generation  Credits",
@@ -6534,14 +6534,14 @@
           "amount": 35
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "€ 100,00",
-          "amount": 100
-        },
-        {
           "name": "Standard - Yearly",
           "price": "€ 149,99",
           "amount": 149.99
+        },
+        {
+          "name": "10000 Generation Credits",
+          "price": "€ 100,00",
+          "amount": 100
         },
         {
           "name": "Max - Monthly",
@@ -6554,7 +6554,7 @@
           "amount": 17
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:35.637Z"
+      "fetchedAt": "2026-12-07T12:44:39.184Z"
     },
     "no": {
       "currency": "NOK",
@@ -6585,19 +6585,14 @@
           "amount": 399
         },
         {
-          "name": "4000 Credits",
-          "price": "499,00 kr",
-          "amount": 499
-        },
-        {
           "name": "1500 Generation Credits",
           "price": "199,00 kr",
           "amount": 199
         },
         {
-          "name": "Unlimited - Monthly",
-          "price": "1.190,00 kr",
-          "amount": 1190
+          "name": "4000 Credits",
+          "price": "499,00 kr",
+          "amount": 499
         },
         {
           "name": "Standard - Yearly",
@@ -6608,9 +6603,14 @@
           "name": "Max - Monthly",
           "price": "1.190,00 kr",
           "amount": 1190
+        },
+        {
+          "name": "Unlimited - Monthly",
+          "price": "1.190,00 kr",
+          "amount": 1190
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:37.095Z"
+      "fetchedAt": "2026-12-07T12:44:40.880Z"
     },
     "np": {
       "currency": "USD",
@@ -6666,7 +6666,7 @@
           "amount": 119
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:38.666Z"
+      "fetchedAt": "2026-12-07T12:44:42.208Z"
     },
     "nr": {
       "currency": "USD",
@@ -6722,7 +6722,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:40.163Z"
+      "fetchedAt": "2026-12-07T12:44:43.759Z"
     },
     "nz": {
       "currency": "NZD",
@@ -6753,19 +6753,14 @@
           "amount": 50
         },
         {
-          "name": "4000 Credits",
-          "price": "$70.00",
-          "amount": 70
-        },
-        {
-          "name": "Pro - Yearly",
-          "price": "$599.99",
-          "amount": 599.99
-        },
-        {
           "name": "1500 Generation Credits",
           "price": "$29.00",
           "amount": 29
+        },
+        {
+          "name": "4000 Credits",
+          "price": "$70.00",
+          "amount": 70
         },
         {
           "name": "Standard - Yearly",
@@ -6773,12 +6768,17 @@
           "amount": 249.99
         },
         {
-          "name": "Unlimited - Monthly",
-          "price": "$179.00",
-          "amount": 179
+          "name": "10000 Generation Credits",
+          "price": "$200.00",
+          "amount": 200
+        },
+        {
+          "name": "2500 Credits",
+          "price": "$49.00",
+          "amount": 49
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:41.639Z"
+      "fetchedAt": "2026-12-07T12:44:45.312Z"
     },
     "om": {
       "currency": "USD",
@@ -6814,27 +6814,27 @@
           "amount": 40
         },
         {
-          "name": "Standard - Yearly",
-          "price": "$143.99",
-          "amount": 143.99
-        },
-        {
           "name": "Unlimited - Monthly",
           "price": "$95.00",
           "amount": 95
         },
         {
-          "name": "7,875 Credits",
-          "price": "$74.99",
-          "amount": 74.99
-        },
-        {
           "name": "1500 Generation Credits",
           "price": "$15.00",
           "amount": 15
+        },
+        {
+          "name": "Standard - Yearly",
+          "price": "$143.99",
+          "amount": 143.99
+        },
+        {
+          "name": "Max - Monthly",
+          "price": "$95.00",
+          "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:43.051Z"
+      "fetchedAt": "2026-12-07T12:44:46.766Z"
     },
     "pa": {
       "currency": "USD",
@@ -6870,14 +6870,14 @@
           "amount": 40
         },
         {
-          "name": "Pro - Yearly",
-          "price": "USD 334.99",
-          "amount": 334.99
-        },
-        {
           "name": "1500 Generation Credits",
           "price": "USD 15.00",
           "amount": 15
+        },
+        {
+          "name": "Pro - Yearly",
+          "price": "USD 334.99",
+          "amount": 334.99
         },
         {
           "name": "Standard - Yearly",
@@ -6890,7 +6890,7 @@
           "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:44.601Z"
+      "fetchedAt": "2026-12-07T12:44:48.335Z"
     },
     "pe": {
       "currency": "PEN",
@@ -6911,11 +6911,6 @@
           "amount": 89.9
         },
         {
-          "name": "4000 Credits",
-          "price": "S/ 179.90",
-          "amount": 179.9
-        },
-        {
           "name": "Pro - Monthly",
           "price": "S/ 129.90",
           "amount": 129.9
@@ -6926,14 +6921,19 @@
           "amount": 69.9
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "S/ 129.90",
-          "amount": 129.9
-        },
-        {
           "name": "Max - Monthly",
           "price": "S/ 399.90",
           "amount": 399.9
+        },
+        {
+          "name": "4000 Credits",
+          "price": "S/ 179.90",
+          "amount": 179.9
+        },
+        {
+          "name": "3000 Generation  Credits",
+          "price": "S/ 129.90",
+          "amount": 129.9
         },
         {
           "name": "Unlimited - Monthly",
@@ -6941,12 +6941,12 @@
           "amount": 399.9
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "S/ 449.90",
-          "amount": 449.9
+          "name": "Standard - Yearly",
+          "price": "S/ 599.90",
+          "amount": 599.9
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:46.159Z"
+      "fetchedAt": "2026-12-07T12:44:49.765Z"
     },
     "pg": {
       "currency": "USD",
@@ -7002,7 +7002,7 @@
           "amount": 75
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:47.618Z"
+      "fetchedAt": "2026-12-07T12:44:51.122Z"
     },
     "ph": {
       "currency": "PHP",
@@ -7028,14 +7028,14 @@
           "amount": 1990
         },
         {
-          "name": "4000 Credits",
-          "price": "₱ 2,490.00",
-          "amount": 2490
-        },
-        {
           "name": "10000 Generation Credits",
           "price": "₱ 5,990.00",
           "amount": 5990
+        },
+        {
+          "name": "4000 Credits",
+          "price": "₱ 2,490.00",
+          "amount": 2490
         },
         {
           "name": "Unlimited - Monthly",
@@ -7043,22 +7043,22 @@
           "amount": 4990
         },
         {
-          "name": "1500 Generation Credits",
-          "price": "₱ 999.00",
-          "amount": 999
-        },
-        {
           "name": "Max - Monthly",
           "price": "₱ 5,990.00",
           "amount": 5990
         },
         {
-          "name": "Standard - Yearly",
-          "price": "₱ 9,990.00",
-          "amount": 9990
+          "name": "3000 Generation  Credits",
+          "price": "₱ 1,990.00",
+          "amount": 1990
+        },
+        {
+          "name": "1500 Generation Credits",
+          "price": "₱ 999.00",
+          "amount": 999
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:49.058Z"
+      "fetchedAt": "2026-12-07T12:44:52.710Z"
     },
     "pk": {
       "currency": "PKR",
@@ -7084,6 +7084,11 @@
           "amount": 9900
         },
         {
+          "name": "Max - Monthly",
+          "price": "Rs 24,900.00",
+          "amount": 24900
+        },
+        {
           "name": "Unlimited - Monthly",
           "price": "Rs 24,900.00",
           "amount": 24900
@@ -7094,16 +7099,6 @@
           "amount": 9900
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "Rs 7,900.00",
-          "amount": 7900
-        },
-        {
-          "name": "Max - Monthly",
-          "price": "Rs 24,900.00",
-          "amount": 24900
-        },
-        {
           "name": "Standard - Yearly",
           "price": "Rs 39,900.00",
           "amount": 39900
@@ -7112,9 +7107,14 @@
           "name": "1500 Generation Credits",
           "price": "Rs 3,900.00",
           "amount": 3900
+        },
+        {
+          "name": "3000 Generation  Credits",
+          "price": "Rs 7,900.00",
+          "amount": 7900
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:50.611Z"
+      "fetchedAt": "2026-12-07T12:44:54.219Z"
     },
     "pl": {
       "currency": "PLN",
@@ -7130,14 +7130,14 @@
           "amount": 49.99
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "129,99 zł",
-          "amount": 129.99
-        },
-        {
           "name": "2000 Generation  Credits",
           "price": "99,99 zł",
           "amount": 99.99
+        },
+        {
+          "name": "3000 Generation  Credits",
+          "price": "129,99 zł",
+          "amount": 129.99
         },
         {
           "name": "Pro - Monthly",
@@ -7150,11 +7150,6 @@
           "amount": 199.99
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "499,99 zł",
-          "amount": 499.99
-        },
-        {
           "name": "1500 Generation Credits",
           "price": "69,99 zł",
           "amount": 69.99
@@ -7165,12 +7160,17 @@
           "amount": 699.99
         },
         {
+          "name": "10000 Generation Credits",
+          "price": "499,99 zł",
+          "amount": 499.99
+        },
+        {
           "name": "Unlimited - Monthly",
           "price": "499,99 zł",
           "amount": 499.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:52.221Z"
+      "fetchedAt": "2026-12-07T12:44:55.681Z"
     },
     "pt": {
       "currency": "EUR",
@@ -7186,14 +7186,19 @@
           "amount": 10
         },
         {
-          "name": "Pro - Monthly",
-          "price": "39,00 €",
-          "amount": 39
-        },
-        {
           "name": "2000 Generation  Credits",
           "price": "22,00 €",
           "amount": 22
+        },
+        {
+          "name": "4000 Credits",
+          "price": "45,00 €",
+          "amount": 45
+        },
+        {
+          "name": "Pro - Monthly",
+          "price": "39,00 €",
+          "amount": 39
         },
         {
           "name": "3000 Generation  Credits",
@@ -7206,16 +7211,6 @@
           "amount": 99
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "100,00 €",
-          "amount": 100
-        },
-        {
-          "name": "4000 Credits",
-          "price": "45,00 €",
-          "amount": 45
-        },
-        {
           "name": "Standard - Yearly",
           "price": "149,99 €",
           "amount": 149.99
@@ -7224,9 +7219,14 @@
           "name": "1500 Generation Credits",
           "price": "17,00 €",
           "amount": 17
+        },
+        {
+          "name": "Unlimited - Monthly",
+          "price": "99,00 €",
+          "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:53.592Z"
+      "fetchedAt": "2026-12-07T12:45:01.275Z"
     },
     "pw": {
       "currency": "USD",
@@ -7282,7 +7282,7 @@
           "amount": 25
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:55.072Z"
+      "fetchedAt": "2026-12-07T12:45:02.716Z"
     },
     "py": {
       "currency": "USD",
@@ -7298,9 +7298,14 @@
           "amount": 10
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "USD 30.00",
-          "amount": 30
+          "name": "Pro - Monthly",
+          "price": "USD 35.00",
+          "amount": 35
+        },
+        {
+          "name": "Max - Monthly",
+          "price": "USD 95.00",
+          "amount": 95
         },
         {
           "name": "2000 Generation  Credits",
@@ -7308,19 +7313,14 @@
           "amount": 20
         },
         {
-          "name": "Pro - Monthly",
-          "price": "USD 35.00",
-          "amount": 35
+          "name": "3000 Generation  Credits",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "Standard - Yearly",
           "price": "USD 143.99",
           "amount": 143.99
-        },
-        {
-          "name": "Max - Monthly",
-          "price": "USD 95.00",
-          "amount": 95
         },
         {
           "name": "4000 Credits",
@@ -7338,7 +7338,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:56.583Z"
+      "fetchedAt": "2026-12-07T12:45:04.177Z"
     },
     "qa": {
       "currency": "QAR",
@@ -7364,11 +7364,6 @@
           "amount": 99.99
         },
         {
-          "name": "11,000 Credits",
-          "price": "QAR 399.99",
-          "amount": 399.99
-        },
-        {
           "name": "Pro - Monthly",
           "price": "QAR 129.99",
           "amount": 129.99
@@ -7379,22 +7374,27 @@
           "amount": 149.99
         },
         {
+          "name": "11,000 Credits",
+          "price": "QAR 399.99",
+          "amount": 399.99
+        },
+        {
           "name": "10000 Generation Credits",
           "price": "QAR 399.99",
           "amount": 399.99
         },
         {
-          "name": "Max - Monthly",
-          "price": "QAR 349.99",
-          "amount": 349.99
-        },
-        {
           "name": "Standard - Yearly",
           "price": "QAR 499.99",
           "amount": 499.99
+        },
+        {
+          "name": "1500 Generation Credits",
+          "price": "QAR 49.99",
+          "amount": 49.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:58.171Z"
+      "fetchedAt": "2026-12-07T12:45:05.789Z"
     },
     "ro": {
       "currency": "RON",
@@ -7415,12 +7415,12 @@
           "amount": 99.99
         },
         {
-          "name": "Pro - Monthly",
-          "price": "199,99 lei",
-          "amount": 199.99
+          "name": "Max - Monthly",
+          "price": "499,99 lei",
+          "amount": 499.99
         },
         {
-          "name": "4000 Credits",
+          "name": "Pro - Monthly",
           "price": "199,99 lei",
           "amount": 199.99
         },
@@ -7430,9 +7430,9 @@
           "amount": 149.99
         },
         {
-          "name": "Max - Monthly",
-          "price": "499,99 lei",
-          "amount": 499.99
+          "name": "4000 Credits",
+          "price": "199,99 lei",
+          "amount": 199.99
         },
         {
           "name": "Standard - Yearly",
@@ -7450,7 +7450,7 @@
           "amount": 499.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:28:59.664Z"
+      "fetchedAt": "2026-12-07T12:45:07.135Z"
     },
     "rs": {
       "currency": "EUR",
@@ -7476,6 +7476,11 @@
           "amount": 45
         },
         {
+          "name": "Pro - Monthly",
+          "price": "39,00 €",
+          "amount": 39
+        },
+        {
           "name": "Max - Monthly",
           "price": "99,00 €",
           "amount": 99
@@ -7486,9 +7491,9 @@
           "amount": 35
         },
         {
-          "name": "Pro - Monthly",
-          "price": "39,00 €",
-          "amount": 39
+          "name": "Standard - Yearly",
+          "price": "149,99 €",
+          "amount": 149.99
         },
         {
           "name": "1500 Generation Credits",
@@ -7496,17 +7501,12 @@
           "amount": 17
         },
         {
-          "name": "Standard - Yearly",
-          "price": "149,99 €",
-          "amount": 149.99
-        },
-        {
           "name": "Unlimited - Monthly",
           "price": "99,00 €",
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:01.116Z"
+      "fetchedAt": "2026-12-07T12:45:08.675Z"
     },
     "ru": {
       "currency": "RUB",
@@ -7562,7 +7562,7 @@
           "amount": 12990
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:02.669Z"
+      "fetchedAt": "2026-12-07T12:45:10.174Z"
     },
     "rw": {
       "currency": "USD",
@@ -7574,8 +7574,13 @@
         },
         {
           "name": "1000 Generation Credits",
-          "price": "USD 10.00",
-          "amount": 10
+          "price": "USD 12.00",
+          "amount": 12
+        },
+        {
+          "name": "2000 Generation  Credits",
+          "price": "USD 25.00",
+          "amount": 25
         },
         {
           "name": "Pro - Monthly",
@@ -7583,42 +7588,37 @@
           "amount": 35
         },
         {
-          "name": "2000 Generation  Credits",
-          "price": "USD 20.00",
-          "amount": 20
-        },
-        {
           "name": "4000 Credits",
-          "price": "USD 40.00",
-          "amount": 40
+          "price": "USD 50.00",
+          "amount": 50
         },
         {
           "name": "12,000 Credits",
-          "price": "USD 99.99",
-          "amount": 99.99
+          "price": "USD 119.99",
+          "amount": 119.99
         },
         {
           "name": "8,250 Credits",
-          "price": "USD 74.99",
-          "amount": 74.99
+          "price": "USD 89.99",
+          "amount": 89.99
         },
         {
           "name": "11,000 Credits",
-          "price": "USD 99.99",
-          "amount": 99.99
+          "price": "USD 119.99",
+          "amount": 119.99
         },
         {
           "name": "7,875 Credits",
-          "price": "USD 74.99",
-          "amount": 74.99
+          "price": "USD 89.99",
+          "amount": 89.99
         },
         {
           "name": "7500 Credits",
-          "price": "USD 75.00",
-          "amount": 75
+          "price": "USD 99.00",
+          "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:04.157Z"
+      "fetchedAt": "2026-12-07T12:45:11.694Z"
     },
     "sa": {
       "currency": "SAR",
@@ -7644,24 +7644,14 @@
           "amount": 149.99
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "SAR 129.99",
-          "amount": 129.99
-        },
-        {
           "name": "4000 Credits",
           "price": "SAR 179.99",
           "amount": 179.99
         },
         {
-          "name": "Max - Monthly",
-          "price": "SAR 399.99",
-          "amount": 399.99
-        },
-        {
-          "name": "10000 Generation Credits",
-          "price": "SAR 399.99",
-          "amount": 399.99
+          "name": "3000 Generation  Credits",
+          "price": "SAR 129.99",
+          "amount": 129.99
         },
         {
           "name": "1500 Generation Credits",
@@ -7669,12 +7659,22 @@
           "amount": 59.99
         },
         {
-          "name": "7500 Credits",
-          "price": "SAR 299.99",
-          "amount": 299.99
+          "name": "10000 Generation Credits",
+          "price": "SAR 399.99",
+          "amount": 399.99
+        },
+        {
+          "name": "Standard - Yearly",
+          "price": "SAR 599.99",
+          "amount": 599.99
+        },
+        {
+          "name": "Max - Monthly",
+          "price": "SAR 399.99",
+          "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:05.572Z"
+      "fetchedAt": "2026-12-07T12:45:13.107Z"
     },
     "sb": {
       "currency": "USD",
@@ -7730,7 +7730,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:07.174Z"
+      "fetchedAt": "2026-12-07T12:45:14.663Z"
     },
     "sc": {
       "currency": "USD",
@@ -7786,7 +7786,7 @@
           "amount": 25
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:08.666Z"
+      "fetchedAt": "2026-12-07T12:45:16.187Z"
     },
     "se": {
       "currency": "SEK",
@@ -7807,7 +7807,7 @@
           "amount": 249
         },
         {
-          "name": "Pro - Monthly",
+          "name": "4000 Credits",
           "price": "499,00 kr",
           "amount": 499
         },
@@ -7817,14 +7817,9 @@
           "amount": 399
         },
         {
-          "name": "4000 Credits",
+          "name": "Pro - Monthly",
           "price": "499,00 kr",
           "amount": 499
-        },
-        {
-          "name": "Standard - Yearly",
-          "price": "1 995,00 kr",
-          "amount": 1995
         },
         {
           "name": "10000 Generation Credits",
@@ -7837,12 +7832,17 @@
           "amount": 199
         },
         {
+          "name": "Standard - Yearly",
+          "price": "1 995,00 kr",
+          "amount": 1995
+        },
+        {
           "name": "Max - Monthly",
           "price": "1 195,00 kr",
           "amount": 1195
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:10.187Z"
+      "fetchedAt": "2026-12-07T12:45:17.357Z"
     },
     "sg": {
       "currency": "SGD",
@@ -7863,6 +7863,11 @@
           "amount": 29.98
         },
         {
+          "name": "Pro - Monthly",
+          "price": "S$ 49.98",
+          "amount": 49.98
+        },
+        {
           "name": "Unlimited - Monthly",
           "price": "S$ 129.98",
           "amount": 129.98
@@ -7873,9 +7878,14 @@
           "amount": 39.98
         },
         {
-          "name": "Pro - Monthly",
-          "price": "S$ 49.98",
-          "amount": 49.98
+          "name": "4000 Credits",
+          "price": "S$ 59.98",
+          "amount": 59.98
+        },
+        {
+          "name": "Max - Monthly",
+          "price": "S$ 129.98",
+          "amount": 129.98
         },
         {
           "name": "Standard - Yearly",
@@ -7883,22 +7893,12 @@
           "amount": 199.98
         },
         {
-          "name": "11,000 Credits",
-          "price": "S$ 149.98",
-          "amount": 149.98
-        },
-        {
-          "name": "4000 Credits",
-          "price": "S$ 59.98",
-          "amount": 59.98
-        },
-        {
-          "name": "10000 Generation Credits",
-          "price": "S$ 149.98",
-          "amount": 149.98
+          "name": "1500 Generation Credits",
+          "price": "S$ 19.98",
+          "amount": 19.98
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:11.604Z"
+      "fetchedAt": "2026-12-07T12:45:19.115Z"
     },
     "si": {
       "currency": "EUR",
@@ -7954,7 +7954,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:13.103Z"
+      "fetchedAt": "2026-12-07T12:45:20.687Z"
     },
     "sk": {
       "currency": "EUR",
@@ -7980,14 +7980,9 @@
           "amount": 39
         },
         {
-          "name": "1500 Generation Credits",
-          "price": "17,00 €",
-          "amount": 17
-        },
-        {
-          "name": "Unlimited - Monthly",
-          "price": "99,00 €",
-          "amount": 99
+          "name": "3000 Generation  Credits",
+          "price": "35,00 €",
+          "amount": 35
         },
         {
           "name": "4000 Credits",
@@ -7995,14 +7990,19 @@
           "amount": 45
         },
         {
+          "name": "1500 Generation Credits",
+          "price": "17,00 €",
+          "amount": 17
+        },
+        {
           "name": "Standard - Yearly",
           "price": "149,99 €",
           "amount": 149.99
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "35,00 €",
-          "amount": 35
+          "name": "Unlimited - Monthly",
+          "price": "99,00 €",
+          "amount": 99
         },
         {
           "name": "Max - Monthly",
@@ -8010,7 +8010,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:14.573Z"
+      "fetchedAt": "2026-12-07T12:45:22.219Z"
     },
     "sl": {
       "currency": "USD",
@@ -8066,7 +8066,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:16.109Z"
+      "fetchedAt": "2026-12-07T12:45:23.679Z"
     },
     "sn": {
       "currency": "USD",
@@ -8077,14 +8077,19 @@
           "amount": 17.99
         },
         {
+          "name": "2000 Generation  Credits",
+          "price": "USD 25.00",
+          "amount": 25
+        },
+        {
           "name": "1000 Generation Credits",
           "price": "USD 12.00",
           "amount": 12
         },
         {
-          "name": "2000 Generation  Credits",
-          "price": "USD 25.00",
-          "amount": 25
+          "name": "4000 Credits",
+          "price": "USD 50.00",
+          "amount": 50
         },
         {
           "name": "Pro - Monthly",
@@ -8095,11 +8100,6 @@
           "name": "3000 Generation  Credits",
           "price": "USD 40.00",
           "amount": 40
-        },
-        {
-          "name": "4000 Credits",
-          "price": "USD 50.00",
-          "amount": 50
         },
         {
           "name": "Unlimited - Monthly",
@@ -8122,7 +8122,7 @@
           "amount": 179.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:17.586Z"
+      "fetchedAt": "2026-12-07T12:45:25.140Z"
     },
     "sr": {
       "currency": "USD",
@@ -8178,7 +8178,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:19.452Z"
+      "fetchedAt": "2026-12-07T12:45:26.679Z"
     },
     "st": {
       "currency": "USD",
@@ -8234,7 +8234,7 @@
           "amount": 909.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:20.609Z"
+      "fetchedAt": "2026-12-07T12:45:28.156Z"
     },
     "sv": {
       "currency": "USD",
@@ -8250,11 +8250,6 @@
           "amount": 10
         },
         {
-          "name": "4000 Credits",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
           "name": "Pro - Monthly",
           "price": "USD 35.00",
           "amount": 35
@@ -8268,6 +8263,11 @@
           "name": "Standard - Yearly",
           "price": "USD 143.99",
           "amount": 143.99
+        },
+        {
+          "name": "4000 Credits",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "Unlimited - Monthly",
@@ -8290,7 +8290,7 @@
           "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:22.233Z"
+      "fetchedAt": "2026-12-07T12:45:29.680Z"
     },
     "sz": {
       "currency": "USD",
@@ -8346,7 +8346,7 @@
           "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:23.579Z"
+      "fetchedAt": "2026-12-07T12:45:31.191Z"
     },
     "tc": {
       "currency": "USD",
@@ -8355,6 +8355,16 @@
           "name": "Standard - Monthly",
           "price": "USD 14.99",
           "amount": 14.99
+        },
+        {
+          "name": "1000 Generation Credits",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Pro - Monthly",
+          "price": "USD 35.00",
+          "amount": 35
         },
         {
           "name": "Max - Monthly",
@@ -8390,32 +8400,22 @@
           "name": "7500 Credits",
           "price": "USD 75.00",
           "amount": 75
-        },
-        {
-          "name": "2500 Credits",
-          "price": "USD 25.00",
-          "amount": 25
-        },
-        {
-          "name": "4000 Credits",
-          "price": "USD 40.00",
-          "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:25.090Z"
+      "fetchedAt": "2026-12-07T12:45:32.721Z"
     },
     "td": {
       "currency": "USD",
       "items": [
         {
-          "name": "2000 Generation  Credits",
-          "price": "USD 20.00",
-          "amount": 20
-        },
-        {
           "name": "Standard - Monthly",
           "price": "USD 14.99",
           "amount": 14.99
+        },
+        {
+          "name": "2000 Generation  Credits",
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "10000 Generation Credits",
@@ -8458,7 +8458,7 @@
           "amount": 75
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:26.610Z"
+      "fetchedAt": "2026-12-07T12:45:34.332Z"
     },
     "th": {
       "currency": "THB",
@@ -8474,11 +8474,6 @@
           "amount": 399
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "฿999.00",
-          "amount": 999
-        },
-        {
           "name": "Pro - Monthly",
           "price": "฿1,290.00",
           "amount": 1290
@@ -8489,9 +8484,19 @@
           "amount": 699
         },
         {
+          "name": "3000 Generation  Credits",
+          "price": "฿999.00",
+          "amount": 999
+        },
+        {
           "name": "Unlimited - Monthly",
           "price": "฿3,490.00",
           "amount": 3490
+        },
+        {
+          "name": "10000 Generation Credits",
+          "price": "฿3,990.00",
+          "amount": 3990
         },
         {
           "name": "4000 Credits",
@@ -8499,22 +8504,17 @@
           "amount": 1490
         },
         {
-          "name": "Standard - Yearly",
-          "price": "฿4,990.00",
-          "amount": 4990
-        },
-        {
           "name": "1500 Generation Credits",
           "price": "฿499.00",
           "amount": 499
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "฿3,990.00",
-          "amount": 3990
+          "name": "Standard - Yearly",
+          "price": "฿4,990.00",
+          "amount": 4990
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:28.462Z"
+      "fetchedAt": "2026-12-07T12:45:35.770Z"
     },
     "tj": {
       "currency": "USD",
@@ -8535,24 +8535,9 @@
           "amount": 22
         },
         {
-          "name": "4000 Credits",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
           "name": "Pro - Monthly",
           "price": "USD 39.00",
           "amount": 39
-        },
-        {
-          "name": "10000 Generation Credits",
-          "price": "USD 100.00",
-          "amount": 100
-        },
-        {
-          "name": "Standard - Yearly",
-          "price": "USD 149.99",
-          "amount": 149.99
         },
         {
           "name": "3000 Generation  Credits",
@@ -8565,12 +8550,27 @@
           "amount": 50
         },
         {
+          "name": "4000 Credits",
+          "price": "USD 40.00",
+          "amount": 40
+        },
+        {
+          "name": "Standard - Yearly",
+          "price": "USD 149.99",
+          "amount": 149.99
+        },
+        {
+          "name": "10000 Generation Credits",
+          "price": "USD 100.00",
+          "amount": 100
+        },
+        {
           "name": "1500 Generation Credits",
           "price": "USD 17.00",
           "amount": 17
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:29.607Z"
+      "fetchedAt": "2026-12-07T12:45:37.199Z"
     },
     "tm": {
       "currency": "USD",
@@ -8626,7 +8626,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:31.057Z"
+      "fetchedAt": "2026-12-07T12:45:38.664Z"
     },
     "tn": {
       "currency": "USD",
@@ -8682,7 +8682,7 @@
           "amount": 74.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:32.699Z"
+      "fetchedAt": "2026-12-07T12:45:40.213Z"
     },
     "to": {
       "currency": "USD",
@@ -8738,7 +8738,7 @@
           "amount": 909.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:34.083Z"
+      "fetchedAt": "2026-12-07T12:45:41.675Z"
     },
     "tr": {
       "currency": "TRY",
@@ -8750,13 +8750,13 @@
         },
         {
           "name": "1000 Generation Credits",
-          "price": "₺499,99",
-          "amount": 499.99
+          "price": "₺599,99",
+          "amount": 599.99
         },
         {
           "name": "2000 Generation  Credits",
-          "price": "₺999,99",
-          "amount": 999.99
+          "price": "₺1.299,99",
+          "amount": 1299.99
         },
         {
           "name": "Pro - Monthly",
@@ -8770,13 +8770,8 @@
         },
         {
           "name": "4000 Credits",
-          "price": "₺1.999,99",
-          "amount": 1999.99
-        },
-        {
-          "name": "3000 Generation  Credits",
-          "price": "₺1.499,99",
-          "amount": 1499.99
+          "price": "₺2.499,99",
+          "amount": 2499.99
         },
         {
           "name": "Standard - Yearly",
@@ -8784,26 +8779,26 @@
           "amount": 7999.99
         },
         {
+          "name": "3000 Generation  Credits",
+          "price": "₺1.999,99",
+          "amount": 1999.99
+        },
+        {
           "name": "Max - Monthly",
           "price": "₺4.999,99",
           "amount": 4999.99
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "₺4.999,99",
-          "amount": 4999.99
+          "name": "1500 Generation Credits",
+          "price": "₺999,99",
+          "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:35.574Z"
+      "fetchedAt": "2026-12-07T12:45:43.150Z"
     },
     "tt": {
       "currency": "USD",
       "items": [
-        {
-          "name": "11,000 Credits",
-          "price": "USD 99.99",
-          "amount": 99.99
-        },
         {
           "name": "Standard - Monthly",
           "price": "USD 14.99",
@@ -8815,14 +8810,9 @@
           "amount": 10
         },
         {
-          "name": "Pro - Monthly",
-          "price": "USD 35.00",
-          "amount": 35
-        },
-        {
-          "name": "2000 Generation  Credits",
-          "price": "USD 20.00",
-          "amount": 20
+          "name": "11,000 Credits",
+          "price": "USD 99.99",
+          "amount": 99.99
         },
         {
           "name": "10000 Generation Credits",
@@ -8830,9 +8820,14 @@
           "amount": 100
         },
         {
-          "name": "Max - Monthly",
-          "price": "USD 95.00",
-          "amount": 95
+          "name": "2000 Generation  Credits",
+          "price": "USD 20.00",
+          "amount": 20
+        },
+        {
+          "name": "Pro - Monthly",
+          "price": "USD 35.00",
+          "amount": 35
         },
         {
           "name": "4000 Credits",
@@ -8845,12 +8840,17 @@
           "amount": 95
         },
         {
+          "name": "Max - Monthly",
+          "price": "USD 95.00",
+          "amount": 95
+        },
+        {
           "name": "Standard - Yearly",
           "price": "USD 143.99",
           "amount": 143.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:37.142Z"
+      "fetchedAt": "2026-12-07T12:45:44.980Z"
     },
     "tw": {
       "currency": "TWD",
@@ -8876,11 +8876,6 @@
           "amount": 1190
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "$2,990.00",
-          "amount": 2990
-        },
-        {
           "name": "3000 Generation  Credits",
           "price": "$990.00",
           "amount": 990
@@ -8896,17 +8891,22 @@
           "amount": 1290
         },
         {
+          "name": "10000 Generation Credits",
+          "price": "$2,990.00",
+          "amount": 2990
+        },
+        {
           "name": "Standard - Yearly",
           "price": "$4,990.00",
           "amount": 4990
         },
         {
-          "name": "1500 Generation Credits",
-          "price": "$490.00",
-          "amount": 490
+          "name": "Max - Monthly",
+          "price": "$2,990.00",
+          "amount": 2990
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:38.580Z"
+      "fetchedAt": "2026-12-07T12:45:46.148Z"
     },
     "tz": {
       "currency": "TZS",
@@ -8920,6 +8920,11 @@
           "name": "1000 Generation Credits",
           "price": "29,900.00 TZS",
           "amount": 29900
+        },
+        {
+          "name": "Pro - Monthly",
+          "price": "79,900.00 TZS",
+          "amount": 79900
         },
         {
           "name": "2000 Generation  Credits",
@@ -8952,17 +8957,12 @@
           "amount": 39900
         },
         {
-          "name": "Pro - Monthly",
-          "price": "79,900.00 TZS",
-          "amount": 79900
-        },
-        {
           "name": "3000 Generation  Credits",
           "price": "89,900.00 TZS",
           "amount": 89900
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:40.106Z"
+      "fetchedAt": "2026-12-07T12:45:47.663Z"
     },
     "ua": {
       "currency": "USD",
@@ -8988,14 +8988,14 @@
           "amount": 39
         },
         {
-          "name": "4000 Credits",
-          "price": "50,00 USD",
-          "amount": 50
-        },
-        {
           "name": "1500 Generation Credits",
           "price": "19,00 USD",
           "amount": 19
+        },
+        {
+          "name": "4000 Credits",
+          "price": "50,00 USD",
+          "amount": 50
         },
         {
           "name": "Standard - Yearly",
@@ -9003,9 +9003,9 @@
           "amount": 179.99
         },
         {
-          "name": "10000 Generation Credits",
-          "price": "119,00 USD",
-          "amount": 119
+          "name": "3000 Generation  Credits",
+          "price": "40,00 USD",
+          "amount": 40
         },
         {
           "name": "Max - Monthly",
@@ -9018,7 +9018,7 @@
           "amount": 119
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:41.599Z"
+      "fetchedAt": "2026-12-07T12:45:49.188Z"
     },
     "ug": {
       "currency": "USD",
@@ -9029,6 +9029,11 @@
           "amount": 17.99
         },
         {
+          "name": "Unlimited - Monthly",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
           "name": "1000 Generation Credits",
           "price": "USD 12.00",
           "amount": 12
@@ -9037,11 +9042,6 @@
           "name": "2000 Generation  Credits",
           "price": "USD 25.00",
           "amount": 25
-        },
-        {
-          "name": "Unlimited - Monthly",
-          "price": "USD 119.00",
-          "amount": 119
         },
         {
           "name": "Pro - Monthly",
@@ -9074,7 +9074,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:43.104Z"
+      "fetchedAt": "2026-12-07T12:45:50.713Z"
     },
     "us": {
       "currency": "USD",
@@ -9130,7 +9130,7 @@
           "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-07T12:22:56.320Z"
+      "fetchedAt": "2026-12-07T12:45:52.152Z"
     },
     "uy": {
       "currency": "USD",
@@ -9156,14 +9156,19 @@
           "amount": 35
         },
         {
-          "name": "Unlimited - Monthly",
-          "price": "USD 95.00",
-          "amount": 95
+          "name": "10000 Generation Credits",
+          "price": "USD 100.00",
+          "amount": 100
         },
         {
           "name": "Standard - Yearly",
           "price": "USD 143.99",
           "amount": 143.99
+        },
+        {
+          "name": "Unlimited - Monthly",
+          "price": "USD 95.00",
+          "amount": 95
         },
         {
           "name": "3000 Generation  Credits",
@@ -9179,14 +9184,9 @@
           "name": "Max - Monthly",
           "price": "USD 95.00",
           "amount": 95
-        },
-        {
-          "name": "4000 Credits",
-          "price": "USD 40.00",
-          "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:46.097Z"
+      "fetchedAt": "2026-12-07T12:45:53.743Z"
     },
     "uz": {
       "currency": "USD",
@@ -9212,14 +9212,14 @@
           "amount": 39
         },
         {
-          "name": "4000 Credits",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
           "name": "3000 Generation  Credits",
           "price": "USD 30.00",
           "amount": 30
+        },
+        {
+          "name": "4000 Credits",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "10000 Generation Credits",
@@ -9242,7 +9242,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:47.625Z"
+      "fetchedAt": "2026-12-07T12:45:55.172Z"
     },
     "vc": {
       "currency": "USD",
@@ -9298,7 +9298,7 @@
           "amount": 95
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:49.129Z"
+      "fetchedAt": "2026-12-07T12:45:56.655Z"
     },
     "ve": {
       "currency": "USD",
@@ -9354,20 +9354,20 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:50.609Z"
+      "fetchedAt": "2026-12-07T12:45:58.189Z"
     },
     "vg": {
       "currency": "USD",
       "items": [
         {
-          "name": "1000 Generation Credits",
-          "price": "USD 10.00",
-          "amount": 10
-        },
-        {
           "name": "Standard - Monthly",
           "price": "USD 14.99",
           "amount": 14.99
+        },
+        {
+          "name": "1000 Generation Credits",
+          "price": "USD 10.00",
+          "amount": 10
         },
         {
           "name": "2000 Generation  Credits",
@@ -9410,7 +9410,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:52.098Z"
+      "fetchedAt": "2026-12-07T12:45:59.685Z"
     },
     "vn": {
       "currency": "VND",
@@ -9441,9 +9441,9 @@
           "amount": 499000
         },
         {
-          "name": "4000 Credits",
-          "price": "1.199.000đ",
-          "amount": 1199000
+          "name": "Standard - Yearly",
+          "price": "3.999.000đ",
+          "amount": 3999000
         },
         {
           "name": "3000 Generation  Credits",
@@ -9456,9 +9456,9 @@
           "amount": 2499000
         },
         {
-          "name": "Standard - Yearly",
-          "price": "3.999.000đ",
-          "amount": 3999000
+          "name": "4000 Credits",
+          "price": "1.199.000đ",
+          "amount": 1199000
         },
         {
           "name": "Max - Monthly",
@@ -9466,7 +9466,7 @@
           "amount": 2999000
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:53.708Z"
+      "fetchedAt": "2026-12-07T12:46:01.292Z"
     },
     "vu": {
       "currency": "USD",
@@ -9522,7 +9522,7 @@
           "amount": 909.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:55.102Z"
+      "fetchedAt": "2026-12-07T12:46:02.723Z"
     },
     "xk": {
       "currency": "EUR",
@@ -9538,9 +9538,9 @@
           "amount": 10
         },
         {
-          "name": "Pro - Monthly",
-          "price": "39,00 €",
-          "amount": 39
+          "name": "4000 Credits",
+          "price": "45,00 €",
+          "amount": 45
         },
         {
           "name": "2000 Generation  Credits",
@@ -9548,14 +9548,14 @@
           "amount": 22
         },
         {
+          "name": "Pro - Monthly",
+          "price": "39,00 €",
+          "amount": 39
+        },
+        {
           "name": "Unlimited - Monthly",
           "price": "99,00 €",
           "amount": 99
-        },
-        {
-          "name": "4000 Credits",
-          "price": "45,00 €",
-          "amount": 45
         },
         {
           "name": "1500 Generation Credits",
@@ -9578,7 +9578,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:56.624Z"
+      "fetchedAt": "2026-12-07T12:46:04.159Z"
     },
     "ye": {
       "currency": "USD",
@@ -9589,14 +9589,14 @@
           "amount": 14.99
         },
         {
-          "name": "1000 Generation Credits",
-          "price": "$10.00",
-          "amount": 10
-        },
-        {
           "name": "2000 Generation  Credits",
           "price": "$20.00",
           "amount": 20
+        },
+        {
+          "name": "1000 Generation Credits",
+          "price": "$10.00",
+          "amount": 10
         },
         {
           "name": "Pro - Monthly",
@@ -9634,7 +9634,7 @@
           "amount": 25
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:58.171Z"
+      "fetchedAt": "2026-12-07T12:46:05.683Z"
     },
     "za": {
       "currency": "ZAR",
@@ -9665,19 +9665,14 @@
           "amount": 799.99
         },
         {
-          "name": "3000 Generation  Credits",
-          "price": "R599.99",
-          "amount": 599.99
-        },
-        {
           "name": "Unlimited - Monthly",
           "price": "R1,999.99",
           "amount": 1999.99
         },
         {
-          "name": "5000 Generation  Credits",
-          "price": "R999.99",
-          "amount": 999.99
+          "name": "3000 Generation  Credits",
+          "price": "R599.99",
+          "amount": 599.99
         },
         {
           "name": "1500 Generation Credits",
@@ -9688,9 +9683,14 @@
           "name": "Standard - Yearly",
           "price": "R2,999.99",
           "amount": 2999.99
+        },
+        {
+          "name": "Max - Monthly",
+          "price": "R1,999.99",
+          "amount": 1999.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:29:59.608Z"
+      "fetchedAt": "2026-12-07T12:46:07.279Z"
     },
     "zm": {
       "currency": "USD",
@@ -9746,7 +9746,7 @@
           "amount": 29
         }
       ],
-      "fetchedAt": "2026-12-01T20:30:01.088Z"
+      "fetchedAt": "2026-12-07T12:46:08.655Z"
     },
     "zw": {
       "currency": "USD",
@@ -9802,7 +9802,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T20:30:02.688Z"
+      "fetchedAt": "2026-12-07T12:46:10.179Z"
     }
   }
 }

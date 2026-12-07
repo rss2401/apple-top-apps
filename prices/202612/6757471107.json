@@ -2,7 +2,7 @@
   "id": "6757471107",
   "name": "Lovable: Build Apps With AI",
   "month": "202612",
-  "fetchedAt": "2026-12-07T12:23:39.774Z",
+  "fetchedAt": "2026-12-07T14:30:30.579Z",
   "storefronts": {
     "ae": {
       "currency": "AED",
@@ -13,12 +13,12 @@
           "amount": 39.99
         },
         {
-          "name": "Pro Plan",
+          "name": "100 Credits (Mobile Pro)",
           "price": "AED 149.99",
           "amount": 149.99
         },
         {
-          "name": "100 Credits (Mobile Pro)",
+          "name": "Pro Plan",
           "price": "AED 149.99",
           "amount": 149.99
         },
@@ -48,7 +48,7 @@
           "amount": 149.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:20:42.923Z"
+      "fetchedAt": "2026-12-07T14:26:12.579Z"
     },
     "af": {
       "currency": "USD",
@@ -94,7 +94,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:20:44.390Z"
+      "fetchedAt": "2026-12-07T14:26:13.903Z"
     },
     "ag": {
       "currency": "USD",
@@ -140,7 +140,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:20:45.884Z"
+      "fetchedAt": "2026-12-07T14:26:15.550Z"
     },
     "ai": {
       "currency": "USD",
@@ -186,7 +186,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:20:47.419Z"
+      "fetchedAt": "2026-12-07T14:26:17.163Z"
     },
     "al": {
       "currency": "USD",
@@ -232,7 +232,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:20:48.881Z"
+      "fetchedAt": "2026-12-07T14:26:18.484Z"
     },
     "am": {
       "currency": "USD",
@@ -278,20 +278,25 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:20:50.375Z"
+      "fetchedAt": "2026-12-07T14:26:19.966Z"
     },
     "ao": {
       "currency": "USD",
       "items": [
         {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "USD 39.99",
-          "amount": 39.99
-        },
-        {
           "name": "25 Credits (Mobile Pro)",
           "price": "USD 9.99",
           "amount": 9.99
+        },
+        {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "USD 19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "100 Credits (Mobile Pro)",
+          "price": "USD 39.99",
+          "amount": 39.99
         },
         {
           "name": "Business Plan",
@@ -302,11 +307,6 @@
           "name": "Pro Plan",
           "price": "USD 39.99",
           "amount": 39.99
-        },
-        {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "USD 19.99",
-          "amount": 19.99
         },
         {
           "name": "50 Credits (Mobile Business)",
@@ -324,7 +324,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:20:51.908Z"
+      "fetchedAt": "2026-12-07T14:26:21.412Z"
     },
     "ar": {
       "currency": "USD",
@@ -370,41 +370,11 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:20:53.460Z"
+      "fetchedAt": "2026-12-07T14:26:22.903Z"
     },
     "at": {
       "currency": "EUR",
       "items": [
-        {
-          "name": "25 Credits (Mobile Pro)",
-          "price": "9,99 €",
-          "amount": 9.99
-        },
-        {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "22,99 €",
-          "amount": 22.99
-        },
-        {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "44,99 €",
-          "amount": 44.99
-        },
-        {
-          "name": "Pro Plan",
-          "price": "44,99 €",
-          "amount": 44.99
-        },
-        {
-          "name": "Business Plan",
-          "price": "89,99 €",
-          "amount": 89.99
-        },
-        {
-          "name": "100 Credits (Mobile Business)",
-          "price": "89,99 €",
-          "amount": 89.99
-        },
         {
           "name": "25 Credits (Mobile Business)",
           "price": "22,99 €",
@@ -414,9 +384,39 @@
           "name": "50 Credits (Mobile Business)",
           "price": "44,99 €",
           "amount": 44.99
+        },
+        {
+          "name": "100 Credits (Mobile Pro)",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "25 Credits (Mobile Pro)",
+          "price": "9,99 €",
+          "amount": 9.99
+        },
+        {
+          "name": "100 Credits (Mobile Business)",
+          "price": "89,99 €",
+          "amount": 89.99
+        },
+        {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "22,99 €",
+          "amount": 22.99
+        },
+        {
+          "name": "Business Plan",
+          "price": "89,99 €",
+          "amount": 89.99
+        },
+        {
+          "name": "Pro Plan",
+          "price": "44,99 €",
+          "amount": 44.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:20:54.869Z"
+      "fetchedAt": "2026-12-07T14:26:25.183Z"
     },
     "au": {
       "currency": "AUD",
@@ -432,12 +432,12 @@
           "amount": 29.99
         },
         {
-          "name": "100 Credits (Mobile Pro)",
+          "name": "Pro Plan",
           "price": "$59.99",
           "amount": 59.99
         },
         {
-          "name": "Pro Plan",
+          "name": "100 Credits (Mobile Pro)",
           "price": "$59.99",
           "amount": 59.99
         },
@@ -447,14 +447,14 @@
           "amount": 29.99
         },
         {
-          "name": "100 Credits (Mobile Business)",
-          "price": "$129.99",
-          "amount": 129.99
-        },
-        {
           "name": "50 Credits (Mobile Business)",
           "price": "$59.99",
           "amount": 59.99
+        },
+        {
+          "name": "100 Credits (Mobile Business)",
+          "price": "$129.99",
+          "amount": 129.99
         },
         {
           "name": "Business Plan",
@@ -462,7 +462,7 @@
           "amount": 129.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:20:56.651Z"
+      "fetchedAt": "2026-12-07T14:26:26.090Z"
     },
     "az": {
       "currency": "USD",
@@ -473,7 +473,7 @@
           "amount": 11.99
         },
         {
-          "name": "50 Credits (Mobile Pro)",
+          "name": "25 Credits (Mobile Business)",
           "price": "USD 22.99",
           "amount": 22.99
         },
@@ -483,7 +483,7 @@
           "amount": 49.99
         },
         {
-          "name": "25 Credits (Mobile Business)",
+          "name": "50 Credits (Mobile Pro)",
           "price": "USD 22.99",
           "amount": 22.99
         },
@@ -508,11 +508,16 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:20:57.993Z"
+      "fetchedAt": "2026-12-07T14:26:27.826Z"
     },
     "ba": {
       "currency": "EUR",
       "items": [
+        {
+          "name": "Pro Plan",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
         {
           "name": "25 Credits (Mobile Pro)",
           "price": "9,99 €",
@@ -524,11 +529,6 @@
           "amount": 22.99
         },
         {
-          "name": "Pro Plan",
-          "price": "44,99 €",
-          "amount": 44.99
-        },
-        {
           "name": "100 Credits (Mobile Pro)",
           "price": "44,99 €",
           "amount": 44.99
@@ -554,7 +554,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:20:59.467Z"
+      "fetchedAt": "2026-12-07T14:26:29.119Z"
     },
     "bb": {
       "currency": "USD",
@@ -600,7 +600,7 @@
           "amount": 49.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:00.894Z"
+      "fetchedAt": "2026-12-07T14:26:30.666Z"
     },
     "be": {
       "currency": "EUR",
@@ -636,17 +636,17 @@
           "amount": 22.99
         },
         {
-          "name": "Business Plan",
-          "price": "89,99 €",
-          "amount": 89.99
-        },
-        {
           "name": "50 Credits (Mobile Business)",
           "price": "44,99 €",
           "amount": 44.99
+        },
+        {
+          "name": "Business Plan",
+          "price": "89,99 €",
+          "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:02.470Z"
+      "fetchedAt": "2026-12-07T14:26:31.956Z"
     },
     "bf": {
       "currency": "USD",
@@ -692,7 +692,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:03.878Z"
+      "fetchedAt": "2026-12-07T14:26:33.740Z"
     },
     "bg": {
       "currency": "EUR",
@@ -738,7 +738,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:05.392Z"
+      "fetchedAt": "2026-12-07T14:26:34.990Z"
     },
     "bh": {
       "currency": "USD",
@@ -749,17 +749,17 @@
           "amount": 9.99
         },
         {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "$39.99",
-          "amount": 39.99
-        },
-        {
           "name": "50 Credits (Mobile Pro)",
           "price": "$19.99",
           "amount": 19.99
         },
         {
           "name": "Pro Plan",
+          "price": "$39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "100 Credits (Mobile Pro)",
           "price": "$39.99",
           "amount": 39.99
         },
@@ -784,11 +784,16 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:07.136Z"
+      "fetchedAt": "2026-12-07T14:26:36.650Z"
     },
     "bj": {
       "currency": "USD",
       "items": [
+        {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "USD 22.99",
+          "amount": 22.99
+        },
         {
           "name": "25 Credits (Mobile Pro)",
           "price": "USD 11.99",
@@ -815,11 +820,6 @@
           "amount": 99.99
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "USD 22.99",
-          "amount": 22.99
-        },
-        {
           "name": "Business Plan",
           "price": "USD 99.99",
           "amount": 99.99
@@ -830,7 +830,7 @@
           "amount": 49.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:08.372Z"
+      "fetchedAt": "2026-12-07T14:26:38.033Z"
     },
     "bm": {
       "currency": "USD",
@@ -876,11 +876,16 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:09.948Z"
+      "fetchedAt": "2026-12-07T14:26:39.475Z"
     },
     "bn": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Pro Plan",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
         {
           "name": "25 Credits (Mobile Pro)",
           "price": "USD 9.99",
@@ -915,14 +920,9 @@
           "name": "Business Plan",
           "price": "USD 79.99",
           "amount": 79.99
-        },
-        {
-          "name": "Pro Plan",
-          "price": "USD 39.99",
-          "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:11.359Z"
+      "fetchedAt": "2026-12-07T14:26:41.142Z"
     },
     "bo": {
       "currency": "USD",
@@ -968,7 +968,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:12.924Z"
+      "fetchedAt": "2026-12-07T14:26:42.585Z"
     },
     "br": {
       "currency": "BRL",
@@ -984,12 +984,12 @@
           "amount": 129.9
         },
         {
-          "name": "100 Credits (Mobile Pro)",
+          "name": "Pro Plan",
           "price": "R$ 249,90",
           "amount": 249.9
         },
         {
-          "name": "Pro Plan",
+          "name": "100 Credits (Mobile Pro)",
           "price": "R$ 249,90",
           "amount": 249.9
         },
@@ -1014,7 +1014,7 @@
           "amount": 499.9
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:14.431Z"
+      "fetchedAt": "2026-12-07T14:26:43.973Z"
     },
     "bs": {
       "currency": "USD",
@@ -1060,7 +1060,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:15.988Z"
+      "fetchedAt": "2026-12-07T14:26:45.713Z"
     },
     "bt": {
       "currency": "USD",
@@ -1106,11 +1106,16 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:17.729Z"
+      "fetchedAt": "2026-12-07T14:26:46.961Z"
     },
     "bw": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Pro Plan",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
         {
           "name": "25 Credits (Mobile Pro)",
           "price": "USD 9.99",
@@ -1120,11 +1125,6 @@
           "name": "50 Credits (Mobile Pro)",
           "price": "USD 19.99",
           "amount": 19.99
-        },
-        {
-          "name": "Pro Plan",
-          "price": "USD 39.99",
-          "amount": 39.99
         },
         {
           "name": "25 Credits (Mobile Business)",
@@ -1143,16 +1143,16 @@
         },
         {
           "name": "100 Credits (Mobile Business)",
-          "price": "USD 79.99",
-          "amount": 79.99
+          "price": "USD 89.99",
+          "amount": 89.99
         },
         {
           "name": "Business Plan",
-          "price": "USD 79.99",
-          "amount": 79.99
+          "price": "USD 89.99",
+          "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:18.892Z"
+      "fetchedAt": "2026-12-07T14:26:48.669Z"
     },
     "by": {
       "currency": "USD",
@@ -1198,7 +1198,7 @@
           "amount": 49.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:20.455Z"
+      "fetchedAt": "2026-12-07T14:26:50.001Z"
     },
     "bz": {
       "currency": "USD",
@@ -1244,7 +1244,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:21.875Z"
+      "fetchedAt": "2026-12-07T14:26:51.391Z"
     },
     "ca": {
       "currency": "CAD",
@@ -1275,14 +1275,14 @@
           "amount": 99.99
         },
         {
-          "name": "25 Credits (Mobile Business)",
-          "price": "$24.99",
-          "amount": 24.99
-        },
-        {
           "name": "Business Plan",
           "price": "$99.99",
           "amount": 99.99
+        },
+        {
+          "name": "25 Credits (Mobile Business)",
+          "price": "$24.99",
+          "amount": 24.99
         },
         {
           "name": "50 Credits (Mobile Business)",
@@ -1290,7 +1290,7 @@
           "amount": 49.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:23.388Z"
+      "fetchedAt": "2026-12-07T14:26:52.963Z"
     },
     "cd": {
       "currency": "USD",
@@ -1301,6 +1301,11 @@
           "amount": 9.99
         },
         {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "USD 19.99",
+          "amount": 19.99
+        },
+        {
           "name": "100 Credits (Mobile Pro)",
           "price": "USD 39.99",
           "amount": 39.99
@@ -1309,11 +1314,6 @@
           "name": "Pro Plan",
           "price": "USD 39.99",
           "amount": 39.99
-        },
-        {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "USD 19.99",
-          "amount": 19.99
         },
         {
           "name": "25 Credits (Mobile Business)",
@@ -1336,7 +1336,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:25.034Z"
+      "fetchedAt": "2026-12-07T14:26:54.527Z"
     },
     "cg": {
       "currency": "USD",
@@ -1382,7 +1382,7 @@
           "amount": 49.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:26.414Z"
+      "fetchedAt": "2026-12-07T14:26:56.078Z"
     },
     "ch": {
       "currency": "CHF",
@@ -1398,14 +1398,14 @@
           "amount": 35
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "CHF 18.00",
-          "amount": 18
-        },
-        {
           "name": "Pro Plan",
           "price": "CHF 35.00",
           "amount": 35
+        },
+        {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "CHF 18.00",
+          "amount": 18
         },
         {
           "name": "Business Plan",
@@ -1418,17 +1418,17 @@
           "amount": 35
         },
         {
-          "name": "25 Credits (Mobile Business)",
-          "price": "CHF 18.00",
-          "amount": 18
-        },
-        {
           "name": "100 Credits (Mobile Business)",
           "price": "CHF 70.00",
           "amount": 70
+        },
+        {
+          "name": "25 Credits (Mobile Business)",
+          "price": "CHF 18.00",
+          "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:27.957Z"
+      "fetchedAt": "2026-12-07T14:26:57.549Z"
     },
     "ci": {
       "currency": "USD",
@@ -1444,14 +1444,14 @@
           "amount": 49.99
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "22,99 $US",
-          "amount": 22.99
-        },
-        {
           "name": "100 Credits (Mobile Pro)",
           "price": "49,99 $US",
           "amount": 49.99
+        },
+        {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "22,99 $US",
+          "amount": 22.99
         },
         {
           "name": "25 Credits (Mobile Business)",
@@ -1474,7 +1474,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:29.675Z"
+      "fetchedAt": "2026-12-07T14:26:58.952Z"
     },
     "cl": {
       "currency": "CLP",
@@ -1495,14 +1495,14 @@
           "amount": 49990
         },
         {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "$49.990",
-          "amount": 49990
-        },
-        {
           "name": "25 Credits (Mobile Business)",
           "price": "$22.990",
           "amount": 22990
+        },
+        {
+          "name": "100 Credits (Mobile Pro)",
+          "price": "$49.990",
+          "amount": 49990
         },
         {
           "name": "Business Plan",
@@ -1520,7 +1520,7 @@
           "amount": 99990
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:30.922Z"
+      "fetchedAt": "2026-12-07T14:27:00.396Z"
     },
     "cm": {
       "currency": "USD",
@@ -1566,7 +1566,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:32.418Z"
+      "fetchedAt": "2026-12-07T14:27:01.938Z"
     },
     "cn": {
       "available": false,
@@ -1577,46 +1577,46 @@
       "items": [
         {
           "name": "25 Credits (Mobile Pro)",
-          "price": "$ 49.900,00",
-          "amount": 49900
+          "price": "$ 39.900,00",
+          "amount": 39900
         },
         {
           "name": "50 Credits (Mobile Pro)",
-          "price": "$ 99.900,00",
-          "amount": 99900
+          "price": "$ 79.900,00",
+          "amount": 79900
         },
         {
           "name": "100 Credits (Mobile Pro)",
-          "price": "$ 199.900,00",
-          "amount": 199900
+          "price": "$ 149.900,00",
+          "amount": 149900
         },
         {
           "name": "Pro Plan",
-          "price": "$ 199.900,00",
-          "amount": 199900
+          "price": "$ 149.900,00",
+          "amount": 149900
         },
         {
           "name": "25 Credits (Mobile Business)",
-          "price": "$ 99.900,00",
-          "amount": 99900
+          "price": "$ 79.900,00",
+          "amount": 79900
         },
         {
           "name": "Business Plan",
-          "price": "$ 399.900,00",
-          "amount": 399900
+          "price": "$ 299.900,00",
+          "amount": 299900
         },
         {
           "name": "50 Credits (Mobile Business)",
-          "price": "$ 199.900,00",
-          "amount": 199900
+          "price": "$ 149.900,00",
+          "amount": 149900
         },
         {
           "name": "100 Credits (Mobile Business)",
-          "price": "$ 399.900,00",
-          "amount": 399900
+          "price": "$ 299.900,00",
+          "amount": 299900
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:35.394Z"
+      "fetchedAt": "2026-12-07T14:27:03.497Z"
     },
     "cr": {
       "currency": "USD",
@@ -1627,9 +1627,9 @@
           "amount": 9.99
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "USD 19.99",
-          "amount": 19.99
+          "name": "50 Credits (Mobile Business)",
+          "price": "USD 39.99",
+          "amount": 39.99
         },
         {
           "name": "Pro Plan",
@@ -1637,12 +1637,12 @@
           "amount": 39.99
         },
         {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "USD 39.99",
-          "amount": 39.99
+          "name": "50 Credits (Mobile Pro)",
+          "price": "USD 19.99",
+          "amount": 19.99
         },
         {
-          "name": "50 Credits (Mobile Business)",
+          "name": "100 Credits (Mobile Pro)",
           "price": "USD 39.99",
           "amount": 39.99
         },
@@ -1662,7 +1662,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:36.902Z"
+      "fetchedAt": "2026-12-07T14:27:05.089Z"
     },
     "cv": {
       "currency": "USD",
@@ -1708,7 +1708,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:38.395Z"
+      "fetchedAt": "2026-12-07T14:27:06.622Z"
     },
     "cy": {
       "currency": "EUR",
@@ -1754,20 +1754,20 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:39.876Z"
+      "fetchedAt": "2026-12-07T14:27:07.875Z"
     },
     "cz": {
       "currency": "CZK",
       "items": [
         {
-          "name": "25 Credits (Mobile Pro)",
-          "price": "249,00 Kč",
-          "amount": 249
-        },
-        {
           "name": "100 Credits (Mobile Pro)",
           "price": "999,00 Kč",
           "amount": 999
+        },
+        {
+          "name": "25 Credits (Mobile Pro)",
+          "price": "249,00 Kč",
+          "amount": 249
         },
         {
           "name": "50 Credits (Mobile Pro)",
@@ -1780,9 +1780,9 @@
           "amount": 999
         },
         {
-          "name": "Business Plan",
-          "price": "1 990,00 Kč",
-          "amount": 1990
+          "name": "25 Credits (Mobile Business)",
+          "price": "499,00 Kč",
+          "amount": 499
         },
         {
           "name": "50 Credits (Mobile Business)",
@@ -1790,17 +1790,17 @@
           "amount": 999
         },
         {
-          "name": "100 Credits (Mobile Business)",
+          "name": "Business Plan",
           "price": "1 990,00 Kč",
           "amount": 1990
         },
         {
-          "name": "25 Credits (Mobile Business)",
-          "price": "499,00 Kč",
-          "amount": 499
+          "name": "100 Credits (Mobile Business)",
+          "price": "1 990,00 Kč",
+          "amount": 1990
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:41.389Z"
+      "fetchedAt": "2026-12-07T14:27:09.475Z"
     },
     "de": {
       "currency": "EUR",
@@ -1811,17 +1811,17 @@
           "amount": 9.99
         },
         {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "44,99 €",
-          "amount": 44.99
-        },
-        {
           "name": "50 Credits (Mobile Pro)",
           "price": "22,99 €",
           "amount": 22.99
         },
         {
           "name": "Pro Plan",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "100 Credits (Mobile Pro)",
           "price": "44,99 €",
           "amount": 44.99
         },
@@ -1836,17 +1836,17 @@
           "amount": 22.99
         },
         {
-          "name": "Business Plan",
-          "price": "89,99 €",
-          "amount": 89.99
-        },
-        {
           "name": "50 Credits (Mobile Business)",
           "price": "44,99 €",
           "amount": 44.99
+        },
+        {
+          "name": "Business Plan",
+          "price": "89,99 €",
+          "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:43.161Z"
+      "fetchedAt": "2026-12-07T14:27:10.949Z"
     },
     "dk": {
       "currency": "DKK",
@@ -1862,12 +1862,12 @@
           "amount": 179
         },
         {
-          "name": "100 Credits (Mobile Pro)",
+          "name": "Pro Plan",
           "price": "349,00 kr",
           "amount": 349
         },
         {
-          "name": "Pro Plan",
+          "name": "100 Credits (Mobile Pro)",
           "price": "349,00 kr",
           "amount": 349
         },
@@ -1892,7 +1892,7 @@
           "amount": 349
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:44.409Z"
+      "fetchedAt": "2026-12-07T14:27:12.579Z"
     },
     "dm": {
       "currency": "USD",
@@ -1938,7 +1938,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:45.958Z"
+      "fetchedAt": "2026-12-07T14:27:14.032Z"
     },
     "do": {
       "currency": "USD",
@@ -1949,17 +1949,17 @@
           "amount": 9.99
         },
         {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "USD 19.99",
+          "amount": 19.99
+        },
+        {
           "name": "100 Credits (Mobile Pro)",
           "price": "USD 39.99",
           "amount": 39.99
         },
         {
           "name": "25 Credits (Mobile Business)",
-          "price": "USD 19.99",
-          "amount": 19.99
-        },
-        {
-          "name": "50 Credits (Mobile Pro)",
           "price": "USD 19.99",
           "amount": 19.99
         },
@@ -1984,11 +1984,16 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:47.387Z"
+      "fetchedAt": "2026-12-07T14:27:15.440Z"
     },
     "dz": {
       "currency": "USD",
       "items": [
+        {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "$19.99",
+          "amount": 19.99
+        },
         {
           "name": "100 Credits (Mobile Business)",
           "price": "$79.99",
@@ -2020,17 +2025,12 @@
           "amount": 9.99
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "$19.99",
-          "amount": 19.99
-        },
-        {
           "name": "Business Plan",
           "price": "$79.99",
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:49.237Z"
+      "fetchedAt": "2026-12-07T14:27:16.939Z"
     },
     "ec": {
       "currency": "USD",
@@ -2076,7 +2076,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:50.374Z"
+      "fetchedAt": "2026-12-07T14:27:18.645Z"
     },
     "ee": {
       "currency": "EUR",
@@ -2092,14 +2092,14 @@
           "amount": 44.99
         },
         {
-          "name": "Pro Plan",
-          "price": "44,99 €",
-          "amount": 44.99
-        },
-        {
           "name": "50 Credits (Mobile Pro)",
           "price": "22,99 €",
           "amount": 22.99
+        },
+        {
+          "name": "Pro Plan",
+          "price": "44,99 €",
+          "amount": 44.99
         },
         {
           "name": "50 Credits (Mobile Business)",
@@ -2122,53 +2122,53 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:51.919Z"
+      "fetchedAt": "2026-12-07T14:27:19.961Z"
     },
     "eg": {
       "currency": "EGP",
       "items": [
         {
           "name": "25 Credits (Mobile Pro)",
-          "price": "EGP 499.99",
-          "amount": 499.99
-        },
-        {
-          "name": "Pro Plan",
-          "price": "EGP 1,999.99",
-          "amount": 1999.99
+          "price": "EGP 599.99",
+          "amount": 599.99
         },
         {
           "name": "100 Credits (Mobile Pro)",
-          "price": "EGP 1,999.99",
-          "amount": 1999.99
+          "price": "EGP 2,499.99",
+          "amount": 2499.99
         },
         {
           "name": "50 Credits (Mobile Pro)",
-          "price": "EGP 999.99",
-          "amount": 999.99
+          "price": "EGP 1,199.99",
+          "amount": 1199.99
+        },
+        {
+          "name": "Pro Plan",
+          "price": "EGP 2,499.99",
+          "amount": 2499.99
         },
         {
           "name": "25 Credits (Mobile Business)",
-          "price": "EGP 999.99",
-          "amount": 999.99
+          "price": "EGP 1,199.99",
+          "amount": 1199.99
         },
         {
           "name": "50 Credits (Mobile Business)",
-          "price": "EGP 1,999.99",
-          "amount": 1999.99
+          "price": "EGP 2,499.99",
+          "amount": 2499.99
         },
         {
           "name": "Business Plan",
-          "price": "EGP 3,999.99",
-          "amount": 3999.99
+          "price": "EGP 4,999.99",
+          "amount": 4999.99
         },
         {
           "name": "100 Credits (Mobile Business)",
-          "price": "EGP 3,999.99",
-          "amount": 3999.99
+          "price": "EGP 4,999.99",
+          "amount": 4999.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:53.430Z"
+      "fetchedAt": "2026-12-07T14:27:21.668Z"
     },
     "es": {
       "currency": "EUR",
@@ -2179,7 +2179,7 @@
           "amount": 9.99
         },
         {
-          "name": "Pro Plan",
+          "name": "100 Credits (Mobile Pro)",
           "price": "44,99 €",
           "amount": 44.99
         },
@@ -2189,7 +2189,7 @@
           "amount": 22.99
         },
         {
-          "name": "100 Credits (Mobile Pro)",
+          "name": "Pro Plan",
           "price": "44,99 €",
           "amount": 44.99
         },
@@ -2214,7 +2214,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:54.930Z"
+      "fetchedAt": "2026-12-07T14:27:23.203Z"
     },
     "fi": {
       "currency": "EUR",
@@ -2260,7 +2260,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:56.414Z"
+      "fetchedAt": "2026-12-07T14:27:24.503Z"
     },
     "fj": {
       "currency": "USD",
@@ -2306,7 +2306,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:57.876Z"
+      "fetchedAt": "2026-12-07T14:27:25.969Z"
     },
     "fm": {
       "currency": "USD",
@@ -2352,7 +2352,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:21:59.447Z"
+      "fetchedAt": "2026-12-07T14:27:27.573Z"
     },
     "fr": {
       "currency": "EUR",
@@ -2383,14 +2383,14 @@
           "amount": 22.99
         },
         {
-          "name": "Business Plan",
-          "price": "89,99 €",
-          "amount": 89.99
-        },
-        {
           "name": "50 Credits (Mobile Business)",
           "price": "44,99 €",
           "amount": 44.99
+        },
+        {
+          "name": "Business Plan",
+          "price": "89,99 €",
+          "amount": 89.99
         },
         {
           "name": "100 Credits (Mobile Business)",
@@ -2398,7 +2398,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:01.022Z"
+      "fetchedAt": "2026-12-07T14:27:29.237Z"
     },
     "ga": {
       "currency": "USD",
@@ -2444,7 +2444,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:02.397Z"
+      "fetchedAt": "2026-12-07T14:27:30.515Z"
     },
     "gb": {
       "currency": "GBP",
@@ -2470,27 +2470,27 @@
           "amount": 39.99
         },
         {
-          "name": "25 Credits (Mobile Business)",
-          "price": "£19.99",
-          "amount": 19.99
-        },
-        {
           "name": "50 Credits (Mobile Business)",
           "price": "£39.99",
           "amount": 39.99
         },
         {
-          "name": "Business Plan",
-          "price": "£79.99",
-          "amount": 79.99
+          "name": "25 Credits (Mobile Business)",
+          "price": "£19.99",
+          "amount": 19.99
         },
         {
           "name": "100 Credits (Mobile Business)",
           "price": "£79.99",
           "amount": 79.99
+        },
+        {
+          "name": "Business Plan",
+          "price": "£79.99",
+          "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:04.161Z"
+      "fetchedAt": "2026-12-07T14:27:31.977Z"
     },
     "gd": {
       "currency": "USD",
@@ -2536,7 +2536,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:05.346Z"
+      "fetchedAt": "2026-12-07T14:27:33.792Z"
     },
     "ge": {
       "currency": "USD",
@@ -2582,7 +2582,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:07.008Z"
+      "fetchedAt": "2026-12-07T14:27:35.137Z"
     },
     "gh": {
       "currency": "USD",
@@ -2593,17 +2593,12 @@
           "amount": 11.99
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "USD 22.99",
-          "amount": 22.99
-        },
-        {
           "name": "Pro Plan",
           "price": "USD 49.99",
           "amount": 49.99
         },
         {
-          "name": "25 Credits (Mobile Business)",
+          "name": "50 Credits (Mobile Pro)",
           "price": "USD 22.99",
           "amount": 22.99
         },
@@ -2611,6 +2606,11 @@
           "name": "100 Credits (Mobile Pro)",
           "price": "USD 49.99",
           "amount": 49.99
+        },
+        {
+          "name": "25 Credits (Mobile Business)",
+          "price": "USD 22.99",
+          "amount": 22.99
         },
         {
           "name": "50 Credits (Mobile Business)",
@@ -2628,7 +2628,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:08.481Z"
+      "fetchedAt": "2026-12-07T14:27:36.436Z"
     },
     "gm": {
       "currency": "USD",
@@ -2674,7 +2674,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:09.855Z"
+      "fetchedAt": "2026-12-07T14:27:38.040Z"
     },
     "gr": {
       "currency": "EUR",
@@ -2685,7 +2685,17 @@
           "amount": 9.99
         },
         {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "22,99 €",
+          "amount": 22.99
+        },
+        {
           "name": "Pro Plan",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "100 Credits (Mobile Pro)",
           "price": "44,99 €",
           "amount": 44.99
         },
@@ -2693,16 +2703,6 @@
           "name": "100 Credits (Mobile Business)",
           "price": "89,99 €",
           "amount": 89.99
-        },
-        {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "22,99 €",
-          "amount": 22.99
-        },
-        {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "44,99 €",
-          "amount": 44.99
         },
         {
           "name": "25 Credits (Mobile Business)",
@@ -2720,7 +2720,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:11.480Z"
+      "fetchedAt": "2026-12-07T14:27:39.522Z"
     },
     "gt": {
       "currency": "USD",
@@ -2766,7 +2766,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:12.954Z"
+      "fetchedAt": "2026-12-07T14:27:41.219Z"
     },
     "gw": {
       "currency": "USD",
@@ -2812,7 +2812,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:14.417Z"
+      "fetchedAt": "2026-12-07T14:27:42.463Z"
     },
     "gy": {
       "currency": "USD",
@@ -2858,16 +2858,11 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:16.006Z"
+      "fetchedAt": "2026-12-07T14:27:44.111Z"
     },
     "hk": {
       "currency": "HKD",
       "items": [
-        {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "HK$ 148.00",
-          "amount": 148
-        },
         {
           "name": "100 Credits (Mobile Pro)",
           "price": "HK$ 288.00",
@@ -2877,6 +2872,11 @@
           "name": "Pro Plan",
           "price": "HK$ 288.00",
           "amount": 288
+        },
+        {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "HK$ 148.00",
+          "amount": 148
         },
         {
           "name": "25 Credits (Mobile Pro)",
@@ -2904,20 +2904,20 @@
           "amount": 148
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:17.423Z"
+      "fetchedAt": "2026-12-07T14:27:45.629Z"
     },
     "hn": {
       "currency": "USD",
       "items": [
         {
-          "name": "25 Credits (Mobile Pro)",
-          "price": "USD 9.99",
-          "amount": 9.99
-        },
-        {
           "name": "Pro Plan",
           "price": "USD 39.99",
           "amount": 39.99
+        },
+        {
+          "name": "25 Credits (Mobile Pro)",
+          "price": "USD 9.99",
+          "amount": 9.99
         },
         {
           "name": "50 Credits (Mobile Pro)",
@@ -2950,7 +2950,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:18.904Z"
+      "fetchedAt": "2026-12-07T14:27:47.206Z"
     },
     "hr": {
       "currency": "EUR",
@@ -2961,14 +2961,14 @@
           "amount": 9.99
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "22,99 €",
-          "amount": 22.99
-        },
-        {
           "name": "Pro Plan",
           "price": "44,99 €",
           "amount": 44.99
+        },
+        {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "22,99 €",
+          "amount": 22.99
         },
         {
           "name": "100 Credits (Mobile Pro)",
@@ -2996,7 +2996,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:20.412Z"
+      "fetchedAt": "2026-12-07T14:27:48.591Z"
     },
     "hu": {
       "currency": "HUF",
@@ -3017,12 +3017,12 @@
           "amount": 8990
         },
         {
-          "name": "100 Credits (Mobile Pro)",
+          "name": "Pro Plan",
           "price": "HUF17,990.00",
           "amount": 17990
         },
         {
-          "name": "Pro Plan",
+          "name": "100 Credits (Mobile Pro)",
           "price": "HUF17,990.00",
           "amount": 17990
         },
@@ -3042,7 +3042,7 @@
           "amount": 34990
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:22.147Z"
+      "fetchedAt": "2026-12-07T14:27:50.313Z"
     },
     "id": {
       "currency": "IDR",
@@ -3058,6 +3058,11 @@
           "amount": 399
         },
         {
+          "name": "Pro Plan",
+          "price": "Rp 799ribu",
+          "amount": 799
+        },
+        {
           "name": "100 Credits (Mobile Pro)",
           "price": "Rp 799ribu",
           "amount": 799
@@ -3066,11 +3071,6 @@
           "name": "25 Credits (Mobile Business)",
           "price": "Rp 399ribu",
           "amount": 399
-        },
-        {
-          "name": "Pro Plan",
-          "price": "Rp 799ribu",
-          "amount": 799
         },
         {
           "name": "100 Credits (Mobile Business)",
@@ -3088,7 +3088,7 @@
           "amount": 1499
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:23.519Z"
+      "fetchedAt": "2026-12-07T14:27:51.568Z"
     },
     "ie": {
       "currency": "EUR",
@@ -3134,7 +3134,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:24.960Z"
+      "fetchedAt": "2026-12-07T14:27:53.119Z"
     },
     "il": {
       "currency": "ILS",
@@ -3165,12 +3165,12 @@
           "amount": 59.9
         },
         {
-          "name": "Business Plan",
+          "name": "100 Credits (Mobile Business)",
           "price": "₪249.90",
           "amount": 249.9
         },
         {
-          "name": "100 Credits (Mobile Business)",
+          "name": "Business Plan",
           "price": "₪249.90",
           "amount": 249.9
         },
@@ -3180,7 +3180,7 @@
           "amount": 119.9
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:26.408Z"
+      "fetchedAt": "2026-12-07T14:27:54.619Z"
     },
     "in": {
       "currency": "INR",
@@ -3206,12 +3206,12 @@
           "amount": 3999
         },
         {
-          "name": "Business Plan",
+          "name": "100 Credits (Mobile Business)",
           "price": "₹ 7,900",
           "amount": 7900
         },
         {
-          "name": "100 Credits (Mobile Business)",
+          "name": "Business Plan",
           "price": "₹ 7,900",
           "amount": 7900
         },
@@ -3226,7 +3226,7 @@
           "amount": 3999
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:27.875Z"
+      "fetchedAt": "2026-12-07T14:27:56.076Z"
     },
     "iq": {
       "currency": "USD",
@@ -3242,14 +3242,14 @@
           "amount": 19.99
         },
         {
-          "name": "25 Credits (Mobile Business)",
-          "price": "$19.99",
-          "amount": 19.99
-        },
-        {
           "name": "Pro Plan",
           "price": "$39.99",
           "amount": 39.99
+        },
+        {
+          "name": "25 Credits (Mobile Business)",
+          "price": "$19.99",
+          "amount": 19.99
         },
         {
           "name": "50 Credits (Mobile Business)",
@@ -3272,11 +3272,21 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:29.504Z"
+      "fetchedAt": "2026-12-07T14:27:57.642Z"
     },
     "is": {
       "currency": "USD",
       "items": [
+        {
+          "name": "100 Credits (Mobile Pro)",
+          "price": "USD 49.99",
+          "amount": 49.99
+        },
+        {
+          "name": "25 Credits (Mobile Pro)",
+          "price": "USD 11.99",
+          "amount": 11.99
+        },
         {
           "name": "50 Credits (Mobile Pro)",
           "price": "USD 22.99",
@@ -3288,16 +3298,6 @@
           "amount": 49.99
         },
         {
-          "name": "25 Credits (Mobile Pro)",
-          "price": "USD 11.99",
-          "amount": 11.99
-        },
-        {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "USD 49.99",
-          "amount": 49.99
-        },
-        {
           "name": "25 Credits (Mobile Business)",
           "price": "USD 22.99",
           "amount": 22.99
@@ -3318,7 +3318,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:30.966Z"
+      "fetchedAt": "2026-12-07T14:27:59.142Z"
     },
     "it": {
       "currency": "EUR",
@@ -3329,9 +3329,9 @@
           "amount": 9.99
         },
         {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "44,99 €",
-          "amount": 44.99
+          "name": "50 Credits (Mobile Pro)",
+          "price": "22,99 €",
+          "amount": 22.99
         },
         {
           "name": "Pro Plan",
@@ -3339,9 +3339,9 @@
           "amount": 44.99
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "22,99 €",
-          "amount": 22.99
+          "name": "100 Credits (Mobile Pro)",
+          "price": "44,99 €",
+          "amount": 44.99
         },
         {
           "name": "25 Credits (Mobile Business)",
@@ -3354,21 +3354,26 @@
           "amount": 89.99
         },
         {
-          "name": "Business Plan",
-          "price": "89,99 €",
-          "amount": 89.99
-        },
-        {
           "name": "50 Credits (Mobile Business)",
           "price": "44,99 €",
           "amount": 44.99
+        },
+        {
+          "name": "Business Plan",
+          "price": "89,99 €",
+          "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:32.558Z"
+      "fetchedAt": "2026-12-07T14:28:00.395Z"
     },
     "jm": {
       "currency": "USD",
       "items": [
+        {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "USD 19.99",
+          "amount": 19.99
+        },
         {
           "name": "25 Credits (Mobile Pro)",
           "price": "USD 9.99",
@@ -3400,26 +3405,16 @@
           "amount": 79.99
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "USD 19.99",
-          "amount": 19.99
-        },
-        {
           "name": "Business Plan",
           "price": "USD 79.99",
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:33.929Z"
+      "fetchedAt": "2026-12-07T14:28:02.190Z"
     },
     "jo": {
       "currency": "USD",
       "items": [
-        {
-          "name": "Pro Plan",
-          "price": "$39.99",
-          "amount": 39.99
-        },
         {
           "name": "25 Credits (Mobile Pro)",
           "price": "$9.99",
@@ -3429,6 +3424,11 @@
           "name": "50 Credits (Mobile Pro)",
           "price": "$19.99",
           "amount": 19.99
+        },
+        {
+          "name": "Pro Plan",
+          "price": "$39.99",
+          "amount": 39.99
         },
         {
           "name": "100 Credits (Mobile Pro)",
@@ -3456,7 +3456,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:35.491Z"
+      "fetchedAt": "2026-12-07T14:28:03.735Z"
     },
     "jp": {
       "currency": "JPY",
@@ -3472,12 +3472,12 @@
           "amount": 3000
         },
         {
-          "name": "100 Credits (Mobile Pro)",
+          "name": "Pro Plan",
           "price": "¥6,000",
           "amount": 6000
         },
         {
-          "name": "Pro Plan",
+          "name": "100 Credits (Mobile Pro)",
           "price": "¥6,000",
           "amount": 6000
         },
@@ -3502,7 +3502,7 @@
           "amount": 3000
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:36.941Z"
+      "fetchedAt": "2026-12-07T14:28:04.981Z"
     },
     "ke": {
       "currency": "USD",
@@ -3548,7 +3548,7 @@
           "amount": 49.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:38.688Z"
+      "fetchedAt": "2026-12-07T14:28:06.569Z"
     },
     "kg": {
       "currency": "USD",
@@ -3559,6 +3559,11 @@
           "amount": 9.99
         },
         {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "USD 19.99",
+          "amount": 19.99
+        },
+        {
           "name": "Pro Plan",
           "price": "USD 39.99",
           "amount": 39.99
@@ -3567,11 +3572,6 @@
           "name": "100 Credits (Mobile Pro)",
           "price": "USD 39.99",
           "amount": 39.99
-        },
-        {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "USD 19.99",
-          "amount": 19.99
         },
         {
           "name": "25 Credits (Mobile Business)",
@@ -3594,7 +3594,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:40.056Z"
+      "fetchedAt": "2026-12-07T14:28:08.087Z"
     },
     "kh": {
       "currency": "USD",
@@ -3605,6 +3605,11 @@
           "amount": 9.99
         },
         {
+          "name": "100 Credits (Mobile Pro)",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
           "name": "Pro Plan",
           "price": "USD 39.99",
           "amount": 39.99
@@ -3616,11 +3621,6 @@
         },
         {
           "name": "50 Credits (Mobile Business)",
-          "price": "USD 39.99",
-          "amount": 39.99
-        },
-        {
-          "name": "100 Credits (Mobile Pro)",
           "price": "USD 39.99",
           "amount": 39.99
         },
@@ -3640,7 +3640,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:41.409Z"
+      "fetchedAt": "2026-12-07T14:28:09.549Z"
     },
     "kn": {
       "currency": "USD",
@@ -3686,7 +3686,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:43.095Z"
+      "fetchedAt": "2026-12-07T14:28:11.466Z"
     },
     "kr": {
       "currency": "KRW",
@@ -3732,7 +3732,7 @@
           "amount": 129000
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:44.435Z"
+      "fetchedAt": "2026-12-07T14:28:12.690Z"
     },
     "kw": {
       "currency": "USD",
@@ -3763,14 +3763,14 @@
           "amount": 39.99
         },
         {
-          "name": "100 Credits (Mobile Business)",
-          "price": "$79.99",
-          "amount": 79.99
-        },
-        {
           "name": "25 Credits (Mobile Business)",
           "price": "$19.99",
           "amount": 19.99
+        },
+        {
+          "name": "100 Credits (Mobile Business)",
+          "price": "$79.99",
+          "amount": 79.99
         },
         {
           "name": "Business Plan",
@@ -3778,7 +3778,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:46.058Z"
+      "fetchedAt": "2026-12-07T14:28:14.201Z"
     },
     "ky": {
       "currency": "USD",
@@ -3824,7 +3824,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:47.435Z"
+      "fetchedAt": "2026-12-07T14:28:15.456Z"
     },
     "kz": {
       "currency": "KZT",
@@ -3870,20 +3870,20 @@
           "amount": 49990
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:48.948Z"
+      "fetchedAt": "2026-12-07T14:28:17.200Z"
     },
     "la": {
       "currency": "USD",
       "items": [
         {
-          "name": "Pro Plan",
-          "price": "USD 39.99",
-          "amount": 39.99
-        },
-        {
           "name": "25 Credits (Mobile Pro)",
           "price": "USD 9.99",
           "amount": 9.99
+        },
+        {
+          "name": "Pro Plan",
+          "price": "USD 39.99",
+          "amount": 39.99
         },
         {
           "name": "25 Credits (Mobile Business)",
@@ -3916,7 +3916,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:50.443Z"
+      "fetchedAt": "2026-12-07T14:28:18.484Z"
     },
     "lb": {
       "currency": "USD",
@@ -3927,17 +3927,17 @@
           "amount": 9.99
         },
         {
+          "name": "100 Credits (Mobile Pro)",
+          "price": "$39.99",
+          "amount": 39.99
+        },
+        {
           "name": "50 Credits (Mobile Pro)",
           "price": "$19.99",
           "amount": 19.99
         },
         {
           "name": "Pro Plan",
-          "price": "$39.99",
-          "amount": 39.99
-        },
-        {
-          "name": "100 Credits (Mobile Pro)",
           "price": "$39.99",
           "amount": 39.99
         },
@@ -3962,7 +3962,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:51.944Z"
+      "fetchedAt": "2026-12-07T14:28:20.072Z"
     },
     "lc": {
       "currency": "USD",
@@ -4008,7 +4008,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:53.414Z"
+      "fetchedAt": "2026-12-07T14:28:21.574Z"
     },
     "lk": {
       "currency": "USD",
@@ -4054,7 +4054,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:54.863Z"
+      "fetchedAt": "2026-12-07T14:28:23.042Z"
     },
     "lr": {
       "currency": "USD",
@@ -4100,7 +4100,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:56.405Z"
+      "fetchedAt": "2026-12-07T14:28:24.507Z"
     },
     "lt": {
       "currency": "EUR",
@@ -4146,7 +4146,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:57.942Z"
+      "fetchedAt": "2026-12-07T14:28:26.424Z"
     },
     "lu": {
       "currency": "EUR",
@@ -4192,7 +4192,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:22:59.454Z"
+      "fetchedAt": "2026-12-07T14:28:27.672Z"
     },
     "lv": {
       "currency": "EUR",
@@ -4203,14 +4203,14 @@
           "amount": 9.99
         },
         {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "44,99 €",
-          "amount": 44.99
-        },
-        {
           "name": "50 Credits (Mobile Pro)",
           "price": "22,99 €",
           "amount": 22.99
+        },
+        {
+          "name": "100 Credits (Mobile Pro)",
+          "price": "44,99 €",
+          "amount": 44.99
         },
         {
           "name": "Pro Plan",
@@ -4238,7 +4238,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:31.489Z"
+      "fetchedAt": "2026-12-07T14:28:28.997Z"
     },
     "ly": {
       "currency": "USD",
@@ -4284,7 +4284,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:32.895Z"
+      "fetchedAt": "2026-12-07T14:28:30.549Z"
     },
     "ma": {
       "currency": "USD",
@@ -4330,20 +4330,20 @@
           "amount": 22.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:34.364Z"
+      "fetchedAt": "2026-12-07T14:28:32.127Z"
     },
     "md": {
       "currency": "USD",
       "items": [
         {
-          "name": "Pro Plan",
-          "price": "USD 49.99",
-          "amount": 49.99
-        },
-        {
           "name": "25 Credits (Mobile Pro)",
           "price": "USD 11.99",
           "amount": 11.99
+        },
+        {
+          "name": "Pro Plan",
+          "price": "USD 49.99",
+          "amount": 49.99
         },
         {
           "name": "25 Credits (Mobile Business)",
@@ -4376,7 +4376,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:35.868Z"
+      "fetchedAt": "2026-12-07T14:28:33.685Z"
     },
     "me": {
       "currency": "EUR",
@@ -4422,7 +4422,7 @@
           "amount": 69.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:37.334Z"
+      "fetchedAt": "2026-12-07T14:28:34.994Z"
     },
     "mg": {
       "currency": "USD",
@@ -4468,7 +4468,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:38.831Z"
+      "fetchedAt": "2026-12-07T14:28:36.477Z"
     },
     "mk": {
       "currency": "USD",
@@ -4514,7 +4514,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:40.403Z"
+      "fetchedAt": "2026-12-07T14:28:38.040Z"
     },
     "ml": {
       "currency": "USD",
@@ -4525,6 +4525,11 @@
           "amount": 9.99
         },
         {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "USD 19.99",
+          "amount": 19.99
+        },
+        {
           "name": "Pro Plan",
           "price": "USD 39.99",
           "amount": 39.99
@@ -4550,17 +4555,12 @@
           "amount": 79.99
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "USD 19.99",
-          "amount": 19.99
-        },
-        {
           "name": "Business Plan",
           "price": "USD 79.99",
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:42.009Z"
+      "fetchedAt": "2026-12-07T14:28:39.612Z"
     },
     "mm": {
       "currency": "USD",
@@ -4571,7 +4571,27 @@
           "amount": 39.99
         },
         {
-          "name": "Business Plan",
+          "name": "100 Credits (Mobile Pro)",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "25 Credits (Mobile Business)",
+          "price": "USD 19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "50 Credits (Mobile Business)",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "25 Credits (Mobile Pro)",
+          "price": "USD 9.99",
+          "amount": 9.99
+        },
+        {
+          "name": "100 Credits (Mobile Business)",
           "price": "USD 79.99",
           "amount": 79.99
         },
@@ -4581,32 +4601,12 @@
           "amount": 19.99
         },
         {
-          "name": "100 Credits (Mobile Business)",
+          "name": "Business Plan",
           "price": "USD 79.99",
           "amount": 79.99
-        },
-        {
-          "name": "25 Credits (Mobile Pro)",
-          "price": "USD 9.99",
-          "amount": 9.99
-        },
-        {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "USD 39.99",
-          "amount": 39.99
-        },
-        {
-          "name": "50 Credits (Mobile Business)",
-          "price": "USD 39.99",
-          "amount": 39.99
-        },
-        {
-          "name": "25 Credits (Mobile Business)",
-          "price": "USD 19.99",
-          "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:43.296Z"
+      "fetchedAt": "2026-12-07T14:28:41.245Z"
     },
     "mn": {
       "currency": "USD",
@@ -4652,7 +4652,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:44.793Z"
+      "fetchedAt": "2026-12-07T14:28:42.662Z"
     },
     "mo": {
       "currency": "USD",
@@ -4698,7 +4698,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:46.319Z"
+      "fetchedAt": "2026-12-07T14:28:44.105Z"
     },
     "mr": {
       "currency": "USD",
@@ -4744,7 +4744,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:48.103Z"
+      "fetchedAt": "2026-12-07T14:28:45.589Z"
     },
     "ms": {
       "currency": "USD",
@@ -4790,7 +4790,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:49.389Z"
+      "fetchedAt": "2026-12-07T14:28:47.016Z"
     },
     "mt": {
       "currency": "EUR",
@@ -4801,16 +4801,6 @@
           "amount": 9.99
         },
         {
-          "name": "Pro Plan",
-          "price": "44,99 €",
-          "amount": 44.99
-        },
-        {
-          "name": "25 Credits (Mobile Business)",
-          "price": "22,99 €",
-          "amount": 22.99
-        },
-        {
           "name": "50 Credits (Mobile Pro)",
           "price": "22,99 €",
           "amount": 22.99
@@ -4819,6 +4809,16 @@
           "name": "100 Credits (Mobile Pro)",
           "price": "44,99 €",
           "amount": 44.99
+        },
+        {
+          "name": "Pro Plan",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "25 Credits (Mobile Business)",
+          "price": "22,99 €",
+          "amount": 22.99
         },
         {
           "name": "50 Credits (Mobile Business)",
@@ -4836,7 +4836,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:50.824Z"
+      "fetchedAt": "2026-12-07T14:28:48.657Z"
     },
     "mu": {
       "currency": "USD",
@@ -4882,20 +4882,20 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:52.469Z"
+      "fetchedAt": "2026-12-07T14:28:50.155Z"
     },
     "mv": {
       "currency": "USD",
       "items": [
         {
-          "name": "25 Credits (Mobile Pro)",
-          "price": "USD 9.99",
-          "amount": 9.99
-        },
-        {
           "name": "100 Credits (Mobile Pro)",
           "price": "USD 39.99",
           "amount": 39.99
+        },
+        {
+          "name": "25 Credits (Mobile Pro)",
+          "price": "USD 9.99",
+          "amount": 9.99
         },
         {
           "name": "Pro Plan",
@@ -4928,7 +4928,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:53.837Z"
+      "fetchedAt": "2026-12-07T14:28:51.806Z"
     },
     "mw": {
       "currency": "USD",
@@ -4974,7 +4974,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:55.295Z"
+      "fetchedAt": "2026-12-07T14:28:53.051Z"
     },
     "mx": {
       "currency": "MXN",
@@ -4985,24 +4985,14 @@
           "amount": 199
         },
         {
-          "name": "Pro Plan",
-          "price": "$899.00",
-          "amount": 899
-        },
-        {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "$899.00",
-          "amount": 899
-        },
-        {
           "name": "50 Credits (Mobile Pro)",
           "price": "$399.00",
           "amount": 399
         },
         {
-          "name": "100 Credits (Mobile Business)",
-          "price": "$1,799.00",
-          "amount": 1799
+          "name": "Pro Plan",
+          "price": "$899.00",
+          "amount": 899
         },
         {
           "name": "25 Credits (Mobile Business)",
@@ -5010,7 +5000,12 @@
           "amount": 399
         },
         {
-          "name": "Business Plan",
+          "name": "100 Credits (Mobile Pro)",
+          "price": "$899.00",
+          "amount": 899
+        },
+        {
+          "name": "100 Credits (Mobile Business)",
           "price": "$1,799.00",
           "amount": 1799
         },
@@ -5018,9 +5013,14 @@
           "name": "50 Credits (Mobile Business)",
           "price": "$899.00",
           "amount": 899
+        },
+        {
+          "name": "Business Plan",
+          "price": "$1,799.00",
+          "amount": 1799
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:56.892Z"
+      "fetchedAt": "2026-12-07T14:28:54.490Z"
     },
     "my": {
       "currency": "MYR",
@@ -5031,9 +5031,9 @@
           "amount": 49.9
         },
         {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "RM199.90",
-          "amount": 199.9
+          "name": "50 Credits (Mobile Pro)",
+          "price": "RM99.90",
+          "amount": 99.9
         },
         {
           "name": "Pro Plan",
@@ -5041,9 +5041,9 @@
           "amount": 199.9
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "RM99.90",
-          "amount": 99.9
+          "name": "100 Credits (Mobile Pro)",
+          "price": "RM199.90",
+          "amount": 199.9
         },
         {
           "name": "25 Credits (Mobile Business)",
@@ -5066,7 +5066,7 @@
           "amount": 399.9
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:58.282Z"
+      "fetchedAt": "2026-12-07T14:28:56.228Z"
     },
     "mz": {
       "currency": "USD",
@@ -5077,6 +5077,11 @@
           "amount": 9.99
         },
         {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "USD 19.99",
+          "amount": 19.99
+        },
+        {
           "name": "Pro Plan",
           "price": "USD 39.99",
           "amount": 39.99
@@ -5102,30 +5107,25 @@
           "amount": 79.99
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "USD 19.99",
-          "amount": 19.99
-        },
-        {
           "name": "Business Plan",
           "price": "USD 79.99",
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:23:59.890Z"
+      "fetchedAt": "2026-12-07T14:28:57.476Z"
     },
     "na": {
       "currency": "USD",
       "items": [
         {
-          "name": "25 Credits (Mobile Business)",
-          "price": "USD 19.99",
-          "amount": 19.99
-        },
-        {
           "name": "Pro Plan",
           "price": "USD 39.99",
           "amount": 39.99
+        },
+        {
+          "name": "25 Credits (Mobile Business)",
+          "price": "USD 19.99",
+          "amount": 19.99
         },
         {
           "name": "50 Credits (Mobile Pro)",
@@ -5158,7 +5158,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:01.356Z"
+      "fetchedAt": "2026-12-07T14:28:59.007Z"
     },
     "ne": {
       "currency": "USD",
@@ -5204,7 +5204,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:02.798Z"
+      "fetchedAt": "2026-12-07T14:29:01.004Z"
     },
     "ng": {
       "currency": "NGN",
@@ -5215,17 +5215,17 @@
           "amount": 14900
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "₦ 29,900.00",
-          "amount": 29900
-        },
-        {
           "name": "Pro Plan",
           "price": "₦ 69,900.00",
           "amount": 69900
         },
         {
           "name": "25 Credits (Mobile Business)",
+          "price": "₦ 29,900.00",
+          "amount": 29900
+        },
+        {
+          "name": "50 Credits (Mobile Pro)",
           "price": "₦ 29,900.00",
           "amount": 29900
         },
@@ -5250,22 +5250,22 @@
           "amount": 129900
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:04.310Z"
+      "fetchedAt": "2026-12-07T14:29:02.069Z"
     },
     "ni": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Pro Plan",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
         {
           "name": "25 Credits (Mobile Pro)",
           "price": "USD 9.99",
           "amount": 9.99
         },
         {
-          "name": "Pro Plan",
-          "price": "USD 39.99",
-          "amount": 39.99
-        },
-        {
           "name": "25 Credits (Mobile Business)",
           "price": "USD 19.99",
           "amount": 19.99
@@ -5296,7 +5296,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:05.852Z"
+      "fetchedAt": "2026-12-07T14:29:03.584Z"
     },
     "nl": {
       "currency": "EUR",
@@ -5322,14 +5322,14 @@
           "amount": 44.99
         },
         {
-          "name": "100 Credits (Mobile Business)",
-          "price": "€ 89,99",
-          "amount": 89.99
-        },
-        {
           "name": "25 Credits (Mobile Business)",
           "price": "€ 22,99",
           "amount": 22.99
+        },
+        {
+          "name": "100 Credits (Mobile Business)",
+          "price": "€ 89,99",
+          "amount": 89.99
         },
         {
           "name": "Business Plan",
@@ -5342,7 +5342,7 @@
           "amount": 44.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:07.318Z"
+      "fetchedAt": "2026-12-07T14:29:05.133Z"
     },
     "no": {
       "currency": "NOK",
@@ -5388,7 +5388,7 @@
           "amount": 499
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:08.805Z"
+      "fetchedAt": "2026-12-07T14:29:06.624Z"
     },
     "np": {
       "currency": "USD",
@@ -5434,7 +5434,7 @@
           "amount": 49.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:10.297Z"
+      "fetchedAt": "2026-12-07T14:29:08.044Z"
     },
     "nr": {
       "currency": "USD",
@@ -5480,7 +5480,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:12.050Z"
+      "fetchedAt": "2026-12-07T14:29:09.627Z"
     },
     "nz": {
       "currency": "NZD",
@@ -5526,7 +5526,7 @@
           "amount": 69.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:13.463Z"
+      "fetchedAt": "2026-12-07T14:29:10.957Z"
     },
     "om": {
       "currency": "USD",
@@ -5537,12 +5537,12 @@
           "amount": 9.99
         },
         {
-          "name": "100 Credits (Mobile Pro)",
+          "name": "Pro Plan",
           "price": "$39.99",
           "amount": 39.99
         },
         {
-          "name": "Pro Plan",
+          "name": "100 Credits (Mobile Pro)",
           "price": "$39.99",
           "amount": 39.99
         },
@@ -5572,7 +5572,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:14.975Z"
+      "fetchedAt": "2026-12-07T14:29:12.443Z"
     },
     "pa": {
       "currency": "USD",
@@ -5618,7 +5618,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:16.397Z"
+      "fetchedAt": "2026-12-07T14:29:14.048Z"
     },
     "pe": {
       "currency": "PEN",
@@ -5629,9 +5629,9 @@
           "amount": 44.9
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "S/ 89.90",
-          "amount": 89.9
+          "name": "100 Credits (Mobile Pro)",
+          "price": "S/ 179.90",
+          "amount": 179.9
         },
         {
           "name": "Pro Plan",
@@ -5639,9 +5639,9 @@
           "amount": 179.9
         },
         {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "S/ 179.90",
-          "amount": 179.9
+          "name": "50 Credits (Mobile Pro)",
+          "price": "S/ 89.90",
+          "amount": 89.9
         },
         {
           "name": "Business Plan",
@@ -5664,7 +5664,7 @@
           "amount": 349.9
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:17.950Z"
+      "fetchedAt": "2026-12-07T14:29:15.401Z"
     },
     "pg": {
       "currency": "USD",
@@ -5710,7 +5710,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:19.326Z"
+      "fetchedAt": "2026-12-07T14:29:16.914Z"
     },
     "ph": {
       "currency": "PHP",
@@ -5756,7 +5756,7 @@
           "amount": 4990
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:20.807Z"
+      "fetchedAt": "2026-12-07T14:29:18.652Z"
     },
     "pk": {
       "currency": "PKR",
@@ -5767,11 +5767,6 @@
           "amount": 2900
         },
         {
-          "name": "Pro Plan",
-          "price": "Rs 9,900.00",
-          "amount": 9900
-        },
-        {
           "name": "100 Credits (Mobile Pro)",
           "price": "Rs 9,900.00",
           "amount": 9900
@@ -5780,6 +5775,11 @@
           "name": "50 Credits (Mobile Pro)",
           "price": "Rs 4,900.00",
           "amount": 4900
+        },
+        {
+          "name": "Pro Plan",
+          "price": "Rs 9,900.00",
+          "amount": 9900
         },
         {
           "name": "25 Credits (Mobile Business)",
@@ -5802,7 +5802,7 @@
           "amount": 19900
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:22.299Z"
+      "fetchedAt": "2026-12-07T14:29:20.080Z"
     },
     "pl": {
       "currency": "PLN",
@@ -5813,14 +5813,14 @@
           "amount": 49.99
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "99,99 zł",
-          "amount": 99.99
-        },
-        {
           "name": "Pro Plan",
           "price": "199,99 zł",
           "amount": 199.99
+        },
+        {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "99,99 zł",
+          "amount": 99.99
         },
         {
           "name": "100 Credits (Mobile Pro)",
@@ -5828,14 +5828,14 @@
           "amount": 199.99
         },
         {
-          "name": "50 Credits (Mobile Business)",
-          "price": "199,99 zł",
-          "amount": 199.99
-        },
-        {
           "name": "25 Credits (Mobile Business)",
           "price": "99,99 zł",
           "amount": 99.99
+        },
+        {
+          "name": "50 Credits (Mobile Business)",
+          "price": "199,99 zł",
+          "amount": 199.99
         },
         {
           "name": "100 Credits (Mobile Business)",
@@ -5848,7 +5848,7 @@
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:23.828Z"
+      "fetchedAt": "2026-12-07T14:29:21.667Z"
     },
     "pt": {
       "currency": "EUR",
@@ -5864,12 +5864,12 @@
           "amount": 22.99
         },
         {
-          "name": "100 Credits (Mobile Pro)",
+          "name": "Pro Plan",
           "price": "44,99 €",
           "amount": 44.99
         },
         {
-          "name": "Pro Plan",
+          "name": "100 Credits (Mobile Pro)",
           "price": "44,99 €",
           "amount": 44.99
         },
@@ -5894,7 +5894,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:25.319Z"
+      "fetchedAt": "2026-12-07T14:29:22.979Z"
     },
     "pw": {
       "currency": "USD",
@@ -5940,7 +5940,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:26.786Z"
+      "fetchedAt": "2026-12-07T14:29:24.724Z"
     },
     "py": {
       "currency": "USD",
@@ -5986,25 +5986,20 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:28.463Z"
+      "fetchedAt": "2026-12-07T14:29:26.091Z"
     },
     "qa": {
       "currency": "QAR",
       "items": [
-        {
-          "name": "25 Credits (Mobile Pro)",
-          "price": "QAR 39.99",
-          "amount": 39.99
-        },
         {
           "name": "100 Credits (Mobile Business)",
           "price": "QAR 299.99",
           "amount": 299.99
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "QAR 69.99",
-          "amount": 69.99
+          "name": "25 Credits (Mobile Pro)",
+          "price": "QAR 39.99",
+          "amount": 39.99
         },
         {
           "name": "Pro Plan",
@@ -6012,12 +6007,12 @@
           "amount": 149.99
         },
         {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "QAR 149.99",
-          "amount": 149.99
+          "name": "50 Credits (Mobile Pro)",
+          "price": "QAR 69.99",
+          "amount": 69.99
         },
         {
-          "name": "50 Credits (Mobile Business)",
+          "name": "100 Credits (Mobile Pro)",
           "price": "QAR 149.99",
           "amount": 149.99
         },
@@ -6027,12 +6022,17 @@
           "amount": 299.99
         },
         {
+          "name": "50 Credits (Mobile Business)",
+          "price": "QAR 149.99",
+          "amount": 149.99
+        },
+        {
           "name": "25 Credits (Mobile Business)",
           "price": "QAR 69.99",
           "amount": 69.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:29.867Z"
+      "fetchedAt": "2026-12-07T14:29:27.704Z"
     },
     "ro": {
       "currency": "RON",
@@ -6048,12 +6048,12 @@
           "amount": 99.99
         },
         {
-          "name": "100 Credits (Mobile Pro)",
+          "name": "Pro Plan",
           "price": "199,99 lei",
           "amount": 199.99
         },
         {
-          "name": "Pro Plan",
+          "name": "100 Credits (Mobile Pro)",
           "price": "199,99 lei",
           "amount": 199.99
         },
@@ -6068,17 +6068,17 @@
           "amount": 199.99
         },
         {
-          "name": "Business Plan",
+          "name": "100 Credits (Mobile Business)",
           "price": "399,99 lei",
           "amount": 399.99
         },
         {
-          "name": "100 Credits (Mobile Business)",
+          "name": "Business Plan",
           "price": "399,99 lei",
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:31.297Z"
+      "fetchedAt": "2026-12-07T14:29:29.181Z"
     },
     "rs": {
       "currency": "EUR",
@@ -6089,11 +6089,6 @@
           "amount": 9.99
         },
         {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "44,99 €",
-          "amount": 44.99
-        },
-        {
           "name": "Pro Plan",
           "price": "44,99 €",
           "amount": 44.99
@@ -6102,6 +6097,11 @@
           "name": "50 Credits (Mobile Pro)",
           "price": "22,99 €",
           "amount": 22.99
+        },
+        {
+          "name": "100 Credits (Mobile Pro)",
+          "price": "44,99 €",
+          "amount": 44.99
         },
         {
           "name": "25 Credits (Mobile Business)",
@@ -6124,7 +6124,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:33.027Z"
+      "fetchedAt": "2026-12-07T14:29:30.612Z"
     },
     "ru": {
       "available": false,
@@ -6135,46 +6135,46 @@
       "items": [
         {
           "name": "Business Plan",
-          "price": "USD 79.99",
-          "amount": 79.99
+          "price": "USD 99.99",
+          "amount": 99.99
         },
         {
           "name": "25 Credits (Mobile Business)",
-          "price": "USD 19.99",
-          "amount": 19.99
+          "price": "USD 22.99",
+          "amount": 22.99
         },
         {
           "name": "50 Credits (Mobile Business)",
-          "price": "USD 39.99",
-          "amount": 39.99
+          "price": "USD 49.99",
+          "amount": 49.99
         },
         {
           "name": "100 Credits (Mobile Pro)",
-          "price": "USD 39.99",
-          "amount": 39.99
+          "price": "USD 49.99",
+          "amount": 49.99
         },
         {
           "name": "25 Credits (Mobile Pro)",
-          "price": "USD 9.99",
-          "amount": 9.99
+          "price": "USD 11.99",
+          "amount": 11.99
         },
         {
           "name": "100 Credits (Mobile Business)",
-          "price": "USD 79.99",
-          "amount": 79.99
+          "price": "USD 99.99",
+          "amount": 99.99
         },
         {
           "name": "50 Credits (Mobile Pro)",
-          "price": "USD 19.99",
-          "amount": 19.99
+          "price": "USD 22.99",
+          "amount": 22.99
         },
         {
           "name": "Pro Plan",
-          "price": "USD 39.99",
-          "amount": 39.99
+          "price": "USD 49.99",
+          "amount": 49.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:35.841Z"
+      "fetchedAt": "2026-12-07T14:29:32.562Z"
     },
     "sa": {
       "currency": "SAR",
@@ -6210,17 +6210,17 @@
           "amount": 349.99
         },
         {
-          "name": "Business Plan",
-          "price": "SAR 349.99",
-          "amount": 349.99
-        },
-        {
           "name": "50 Credits (Mobile Business)",
           "price": "SAR 179.99",
           "amount": 179.99
+        },
+        {
+          "name": "Business Plan",
+          "price": "SAR 349.99",
+          "amount": 349.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:37.355Z"
+      "fetchedAt": "2026-12-07T14:29:33.565Z"
     },
     "sb": {
       "currency": "USD",
@@ -6266,7 +6266,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:38.795Z"
+      "fetchedAt": "2026-12-07T14:29:35.073Z"
     },
     "sc": {
       "currency": "USD",
@@ -6312,7 +6312,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:40.318Z"
+      "fetchedAt": "2026-12-07T14:29:36.481Z"
     },
     "se": {
       "currency": "SEK",
@@ -6338,14 +6338,14 @@
           "amount": 499
         },
         {
-          "name": "100 Credits (Mobile Business)",
-          "price": "999,00 kr",
-          "amount": 999
-        },
-        {
           "name": "25 Credits (Mobile Business)",
           "price": "249,00 kr",
           "amount": 249
+        },
+        {
+          "name": "100 Credits (Mobile Business)",
+          "price": "999,00 kr",
+          "amount": 999
         },
         {
           "name": "Business Plan",
@@ -6358,20 +6358,20 @@
           "amount": 499
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:41.829Z"
+      "fetchedAt": "2026-12-07T14:29:37.946Z"
     },
     "sg": {
       "currency": "SGD",
       "items": [
         {
-          "name": "25 Credits (Mobile Pro)",
-          "price": "S$ 14.98",
-          "amount": 14.98
-        },
-        {
           "name": "Pro Plan",
           "price": "S$ 59.98",
           "amount": 59.98
+        },
+        {
+          "name": "25 Credits (Mobile Pro)",
+          "price": "S$ 14.98",
+          "amount": 14.98
         },
         {
           "name": "50 Credits (Mobile Pro)",
@@ -6404,7 +6404,7 @@
           "amount": 99.98
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:43.325Z"
+      "fetchedAt": "2026-12-07T14:29:39.713Z"
     },
     "si": {
       "currency": "EUR",
@@ -6450,7 +6450,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:44.947Z"
+      "fetchedAt": "2026-12-07T14:29:40.993Z"
     },
     "sk": {
       "currency": "EUR",
@@ -6466,9 +6466,9 @@
           "amount": 44.99
         },
         {
-          "name": "Business Plan",
-          "price": "89,99 €",
-          "amount": 89.99
+          "name": "100 Credits (Mobile Pro)",
+          "price": "44,99 €",
+          "amount": 44.99
         },
         {
           "name": "50 Credits (Mobile Pro)",
@@ -6476,9 +6476,9 @@
           "amount": 22.99
         },
         {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "44,99 €",
-          "amount": 44.99
+          "name": "Business Plan",
+          "price": "89,99 €",
+          "amount": 89.99
         },
         {
           "name": "25 Credits (Mobile Business)",
@@ -6496,7 +6496,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:46.392Z"
+      "fetchedAt": "2026-12-07T14:29:42.495Z"
     },
     "sl": {
       "currency": "USD",
@@ -6542,7 +6542,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:47.927Z"
+      "fetchedAt": "2026-12-07T14:29:44.075Z"
     },
     "sn": {
       "currency": "USD",
@@ -6588,7 +6588,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:49.287Z"
+      "fetchedAt": "2026-12-07T14:29:45.540Z"
     },
     "sr": {
       "currency": "USD",
@@ -6634,7 +6634,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:50.932Z"
+      "fetchedAt": "2026-12-07T14:29:47.251Z"
     },
     "st": {
       "currency": "USD",
@@ -6680,7 +6680,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:52.369Z"
+      "fetchedAt": "2026-12-07T14:29:48.560Z"
     },
     "sv": {
       "currency": "USD",
@@ -6726,7 +6726,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:53.880Z"
+      "fetchedAt": "2026-12-07T14:29:50.081Z"
     },
     "sz": {
       "currency": "USD",
@@ -6772,7 +6772,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:55.427Z"
+      "fetchedAt": "2026-12-07T14:29:51.461Z"
     },
     "tc": {
       "currency": "USD",
@@ -6818,7 +6818,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:56.922Z"
+      "fetchedAt": "2026-12-07T14:29:53.098Z"
     },
     "td": {
       "currency": "USD",
@@ -6864,7 +6864,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:58.304Z"
+      "fetchedAt": "2026-12-07T14:29:54.698Z"
     },
     "th": {
       "currency": "THB",
@@ -6885,6 +6885,11 @@
           "amount": 399
         },
         {
+          "name": "50 Credits (Mobile Business)",
+          "price": "฿1,490.00",
+          "amount": 1490
+        },
+        {
           "name": "Pro Plan",
           "price": "฿1,490.00",
           "amount": 1490
@@ -6903,14 +6908,9 @@
           "name": "25 Credits (Mobile Business)",
           "price": "฿699.00",
           "amount": 699
-        },
-        {
-          "name": "50 Credits (Mobile Business)",
-          "price": "฿1,490.00",
-          "amount": 1490
         }
       ],
-      "fetchedAt": "2026-12-01T22:24:59.873Z"
+      "fetchedAt": "2026-12-07T14:29:55.902Z"
     },
     "tj": {
       "currency": "USD",
@@ -6956,7 +6956,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:01.287Z"
+      "fetchedAt": "2026-12-07T14:29:57.441Z"
     },
     "tm": {
       "currency": "USD",
@@ -7002,7 +7002,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:02.883Z"
+      "fetchedAt": "2026-12-07T14:29:59.050Z"
     },
     "tn": {
       "currency": "USD",
@@ -7048,7 +7048,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:04.477Z"
+      "fetchedAt": "2026-12-07T14:30:00.475Z"
     },
     "to": {
       "currency": "USD",
@@ -7094,53 +7094,53 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:05.829Z"
+      "fetchedAt": "2026-12-07T14:30:02.110Z"
     },
     "tr": {
       "currency": "TRY",
       "items": [
         {
           "name": "25 Credits (Mobile Pro)",
-          "price": "₺499,99",
-          "amount": 499.99
+          "price": "₺599,99",
+          "amount": 599.99
         },
         {
           "name": "50 Credits (Mobile Pro)",
-          "price": "₺999,99",
-          "amount": 999.99
+          "price": "₺1.299,99",
+          "amount": 1299.99
         },
         {
           "name": "Pro Plan",
-          "price": "₺1.999,99",
-          "amount": 1999.99
+          "price": "₺2.499,99",
+          "amount": 2499.99
         },
         {
           "name": "100 Credits (Mobile Pro)",
-          "price": "₺1.999,99",
-          "amount": 1999.99
+          "price": "₺2.499,99",
+          "amount": 2499.99
         },
         {
           "name": "25 Credits (Mobile Business)",
-          "price": "₺999,99",
-          "amount": 999.99
+          "price": "₺1.299,99",
+          "amount": 1299.99
         },
         {
           "name": "100 Credits (Mobile Business)",
-          "price": "₺3.999,99",
-          "amount": 3999.99
+          "price": "₺4.999,99",
+          "amount": 4999.99
         },
         {
           "name": "Business Plan",
-          "price": "₺3.999,99",
-          "amount": 3999.99
+          "price": "₺4.999,99",
+          "amount": 4999.99
         },
         {
           "name": "50 Credits (Mobile Business)",
-          "price": "₺1.999,99",
-          "amount": 1999.99
+          "price": "₺2.499,99",
+          "amount": 2499.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:07.367Z"
+      "fetchedAt": "2026-12-07T14:30:03.580Z"
     },
     "tt": {
       "currency": "USD",
@@ -7186,20 +7186,20 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:08.885Z"
+      "fetchedAt": "2026-12-07T14:30:05.151Z"
     },
     "tw": {
       "currency": "TWD",
       "items": [
         {
-          "name": "100 Credits (Mobile Pro)",
-          "price": "$1,290.00",
-          "amount": 1290
-        },
-        {
           "name": "25 Credits (Mobile Pro)",
           "price": "$320.00",
           "amount": 320
+        },
+        {
+          "name": "100 Credits (Mobile Pro)",
+          "price": "$1,290.00",
+          "amount": 1290
         },
         {
           "name": "50 Credits (Mobile Pro)",
@@ -7212,12 +7212,12 @@
           "amount": 1290
         },
         {
-          "name": "Business Plan",
+          "name": "100 Credits (Mobile Business)",
           "price": "$2,490.00",
           "amount": 2490
         },
         {
-          "name": "100 Credits (Mobile Business)",
+          "name": "Business Plan",
           "price": "$2,490.00",
           "amount": 2490
         },
@@ -7232,7 +7232,7 @@
           "amount": 690
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:10.357Z"
+      "fetchedAt": "2026-12-07T14:30:06.558Z"
     },
     "tz": {
       "currency": "TZS",
@@ -7243,14 +7243,14 @@
           "amount": 29900
         },
         {
-          "name": "50 Credits (Mobile Pro)",
-          "price": "59,900.00 TZS",
-          "amount": 59900
-        },
-        {
           "name": "100 Credits (Mobile Pro)",
           "price": "99,900.00 TZS",
           "amount": 99900
+        },
+        {
+          "name": "50 Credits (Mobile Pro)",
+          "price": "59,900.00 TZS",
+          "amount": 59900
         },
         {
           "name": "50 Credits (Mobile Business)",
@@ -7278,7 +7278,7 @@
           "amount": 229900
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:11.838Z"
+      "fetchedAt": "2026-12-07T14:30:07.992Z"
     },
     "ua": {
       "currency": "USD",
@@ -7324,7 +7324,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:13.336Z"
+      "fetchedAt": "2026-12-07T14:30:09.491Z"
     },
     "ug": {
       "currency": "USD",
@@ -7370,7 +7370,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:14.921Z"
+      "fetchedAt": "2026-12-07T14:30:10.959Z"
     },
     "us": {
       "currency": "USD",
@@ -7416,7 +7416,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-07T12:23:39.774Z"
+      "fetchedAt": "2026-12-07T14:30:12.484Z"
     },
     "uy": {
       "currency": "USD",
@@ -7462,7 +7462,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:17.844Z"
+      "fetchedAt": "2026-12-07T14:30:14.015Z"
     },
     "uz": {
       "currency": "USD",
@@ -7508,7 +7508,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:19.735Z"
+      "fetchedAt": "2026-12-07T14:30:15.652Z"
     },
     "vc": {
       "currency": "USD",
@@ -7554,7 +7554,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:20.955Z"
+      "fetchedAt": "2026-12-07T14:30:17.047Z"
     },
     "ve": {
       "currency": "USD",
@@ -7600,7 +7600,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:52.974Z"
+      "fetchedAt": "2026-12-07T14:30:18.443Z"
     },
     "vg": {
       "currency": "USD",
@@ -7646,7 +7646,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:54.048Z"
+      "fetchedAt": "2026-12-07T14:30:20.054Z"
     },
     "vn": {
       "currency": "VND",
@@ -7657,17 +7657,27 @@
           "amount": 299000
         },
         {
-          "name": "Pro Plan",
-          "price": "1.199.000đ",
-          "amount": 1199000
-        },
-        {
           "name": "50 Credits (Mobile Pro)",
           "price": "599.000đ",
           "amount": 599000
         },
         {
+          "name": "Pro Plan",
+          "price": "1.199.000đ",
+          "amount": 1199000
+        },
+        {
+          "name": "100 Credits (Mobile Business)",
+          "price": "2.499.000đ",
+          "amount": 2499000
+        },
+        {
           "name": "100 Credits (Mobile Pro)",
+          "price": "1.199.000đ",
+          "amount": 1199000
+        },
+        {
+          "name": "50 Credits (Mobile Business)",
           "price": "1.199.000đ",
           "amount": 1199000
         },
@@ -7677,22 +7687,12 @@
           "amount": 599000
         },
         {
-          "name": "100 Credits (Mobile Business)",
-          "price": "2.499.000đ",
-          "amount": 2499000
-        },
-        {
-          "name": "50 Credits (Mobile Business)",
-          "price": "1.199.000đ",
-          "amount": 1199000
-        },
-        {
           "name": "Business Plan",
           "price": "2.499.000đ",
           "amount": 2499000
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:55.548Z"
+      "fetchedAt": "2026-12-07T14:30:21.396Z"
     },
     "vu": {
       "currency": "USD",
@@ -7738,7 +7738,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:56.978Z"
+      "fetchedAt": "2026-12-07T14:30:23.014Z"
     },
     "xk": {
       "currency": "EUR",
@@ -7784,20 +7784,20 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:58.535Z"
+      "fetchedAt": "2026-12-07T14:30:24.566Z"
     },
     "ye": {
       "currency": "USD",
       "items": [
         {
-          "name": "25 Credits (Mobile Pro)",
-          "price": "$9.99",
-          "amount": 9.99
-        },
-        {
           "name": "Pro Plan",
           "price": "$39.99",
           "amount": 39.99
+        },
+        {
+          "name": "25 Credits (Mobile Pro)",
+          "price": "$9.99",
+          "amount": 9.99
         },
         {
           "name": "50 Credits (Mobile Pro)",
@@ -7830,7 +7830,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:25:59.987Z"
+      "fetchedAt": "2026-12-07T14:30:26.529Z"
     },
     "za": {
       "currency": "ZAR",
@@ -7856,7 +7856,7 @@
           "amount": 799.99
         },
         {
-          "name": "100 Credits (Mobile Business)",
+          "name": "Business Plan",
           "price": "R1,499.99",
           "amount": 1499.99
         },
@@ -7866,17 +7866,17 @@
           "amount": 399.99
         },
         {
-          "name": "Business Plan",
-          "price": "R1,499.99",
-          "amount": 1499.99
-        },
-        {
           "name": "50 Credits (Mobile Business)",
           "price": "R799.99",
           "amount": 799.99
+        },
+        {
+          "name": "100 Credits (Mobile Business)",
+          "price": "R1,499.99",
+          "amount": 1499.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:26:01.586Z"
+      "fetchedAt": "2026-12-07T14:30:27.474Z"
     },
     "zm": {
       "currency": "USD",
@@ -7922,7 +7922,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:26:03.038Z"
+      "fetchedAt": "2026-12-07T14:30:29.057Z"
     },
     "zw": {
       "currency": "USD",
@@ -7968,7 +7968,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-01T22:26:04.682Z"
+      "fetchedAt": "2026-12-07T14:30:30.578Z"
     }
   }
 }
