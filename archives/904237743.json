@@ -649,7 +649,7 @@
       "country": "cn",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 49,
+      "rank": 24,
       "artistName": "Cultured Code GmbH & Co. KG",
       "id": "904237743",
       "name": "Things 3",
@@ -675,7 +675,7 @@
       "country": "de",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 9,
+      "rank": 10,
       "artistName": "Cultured Code GmbH & Co. KG",
       "id": "904237743",
       "name": "Things 3",
@@ -690,7 +690,7 @@
       "country": "fr",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 27,
+      "rank": 16,
       "artistName": "Cultured Code GmbH & Co. KG",
       "id": "904237743",
       "name": "Things 3",
@@ -716,7 +716,7 @@
       "country": "gb",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 23,
+      "rank": 24,
       "artistName": "Cultured Code GmbH & Co. KG",
       "id": "904237743",
       "name": "Things 3",
@@ -742,7 +742,7 @@
       "country": "jp",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 61,
+      "rank": 38,
       "artistName": "Cultured Code GmbH & Co. KG",
       "id": "904237743",
       "name": "Things 3",
@@ -768,14 +768,25 @@
       "country": "us",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 10,
+      "rank": 12,
       "artistName": "Cultured Code GmbH & Co. KG",
       "id": "904237743",
       "name": "Things 3",
       "releaseDate": "2017-05-18",
       "kind": "apps",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/3c/8d/783c8d18-e284-9a0c-3cc5-9907be288273/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "genres": [],
+      "genres": [
+        {
+          "genreId": "6007",
+          "name": "Productivity",
+          "url": "https://itunes.apple.com/us/genre/id6007"
+        },
+        {
+          "genreId": "6000",
+          "name": "Business",
+          "url": "https://itunes.apple.com/us/genre/id6000"
+        }
+      ],
       "url": "https://apps.apple.com/us/app/things-3/id904237743"
     }
   ]
