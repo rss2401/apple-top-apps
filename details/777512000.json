@@ -220,6 +220,9 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/5e/c4/765ec44c-cb81-097f-729b-1549bd8f6cba/08.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/67/ac/f967ac22-136a-90aa-d97e-732633fb6b55/09.png/320x480bb.jpg"
       ],
+      "artistViewUrl": "https://apps.apple.com/de/developer/entwicklungsschmiede-ug-co-kg/id322660753?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/e2/f5/07e2f557-7605-3e42-3851-3b5e88ec4dd0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/e2/f5/07e2f557-7605-3e42-3851-3b5e88ec4dd0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/95/8f/28958fbe-4e91-5aad-a319-e26303974908/ipad_01.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/70/95/e270954d-52f3-28dd-4133-e9a7a1038585/ipad_02.png/360x480bb.jpg",
@@ -228,9 +231,12 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/8a/60/a68a6094-e126-b637-6d07-4e9087f16452/ipad_05.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/2e/98/512e9843-7f83-03ba-50ee-085b66efc15a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/e2/f5/07e2f557-7605-3e42-3851-3b5e88ec4dd0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
       "advisories": [],
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -367,12 +373,9 @@
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/de/developer/entwicklungsschmiede-ug-co-kg/id322660753?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/2e/98/512e9843-7f83-03ba-50ee-085b66efc15a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/2e/98/512e9843-7f83-03ba-50ee-085b66efc15a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "trackCensoredName": "miCal - der Kalender",
+      "trackViewUrl": "https://apps.apple.com/de/app/mical-der-kalender/id777512000?uo=4",
+      "contentAdvisoryRating": "4+",
       "languageCodesISO2A": [
         "DA",
         "NL",
@@ -385,40 +388,37 @@
       ],
       "fileSizeBytes": "22373376",
       "formattedPrice": "2,69 €",
-      "userRatingCountForCurrentVersion": 28438,
+      "userRatingCountForCurrentVersion": 28624,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.5948,
+      "averageUserRatingForCurrentVersion": 4.58294,
+      "averageUserRating": 4.58294,
+      "releaseNotes": "Dieses Update behebt einen Absturz: Wurden Erinnerungen im Kalender angezeigt, konnte sich miCal beim Öffnen der Wochen- oder Monatsansicht beenden.",
+      "artistId": 322660753,
+      "artistName": "entwicklungsschmiede UG & Co KG",
       "genres": [
         "Produktivität",
         "Dienst­programme"
       ],
       "price": 2.69,
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
       "isVppDeviceBasedLicensingEnabled": true,
+      "bundleId": "com.entwicklungsschmiede.miCal",
+      "minimumOsVersion": "15.6",
       "sellerName": "entwicklungsschmiede UG (haftungsbeschraenkt) & Co. KG",
-      "releaseDate": "2014-03-07T08:00:00Z",
       "genreIds": [
         "6007",
         "6002"
       ],
+      "releaseDate": "2014-03-07T08:00:00Z",
       "trackId": 777512000,
       "trackName": "miCal - der Kalender",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "currentVersionReleaseDate": "2026-12-06T07:01:10Z",
-      "releaseNotes": "miCal 9.0 ist ein neues miCal: komplett neu gestaltet, mit deutlich verbesserter Spracheingabe und vielen Neuerungen.\n\nHighlights\n- Komplett neues miCal-Design: neue Farben und Schrift, Karten statt Listen, ein neu gestaltetes Dashboard und verbesserte Ansichten für Tag, Woche, Monat und Jahr. Dazu Hell, Grau und Dunkel, kräftige Farben als eigener Schalter und vier Schriftgrößen.\n- Neue, deutlich verbesserte Spracheingabe: Termine und Erinnerungen in ganz normalen Sätzen eintippen oder diktieren. Die Vorschau erscheint sofort als Karte. Gilt auch für die Apple Watch und Kurzbefehle. (Erfordert iOS 16 oder neuer; Deutsch und Englisch werden am besten verstanden, andere Sprachen etwas weniger.)\n- Neue Widgets: Tag, Monat, Woche, nächster Termin und Terminliste im neuen Design, auch dunkel und getönt.\n- Neues Handbuch in der App (Deutsch/Englisch) im Design 2026.\n\nVerbesserungen\n- neue Jahresansicht mit Terminhäufigkeit als Farbfläche, Monatsansicht mit Punkten unter dem Tag\n- Termine über mehrere Tage erscheinen jetzt nur am ersten Tag mit Farbmarke und an den folgenden Tagen als Fortsetzung, in Tag, Woche und Monat.\n- Die Farbe der Heute-Markierung lässt sich wählen: neun Töne, für Hell und Dunkel angepasst.\n- Erinnerungen lassen sich im Editor als erledigt markieren; Erinnerungslisten mit Zählern und Sortierung.\n- Suche, Geburtstage und Wetter neu gestaltet; die Suche zeigt zu jedem Tag den Wochentag.\n- Kartenvorschau nur noch bei Terminen mit einem wirklichen Ort.\n- Zeitzonen: Termine mit Uhrzeit können eine eigene Zeitzone tragen, und miCal selbst lässt sich auf eine feste Zeitzone stellen, die es unabhängig vom Standort behält.\n- Teilen und Export über das iOS-Teilen-Menü; ICS-Dateien enthalten die Zeitzone des Termins.\n- Apple Watch: Knöpfe für Neuer Termin, Aktualisieren, Verschieben und Löschen.\n- Mitteilungen auf das aktuelle iOS umgestellt, die Zahl am App-Symbol bleibt aktueller.\n- Neues Aussehen für iOS 26 (Liquid Glass).\n\nFehlerbehebungen\n- Mehrere seltene Abstürze beim Aktualisieren der Kalender und bei Erinnerungen behoben.\n- Kalenderänderungen während eines Ladevorgangs gingen teils verloren.",
-      "version": "9.0",
+      "currentVersionReleaseDate": "2026-12-07T19:25:31Z",
+      "version": "9.0.1",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "miCal ist der Kalender, den Sie für Ihr iPhone und iPad schon immer gesucht haben. Er macht die Terminplanung einfacher, übersichtlicher – und schöner.\n\nNeu in 9.0\nmiCal ist komplett neu gestaltet: neue Farben und Schrift, Karten statt Listen, ein neues Dashboard und überarbeitete Ansichten für Tag, Woche, Monat und Jahr. Dazu Hell, Grau und Dunkel, kräftige Farben als eigener Schalter und vier Schriftgrößen. Neue Widgets zeigen Tag, Monat, Woche, den nächsten Termin und die Terminliste auf dem Home-Bildschirm. Und ein Handbuch steckt jetzt in der App.\n\nSchnelle Übersicht\nDas Dashboard zeigt Ihre aktuellen Termine, Aufgaben und Geburtstage an. Zusätzlich finden Sie dort Informationen zum aktuellen Wetter und einen Überblick über den aktuellen Monat.\n\nSchnell bedient\nWischen Sie durch die Ansichten, tippen Sie einen Tag oder einen Termin an. Wiederholung und Erinnerung sind vorbelegt und in einem Zug geändert; wer mehr will, findet jede Feineinstellung an derselben Stelle.\n\nmiCal versteht\nErstellen Sie Ihre Termine und Erinnerungen in ganz normalen Sätzen — getippt oder diktiert. Die Vorschau erscheint sofort als Karte, und was miCal verstanden hat, sehen Sie, bevor Sie speichern. Das gilt auch für die Apple Watch und für Kurzbefehle. (Erfordert iOS 16 oder neuer; Deutsch und Englisch werden am besten verstanden, andere Sprachen etwas weniger.)\n\nSieben Ansichten\nDer Tag, die Woche als Agenda und als Raster, der Monat als Agenda und als Raster, das Jahr — und eine Liste, in der Sie suchen. Die Kalenderwoche steht in jeder wichtigen Ansicht.\n\nAm Handgelenk\nAuf der Apple Watch sehen Sie Ihren Tag und Ihre nächsten Termine, legen neue an, aktualisieren, verschieben und löschen sie.\n\nHoch und quer\nMit miCal müssen Sie sich nicht verbiegen. miCal unterstützt in nahezu allen Ansichten das Hoch- sowie das Querformat. Nutzen Sie die Ansichten so, wie es Ihnen am bequemsten ist.\n\nAufgaben/Erinnerungen\nmiCal unterstützt die Erinnerungen von iOS. Legen Sie sich Erinnerungen für alle wichtigen Aufgaben Ihres privaten oder beruflichen Lebens an.\n\nGeburtstage\nVerpassen Sie nie wieder einen wichtigen Geburtstag. Lassen Sie sich zu einer bestimmten Zeit erinnern, mit einem Klang Ihrer Wahl.\n\nSchönes Wetter\nFünf-Tages-Wettervorhersage und zusätzlich Sonnenauf-/untergangszeiten, Luftfeuchtigkeit und Windstärke am aktuellen Tag. Im Dashboard werden Ihnen sowohl eine Kurzzusammenfassung des aktuellen Wetters als auch die Kurz-Prognosen für die nächsten Tage eingeblendet.\n\nUmfangreich\nKopieren, verschieben oder versenden Sie Ihre Termine. Teilen und exportieren Sie sie über das Teilen-Menü von iOS: als CSV für Excel & Co oder als ICS, dem Kalenderformat — mit der Zeitzone des Termins. Verwalten Sie Farben für Kalender und einzelne Termine oder weisen Sie nach Schlagwörtern im Titel Farben automatisch zu.\n\nAktuell und sicher\nmiCal kommuniziert mit dem integrierten Kalender Ihres Geräts. miCal funktioniert ohne zusätzliche Einrichtung für alle Kalenderdienste, die Ihr Gerät bislang schon unterstützt (iCloud, Google Calendar, Outlook, Exchange, Abonnements). So können Sie Ihre Daten wie gewohnt lokal oder über Ihre gewohnten Dienste nutzen. Außer für das Wetter — dafür fragt miCal mit Ihrem Ort beim Wetterdienst an — verlässt kein Datum Ihr Gerät: miCal sendet weder Termine noch Kontakte an eigene oder fremde Server.",
-      "averageUserRating": 4.5948,
-      "trackCensoredName": "miCal - der Kalender",
-      "trackViewUrl": "https://apps.apple.com/de/app/mical-der-kalender/id777512000?uo=4",
-      "contentAdvisoryRating": "4+",
-      "bundleId": "com.entwicklungsschmiede.miCal",
-      "minimumOsVersion": "15.6",
-      "artistId": 322660753,
-      "artistName": "entwicklungsschmiede UG & Co KG",
-      "userRatingCount": 28438,
+      "userRatingCount": 28624,
       "country": "DEU"
     }
   ]

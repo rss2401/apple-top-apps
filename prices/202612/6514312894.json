@@ -2,7 +2,7 @@
   "id": "6514312894",
   "name": "FlickReels - AI Story & Drama",
   "month": "202612",
-  "fetchedAt": "2026-12-07T12:19:31.951Z",
+  "fetchedAt": "2026-12-14T18:13:43.594Z",
   "storefronts": {
     "de": {
       "currency": "EUR",
@@ -58,7 +58,7 @@
           "amount": 14.99
         }
       ],
-      "fetchedAt": "2026-12-07T12:19:28.928Z"
+      "fetchedAt": "2026-12-14T18:13:38.918Z"
     },
     "fr": {
       "currency": "EUR",
@@ -114,7 +114,7 @@
           "amount": 14.99
         }
       ],
-      "fetchedAt": "2026-12-07T12:19:30.417Z"
+      "fetchedAt": "2026-12-14T18:13:40.474Z"
     },
     "gb": {
       "currency": "GBP",
@@ -155,6 +155,11 @@
           "amount": 14.99
         },
         {
+          "name": "Weekly Membership",
+          "price": "£12.99",
+          "amount": 12.99
+        },
+        {
           "name": "pay $4.99",
           "price": "£4.99",
           "amount": 4.99
@@ -163,14 +168,65 @@
           "name": "Weekly Membership",
           "price": "£12.99",
           "amount": 12.99
+        }
+      ],
+      "fetchedAt": "2026-12-14T18:13:41.901Z"
+    },
+    "us": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Weekly Membership",
+          "price": "$19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "pay $4.99",
+          "price": "$4.99",
+          "amount": 4.99
+        },
+        {
+          "name": "pay $9.99",
+          "price": "$9.99",
+          "amount": 9.99
         },
         {
           "name": "Weekly Membership",
-          "price": "£12.99",
+          "price": "$19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "Monthly Membership",
+          "price": "$39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "pay  $19.99 ",
+          "price": "$19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "Weekly Membership",
+          "price": "$12.99",
+          "amount": 12.99
+        },
+        {
+          "name": "Weekly Membership",
+          "price": "$19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "Weekly Membership",
+          "price": "$19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "Weekly Membership",
+          "price": "$12.99",
           "amount": 12.99
         }
       ],
-      "fetchedAt": "2026-12-07T12:19:31.951Z"
+      "fetchedAt": "2026-12-14T18:13:43.594Z"
     }
   }
 }

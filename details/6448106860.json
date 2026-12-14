@@ -667,6 +667,7 @@
       "artistViewUrl": "https://apps.apple.com/fr/developer/numen-technologies-limited/id1683507194?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/15/e5/db15e5b5-6118-2da1-3392-5ba478b2dc15/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/15/e5/db15e5b5-6118-2da1-3392-5ba478b2dc15/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/f9/67/84f9670d-0b24-f3bb-b253-283560dd3d7a/602a715b-aef0-41d8-9da1-d4cc4537e7d6_English__U005ben_U005d__U007c_iPhone_-_5.5_U0022_Display_-_1.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/5a/dd/475add07-e639-71d5-e86f-efc1b562504c/fd3d6666-d746-4b88-a987-63c734c2c497_English__U005ben_U005d__U007c_iPhone_-_5.5_U0022_Display_-_2.png/392x696bb.png",
@@ -685,10 +686,6 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/15/e5/db15e5b5-6118-2da1-3392-5ba478b2dc15/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhoneXS-iPhoneXS",
@@ -793,42 +790,45 @@
         "Scènes rares/modérées réservées aux adultes (suggestives)"
       ],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
+      "averageUserRating": 3.87179,
       "trackCensoredName": "Private LLM - Chat IA Local",
       "trackViewUrl": "https://apps.apple.com/fr/app/private-llm-chat-ia-local/id6448106860?uo=4",
       "contentAdvisoryRating": "12+",
-      "averageUserRating": 3.87179,
+      "averageUserRatingForCurrentVersion": 3.87179,
+      "userRatingCountForCurrentVersion": 39,
       "sellerUrl": "https://privatellm.app",
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "1361096704",
       "formattedPrice": "5,99 €",
-      "userRatingCountForCurrentVersion": 39,
       "trackContentRating": "12+",
-      "averageUserRatingForCurrentVersion": 3.87179,
-      "sellerName": "Numen Technologies Limited",
       "artistId": 1683507194,
       "artistName": "Numen Technologies Limited",
       "genres": [
         "Utilitaires"
       ],
       "price": 5.99,
+      "bundleId": "ie.numen.personalgpt",
+      "releaseDate": "2023-06-05T07:00:00Z",
+      "trackId": 6448106860,
+      "trackName": "Private LLM - Chat IA Local",
       "genreIds": [
         "6002"
       ],
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
-      "releaseDate": "2023-06-05T07:00:00Z",
-      "releaseNotes": "- Les familles de modèles dans Settings > Models se déploient de nouveau d'un toucher, ce qui corrige un problème de la version 1.9.17. Les sections que vous aviez ouvertes avant la mise à jour sont restaurées.\n\nMerci d'avoir choisi Private LLM. Nous nous engageons à continuer d'améliorer l'application et à la rendre plus utile pour vous. Pour les demandes d'assistance et les suggestions de fonctionnalités, n'hésitez pas à rejoindre notre Discord, à nous écrire à support@numen.ie ou à nous contacter sur Twitter @private_llm. Si vous appréciez l'application, laisser un avis sur l'App Store est un excellent moyen de nous soutenir.",
-      "trackId": 6448106860,
-      "trackName": "Private LLM - Chat IA Local",
-      "currentVersionReleaseDate": "2026-10-28T19:05:37Z",
+      "sellerName": "Numen Technologies Limited",
       "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-10-28T19:05:37Z",
+      "releaseNotes": "- Les familles de modèles dans Settings > Models se déploient de nouveau d'un toucher, ce qui corrige un problème de la version 1.9.17. Les sections que vous aviez ouvertes avant la mise à jour sont restaurées.\n\nMerci d'avoir choisi Private LLM. Nous nous engageons à continuer d'améliorer l'application et à la rendre plus utile pour vous. Pour les demandes d'assistance et les suggestions de fonctionnalités, n'hésitez pas à rejoindre notre Discord, à nous écrire à support@numen.ie ou à nous contacter sur Twitter @private_llm. Si vous appréciez l'application, laisser un avis sur l'App Store est un excellent moyen de nous soutenir.",
       "version": "1.9.18",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Découvrez l'assistant IA ultime pour iOS, axé sur la confidentialité : Private LLM\n\nBoostez votre productivité et votre créativité sur iPhone et iPad avec Private LLM, l'assistant IA de premier plan conçu pour votre vie privée. Obtenez-le par un achat unique, sans abonnement, et profitez d'une IA avancée 100 % hors ligne et confidentielle sur votre appareil.\n\nPourquoi Private LLM est votre compagnon IA de prédilection :\n\n    * Sélection de modèles d'IA de pointe : Choisissez parmi un large éventail de modèles LLM open-source (Llama 3.1, Llama 3.2, Gemma 2, Phi-3, Qwen 3, Mistral, et plus), optimisés pour iOS avec la quantification OmniQuant. Personnalisez votre expérience IA pour le brainstorming, le codage ou vos questions quotidiennes.\n\n    * Intégré à Siri & Raccourcis : Améliorez vos interactions avec l'IA grâce aux commandes Siri et aux Raccourcis. Private LLM s'intègre parfaitement à votre écosystème Apple.\n\n    * Interactions personnalisables : Adaptez les réponses de l'IA selon vos besoins grâce à des instructions système personnalisables.\n\n    * Confidentialité absolue : Vos conversations restent sur votre appareil. Notre IA 100 % hors ligne garantit qu'aucune donnée n'est compromise, sans nécessiter de connexion Internet.\n\n    * Partage familial & Mode hors ligne : Un achat unique inclut le Partage familial. Téléchargez les modèles et utilisez l'app partout, même sans Internet.\n\nPour la liste complète des modèles compatibles et leurs spécifications, visitez privatellm.app/models.\n\nPrivate LLM est bien plus qu'un chatbot. C'est un compagnon IA complet qui respecte votre vie privée et fournit une assistance polyvalente. Que vous écriviez, programmiez ou cherchiez des réponses, Private LLM s'adapte à vos besoins en toute sécurité. Améliorez votre productivité et vos projets créatifs dès aujourd'hui avec l'assistant IA le plus confidentiel pour iOS.\n\nPrivate LLM surpasse les applications génériques (wrappers llama.cpp/MLX) sur trois points :\n\n    1. Moteur d'inférence mlc-llm plus rapide et optimisé.\n\n    2. Quantification de pointe (OmniQuant) contre des méthodes naïves pour les modèles.\n\n    3. Application 100 % native (C++, Metal, Swift) et intégrée à iOS/iPadOS, contrairement aux applications lourdes et non-natives (Electron/Flutter).\n\nVeuillez noter : Private LLM ne prend en charge que les LLM textuels. La compatibilité des modèles varie selon l'appareil.",
-      "bundleId": "ie.numen.personalgpt",
       "minimumOsVersion": "17.0",
       "userRatingCount": 39,
       "country": "FRA"

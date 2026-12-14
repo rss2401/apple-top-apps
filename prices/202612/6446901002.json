@@ -2,7 +2,7 @@
   "id": "6446901002",
   "name": "Threads",
   "month": "202612",
-  "fetchedAt": "2026-12-07T11:52:08.661Z",
+  "fetchedAt": "2026-12-14T17:45:21.146Z",
   "storefronts": {
     "de": {
       "currency": "EUR",
@@ -13,6 +13,16 @@
           "amount": 7.99
         },
         {
+          "name": "No ads (2 accounts)",
+          "price": "12,99 €",
+          "amount": 12.99
+        },
+        {
+          "name": "No ads (2 accounts)",
+          "price": "12,99 €",
+          "amount": 12.99
+        },
+        {
           "name": "No ads (1 account)",
           "price": "7,99 €",
           "amount": 7.99
@@ -31,16 +41,6 @@
           "name": "No ads (1 account)",
           "price": "7,99 €",
           "amount": 7.99
-        },
-        {
-          "name": "No ads (2 accounts)",
-          "price": "12,99 €",
-          "amount": 12.99
-        },
-        {
-          "name": "No ads (2 accounts)",
-          "price": "12,99 €",
-          "amount": 12.99
         },
         {
           "name": "No ads (2 accounts)",
@@ -58,25 +58,20 @@
           "amount": 17.99
         }
       ],
-      "fetchedAt": "2026-12-07T11:52:02.671Z"
+      "fetchedAt": "2026-12-14T17:45:15.412Z"
     },
     "fr": {
       "currency": "EUR",
       "items": [
         {
-          "name": "No ads (1 account)",
-          "price": "7,99 €",
-          "amount": 7.99
-        },
-        {
-          "name": "No ads (1 account)",
-          "price": "7,99 €",
-          "amount": 7.99
-        },
-        {
           "name": "No ads (2 accounts)",
           "price": "12,99 €",
           "amount": 12.99
+        },
+        {
+          "name": "No ads (1 account)",
+          "price": "7,99 €",
+          "amount": 7.99
         },
         {
           "name": "No ads (2 accounts)",
@@ -112,9 +107,14 @@
           "name": "No ads (1 account)",
           "price": "7,99 €",
           "amount": 7.99
+        },
+        {
+          "name": "No ads (1 account)",
+          "price": "7,99 €",
+          "amount": 7.99
         }
       ],
-      "fetchedAt": "2026-12-07T11:52:04.161Z"
+      "fetchedAt": "2026-12-14T17:45:16.877Z"
     },
     "gb": {
       "currency": "GBP",
@@ -125,6 +125,21 @@
           "amount": 6.99
         },
         {
+          "name": "No ads (3 accounts)",
+          "price": "£9.99",
+          "amount": 9.99
+        },
+        {
+          "name": "No ads (5 accounts)",
+          "price": "£15.99",
+          "amount": 15.99
+        },
+        {
+          "name": "No ads (2 accounts)",
+          "price": "£6.99",
+          "amount": 6.99
+        },
+        {
           "name": "No ads (1 account)",
           "price": "£3.99",
           "amount": 3.99
@@ -140,16 +155,6 @@
           "amount": 6.99
         },
         {
-          "name": "No ads (2 accounts)",
-          "price": "£6.99",
-          "amount": 6.99
-        },
-        {
-          "name": "No ads (1 account)",
-          "price": "£3.99",
-          "amount": 3.99
-        },
-        {
           "name": "No ads (3 accounts)",
           "price": "£9.99",
           "amount": 9.99
@@ -160,17 +165,12 @@
           "amount": 6.99
         },
         {
-          "name": "No ads (2 accounts)",
-          "price": "£6.99",
-          "amount": 6.99
-        },
-        {
-          "name": "No ads (6 accounts)",
-          "price": "£18.99",
-          "amount": 18.99
+          "name": "No ads (1 account)",
+          "price": "£3.99",
+          "amount": 3.99
         }
       ],
-      "fetchedAt": "2026-12-07T11:52:05.692Z"
+      "fetchedAt": "2026-12-14T17:45:18.493Z"
     },
     "jp": {
       "currency": "JPY",
@@ -226,11 +226,41 @@
           "amount": 4500
         }
       ],
-      "fetchedAt": "2026-12-07T11:52:07.200Z"
+      "fetchedAt": "2026-12-14T17:45:19.882Z"
     },
     "us": {
       "currency": "USD",
       "items": [
+        {
+          "name": "No ads (1 account)",
+          "price": "$7.99",
+          "amount": 7.99
+        },
+        {
+          "name": "No ads (3 accounts)",
+          "price": "$17.99",
+          "amount": 17.99
+        },
+        {
+          "name": "No ads (2 accounts)",
+          "price": "$12.99",
+          "amount": 12.99
+        },
+        {
+          "name": "No ads (1 account)",
+          "price": "$7.99",
+          "amount": 7.99
+        },
+        {
+          "name": "No ads (2 accounts)",
+          "price": "$12.99",
+          "amount": 12.99
+        },
+        {
+          "name": "No ads (2 accounts)",
+          "price": "$12.99",
+          "amount": 12.99
+        },
         {
           "name": "No ads (2 accounts)",
           "price": "$12.99",
@@ -250,39 +280,9 @@
           "name": "No ads (3 accounts)",
           "price": "$17.99",
           "amount": 17.99
-        },
-        {
-          "name": "No ads (4 accounts)",
-          "price": "$22.99",
-          "amount": 22.99
-        },
-        {
-          "name": "No ads (13 accounts)",
-          "price": "$67.99",
-          "amount": 67.99
-        },
-        {
-          "name": "No ads (7 accounts)",
-          "price": "$37.99",
-          "amount": 37.99
-        },
-        {
-          "name": "No ads (2 accounts)",
-          "price": "$12.99",
-          "amount": 12.99
-        },
-        {
-          "name": "No ads (3 accounts)",
-          "price": "$17.99",
-          "amount": 17.99
-        },
-        {
-          "name": "No ads (2 accounts)",
-          "price": "$12.99",
-          "amount": 12.99
         }
       ],
-      "fetchedAt": "2026-12-07T11:52:08.660Z"
+      "fetchedAt": "2026-12-14T17:45:21.140Z"
     }
   }
 }

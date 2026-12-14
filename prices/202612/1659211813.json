@@ -2,12 +2,23 @@
   "id": "1659211813",
   "name": "动森圈圈",
   "month": "202612",
-  "fetchedAt": "2026-12-07T12:13:41.871Z",
+  "fetchedAt": "2026-12-14T18:07:44.571Z",
   "storefronts": {
     "cn": {
       "currency": "CNY",
-      "items": [],
-      "fetchedAt": "2026-12-07T12:13:41.870Z"
+      "items": [
+        {
+          "name": "8 点同步点数",
+          "price": "¥6.00",
+          "amount": 6
+        },
+        {
+          "name": "42 点同步点数",
+          "price": "¥30.00",
+          "amount": 30
+        }
+      ],
+      "fetchedAt": "2026-12-14T18:07:44.571Z"
     }
   }
 }

@@ -2,20 +2,20 @@
   "id": "6446482834",
   "name": "MiniMax - 通用AI Agent",
   "month": "202612",
-  "fetchedAt": "2026-12-07T12:23:17.269Z",
+  "fetchedAt": "2026-12-14T18:17:45.323Z",
   "storefronts": {
     "cn": {
       "currency": "CNY",
       "items": [
         {
-          "name": "Go会员 - 连续包月",
-          "price": "¥49.00",
-          "amount": 49
-        },
-        {
           "name": "入门包",
           "price": "¥30.00",
           "amount": 30
+        },
+        {
+          "name": "Go会员 - 连续包月",
+          "price": "¥49.00",
+          "amount": 49
         },
         {
           "name": "Explore会员 - 连续包月",
@@ -43,11 +43,6 @@
           "amount": 1188
         },
         {
-          "name": "超级包",
-          "price": "¥500.00",
-          "amount": 500
-        },
-        {
           "name": "Scale 会员 - 连续包月",
           "price": "¥1,299.00",
           "amount": 1299
@@ -56,9 +51,14 @@
           "name": "Build会员 - 连续包年",
           "price": "¥4,688.00",
           "amount": 4688
+        },
+        {
+          "name": "超级包",
+          "price": "¥500.00",
+          "amount": 500
         }
       ],
-      "fetchedAt": "2026-12-07T12:23:17.268Z"
+      "fetchedAt": "2026-12-14T18:17:45.322Z"
     }
   }
 }

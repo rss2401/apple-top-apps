@@ -2,7 +2,7 @@
   "id": "6473753684",
   "name": "Claude by Anthropic",
   "month": "202612",
-  "fetchedAt": "2026-12-07T13:19:36.801Z",
+  "fetchedAt": "2026-12-14T17:59:13.629Z",
   "storefronts": {
     "ae": {
       "currency": "AED",
@@ -2082,9 +2082,24 @@
           "amount": 299.99
         },
         {
+          "name": "20 Credits",
+          "price": "22,00 €",
+          "amount": 22
+        },
+        {
           "name": "Usage Credits (20)",
           "price": "22,00 €",
           "amount": 22
+        },
+        {
+          "name": "100 Credits",
+          "price": "100,00 €",
+          "amount": 100
+        },
+        {
+          "name": "Usage Credits (50)",
+          "price": "49,00 €",
+          "amount": 49
         },
         {
           "name": "Usage Credits (100)",
@@ -2095,24 +2110,9 @@
           "name": "Usage Credits (250)",
           "price": "229,00 €",
           "amount": 229
-        },
-        {
-          "name": "Usage Credits (50)",
-          "price": "49,00 €",
-          "amount": 49
-        },
-        {
-          "name": "1000 Credits",
-          "price": "800,00 €",
-          "amount": 800
-        },
-        {
-          "name": "250 Credits",
-          "price": "229,00 €",
-          "amount": 229
         }
       ],
-      "fetchedAt": "2026-12-07T13:15:54.580Z"
+      "fetchedAt": "2026-12-14T17:59:08.993Z"
     },
     "dk": {
       "currency": "DKK",
@@ -2754,9 +2754,19 @@
           "amount": 299.99
         },
         {
+          "name": "20 Credits",
+          "price": "22,00 €",
+          "amount": 22
+        },
+        {
           "name": "Usage Credits (20)",
           "price": "22,00 €",
           "amount": 22
+        },
+        {
+          "name": "100 Credits",
+          "price": "100,00 €",
+          "amount": 100
         },
         {
           "name": "Usage Credits (100)",
@@ -2764,27 +2774,17 @@
           "amount": 100
         },
         {
-          "name": "Usage Credits (250)",
-          "price": "229,00 €",
-          "amount": 229
-        },
-        {
           "name": "Usage Credits (50)",
           "price": "49,00 €",
           "amount": 49
         },
         {
-          "name": "1000 Credits",
-          "price": "800,00 €",
-          "amount": 800
-        },
-        {
-          "name": "250 Credits",
+          "name": "Usage Credits (250)",
           "price": "229,00 €",
           "amount": 229
         }
       ],
-      "fetchedAt": "2026-12-07T13:16:12.861Z"
+      "fetchedAt": "2026-12-14T17:59:10.183Z"
     },
     "ga": {
       "currency": "USD",
@@ -2866,6 +2866,16 @@
           "amount": 249.99
         },
         {
+          "name": "20 Credits",
+          "price": "£20.00",
+          "amount": 20
+        },
+        {
+          "name": "100 Credits",
+          "price": "£90.00",
+          "amount": 90
+        },
+        {
           "name": "Usage Credits (20)",
           "price": "£20.00",
           "amount": 20
@@ -2876,27 +2886,17 @@
           "amount": 90
         },
         {
-          "name": "Usage Credits (250)",
-          "price": "£200.00",
-          "amount": 200
-        },
-        {
           "name": "Usage Credits (50)",
           "price": "£45.00",
           "amount": 45
         },
         {
-          "name": "1000 Credits",
-          "price": "£700.00",
-          "amount": 700
-        },
-        {
-          "name": "250 Credits",
+          "name": "Usage Credits (250)",
           "price": "£200.00",
           "amount": 200
         }
       ],
-      "fetchedAt": "2026-12-07T13:16:15.734Z"
+      "fetchedAt": "2026-12-14T17:59:11.874Z"
     },
     "gd": {
       "currency": "USD",
@@ -4046,7 +4046,7 @@
           "amount": 40000
         }
       ],
-      "fetchedAt": "2026-12-07T13:16:46.582Z"
+      "fetchedAt": "2026-12-14T17:59:12.494Z"
     },
     "ke": {
       "currency": "USD",
@@ -8636,7 +8636,7 @@
           "amount": 124.99
         },
         {
-          "name": "Usage Credits (20)",
+          "name": "20 Credits",
           "price": "$20.00",
           "amount": 20
         },
@@ -8651,32 +8651,32 @@
           "amount": 214.99
         },
         {
-          "name": "Usage Credits (100)",
-          "price": "$90.00",
-          "amount": 90
-        },
-        {
-          "name": "Usage Credits (250)",
-          "price": "$200.00",
-          "amount": 200
-        },
-        {
-          "name": "Usage Credits (50)",
-          "price": "$45.00",
-          "amount": 45
-        },
-        {
-          "name": "Usage Credits (1000)",
-          "price": "$700.00",
-          "amount": 700
+          "name": "Usage Credits (20)",
+          "price": "$20.00",
+          "amount": 20
         },
         {
           "name": "100 Credits",
           "price": "$90.00",
           "amount": 90
+        },
+        {
+          "name": "250 Credits",
+          "price": "$200.00",
+          "amount": 200
+        },
+        {
+          "name": "Usage Credits (100)",
+          "price": "$90.00",
+          "amount": 90
+        },
+        {
+          "name": "Usage Credits (50)",
+          "price": "$45.00",
+          "amount": 45
         }
       ],
-      "fetchedAt": "2026-12-07T13:19:21.547Z"
+      "fetchedAt": "2026-12-14T17:59:13.622Z"
     },
     "uy": {
       "currency": "USD",

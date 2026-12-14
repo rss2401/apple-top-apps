@@ -2,12 +2,74 @@
   "id": "6803276000",
   "name": "Claude Duet by Anthropic",
   "month": "202612",
-  "fetchedAt": "2026-12-01T20:05:44.607Z",
+  "fetchedAt": "2026-12-14T18:16:31.589Z",
   "storefronts": {
     "jp": {
       "currency": "JPY",
-      "items": [],
-      "fetchedAt": "2026-12-01T20:05:44.606Z"
+      "items": [
+        {
+          "name": "Claude Pro - Monthly",
+          "price": "¥3,000",
+          "amount": 3000
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "¥35,000",
+          "amount": 35000
+        },
+        {
+          "name": "Claude Max - Monthly",
+          "price": "¥20,000",
+          "amount": 20000
+        },
+        {
+          "name": "Claude Ultra - Monthly",
+          "price": "¥40,000",
+          "amount": 40000
+        }
+      ],
+      "fetchedAt": "2026-12-14T18:16:30.375Z"
+    },
+    "us": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Claude Pro - Monthly",
+          "price": "$20.00",
+          "amount": 20
+        },
+        {
+          "name": "Usage Credits (50)",
+          "price": "$45.00",
+          "amount": 45
+        },
+        {
+          "name": "Usage Credits (20)",
+          "price": "$20.00",
+          "amount": 20
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "$214.99",
+          "amount": 214.99
+        },
+        {
+          "name": "Usage Credits (250)",
+          "price": "$200.00",
+          "amount": 200
+        },
+        {
+          "name": "Claude Max - Monthly",
+          "price": "$124.99",
+          "amount": 124.99
+        },
+        {
+          "name": "Claude Ultra - Monthly",
+          "price": "$249.99",
+          "amount": 249.99
+        }
+      ],
+      "fetchedAt": "2026-12-14T18:16:31.589Z"
     }
   }
 }

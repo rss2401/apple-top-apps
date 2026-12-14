@@ -365,6 +365,26 @@
     },
     {
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
+      "kind": "software",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/6c/e8/38/6ce83840-dea8-3837-25d9-e5cba0e1985d/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/ff/48/4c/ff484c99-865e-8262-d05d-894073bbbf33/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/e6/a1/c6/e6a1c6f9-a690-9b9b-1a6c-caaa1df07856/pr_source.png/392x696bb.png"
+      ],
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/32/e5/a7/32e5a7f8-3268-a4bf-24e1-34b3fc0e2575/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/39/14/57/3914571a-9bfa-0668-ba54-f5156a02ef38/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/24/ee/89/24ee89ee-d16d-a520-8e23-91a36f204bd5/pr_source.png/576x768bb.png"
+      ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/df/0e/4cdf0e23-a172-0578-97ea-6fe2e3d4d753/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/df/0e/4cdf0e23-a172-0578-97ea-6fe2e3d4d753/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/df/0e/4cdf0e23-a172-0578-97ea-6fe2e3d4d753/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/jp/developer/whatever-co/id1515215583?uo=4",
       "supportedDevices": [
         "iPhone6s-iPhone6s",
         "iPhone6sPlus-iPhone6sPlus",
@@ -481,68 +501,50 @@
         "iPadAir13M4Cellular-iPadAir13M4Cellular",
         "iPhone18Pro-iPhone18Pro",
         "iPhone18ProMax-iPhone18ProMax",
-        "iPhoneDuo-iPhoneDuo"
+        "iPhoneDuo-iPhoneDuo",
+        "iPadMiniA20Pro-iPadMiniA20Pro",
+        "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
-      "kind": "software",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/6c/e8/38/6ce83840-dea8-3837-25d9-e5cba0e1985d/pr_source.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/ff/48/4c/ff484c99-865e-8262-d05d-894073bbbf33/pr_source.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/e6/a1/c6/e6a1c6f9-a690-9b9b-1a6c-caaa1df07856/pr_source.png/392x696bb.png"
-      ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/32/e5/a7/32e5a7f8-3268-a4bf-24e1-34b3fc0e2575/pr_source.png/576x768bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/39/14/57/3914571a-9bfa-0668-ba54-f5156a02ef38/pr_source.png/576x768bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/24/ee/89/24ee89ee-d16d-a520-8e23-91a36f204bd5/pr_source.png/576x768bb.png"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/df/0e/4cdf0e23-a172-0578-97ea-6fe2e3d4d753/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/jp/developer/whatever-co/id1515215583?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/df/0e/4cdf0e23-a172-0578-97ea-6fe2e3d4d753/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/df/0e/4cdf0e23-a172-0578-97ea-6fe2e3d4d753/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "minimumOsVersion": "15.0",
-      "releaseNotes": "お久しぶりです！\nアプリ内にバナーを表示する機能を追加しました！\nまたらくがきARで遊んでね！！",
-      "artistId": 1515215583,
-      "artistName": "Whatever Co.",
+      "sellerName": "Whatever Co.",
       "genres": [
         "教育",
         "エンターテインメント"
       ],
       "price": 150,
-      "trackName": "らくがきAR",
+      "artistId": 1515215583,
+      "artistName": "Whatever Co.",
       "trackId": 1515215584,
+      "minimumOsVersion": "15.0",
       "bundleId": "co.whatever.doodle",
+      "primaryGenreName": "Education",
+      "primaryGenreId": 6017,
       "genreIds": [
         "6017",
         "6016"
       ],
-      "sellerName": "Whatever Co.",
+      "trackName": "らくがきAR",
       "releaseDate": "2020-07-29T07:00:00Z",
-      "primaryGenreName": "Education",
-      "primaryGenreId": 6017,
       "isVppDeviceBasedLicensingEnabled": true,
+      "releaseNotes": "お久しぶりです！\nアプリ内にバナーを表示する機能を追加しました！\nまたらくがきARで遊んでね！！",
       "currentVersionReleaseDate": "2026-06-25T06:27:28Z",
       "version": "1.2.0",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "「らくがきAR」はみんなが思い描いていた「じぶんの描いたものに命が吹き込まれたら…」という想いを具現化させたアプリです。\nノートやホワイトボード、どこに描いたらくがきでも、このアプリでスキャンすると命が吹き込まれ、スマートフォンを通してバーチャル空間を歩きだします。\nご飯をあげたり、つっついたり、命を吹き込んだらくがきにちょっとちょっかいを出してみましょう。\n\n※個人・法人にかかわらず、直接的・間接的に金銭等の利益を得る目的や催事イベントでの本アプリのご利用はご遠慮頂いております。ご利用をご希望の方は、 hello@whatever.co までお問い合わせください。",
-      "averageUserRating": 4.48413,
-      "averageUserRatingForCurrentVersion": 4.48413,
+      "averageUserRatingForCurrentVersion": 4.48468,
+      "averageUserRating": 4.48468,
+      "trackCensoredName": "らくがきAR",
       "languageCodesISO2A": [
         "EN",
         "JA"
       ],
       "fileSizeBytes": "116548608",
       "formattedPrice": "¥150",
-      "userRatingCountForCurrentVersion": 5829,
-      "trackContentRating": "4+",
       "contentAdvisoryRating": "4+",
-      "trackCensoredName": "らくがきAR",
+      "userRatingCountForCurrentVersion": 5841,
       "trackViewUrl": "https://apps.apple.com/jp/app/%E3%82%89%E3%81%8F%E3%81%8C%E3%81%8Dar/id1515215584?uo=4",
-      "userRatingCount": 5829,
+      "trackContentRating": "4+",
+      "userRatingCount": 5841,
       "country": "JPN"
     }
   ]

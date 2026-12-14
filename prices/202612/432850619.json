@@ -2,18 +2,18 @@
   "id": "432850619",
   "name": "FL Studio Mobile",
   "month": "202612",
-  "fetchedAt": "2026-12-07T11:57:42.009Z",
+  "fetchedAt": "2026-12-14T17:51:31.444Z",
   "storefronts": {
     "cn": {
       "currency": "CNY",
       "items": [
         {
-          "name": "Tuned 808 Bass",
+          "name": "Acoustic Guitars",
           "price": "¥8.00",
           "amount": 8
         },
         {
-          "name": "Acoustic Guitars",
+          "name": "Tuned 808 Bass",
           "price": "¥8.00",
           "amount": 8
         },
@@ -43,22 +43,22 @@
           "amount": 8
         },
         {
-          "name": "Synth Plucks",
-          "price": "¥15.00",
-          "amount": 15
-        },
-        {
           "name": "Groove Machine Synth",
           "price": "¥0.00",
           "amount": 0
         },
         {
-          "name": "Essential Strings",
+          "name": "Synth Plucks",
+          "price": "¥15.00",
+          "amount": 15
+        },
+        {
+          "name": "Chill-Lo-Fi Mobile",
           "price": "¥15.00",
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-07T11:57:34.693Z"
+      "fetchedAt": "2026-12-14T17:51:25.368Z"
     },
     "de": {
       "currency": "EUR",
@@ -135,17 +135,17 @@
           "amount": 2.99
         },
         {
-          "name": "Sliced Beats",
-          "price": "0,99 €",
-          "amount": 0.99
-        },
-        {
           "name": "Synth Lead",
           "price": "1,99 €",
           "amount": 1.99
         },
         {
           "name": "Voices",
+          "price": "0,99 €",
+          "amount": 0.99
+        },
+        {
+          "name": "Sliced Beats",
           "price": "0,99 €",
           "amount": 0.99
         },
@@ -170,11 +170,16 @@
           "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-12-07T11:57:37.540Z"
+      "fetchedAt": "2026-12-14T17:51:26.838Z"
     },
     "gb": {
       "currency": "GBP",
       "items": [
+        {
+          "name": "Sliced Beats",
+          "price": "£0.99",
+          "amount": 0.99
+        },
         {
           "name": "Varazdin Orchestral Mobile",
           "price": "£3.99",
@@ -186,19 +191,14 @@
           "amount": 0.99
         },
         {
-          "name": "Sliced Beats",
-          "price": "£0.99",
-          "amount": 0.99
+          "name": "Amped Guitar & Bass",
+          "price": "£2.99",
+          "amount": 2.99
         },
         {
           "name": "Synth Lead",
           "price": "£1.99",
           "amount": 1.99
-        },
-        {
-          "name": "Amped Guitar & Bass",
-          "price": "£2.99",
-          "amount": 2.99
         },
         {
           "name": "Voices",
@@ -226,30 +226,30 @@
           "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-12-07T11:57:38.989Z"
+      "fetchedAt": "2026-12-14T17:51:28.501Z"
     },
     "jp": {
       "currency": "JPY",
       "items": [
-        {
-          "name": "Tuned 808 Bass",
-          "price": "¥150",
-          "amount": 150
-        },
         {
           "name": "Varazdin Orchestral Mobile",
           "price": "¥600",
           "amount": 600
         },
         {
-          "name": "Synth Lead",
-          "price": "¥300",
-          "amount": 300
+          "name": "Tuned 808 Bass",
+          "price": "¥150",
+          "amount": 150
         },
         {
           "name": "Amped Guitar & Bass",
           "price": "¥500",
           "amount": 500
+        },
+        {
+          "name": "Synth Lead",
+          "price": "¥300",
+          "amount": 300
         },
         {
           "name": "Voices",
@@ -277,12 +277,12 @@
           "amount": 0
         },
         {
-          "name": "Chill-Lo-Fi Mobile",
-          "price": "¥300",
-          "amount": 300
+          "name": "Transistor Bass",
+          "price": "¥0",
+          "amount": 0
         }
       ],
-      "fetchedAt": "2026-12-07T11:57:40.616Z"
+      "fetchedAt": "2026-12-14T17:51:29.809Z"
     },
     "us": {
       "currency": "USD",
@@ -338,7 +338,7 @@
           "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-12-07T11:57:42.002Z"
+      "fetchedAt": "2026-12-14T17:51:31.435Z"
     }
   }
 }
