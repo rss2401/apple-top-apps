@@ -2,40 +2,30 @@
   "id": "6740024098",
   "name": "Pollo AI: AI Video & Image",
   "month": "202612",
-  "fetchedAt": "2026-12-14T18:18:01.795Z",
+  "fetchedAt": "2026-12-14T20:10:13.921Z",
   "storefronts": {
     "ae": {
       "currency": "AED",
       "items": [
         {
-          "name": "Pollo Weekly Premium",
-          "price": "AED 22.99",
-          "amount": 22.99
-        },
-        {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "AED 99.99",
-          "amount": 99.99
-        },
-        {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "AED 59.99",
-          "amount": 59.99
-        },
-        {
-          "name": "300 Pollo Credits",
+          "name": "Monthly Subscription Lite",
           "price": "AED 69.99",
           "amount": 69.99
         },
         {
-          "name": "800 Pollo Credits",
-          "price": "AED 129.99",
-          "amount": 129.99
+          "name": "Annual Subscription Lite",
+          "price": "AED 599.99",
+          "amount": 599.99
         },
         {
-          "name": "2000 Pollo Credits",
-          "price": "AED 299.99",
-          "amount": 299.99
+          "name": "Annual Subscription Pro",
+          "price": "AED 1,299.99",
+          "amount": 1299.99
+        },
+        {
+          "name": "Monthly Subscription Pro",
+          "price": "AED 129.99",
+          "amount": 129.99
         },
         {
           "name": "100 Pollo credits",
@@ -43,22 +33,32 @@
           "amount": 24.99
         },
         {
-          "name": "5000 Pollo Credits",
-          "price": "AED 599.99",
-          "amount": 599.99
+          "name": "800 Pollo Credits",
+          "price": "AED 129.99",
+          "amount": 129.99
         },
         {
-          "name": "Pollo Ultra - Monthly Plan",
-          "price": "AED 349.99",
-          "amount": 349.99
+          "name": "300 Pollo Credits",
+          "price": "AED 69.99",
+          "amount": 69.99
+        },
+        {
+          "name": "2000 Pollo Credits",
+          "price": "AED 299.99",
+          "amount": 299.99
         },
         {
           "name": "Pollo Weekly Premium",
           "price": "AED 22.99",
           "amount": 22.99
+        },
+        {
+          "name": "Pollo Annual Premium",
+          "price": "AED 399.99",
+          "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:08:47.434Z"
+      "fetchedAt": "2026-12-14T20:05:24.444Z"
     },
     "af": {
       "currency": "USD",
@@ -114,7 +114,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:08:48.817Z"
+      "fetchedAt": "2026-12-14T20:05:25.903Z"
     },
     "ag": {
       "currency": "USD",
@@ -170,7 +170,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:08:50.250Z"
+      "fetchedAt": "2026-12-14T20:05:27.421Z"
     },
     "ai": {
       "currency": "USD",
@@ -226,11 +226,16 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:08:51.907Z"
+      "fetchedAt": "2026-12-14T20:05:28.917Z"
     },
     "al": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "USD 35.00",
+          "amount": 35
+        },
         {
           "name": "Pollo Weekly Premium",
           "price": "USD 6.99",
@@ -245,11 +250,6 @@
           "name": "300 Pollo Credits",
           "price": "USD 19.99",
           "amount": 19.99
-        },
-        {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "USD 35.00",
-          "amount": 35
         },
         {
           "name": "100 Pollo credits",
@@ -282,7 +282,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:08:53.323Z"
+      "fetchedAt": "2026-12-14T20:05:30.435Z"
     },
     "am": {
       "currency": "USD",
@@ -338,20 +338,25 @@
           "amount": 599.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:08:54.811Z"
+      "fetchedAt": "2026-12-14T20:05:31.889Z"
     },
     "ao": {
       "currency": "USD",
       "items": [
         {
-          "name": "Pollo Weekly Premium",
-          "price": "USD 5.99",
-          "amount": 5.99
-        },
-        {
           "name": "Pollo Lite - Monthly Plan",
           "price": "USD 15.00",
           "amount": 15
+        },
+        {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "USD 29.00",
+          "amount": 29
+        },
+        {
+          "name": "Pollo Weekly Premium",
+          "price": "USD 5.99",
+          "amount": 5.99
         },
         {
           "name": "20000 Pollo Credits",
@@ -384,17 +389,12 @@
           "amount": 173.99
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "USD 29.00",
-          "amount": 29
-        },
-        {
           "name": "Pollo Lite - Annual Plan",
           "price": "USD 119.99",
           "amount": 119.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:08:56.583Z"
+      "fetchedAt": "2026-12-14T20:05:33.298Z"
     },
     "ar": {
       "currency": "USD",
@@ -403,11 +403,6 @@
           "name": "Pollo Semanal Premium",
           "price": "USD 5.99",
           "amount": 5.99
-        },
-        {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "USD 15.00",
-          "amount": 15
         },
         {
           "name": "300 créditos Pollo",
@@ -420,14 +415,19 @@
           "amount": 6.99
         },
         {
-          "name": "Monthly Subscription Lite",
-          "price": "USD 17.99",
-          "amount": 17.99
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "USD 15.00",
+          "amount": 15
         },
         {
           "name": "Pollo Pro - Monthly Plan",
           "price": "USD 29.00",
           "amount": 29
+        },
+        {
+          "name": "Monthly Subscription Lite",
+          "price": "USD 17.99",
+          "amount": 17.99
         },
         {
           "name": "Pollo Premium Anual",
@@ -450,7 +450,7 @@
           "amount": 35.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:08:58.172Z"
+      "fetchedAt": "2026-12-14T20:05:34.975Z"
     },
     "at": {
       "currency": "EUR",
@@ -491,11 +491,6 @@
           "amount": 79.99
         },
         {
-          "name": "Pollo Ultra - Monthly Plan",
-          "price": "99,00 €",
-          "amount": 99
-        },
-        {
           "name": "Pollo Jährliches Premium",
           "price": "99,99 €",
           "amount": 99.99
@@ -504,9 +499,14 @@
           "name": "Pollo Weekly Premium",
           "price": "6,99 €",
           "amount": 6.99
+        },
+        {
+          "name": "Pollo Ultra - Monthly Plan",
+          "price": "99,00 €",
+          "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-07T14:08:59.483Z"
+      "fetchedAt": "2026-12-14T20:05:36.411Z"
     },
     "au": {
       "currency": "AUD",
@@ -517,11 +517,6 @@
           "amount": 9.99
         },
         {
-          "name": "2000 Pollo Credits",
-          "price": "$99.99",
-          "amount": 99.99
-        },
-        {
           "name": "300 Pollo Credits",
           "price": "$29.99",
           "amount": 29.99
@@ -530,6 +525,11 @@
           "name": "100 Pollo credits",
           "price": "$9.99",
           "amount": 9.99
+        },
+        {
+          "name": "2000 Pollo Credits",
+          "price": "$99.99",
+          "amount": 99.99
         },
         {
           "name": "Pollo Lite - Monthly Plan",
@@ -547,6 +547,11 @@
           "amount": 59.99
         },
         {
+          "name": "5000 Pollo Credits",
+          "price": "$249.99",
+          "amount": 249.99
+        },
+        {
           "name": "Pollo Weekly Premium",
           "price": "$9.99",
           "amount": 9.99
@@ -555,14 +560,9 @@
           "name": "Pollo Annual Premium",
           "price": "$149.99",
           "amount": 149.99
-        },
-        {
-          "name": "Pollo Ultra - Monthly Plan",
-          "price": "$149.00",
-          "amount": 149
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:01.095Z"
+      "fetchedAt": "2026-12-14T20:05:37.844Z"
     },
     "az": {
       "currency": "USD",
@@ -583,9 +583,9 @@
           "amount": 6.99
         },
         {
-          "name": "800 Pollo Credits",
-          "price": "USD 39.99",
-          "amount": 39.99
+          "name": "300 Pollo Credits",
+          "price": "USD 19.99",
+          "amount": 19.99
         },
         {
           "name": "100 Pollo credits",
@@ -593,9 +593,9 @@
           "amount": 7.99
         },
         {
-          "name": "300 Pollo Credits",
-          "price": "USD 19.99",
-          "amount": 19.99
+          "name": "800 Pollo Credits",
+          "price": "USD 39.99",
+          "amount": 39.99
         },
         {
           "name": "2000 Pollo Credits",
@@ -618,7 +618,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:02.403Z"
+      "fetchedAt": "2026-12-14T20:05:39.358Z"
     },
     "ba": {
       "currency": "EUR",
@@ -674,7 +674,7 @@
           "amount": 17
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:03.897Z"
+      "fetchedAt": "2026-12-14T20:05:41.217Z"
     },
     "bb": {
       "currency": "USD",
@@ -730,7 +730,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:05.410Z"
+      "fetchedAt": "2026-12-14T20:05:42.448Z"
     },
     "be": {
       "currency": "EUR",
@@ -746,14 +746,14 @@
           "amount": 19.99
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "35,00 €",
-          "amount": 35
-        },
-        {
           "name": "Pollo Lite - Monthly Plan",
           "price": "17,00 €",
           "amount": 17
+        },
+        {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "35,00 €",
+          "amount": 35
         },
         {
           "name": "800 Pollo Credits",
@@ -771,6 +771,11 @@
           "amount": 7.99
         },
         {
+          "name": "20000 Pollo Credits",
+          "price": "499,99 €",
+          "amount": 499.99
+        },
+        {
           "name": "Monthly Subscription Lite",
           "price": "19,99 €",
           "amount": 19.99
@@ -779,14 +784,9 @@
           "name": "Pollo Annual Premium",
           "price": "99,99 €",
           "amount": 99.99
-        },
-        {
-          "name": "Pollo Ultra - Monthly Plan",
-          "price": "99,00 €",
-          "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:07.022Z"
+      "fetchedAt": "2026-12-14T20:05:43.876Z"
     },
     "bf": {
       "currency": "USD",
@@ -842,15 +842,15 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:08.406Z"
+      "fetchedAt": "2026-12-14T20:05:45.774Z"
     },
     "bg": {
       "currency": "EUR",
       "items": [
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "35,00 €",
-          "amount": 35
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "17,00 €",
+          "amount": 17
         },
         {
           "name": "Pollo Weekly Premium",
@@ -858,19 +858,14 @@
           "amount": 6.49
         },
         {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "17,00 €",
-          "amount": 17
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "35,00 €",
+          "amount": 35
         },
         {
           "name": "100 Pollo credits",
           "price": "7,99 €",
           "amount": 7.99
-        },
-        {
-          "name": "800 Pollo Credits",
-          "price": "39,99 €",
-          "amount": 39.99
         },
         {
           "name": "300 Pollo Credits",
@@ -881,6 +876,11 @@
           "name": "Monthly Subscription Lite",
           "price": "19,99 €",
           "amount": 19.99
+        },
+        {
+          "name": "800 Pollo Credits",
+          "price": "39,99 €",
+          "amount": 39.99
         },
         {
           "name": "20000 Pollo Credits",
@@ -898,7 +898,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:09.752Z"
+      "fetchedAt": "2026-12-14T20:05:46.794Z"
     },
     "bh": {
       "currency": "USD",
@@ -909,14 +909,14 @@
           "amount": 6.99
         },
         {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "$17.00",
-          "amount": 17
-        },
-        {
           "name": "Pollo Pro - Monthly Plan",
           "price": "$29.00",
           "amount": 29
+        },
+        {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "$17.00",
+          "amount": 17
         },
         {
           "name": "100 Pollo credits",
@@ -954,20 +954,20 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:11.335Z"
+      "fetchedAt": "2026-12-14T20:05:49.044Z"
     },
     "bj": {
       "currency": "USD",
       "items": [
         {
-          "name": "Pollo Weekly Premium",
-          "price": "USD 6.99",
-          "amount": 6.99
-        },
-        {
           "name": "Pollo Lite - Monthly Plan",
           "price": "USD 19.00",
           "amount": 19
+        },
+        {
+          "name": "Pollo Weekly Premium",
+          "price": "USD 6.99",
+          "amount": 6.99
         },
         {
           "name": "100 Pollo credits",
@@ -1010,7 +1010,7 @@
           "amount": 35
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:12.792Z"
+      "fetchedAt": "2026-12-14T20:05:49.891Z"
     },
     "bm": {
       "currency": "USD",
@@ -1066,7 +1066,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:14.392Z"
+      "fetchedAt": "2026-12-14T20:05:51.320Z"
     },
     "bn": {
       "currency": "USD",
@@ -1122,7 +1122,7 @@
           "amount": 29
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:15.799Z"
+      "fetchedAt": "2026-12-14T20:05:52.989Z"
     },
     "bo": {
       "currency": "USD",
@@ -1178,7 +1178,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:17.447Z"
+      "fetchedAt": "2026-12-14T20:05:54.700Z"
     },
     "br": {
       "currency": "BRL",
@@ -1209,14 +1209,14 @@
           "amount": 229.9
         },
         {
-          "name": "2000 créditos Pollo",
-          "price": "R$ 499,90",
-          "amount": 499.9
-        },
-        {
           "name": "100 créditos Pollo",
           "price": "R$ 49,90",
           "amount": 49.9
+        },
+        {
+          "name": "2000 créditos Pollo",
+          "price": "R$ 499,90",
+          "amount": 499.9
         },
         {
           "name": "Pollo Pro - Annual Plan",
@@ -1224,17 +1224,17 @@
           "amount": 999.9
         },
         {
-          "name": "Pollo Ultra - Monthly Plan",
-          "price": "R$ 599,90",
-          "amount": 599.9
-        },
-        {
           "name": "Pollo Weekly Premium",
           "price": "R$ 39,90",
           "amount": 39.9
+        },
+        {
+          "name": "20000 Pollo Credits",
+          "price": "R$ 2.999,90",
+          "amount": 2999.9
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:19.051Z"
+      "fetchedAt": "2026-12-14T20:05:55.958Z"
     },
     "bs": {
       "currency": "USD",
@@ -1290,7 +1290,7 @@
           "amount": 129.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:20.566Z"
+      "fetchedAt": "2026-12-14T20:05:57.397Z"
     },
     "bt": {
       "currency": "USD",
@@ -1346,20 +1346,20 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:21.932Z"
+      "fetchedAt": "2026-12-14T20:05:58.873Z"
     },
     "bw": {
       "currency": "USD",
       "items": [
         {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "USD 15.00",
-          "amount": 15
-        },
-        {
           "name": "100 Pollo credits",
           "price": "USD 7.99",
           "amount": 7.99
+        },
+        {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "USD 15.00",
+          "amount": 15
         },
         {
           "name": "20000 Pollo Credits",
@@ -1402,7 +1402,7 @@
           "amount": 119.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:23.332Z"
+      "fetchedAt": "2026-12-14T20:06:00.319Z"
     },
     "by": {
       "currency": "USD",
@@ -1418,14 +1418,14 @@
           "amount": 19.99
         },
         {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "USD 19.00",
-          "amount": 19
-        },
-        {
           "name": "100 Pollo credits",
           "price": "USD 7.99",
           "amount": 7.99
+        },
+        {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "USD 19.00",
+          "amount": 19
         },
         {
           "name": "Pollo Pro - Monthly Plan",
@@ -1458,7 +1458,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:25.009Z"
+      "fetchedAt": "2026-12-14T20:06:02.074Z"
     },
     "bz": {
       "currency": "USD",
@@ -1514,7 +1514,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:26.574Z"
+      "fetchedAt": "2026-12-14T20:06:03.397Z"
     },
     "ca": {
       "currency": "CAD",
@@ -1525,9 +1525,9 @@
           "amount": 7.99
         },
         {
-          "name": "300 Pollo Credits",
-          "price": "$24.99",
-          "amount": 24.99
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "$39.00",
+          "amount": 39
         },
         {
           "name": "Pollo Lite - Monthly Plan",
@@ -1535,9 +1535,9 @@
           "amount": 19
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "$39.00",
-          "amount": 39
+          "name": "300 Pollo Credits",
+          "price": "$24.99",
+          "amount": 24.99
         },
         {
           "name": "2000 Pollo Credits",
@@ -1560,17 +1560,17 @@
           "amount": 599.99
         },
         {
-          "name": "5000 Pollo Credits",
-          "price": "$229.99",
-          "amount": 229.99
-        },
-        {
           "name": "10000 Pollo Credits",
           "price": "$399.99",
           "amount": 399.99
+        },
+        {
+          "name": "5000 Pollo Credits",
+          "price": "$229.99",
+          "amount": 229.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:27.896Z"
+      "fetchedAt": "2026-12-14T20:06:04.996Z"
     },
     "cd": {
       "currency": "USD",
@@ -1626,7 +1626,7 @@
           "amount": 89
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:29.344Z"
+      "fetchedAt": "2026-12-14T20:06:06.455Z"
     },
     "cg": {
       "currency": "USD",
@@ -1682,7 +1682,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:30.898Z"
+      "fetchedAt": "2026-12-14T20:06:07.930Z"
     },
     "ch": {
       "currency": "CHF",
@@ -1698,19 +1698,14 @@
           "amount": 25
         },
         {
-          "name": "300 Pollo Credits",
-          "price": "CHF 15.00",
-          "amount": 15
-        },
-        {
           "name": "Pollo Lite - Monthly Plan",
           "price": "CHF 14.00",
           "amount": 14
         },
         {
-          "name": "100 Pollo Credits",
-          "price": "CHF 6.00",
-          "amount": 6
+          "name": "300 Pollo Credits",
+          "price": "CHF 15.00",
+          "amount": 15
         },
         {
           "name": "2000 Pollo Credits",
@@ -1723,22 +1718,27 @@
           "amount": 30
         },
         {
-          "name": "20000 Pollo Credits",
-          "price": "CHF 400.00",
-          "amount": 400
+          "name": "100 Pollo Credits",
+          "price": "CHF 6.00",
+          "amount": 6
+        },
+        {
+          "name": "Pollo Ultra - Monthly Plan",
+          "price": "CHF 80.00",
+          "amount": 80
+        },
+        {
+          "name": "Pollo Jährliches Premium",
+          "price": "CHF 100.00",
+          "amount": 100
         },
         {
           "name": "5000 Pollo Credits",
           "price": "CHF 140.00",
           "amount": 140
-        },
-        {
-          "name": "Pollo Lite - Annual Plan",
-          "price": "CHF 100.00",
-          "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:32.539Z"
+      "fetchedAt": "2026-12-14T20:06:09.373Z"
     },
     "ci": {
       "currency": "USD",
@@ -1794,7 +1794,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:33.910Z"
+      "fetchedAt": "2026-12-14T20:06:10.925Z"
     },
     "cl": {
       "currency": "CLP",
@@ -1805,9 +1805,9 @@
           "amount": 6990
         },
         {
-          "name": "300 créditos Pollo",
-          "price": "$19.990",
-          "amount": 19990
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "$29.990",
+          "amount": 29990
         },
         {
           "name": "Pollo Lite - Monthly Plan",
@@ -1815,14 +1815,14 @@
           "amount": 17990
         },
         {
+          "name": "300 créditos Pollo",
+          "price": "$19.990",
+          "amount": 19990
+        },
+        {
           "name": "100 créditos Pollo",
           "price": "$7.990",
           "amount": 7990
-        },
-        {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "$29.990",
-          "amount": 29990
         },
         {
           "name": "800 créditos Pollo",
@@ -1850,7 +1850,7 @@
           "amount": 39990
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:35.498Z"
+      "fetchedAt": "2026-12-14T20:06:12.358Z"
     },
     "cm": {
       "currency": "USD",
@@ -1906,7 +1906,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:36.984Z"
+      "fetchedAt": "2026-12-14T20:06:13.928Z"
     },
     "cn": {
       "available": false,
@@ -1926,6 +1926,11 @@
           "amount": 69900
         },
         {
+          "name": "300 créditos Pollo",
+          "price": "$ 69.900,00",
+          "amount": 69900
+        },
+        {
           "name": "Pollo Pro - Monthly Plan",
           "price": "$ 129.900,00",
           "amount": 129900
@@ -1936,24 +1941,19 @@
           "amount": 24900
         },
         {
-          "name": "300 créditos Pollo",
-          "price": "$ 69.900,00",
-          "amount": 69900
-        },
-        {
           "name": "800 créditos Pollo",
           "price": "$ 129.900,00",
           "amount": 129900
         },
         {
-          "name": "2000 créditos Pollo",
-          "price": "$ 299.900,00",
-          "amount": 299900
-        },
-        {
           "name": "Monthly Subscription Lite",
           "price": "$ 79.900,00",
           "amount": 79900
+        },
+        {
+          "name": "2000 créditos Pollo",
+          "price": "$ 299.900,00",
+          "amount": 299900
         },
         {
           "name": "Monthly Subscription Pro",
@@ -1966,7 +1966,7 @@
           "amount": 1999900
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:38.512Z"
+      "fetchedAt": "2026-12-14T20:06:15.474Z"
     },
     "cr": {
       "currency": "USD",
@@ -1975,11 +1975,6 @@
           "name": "Pollo Semanal Premium",
           "price": "USD 5.99",
           "amount": 5.99
-        },
-        {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "USD 29.00",
-          "amount": 29
         },
         {
           "name": "Pollo Weekly Premium",
@@ -1992,9 +1987,9 @@
           "amount": 6.99
         },
         {
-          "name": "800 créditos Pollo",
-          "price": "USD 35.99",
-          "amount": 35.99
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "USD 29.00",
+          "amount": 29
         },
         {
           "name": "300 créditos Pollo",
@@ -2002,14 +1997,19 @@
           "amount": 17.99
         },
         {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "USD 15.00",
-          "amount": 15
+          "name": "800 créditos Pollo",
+          "price": "USD 35.99",
+          "amount": 35.99
         },
         {
           "name": "2000 créditos Pollo",
           "price": "USD 71.99",
           "amount": 71.99
+        },
+        {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "USD 15.00",
+          "amount": 15
         },
         {
           "name": "20000 Pollo Credits",
@@ -2022,7 +2022,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:40.322Z"
+      "fetchedAt": "2026-12-14T20:06:16.841Z"
     },
     "cv": {
       "currency": "USD",
@@ -2078,20 +2078,20 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:41.347Z"
+      "fetchedAt": "2026-12-14T20:06:18.296Z"
     },
     "cy": {
       "currency": "EUR",
       "items": [
         {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "35,00 €",
+          "amount": 35
+        },
+        {
           "name": "Pollo Lite - Monthly Plan",
           "price": "17,00 €",
           "amount": 17
-        },
-        {
-          "name": "Pollo Ultra - Monthly Plan",
-          "price": "99,00 €",
-          "amount": 99
         },
         {
           "name": "Pollo Weekly Premium",
@@ -2099,9 +2099,9 @@
           "amount": 6.99
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "35,00 €",
-          "amount": 35
+          "name": "Pollo Ultra - Monthly Plan",
+          "price": "99,00 €",
+          "amount": 99
         },
         {
           "name": "300 Pollo Credits",
@@ -2134,7 +2134,7 @@
           "amount": 349.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:43.259Z"
+      "fetchedAt": "2026-12-14T20:06:19.851Z"
     },
     "cz": {
       "currency": "CZK",
@@ -2160,11 +2160,6 @@
           "amount": 499
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "799,00 Kč",
-          "amount": 799
-        },
-        {
           "name": "Monthly Subscription Lite",
           "price": "499,00 Kč",
           "amount": 499
@@ -2180,6 +2175,11 @@
           "amount": 399
         },
         {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "799,00 Kč",
+          "amount": 799
+        },
+        {
           "name": "Pollo Annual Premium",
           "price": "2 790,00 Kč",
           "amount": 2790
@@ -2190,7 +2190,7 @@
           "amount": 4490
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:44.438Z"
+      "fetchedAt": "2026-12-14T20:06:21.362Z"
     },
     "de": {
       "currency": "EUR",
@@ -2246,7 +2246,7 @@
           "amount": 6.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:46.105Z"
+      "fetchedAt": "2026-12-14T20:06:22.967Z"
     },
     "dk": {
       "currency": "DKK",
@@ -2257,14 +2257,19 @@
           "amount": 49
         },
         {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "249,00 kr",
+          "amount": 249
+        },
+        {
+          "name": "300 Pollo Credits",
+          "price": "149,00 kr",
+          "amount": 149
+        },
+        {
           "name": "Pollo Lite - Monthly Plan",
           "price": "129,00 kr",
           "amount": 129
-        },
-        {
-          "name": "800 Pollo Credits",
-          "price": "299,00 kr",
-          "amount": 299
         },
         {
           "name": "100 Pollo credits",
@@ -2272,9 +2277,9 @@
           "amount": 59
         },
         {
-          "name": "300 Pollo Credits",
-          "price": "149,00 kr",
-          "amount": 149
+          "name": "800 Pollo Credits",
+          "price": "299,00 kr",
+          "amount": 299
         },
         {
           "name": "2000 Pollo Credits",
@@ -2292,17 +2297,12 @@
           "amount": 799
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "249,00 kr",
-          "amount": 249
-        },
-        {
           "name": "Monthly Subscription Lite",
           "price": "149,00 kr",
           "amount": 149
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:47.416Z"
+      "fetchedAt": "2026-12-14T20:06:24.542Z"
     },
     "dm": {
       "currency": "USD",
@@ -2358,7 +2358,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:48.834Z"
+      "fetchedAt": "2026-12-14T20:06:25.928Z"
     },
     "do": {
       "currency": "USD",
@@ -2367,11 +2367,6 @@
           "name": "Pollo Lite - Monthly Plan",
           "price": "USD 15.00",
           "amount": 15
-        },
-        {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "USD 29.00",
-          "amount": 29
         },
         {
           "name": "Pollo Semanal Premium",
@@ -2384,19 +2379,24 @@
           "amount": 17.99
         },
         {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "USD 29.00",
+          "amount": 29
+        },
+        {
           "name": "800 créditos Pollo",
           "price": "USD 35.99",
           "amount": 35.99
         },
         {
-          "name": "2000 créditos Pollo",
-          "price": "USD 71.99",
-          "amount": 71.99
-        },
-        {
           "name": "100 créditos Pollo",
           "price": "USD 6.99",
           "amount": 6.99
+        },
+        {
+          "name": "2000 créditos Pollo",
+          "price": "USD 71.99",
+          "amount": 71.99
         },
         {
           "name": "Monthly Subscription Lite",
@@ -2414,7 +2414,7 @@
           "amount": 34.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:50.734Z"
+      "fetchedAt": "2026-12-14T20:06:27.559Z"
     },
     "dz": {
       "currency": "USD",
@@ -2430,14 +2430,19 @@
           "amount": 15
         },
         {
-          "name": "Pollo Weekly Premium",
-          "price": "$5.99",
-          "amount": 5.99
-        },
-        {
           "name": "Pollo Pro - Monthly Plan",
           "price": "$29.00",
           "amount": 29
+        },
+        {
+          "name": "800 Pollo Credits",
+          "price": "$35.99",
+          "amount": 35.99
+        },
+        {
+          "name": "Pollo Weekly Premium",
+          "price": "$5.99",
+          "amount": 5.99
         },
         {
           "name": "20000 Pollo Credits",
@@ -2463,14 +2468,9 @@
           "name": "Pollo Ultra - Monthly Plan",
           "price": "$89.00",
           "amount": 89
-        },
-        {
-          "name": "Pollo Pro - Annual Plan",
-          "price": "$173.99",
-          "amount": 173.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:51.812Z"
+      "fetchedAt": "2026-12-14T20:06:28.927Z"
     },
     "ec": {
       "currency": "USD",
@@ -2481,6 +2481,11 @@
           "amount": 5.99
         },
         {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "USD 15.00",
+          "amount": 15
+        },
+        {
           "name": "Pollo Pro - Monthly Plan",
           "price": "USD 29.00",
           "amount": 29
@@ -2489,11 +2494,6 @@
           "name": "100 créditos Pollo",
           "price": "USD 6.99",
           "amount": 6.99
-        },
-        {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "USD 15.00",
-          "amount": 15
         },
         {
           "name": "300 créditos Pollo",
@@ -2526,7 +2526,7 @@
           "amount": 164.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:53.432Z"
+      "fetchedAt": "2026-12-14T20:06:30.440Z"
     },
     "ee": {
       "currency": "EUR",
@@ -2582,30 +2582,30 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:55.065Z"
+      "fetchedAt": "2026-12-14T20:06:31.926Z"
     },
     "eg": {
       "currency": "EGP",
       "items": [
-        {
-          "name": "300 Pollo Credits",
-          "price": "EGP 999.99",
-          "amount": 999.99
-        },
         {
           "name": "Pollo Lite - Monthly Plan",
           "price": "EGP 799.99",
           "amount": 799.99
         },
         {
-          "name": "800 Pollo Credits",
-          "price": "EGP 2,299.99",
-          "amount": 2299.99
+          "name": "300 Pollo Credits",
+          "price": "EGP 999.99",
+          "amount": 999.99
         },
         {
           "name": "Pollo Pro - Monthly Plan",
           "price": "EGP 1,499.99",
           "amount": 1499.99
+        },
+        {
+          "name": "800 Pollo Credits",
+          "price": "EGP 2,299.99",
+          "amount": 2299.99
         },
         {
           "name": "Pollo Weekly Premium",
@@ -2616,6 +2616,11 @@
           "name": "2000 Pollo Credits",
           "price": "EGP 4,499.99",
           "amount": 4499.99
+        },
+        {
+          "name": "Pollo Ultra - Monthly Plan",
+          "price": "EGP 4,999.99",
+          "amount": 4999.99
         },
         {
           "name": "100 Pollo credits",
@@ -2631,14 +2636,9 @@
           "name": "Monthly Subscription Lite",
           "price": "EGP 999.99",
           "amount": 999.99
-        },
-        {
-          "name": "Monthly Subscription Pro",
-          "price": "EGP 1,999.99",
-          "amount": 1999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:56.510Z"
+      "fetchedAt": "2026-12-14T20:06:33.475Z"
     },
     "es": {
       "currency": "EUR",
@@ -2654,14 +2654,14 @@
           "amount": 17
         },
         {
-          "name": "300 créditos Pollo",
-          "price": "19,99 €",
-          "amount": 19.99
-        },
-        {
           "name": "Pollo Pro - Monthly Plan",
           "price": "35,00 €",
           "amount": 35
+        },
+        {
+          "name": "300 créditos Pollo",
+          "price": "19,99 €",
+          "amount": 19.99
         },
         {
           "name": "100 créditos Pollo",
@@ -2679,6 +2679,11 @@
           "amount": 39.99
         },
         {
+          "name": "Pollo Ultra - Monthly Plan",
+          "price": "99,00 €",
+          "amount": 99
+        },
+        {
           "name": "Monthly Subscription Lite",
           "price": "19,99 €",
           "amount": 19.99
@@ -2687,14 +2692,9 @@
           "name": "Pollo Premium Anual",
           "price": "99,99 €",
           "amount": 99.99
-        },
-        {
-          "name": "Pollo Weekly Premium",
-          "price": "6,99 €",
-          "amount": 6.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:58.032Z"
+      "fetchedAt": "2026-12-14T20:06:34.924Z"
     },
     "fi": {
       "currency": "EUR",
@@ -2703,6 +2703,11 @@
           "name": "Pollo Weekly Premium",
           "price": "6,99 €",
           "amount": 6.99
+        },
+        {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "17,00 €",
+          "amount": 17
         },
         {
           "name": "300 Pollo Credits",
@@ -2715,24 +2720,19 @@
           "amount": 35
         },
         {
-          "name": "2000 Pollo Credits",
-          "price": "79,99 €",
-          "amount": 79.99
-        },
-        {
           "name": "100 Pollo credits",
           "price": "7,99 €",
           "amount": 7.99
         },
         {
+          "name": "2000 Pollo Credits",
+          "price": "79,99 €",
+          "amount": 79.99
+        },
+        {
           "name": "800 Pollo Credits",
           "price": "39,99 €",
           "amount": 39.99
-        },
-        {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "17,00 €",
-          "amount": 17
         },
         {
           "name": "Monthly Subscription Pro",
@@ -2750,7 +2750,7 @@
           "amount": 499.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:09:59.570Z"
+      "fetchedAt": "2026-12-14T20:06:36.489Z"
     },
     "fj": {
       "currency": "USD",
@@ -2806,7 +2806,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:01.109Z"
+      "fetchedAt": "2026-12-14T20:06:37.816Z"
     },
     "fm": {
       "currency": "USD",
@@ -2862,7 +2862,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:03.030Z"
+      "fetchedAt": "2026-12-14T20:06:39.323Z"
     },
     "fr": {
       "currency": "EUR",
@@ -2888,11 +2888,6 @@
           "amount": 19.99
         },
         {
-          "name": "2000 crédits Pollo",
-          "price": "79,99 €",
-          "amount": 79.99
-        },
-        {
           "name": "800 crédits Pollo",
           "price": "39,99 €",
           "amount": 39.99
@@ -2901,6 +2896,11 @@
           "name": "100 crédits Pollo",
           "price": "7,99 €",
           "amount": 7.99
+        },
+        {
+          "name": "2000 crédits Pollo",
+          "price": "79,99 €",
+          "amount": 79.99
         },
         {
           "name": "Pollo Ultra - Monthly Plan",
@@ -2918,7 +2918,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:04.139Z"
+      "fetchedAt": "2026-12-14T20:06:40.972Z"
     },
     "ga": {
       "currency": "USD",
@@ -2974,7 +2974,7 @@
           "amount": 119.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:05.569Z"
+      "fetchedAt": "2026-12-14T20:06:42.480Z"
     },
     "gb": {
       "currency": "GBP",
@@ -3005,19 +3005,14 @@
           "amount": 34.99
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "£29.00",
-          "amount": 29
-        },
-        {
           "name": "2000 Pollo Credits",
           "price": "£69.99",
           "amount": 69.99
         },
         {
-          "name": "5000 Pollo Credits",
-          "price": "£149.99",
-          "amount": 149.99
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "£29.00",
+          "amount": 29
         },
         {
           "name": "Pollo Weekly Premium",
@@ -3025,12 +3020,17 @@
           "amount": 5.99
         },
         {
-          "name": "20000 Pollo Credits",
-          "price": "£499.99",
-          "amount": 499.99
+          "name": "5000 Pollo Credits",
+          "price": "£149.99",
+          "amount": 149.99
+        },
+        {
+          "name": "Pollo Annual Premium",
+          "price": "£99.99",
+          "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:07.700Z"
+      "fetchedAt": "2026-12-14T20:06:43.867Z"
     },
     "gd": {
       "currency": "USD",
@@ -3086,7 +3086,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:08.501Z"
+      "fetchedAt": "2026-12-14T20:06:45.319Z"
     },
     "ge": {
       "currency": "USD",
@@ -3142,7 +3142,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:10.062Z"
+      "fetchedAt": "2026-12-14T20:06:46.923Z"
     },
     "gh": {
       "currency": "USD",
@@ -3198,7 +3198,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:11.587Z"
+      "fetchedAt": "2026-12-14T20:06:48.343Z"
     },
     "gm": {
       "currency": "USD",
@@ -3254,16 +3254,11 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:12.861Z"
+      "fetchedAt": "2026-12-14T20:06:49.946Z"
     },
     "gr": {
       "currency": "EUR",
       "items": [
-        {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "17,00 €",
-          "amount": 17
-        },
         {
           "name": "Pollo Weekly Premium",
           "price": "6,99 €",
@@ -3275,9 +3270,19 @@
           "amount": 19.99
         },
         {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "17,00 €",
+          "amount": 17
+        },
+        {
           "name": "100 Pollo credits",
           "price": "7,99 €",
           "amount": 7.99
+        },
+        {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "35,00 €",
+          "amount": 35
         },
         {
           "name": "800 Pollo Credits",
@@ -3295,11 +3300,6 @@
           "amount": 99.99
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "35,00 €",
-          "amount": 35
-        },
-        {
           "name": "Pollo Weekly Premium",
           "price": "6,99 €",
           "amount": 6.99
@@ -3310,15 +3310,15 @@
           "amount": 499.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:14.281Z"
+      "fetchedAt": "2026-12-14T20:06:51.413Z"
     },
     "gt": {
       "currency": "USD",
       "items": [
         {
-          "name": "300 créditos Pollo",
-          "price": "USD 17.99",
-          "amount": 17.99
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "USD 29.00",
+          "amount": 29
         },
         {
           "name": "Pollo Semanal Premium",
@@ -3326,14 +3326,14 @@
           "amount": 5.99
         },
         {
+          "name": "300 créditos Pollo",
+          "price": "USD 17.99",
+          "amount": 17.99
+        },
+        {
           "name": "Pollo Lite - Monthly Plan",
           "price": "USD 15.00",
           "amount": 15
-        },
-        {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "USD 29.00",
-          "amount": 29
         },
         {
           "name": "800 créditos Pollo",
@@ -3366,7 +3366,7 @@
           "amount": 164.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:15.776Z"
+      "fetchedAt": "2026-12-14T20:06:52.875Z"
     },
     "gw": {
       "currency": "USD",
@@ -3422,7 +3422,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:17.348Z"
+      "fetchedAt": "2026-12-14T20:06:54.579Z"
     },
     "gy": {
       "currency": "USD",
@@ -3478,7 +3478,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:18.781Z"
+      "fetchedAt": "2026-12-14T20:06:56.061Z"
     },
     "hk": {
       "currency": "HKD",
@@ -3494,6 +3494,11 @@
           "amount": 148
         },
         {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "HK$ 118.00",
+          "amount": 118
+        },
+        {
           "name": "2000 Pollo 積分",
           "price": "HK$ 588.00",
           "amount": 588
@@ -3504,19 +3509,14 @@
           "amount": 288
         },
         {
-          "name": "100 Pollo 積分",
-          "price": "HK$ 58.00",
-          "amount": 58
-        },
-        {
           "name": "Pollo Pro - Monthly Plan",
           "price": "HK$ 228.00",
           "amount": 228
         },
         {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "HK$ 118.00",
-          "amount": 118
+          "name": "100 Pollo 積分",
+          "price": "HK$ 58.00",
+          "amount": 58
         },
         {
           "name": "Monthly Subscription Lite",
@@ -3534,7 +3534,7 @@
           "amount": 288
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:20.368Z"
+      "fetchedAt": "2026-12-14T20:06:58.180Z"
     },
     "hn": {
       "currency": "USD",
@@ -3543,6 +3543,11 @@
           "name": "Pollo Semanal Premium",
           "price": "USD 5.99",
           "amount": 5.99
+        },
+        {
+          "name": "300 créditos Pollo",
+          "price": "USD 17.99",
+          "amount": 17.99
         },
         {
           "name": "800 créditos Pollo",
@@ -3565,11 +3570,6 @@
           "amount": 29
         },
         {
-          "name": "300 créditos Pollo",
-          "price": "USD 17.99",
-          "amount": 17.99
-        },
-        {
           "name": "100 créditos Pollo",
           "price": "USD 6.99",
           "amount": 6.99
@@ -3590,7 +3590,7 @@
           "amount": 164.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:21.799Z"
+      "fetchedAt": "2026-12-14T20:06:58.974Z"
     },
     "hr": {
       "currency": "EUR",
@@ -3646,7 +3646,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:23.419Z"
+      "fetchedAt": "2026-12-14T20:07:00.322Z"
     },
     "hu": {
       "currency": "HUF",
@@ -3702,7 +3702,7 @@
           "amount": 399990
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:24.960Z"
+      "fetchedAt": "2026-12-14T20:07:01.901Z"
     },
     "id": {
       "currency": "IDR",
@@ -3718,11 +3718,6 @@
           "amount": 349
         },
         {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "Rp 249ribu",
-          "amount": 249
-        },
-        {
           "name": "800 Pollo Credits",
           "price": "Rp 699ribu",
           "amount": 699
@@ -3731,6 +3726,11 @@
           "name": "100 Pollo credits",
           "price": "Rp 149ribu",
           "amount": 149
+        },
+        {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "Rp 249ribu",
+          "amount": 249
         },
         {
           "name": "2000 Pollo Credits",
@@ -3748,17 +3748,17 @@
           "amount": 299
         },
         {
-          "name": "5000 Pollo Credits",
-          "price": "Rp 2,999juta",
-          "amount": 2999
-        },
-        {
           "name": "Pollo Annual Premium",
           "price": "Rp 1,699juta",
           "amount": 1699
+        },
+        {
+          "name": "5000 Pollo Credits",
+          "price": "Rp 2,999juta",
+          "amount": 2999
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:26.286Z"
+      "fetchedAt": "2026-12-14T20:07:03.335Z"
     },
     "ie": {
       "currency": "EUR",
@@ -3767,6 +3767,11 @@
           "name": "Pollo Weekly Premium",
           "price": "€6.99",
           "amount": 6.99
+        },
+        {
+          "name": "300 Pollo Credits",
+          "price": "€19.99",
+          "amount": 19.99
         },
         {
           "name": "Pollo Lite - Monthly Plan",
@@ -3782,11 +3787,6 @@
           "name": "2000 Pollo Credits",
           "price": "€79.99",
           "amount": 79.99
-        },
-        {
-          "name": "300 Pollo Credits",
-          "price": "€19.99",
-          "amount": 19.99
         },
         {
           "name": "Pollo Pro - Monthly Plan",
@@ -3814,7 +3814,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:27.806Z"
+      "fetchedAt": "2026-12-14T20:07:04.885Z"
     },
     "il": {
       "currency": "ILS",
@@ -3850,14 +3850,14 @@
           "amount": 99.9
         },
         {
-          "name": "100 Pollo credits",
-          "price": "₪19.90",
-          "amount": 19.9
-        },
-        {
           "name": "Pollo Ultra - Monthly Plan",
           "price": "₪299.90",
           "amount": 299.9
+        },
+        {
+          "name": "100 Pollo credits",
+          "price": "₪19.90",
+          "amount": 19.9
         },
         {
           "name": "Monthly Subscription Lite",
@@ -3865,12 +3865,12 @@
           "amount": 59.9
         },
         {
-          "name": "10000 Pollo Credits",
-          "price": "₪999.90",
-          "amount": 999.9
+          "name": "Pollo Pro - Annual Plan",
+          "price": "₪599.90",
+          "amount": 599.9
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:29.443Z"
+      "fetchedAt": "2026-12-14T20:07:06.566Z"
     },
     "in": {
       "currency": "INR",
@@ -3879,11 +3879,6 @@
           "name": "Pollo Weekly Premium",
           "price": "₹ 599",
           "amount": 599
-        },
-        {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "₹ 1,499",
-          "amount": 1499
         },
         {
           "name": "Pollo Pro - Monthly Plan",
@@ -3896,19 +3891,24 @@
           "amount": 1999
         },
         {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "₹ 1,499",
+          "amount": 1499
+        },
+        {
           "name": "100 Pollo credits",
           "price": "₹ 699",
           "amount": 699
         },
         {
-          "name": "800 Pollo Credits",
-          "price": "₹ 3,999",
-          "amount": 3999
-        },
-        {
           "name": "2000 Pollo Credits",
           "price": "₹ 6,900",
           "amount": 6900
+        },
+        {
+          "name": "800 Pollo Credits",
+          "price": "₹ 3,999",
+          "amount": 3999
         },
         {
           "name": "Monthly Subscription Lite",
@@ -3921,12 +3921,12 @@
           "amount": 9900
         },
         {
-          "name": "Pollo Ultra - Monthly Plan",
-          "price": "₹ 9,900",
-          "amount": 9900
+          "name": "Monthly Subscription Pro",
+          "price": "₹ 3,499",
+          "amount": 3499
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:30.830Z"
+      "fetchedAt": "2026-12-14T20:07:08.010Z"
     },
     "iq": {
       "currency": "USD",
@@ -3952,9 +3952,9 @@
           "amount": 5.99
         },
         {
-          "name": "2000 Pollo Credits",
-          "price": "$71.99",
-          "amount": 71.99
+          "name": "Pollo Ultra - Monthly Plan",
+          "price": "$89.00",
+          "amount": 89
         },
         {
           "name": "Monthly Subscription Lite",
@@ -3962,14 +3962,14 @@
           "amount": 17.99
         },
         {
-          "name": "Pollo Ultra - Monthly Plan",
-          "price": "$89.00",
-          "amount": 89
-        },
-        {
           "name": "100 Pollo credits",
           "price": "$6.99",
           "amount": 6.99
+        },
+        {
+          "name": "2000 Pollo Credits",
+          "price": "$71.99",
+          "amount": 71.99
         },
         {
           "name": "800 Pollo Credits",
@@ -3982,7 +3982,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:32.528Z"
+      "fetchedAt": "2026-12-14T20:07:09.646Z"
     },
     "is": {
       "currency": "USD",
@@ -4038,7 +4038,7 @@
           "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:33.799Z"
+      "fetchedAt": "2026-12-14T20:07:10.952Z"
     },
     "it": {
       "currency": "EUR",
@@ -4064,14 +4064,14 @@
           "amount": 17
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "35,00 €",
-          "amount": 35
-        },
-        {
           "name": "800 crediti Pollo",
           "price": "39,99 €",
           "amount": 39.99
+        },
+        {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "35,00 €",
+          "amount": 35
         },
         {
           "name": "2000 crediti Pollo",
@@ -4079,14 +4079,14 @@
           "amount": 79.99
         },
         {
-          "name": "Pollo Annuale Premium",
-          "price": "99,99 €",
-          "amount": 99.99
-        },
-        {
           "name": "Pollo Weekly Premium",
           "price": "6,99 €",
           "amount": 6.99
+        },
+        {
+          "name": "Pollo Annuale Premium",
+          "price": "99,99 €",
+          "amount": 99.99
         },
         {
           "name": "Pollo Ultra - Monthly Plan",
@@ -4094,7 +4094,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:35.360Z"
+      "fetchedAt": "2026-12-14T20:07:12.436Z"
     },
     "jm": {
       "currency": "USD",
@@ -4150,7 +4150,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:36.868Z"
+      "fetchedAt": "2026-12-14T20:07:13.861Z"
     },
     "jo": {
       "currency": "USD",
@@ -4171,14 +4171,19 @@
           "amount": 5.99
         },
         {
-          "name": "800 Pollo Credits",
-          "price": "$35.99",
-          "amount": 35.99
-        },
-        {
           "name": "300 Pollo Credits",
           "price": "$17.99",
           "amount": 17.99
+        },
+        {
+          "name": "Pollo Ultra - Monthly Plan",
+          "price": "$89.00",
+          "amount": 89
+        },
+        {
+          "name": "800 Pollo Credits",
+          "price": "$35.99",
+          "amount": 35.99
         },
         {
           "name": "100 Pollo credits",
@@ -4196,17 +4201,12 @@
           "amount": 5.99
         },
         {
-          "name": "Pollo Ultra - Monthly Plan",
-          "price": "$89.00",
-          "amount": 89
-        },
-        {
           "name": "20000 Pollo Credits",
           "price": "$479.99",
           "amount": 479.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:38.550Z"
+      "fetchedAt": "2026-12-14T20:07:15.350Z"
     },
     "jp": {
       "currency": "JPY",
@@ -4222,14 +4222,14 @@
           "amount": 3000
         },
         {
-          "name": "100 Pollo クレジット",
-          "price": "¥1,100",
-          "amount": 1100
-        },
-        {
           "name": "800 Pollo クレジット",
           "price": "¥6,000",
           "amount": 6000
+        },
+        {
+          "name": "100 Pollo クレジット",
+          "price": "¥1,100",
+          "amount": 1100
         },
         {
           "name": "2000 Pollo クレジット",
@@ -4262,7 +4262,7 @@
           "amount": 1000
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:39.942Z"
+      "fetchedAt": "2026-12-14T20:07:16.985Z"
     },
     "ke": {
       "currency": "USD",
@@ -4318,7 +4318,7 @@
           "amount": 149.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:41.298Z"
+      "fetchedAt": "2026-12-14T20:07:18.441Z"
     },
     "kg": {
       "currency": "USD",
@@ -4334,14 +4334,14 @@
           "amount": 6.99
         },
         {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "USD 17.00",
-          "amount": 17
-        },
-        {
           "name": "Pollo Pro - Monthly Plan",
           "price": "USD 29.00",
           "amount": 29
+        },
+        {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "USD 17.00",
+          "amount": 17
         },
         {
           "name": "300 Pollo Credits",
@@ -4374,7 +4374,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:42.836Z"
+      "fetchedAt": "2026-12-14T20:07:20.073Z"
     },
     "kh": {
       "currency": "USD",
@@ -4430,7 +4430,7 @@
           "amount": 129.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:44.496Z"
+      "fetchedAt": "2026-12-14T20:07:21.339Z"
     },
     "kn": {
       "currency": "USD",
@@ -4486,7 +4486,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:45.854Z"
+      "fetchedAt": "2026-12-14T20:07:23.062Z"
     },
     "kr": {
       "currency": "KRW",
@@ -4497,14 +4497,14 @@
           "amount": 8800
         },
         {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "￦22,000",
-          "amount": 22000
-        },
-        {
           "name": " 300 Pollo 크레딧",
           "price": "￦29,000",
           "amount": 29000
+        },
+        {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "￦22,000",
+          "amount": 22000
         },
         {
           "name": "800 Pollo 크레딧",
@@ -4512,14 +4512,14 @@
           "amount": 55000
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "￦44,000",
-          "amount": 44000
-        },
-        {
           "name": "100 Pollo 크레딧",
           "price": "￦11,000",
           "amount": 11000
+        },
+        {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "￦44,000",
+          "amount": 44000
         },
         {
           "name": "2000 Pollo 크레딧",
@@ -4537,12 +4537,12 @@
           "amount": 25000
         },
         {
-          "name": "20000 Pollo Credits",
-          "price": "￦799,000",
-          "amount": 799000
+          "name": "Pollo 연간 프리미엄",
+          "price": "￦149,000",
+          "amount": 149000
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:47.447Z"
+      "fetchedAt": "2026-12-14T20:07:24.402Z"
     },
     "kw": {
       "currency": "USD",
@@ -4558,11 +4558,6 @@
           "amount": 29
         },
         {
-          "name": "300 Pollo Credits",
-          "price": "$17.99",
-          "amount": 17.99
-        },
-        {
           "name": "Pollo Lite - Monthly Plan",
           "price": "$15.00",
           "amount": 15
@@ -4571,6 +4566,11 @@
           "name": "800 Pollo Credits",
           "price": "$35.99",
           "amount": 35.99
+        },
+        {
+          "name": "300 Pollo Credits",
+          "price": "$17.99",
+          "amount": 17.99
         },
         {
           "name": "2000 Pollo Credits",
@@ -4598,7 +4598,7 @@
           "amount": 164.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:49.285Z"
+      "fetchedAt": "2026-12-14T20:07:26.236Z"
     },
     "ky": {
       "currency": "USD",
@@ -4654,7 +4654,7 @@
           "amount": 29
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:50.553Z"
+      "fetchedAt": "2026-12-14T20:07:27.644Z"
     },
     "kz": {
       "currency": "KZT",
@@ -4680,14 +4680,14 @@
           "amount": 9990
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "17,990.00₸",
-          "amount": 17990
-        },
-        {
           "name": "2000 Pollo Credits",
           "price": "39,990.00₸",
           "amount": 39990
+        },
+        {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "17,990.00₸",
+          "amount": 17990
         },
         {
           "name": "800 Pollo Credits",
@@ -4710,7 +4710,7 @@
           "amount": 17990
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:51.873Z"
+      "fetchedAt": "2026-12-14T20:07:29.091Z"
     },
     "la": {
       "currency": "USD",
@@ -4766,7 +4766,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:53.951Z"
+      "fetchedAt": "2026-12-14T20:07:30.758Z"
     },
     "lb": {
       "currency": "USD",
@@ -4822,7 +4822,7 @@
           "amount": 829
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:55.349Z"
+      "fetchedAt": "2026-12-14T20:07:31.913Z"
     },
     "lc": {
       "currency": "USD",
@@ -4878,7 +4878,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:56.419Z"
+      "fetchedAt": "2026-12-14T20:07:33.456Z"
     },
     "lk": {
       "currency": "USD",
@@ -4894,9 +4894,9 @@
           "amount": 17.99
         },
         {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "USD 15.00",
-          "amount": 15
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "USD 29.00",
+          "amount": 29
         },
         {
           "name": "100 Pollo credits",
@@ -4904,9 +4904,9 @@
           "amount": 6.99
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "USD 29.00",
-          "amount": 29
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "USD 15.00",
+          "amount": 15
         },
         {
           "name": "20000 Pollo Credits",
@@ -4934,7 +4934,7 @@
           "amount": 89
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:57.801Z"
+      "fetchedAt": "2026-12-14T20:07:34.967Z"
     },
     "lr": {
       "currency": "USD",
@@ -4990,7 +4990,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-07T14:10:59.360Z"
+      "fetchedAt": "2026-12-14T20:07:36.386Z"
     },
     "lt": {
       "currency": "EUR",
@@ -5001,6 +5001,11 @@
           "amount": 6.99
         },
         {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "17,00 €",
+          "amount": 17
+        },
+        {
           "name": "300 Pollo Credits",
           "price": "19,99 €",
           "amount": 19.99
@@ -5009,11 +5014,6 @@
           "name": "100 Pollo credits",
           "price": "7,99 €",
           "amount": 7.99
-        },
-        {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "17,00 €",
-          "amount": 17
         },
         {
           "name": "20000 Pollo Credits",
@@ -5046,20 +5046,25 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:00.783Z"
+      "fetchedAt": "2026-12-14T20:07:38.003Z"
     },
     "lu": {
       "currency": "EUR",
       "items": [
+        {
+          "name": "2000 Pollo Credits",
+          "price": "79,99 €",
+          "amount": 79.99
+        },
         {
           "name": "Pollo Weekly Premium",
           "price": "6,99 €",
           "amount": 6.99
         },
         {
-          "name": "300 Pollo Credits",
-          "price": "19,99 €",
-          "amount": 19.99
+          "name": "800 Pollo Credits",
+          "price": "39,99 €",
+          "amount": 39.99
         },
         {
           "name": "Pollo Lite - Monthly Plan",
@@ -5067,9 +5072,9 @@
           "amount": 17
         },
         {
-          "name": "2000 Pollo Credits",
-          "price": "79,99 €",
-          "amount": 79.99
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "35,00 €",
+          "amount": 35
         },
         {
           "name": "Monthly Subscription Lite",
@@ -5077,9 +5082,9 @@
           "amount": 19.99
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "35,00 €",
-          "amount": 35
+          "name": "300 Pollo Credits",
+          "price": "19,99 €",
+          "amount": 19.99
         },
         {
           "name": "100 Pollo credits",
@@ -5095,14 +5100,9 @@
           "name": "10000 Pollo Credits",
           "price": "349,99 €",
           "amount": 349.99
-        },
-        {
-          "name": "5000 Pollo Credits",
-          "price": "199,99 €",
-          "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:02.354Z"
+      "fetchedAt": "2026-12-14T20:07:39.361Z"
     },
     "lv": {
       "currency": "EUR",
@@ -5158,7 +5158,7 @@
           "amount": 129.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:03.872Z"
+      "fetchedAt": "2026-12-14T20:07:40.915Z"
     },
     "ly": {
       "currency": "USD",
@@ -5214,20 +5214,20 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:05.326Z"
+      "fetchedAt": "2026-12-14T20:07:42.477Z"
     },
     "ma": {
       "currency": "USD",
       "items": [
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "$29.00",
-          "amount": 29
-        },
-        {
           "name": "Pollo Lite - Monthly Plan",
           "price": "$15.00",
           "amount": 15
+        },
+        {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "$29.00",
+          "amount": 29
         },
         {
           "name": "Pollo Weekly Premium",
@@ -5270,7 +5270,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:06.794Z"
+      "fetchedAt": "2026-12-14T20:07:43.981Z"
     },
     "md": {
       "currency": "USD",
@@ -5326,7 +5326,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:08.282Z"
+      "fetchedAt": "2026-12-14T20:08:15.611Z"
     },
     "me": {
       "currency": "EUR",
@@ -5382,7 +5382,7 @@
           "amount": 14
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:09.833Z"
+      "fetchedAt": "2026-12-14T20:08:16.894Z"
     },
     "mg": {
       "currency": "USD",
@@ -5438,7 +5438,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:11.438Z"
+      "fetchedAt": "2026-12-14T20:08:18.435Z"
     },
     "mk": {
       "currency": "USD",
@@ -5449,14 +5449,14 @@
           "amount": 17.99
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "USD 29.00",
-          "amount": 29
-        },
-        {
           "name": "Pollo Weekly Premium",
           "price": "USD 5.99",
           "amount": 5.99
+        },
+        {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "USD 29.00",
+          "amount": 29
         },
         {
           "name": "Pollo Lite - Monthly Plan",
@@ -5494,7 +5494,7 @@
           "amount": 829
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:12.891Z"
+      "fetchedAt": "2026-12-14T20:08:19.927Z"
     },
     "ml": {
       "currency": "USD",
@@ -5550,7 +5550,7 @@
           "amount": 89
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:14.747Z"
+      "fetchedAt": "2026-12-14T20:08:21.383Z"
     },
     "mm": {
       "currency": "USD",
@@ -5606,7 +5606,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:15.836Z"
+      "fetchedAt": "2026-12-14T20:08:23.058Z"
     },
     "mn": {
       "currency": "USD",
@@ -5617,14 +5617,14 @@
           "amount": 5.99
         },
         {
-          "name": "Pollo Weekly Premium",
-          "price": "USD 5.99",
-          "amount": 5.99
-        },
-        {
           "name": "Pollo Lite - Monthly Plan",
           "price": "USD 15.00",
           "amount": 15
+        },
+        {
+          "name": "Pollo Weekly Premium",
+          "price": "USD 5.99",
+          "amount": 5.99
         },
         {
           "name": "300 Pollo Credits",
@@ -5662,7 +5662,7 @@
           "amount": 829
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:17.643Z"
+      "fetchedAt": "2026-12-14T20:08:24.437Z"
     },
     "mo": {
       "currency": "USD",
@@ -5718,7 +5718,7 @@
           "amount": 173.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:18.942Z"
+      "fetchedAt": "2026-12-14T20:08:25.931Z"
     },
     "mr": {
       "currency": "USD",
@@ -5774,7 +5774,7 @@
           "amount": 119.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:20.424Z"
+      "fetchedAt": "2026-12-14T20:08:27.427Z"
     },
     "ms": {
       "currency": "USD",
@@ -5830,7 +5830,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:22.405Z"
+      "fetchedAt": "2026-12-14T20:08:28.897Z"
     },
     "mt": {
       "currency": "EUR",
@@ -5886,7 +5886,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:23.731Z"
+      "fetchedAt": "2026-12-14T20:08:30.521Z"
     },
     "mu": {
       "currency": "USD",
@@ -5942,7 +5942,7 @@
           "amount": 149.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:24.979Z"
+      "fetchedAt": "2026-12-14T20:08:31.906Z"
     },
     "mv": {
       "currency": "USD",
@@ -5998,7 +5998,7 @@
           "amount": 173.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:26.326Z"
+      "fetchedAt": "2026-12-14T20:08:33.435Z"
     },
     "mw": {
       "currency": "USD",
@@ -6054,7 +6054,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:28.225Z"
+      "fetchedAt": "2026-12-14T20:08:34.912Z"
     },
     "mx": {
       "currency": "MXN",
@@ -6095,14 +6095,14 @@
           "amount": 1499
         },
         {
-          "name": "Monthly Subscription Lite",
-          "price": "$399.00",
-          "amount": 399
-        },
-        {
           "name": "Pollo Weekly Premium",
           "price": "$129.00",
           "amount": 129
+        },
+        {
+          "name": "Monthly Subscription Lite",
+          "price": "$399.00",
+          "amount": 399
         },
         {
           "name": "Pollo Premium Anual",
@@ -6110,7 +6110,7 @@
           "amount": 1999
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:29.503Z"
+      "fetchedAt": "2026-12-14T20:08:36.473Z"
     },
     "my": {
       "currency": "MYR",
@@ -6136,14 +6136,14 @@
           "amount": 69.9
         },
         {
-          "name": "2000 Pollo Credits",
-          "price": "RM349.90",
-          "amount": 349.9
-        },
-        {
           "name": "800 Pollo Credits",
           "price": "RM179.90",
           "amount": 179.9
+        },
+        {
+          "name": "2000 Pollo Credits",
+          "price": "RM349.90",
+          "amount": 349.9
         },
         {
           "name": "Pollo Pro - Monthly Plan",
@@ -6166,7 +6166,7 @@
           "amount": 499.9
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:30.782Z"
+      "fetchedAt": "2026-12-14T20:08:37.924Z"
     },
     "mz": {
       "currency": "USD",
@@ -6175,6 +6175,11 @@
           "name": "Pollo Lite - Monthly Plan",
           "price": "USD 15.00",
           "amount": 15
+        },
+        {
+          "name": "300 Pollo Credits",
+          "price": "USD 17.99",
+          "amount": 17.99
         },
         {
           "name": "Pollo Weekly Premium",
@@ -6215,14 +6220,9 @@
           "name": "Pollo Pro - Annual Plan",
           "price": "USD 173.99",
           "amount": 173.99
-        },
-        {
-          "name": "Pollo Lite - Annual Plan",
-          "price": "USD 119.99",
-          "amount": 119.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:32.473Z"
+      "fetchedAt": "2026-12-14T20:08:39.437Z"
     },
     "na": {
       "currency": "USD",
@@ -6278,7 +6278,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:34.012Z"
+      "fetchedAt": "2026-12-14T20:08:41.054Z"
     },
     "ne": {
       "currency": "USD",
@@ -6334,7 +6334,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:35.530Z"
+      "fetchedAt": "2026-12-14T20:08:42.421Z"
     },
     "ng": {
       "currency": "NGN",
@@ -6343,6 +6343,11 @@
           "name": "Pollo Weekly Premium",
           "price": "₦ 9,900.00",
           "amount": 9900
+        },
+        {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "₦ 49,900.00",
+          "amount": 49900
         },
         {
           "name": "Pollo Lite - Monthly Plan",
@@ -6365,11 +6370,6 @@
           "amount": 29900
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "₦ 49,900.00",
-          "amount": 49900
-        },
-        {
           "name": "20000 Pollo Credits",
           "price": "₦ 799,900.00",
           "amount": 799900
@@ -6390,7 +6390,7 @@
           "amount": 1299000
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:36.778Z"
+      "fetchedAt": "2026-12-14T20:08:44.092Z"
     },
     "ni": {
       "currency": "USD",
@@ -6446,7 +6446,7 @@
           "amount": 119.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:38.605Z"
+      "fetchedAt": "2026-12-14T20:08:45.622Z"
     },
     "nl": {
       "currency": "EUR",
@@ -6467,14 +6467,14 @@
           "amount": 17
         },
         {
-          "name": "800 Pollo credits",
-          "price": "€ 39,99",
-          "amount": 39.99
-        },
-        {
           "name": "Pollo Pro - Monthly Plan",
           "price": "€ 35,00",
           "amount": 35
+        },
+        {
+          "name": "800 Pollo credits",
+          "price": "€ 39,99",
+          "amount": 39.99
         },
         {
           "name": "100 Pollo credits",
@@ -6502,7 +6502,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:39.836Z"
+      "fetchedAt": "2026-12-14T20:08:47.010Z"
     },
     "no": {
       "currency": "NOK",
@@ -6511,6 +6511,11 @@
           "name": "Pollo Weekly Premium",
           "price": "79,00 kr",
           "amount": 79
+        },
+        {
+          "name": "800 Pollo Credits",
+          "price": "499,00 kr",
+          "amount": 499
         },
         {
           "name": "Pollo Lite - Monthly Plan",
@@ -6523,11 +6528,6 @@
           "amount": 229
         },
         {
-          "name": "800 Pollo Credits",
-          "price": "499,00 kr",
-          "amount": 499
-        },
-        {
           "name": "Pollo Pro - Monthly Plan",
           "price": "349,00 kr",
           "amount": 349
@@ -6538,17 +6538,12 @@
           "amount": 89
         },
         {
-          "name": "2000 Pollo Credits",
-          "price": "999,00 kr",
-          "amount": 999
-        },
-        {
           "name": "Pollo Weekly Premium",
           "price": "79,00 kr",
           "amount": 79
         },
         {
-          "name": "Pollo Ultra - Monthly Plan",
+          "name": "2000 Pollo Credits",
           "price": "999,00 kr",
           "amount": 999
         },
@@ -6556,9 +6551,14 @@
           "name": "Monthly Subscription Lite",
           "price": "229,00 kr",
           "amount": 229
+        },
+        {
+          "name": "Pollo Annual Premium",
+          "price": "1.290,00 kr",
+          "amount": 1290
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:41.254Z"
+      "fetchedAt": "2026-12-14T20:08:48.409Z"
     },
     "np": {
       "currency": "USD",
@@ -6614,7 +6614,7 @@
           "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:42.858Z"
+      "fetchedAt": "2026-12-14T20:08:50.146Z"
     },
     "nr": {
       "currency": "USD",
@@ -6670,7 +6670,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:44.713Z"
+      "fetchedAt": "2026-12-14T20:08:51.450Z"
     },
     "nz": {
       "currency": "NZD",
@@ -6686,14 +6686,9 @@
           "amount": 12.99
         },
         {
-          "name": "300 Pollo Credits",
-          "price": "$29.99",
-          "amount": 29.99
-        },
-        {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "$29.00",
-          "amount": 29
+          "name": "2000 Pollo Credits",
+          "price": "$129.99",
+          "amount": 129.99
         },
         {
           "name": "Pollo Pro - Monthly Plan",
@@ -6701,9 +6696,14 @@
           "amount": 49
         },
         {
-          "name": "2000 Pollo Credits",
-          "price": "$129.99",
-          "amount": 129.99
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "$29.00",
+          "amount": 29
+        },
+        {
+          "name": "300 Pollo Credits",
+          "price": "$29.99",
+          "amount": 29.99
         },
         {
           "name": "Pollo Annual Premium",
@@ -6726,7 +6726,7 @@
           "amount": 899.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:46.097Z"
+      "fetchedAt": "2026-12-14T20:08:53.025Z"
     },
     "om": {
       "currency": "USD",
@@ -6782,7 +6782,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:47.652Z"
+      "fetchedAt": "2026-12-14T20:08:54.459Z"
     },
     "pa": {
       "currency": "USD",
@@ -6798,14 +6798,14 @@
           "amount": 6.99
         },
         {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "USD 15.00",
-          "amount": 15
-        },
-        {
           "name": "300 créditos Pollo",
           "price": "USD 17.99",
           "amount": 17.99
+        },
+        {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "USD 15.00",
+          "amount": 15
         },
         {
           "name": "800 créditos Pollo",
@@ -6838,7 +6838,7 @@
           "amount": 829
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:48.932Z"
+      "fetchedAt": "2026-12-14T20:08:56.231Z"
     },
     "pe": {
       "currency": "PEN",
@@ -6849,14 +6849,19 @@
           "amount": 24.9
         },
         {
-          "name": "300 créditos Pollo",
-          "price": "S/ 79.90",
-          "amount": 79.9
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "S/ 129.90",
+          "amount": 129.9
         },
         {
           "name": "Pollo Lite - Monthly Plan",
           "price": "S/ 69.90",
           "amount": 69.9
+        },
+        {
+          "name": "300 créditos Pollo",
+          "price": "S/ 79.90",
+          "amount": 79.9
         },
         {
           "name": "100 créditos Pollo",
@@ -6887,14 +6892,9 @@
           "name": "20000 Pollo Credits",
           "price": "S/ 1,999.90",
           "amount": 1999.9
-        },
-        {
-          "name": "10000 Pollo Credits",
-          "price": "S/ 1,299.90",
-          "amount": 1299.9
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:50.479Z"
+      "fetchedAt": "2026-12-14T20:08:57.499Z"
     },
     "pg": {
       "currency": "USD",
@@ -6950,7 +6950,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:51.798Z"
+      "fetchedAt": "2026-12-14T20:08:58.943Z"
     },
     "ph": {
       "currency": "PHP",
@@ -6976,11 +6976,6 @@
           "amount": 999
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "₱ 1,990.00",
-          "amount": 1990
-        },
-        {
           "name": "800 Pollo Credits",
           "price": "₱ 2,290.00",
           "amount": 2290
@@ -6996,6 +6991,11 @@
           "amount": 4990
         },
         {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "₱ 1,990.00",
+          "amount": 1990
+        },
+        {
           "name": "Monthly Subscription Lite",
           "price": "₱ 999.00",
           "amount": 999
@@ -7006,7 +7006,7 @@
           "amount": 399
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:53.520Z"
+      "fetchedAt": "2026-12-14T20:09:00.394Z"
     },
     "pk": {
       "currency": "PKR",
@@ -7062,7 +7062,7 @@
           "amount": 22900
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:54.918Z"
+      "fetchedAt": "2026-12-14T20:09:01.898Z"
     },
     "pl": {
       "currency": "PLN",
@@ -7071,6 +7071,11 @@
           "name": "Pollo Weekly Premium",
           "price": "29,99 zł",
           "amount": 29.99
+        },
+        {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "69,99 zł",
+          "amount": 69.99
         },
         {
           "name": "800 Pollo Credits",
@@ -7088,19 +7093,14 @@
           "amount": 29.99
         },
         {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "69,99 zł",
-          "amount": 69.99
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "129,99 zł",
+          "amount": 129.99
         },
         {
           "name": "2000 Pollo Credits",
           "price": "299,99 zł",
           "amount": 299.99
-        },
-        {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "129,99 zł",
-          "amount": 129.99
         },
         {
           "name": "Monthly Subscription Lite",
@@ -7118,7 +7118,7 @@
           "amount": 499.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:56.407Z"
+      "fetchedAt": "2026-12-14T20:09:03.428Z"
     },
     "pt": {
       "currency": "EUR",
@@ -7129,14 +7129,14 @@
           "amount": 17
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "35,00 €",
-          "amount": 35
-        },
-        {
           "name": "Pollo Semanal Premium",
           "price": "6,99 €",
           "amount": 6.99
+        },
+        {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "35,00 €",
+          "amount": 35
         },
         {
           "name": "300 créditos Pollo",
@@ -7144,19 +7144,19 @@
           "amount": 19.99
         },
         {
-          "name": "800 créditos Pollo",
-          "price": "39,99 €",
-          "amount": 39.99
-        },
-        {
           "name": "2000 créditos Pollo",
           "price": "79,99 €",
           "amount": 79.99
         },
         {
-          "name": "Pollo Pro - Annual Plan",
-          "price": "199,99 €",
-          "amount": 199.99
+          "name": "800 créditos Pollo",
+          "price": "39,99 €",
+          "amount": 39.99
+        },
+        {
+          "name": "Pollo Ultra - Monthly Plan",
+          "price": "99,00 €",
+          "amount": 99
         },
         {
           "name": "100 créditos Pollo",
@@ -7169,12 +7169,12 @@
           "amount": 6.99
         },
         {
-          "name": "Pollo Ultra - Monthly Plan",
-          "price": "99,00 €",
-          "amount": 99
+          "name": "Pollo Pro - Annual Plan",
+          "price": "199,99 €",
+          "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:57.971Z"
+      "fetchedAt": "2026-12-14T20:09:04.970Z"
     },
     "pw": {
       "currency": "USD",
@@ -7230,15 +7230,15 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-07T14:11:59.439Z"
+      "fetchedAt": "2026-12-14T20:09:06.432Z"
     },
     "py": {
       "currency": "USD",
       "items": [
         {
-          "name": "Pollo Semanal Premium",
-          "price": "USD 5.99",
-          "amount": 5.99
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "USD 29.00",
+          "amount": 29
         },
         {
           "name": "Pollo Lite - Monthly Plan",
@@ -7246,9 +7246,9 @@
           "amount": 15
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "USD 29.00",
-          "amount": 29
+          "name": "Pollo Semanal Premium",
+          "price": "USD 5.99",
+          "amount": 5.99
         },
         {
           "name": "300 créditos Pollo",
@@ -7286,7 +7286,7 @@
           "amount": 164.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:00.986Z"
+      "fetchedAt": "2026-12-14T20:09:07.942Z"
     },
     "qa": {
       "currency": "QAR",
@@ -7312,19 +7312,14 @@
           "amount": 69.99
         },
         {
-          "name": "800 Pollo Credits",
-          "price": "QAR 129.99",
-          "amount": 129.99
-        },
-        {
           "name": "2000 Pollo Credits",
           "price": "QAR 249.99",
           "amount": 249.99
         },
         {
-          "name": "Pollo Ultra - Monthly Plan",
-          "price": "QAR 299.99",
-          "amount": 299.99
+          "name": "800 Pollo Credits",
+          "price": "QAR 129.99",
+          "amount": 129.99
         },
         {
           "name": "100 Pollo credits",
@@ -7332,17 +7327,22 @@
           "amount": 24.99
         },
         {
+          "name": "Pollo Ultra - Monthly Plan",
+          "price": "QAR 299.99",
+          "amount": 299.99
+        },
+        {
+          "name": "Pollo Pro - Annual Plan",
+          "price": "QAR 599.99",
+          "amount": 599.99
+        },
+        {
           "name": "Pollo Weekly Premium",
           "price": "QAR 19.99",
           "amount": 19.99
-        },
-        {
-          "name": "Monthly Subscription Lite",
-          "price": "QAR 69.99",
-          "amount": 69.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:02.539Z"
+      "fetchedAt": "2026-12-14T20:09:09.497Z"
     },
     "ro": {
       "currency": "RON",
@@ -7363,14 +7363,14 @@
           "amount": 39.99
         },
         {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "79,99 lei",
-          "amount": 79.99
-        },
-        {
           "name": "2000 Pollo Credits",
           "price": "399,99 lei",
           "amount": 399.99
+        },
+        {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "79,99 lei",
+          "amount": 79.99
         },
         {
           "name": "Monthly Subscription Lite",
@@ -7398,11 +7398,16 @@
           "amount": 499.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:03.872Z"
+      "fetchedAt": "2026-12-14T20:09:10.973Z"
     },
     "rs": {
       "currency": "EUR",
       "items": [
+        {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "17,00 €",
+          "amount": 17
+        },
         {
           "name": "Pollo Weekly Premium",
           "price": "6,99 €",
@@ -7412,11 +7417,6 @@
           "name": "100 Pollo credits",
           "price": "7,99 €",
           "amount": 7.99
-        },
-        {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "17,00 €",
-          "amount": 17
         },
         {
           "name": "300 Pollo Credits",
@@ -7454,7 +7454,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:05.425Z"
+      "fetchedAt": "2026-12-14T20:09:12.414Z"
     },
     "ru": {
       "currency": "RUB",
@@ -7470,11 +7470,6 @@
           "amount": 599
         },
         {
-          "name": "300 кредитов Pollo",
-          "price": "1 490,00 ₽",
-          "amount": 1490
-        },
-        {
           "name": "Pollo Lite - Monthly Plan",
           "price": "1 290,00 ₽",
           "amount": 1290
@@ -7485,9 +7480,14 @@
           "amount": 2990
         },
         {
-          "name": "2000 кредитов Pollo",
-          "price": "5 990,00 ₽",
-          "amount": 5990
+          "name": "300 кредитов Pollo",
+          "price": "1 490,00 ₽",
+          "amount": 1490
+        },
+        {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "2 490,00 ₽",
+          "amount": 2490
         },
         {
           "name": "Pollo Weekly Premium",
@@ -7495,9 +7495,9 @@
           "amount": 499
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "2 490,00 ₽",
-          "amount": 2490
+          "name": "2000 кредитов Pollo",
+          "price": "5 990,00 ₽",
+          "amount": 5990
         },
         {
           "name": "Pollo Ежегодная Премиум",
@@ -7510,7 +7510,7 @@
           "amount": 1490
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:06.889Z"
+      "fetchedAt": "2026-12-14T20:09:13.917Z"
     },
     "rw": {
       "currency": "USD",
@@ -7566,7 +7566,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:08.410Z"
+      "fetchedAt": "2026-12-14T20:09:15.427Z"
     },
     "sa": {
       "currency": "SAR",
@@ -7592,19 +7592,24 @@
           "amount": 79.99
         },
         {
-          "name": "100 Pollo credits",
-          "price": "SAR 29.99",
-          "amount": 29.99
-        },
-        {
           "name": "2000 Pollo Credits",
           "price": "SAR 299.99",
           "amount": 299.99
         },
         {
+          "name": "100 Pollo credits",
+          "price": "SAR 29.99",
+          "amount": 29.99
+        },
+        {
           "name": "800 Pollo Credits",
           "price": "SAR 149.99",
           "amount": 149.99
+        },
+        {
+          "name": "5000 Pollo Credits",
+          "price": "SAR 699.99",
+          "amount": 699.99
         },
         {
           "name": "Pollo Weekly Premium",
@@ -7615,14 +7620,9 @@
           "name": "Pollo Ultra - Monthly Plan",
           "price": "SAR 399.99",
           "amount": 399.99
-        },
-        {
-          "name": "5000 Pollo Credits",
-          "price": "SAR 699.99",
-          "amount": 699.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:09.870Z"
+      "fetchedAt": "2026-12-14T20:09:16.923Z"
     },
     "sb": {
       "currency": "USD",
@@ -7678,7 +7678,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:11.375Z"
+      "fetchedAt": "2026-12-14T20:09:18.422Z"
     },
     "sc": {
       "currency": "USD",
@@ -7734,7 +7734,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:12.861Z"
+      "fetchedAt": "2026-12-14T20:09:19.936Z"
     },
     "se": {
       "currency": "SEK",
@@ -7770,14 +7770,14 @@
           "amount": 399
         },
         {
-          "name": "2000 Pollo credits",
-          "price": "999,00 kr",
-          "amount": 999
-        },
-        {
           "name": "Pollo Weekly Premium",
           "price": "79,00 kr",
           "amount": 79
+        },
+        {
+          "name": "2000 Pollo credits",
+          "price": "999,00 kr",
+          "amount": 999
         },
         {
           "name": "Monthly Subscription Pro",
@@ -7790,7 +7790,7 @@
           "amount": 229
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:14.331Z"
+      "fetchedAt": "2026-12-14T20:09:21.396Z"
     },
     "sg": {
       "currency": "SGD",
@@ -7811,19 +7811,14 @@
           "amount": 9.98
         },
         {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "S$ 19.98",
-          "amount": 19.98
-        },
-        {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "S$ 39.98",
-          "amount": 39.98
-        },
-        {
           "name": "800 Pollo Credits",
           "price": "S$ 49.98",
           "amount": 49.98
+        },
+        {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "S$ 19.98",
+          "amount": 19.98
         },
         {
           "name": "Pollo Weekly Premium",
@@ -7836,6 +7831,11 @@
           "amount": 99.98
         },
         {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "S$ 39.98",
+          "amount": 39.98
+        },
+        {
           "name": "Monthly Subscription Pro",
           "price": "S$ 49.98",
           "amount": 49.98
@@ -7846,7 +7846,7 @@
           "amount": 24.98
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:16.066Z"
+      "fetchedAt": "2026-12-14T20:09:22.977Z"
     },
     "si": {
       "currency": "EUR",
@@ -7902,16 +7902,11 @@
           "amount": 35
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:17.446Z"
+      "fetchedAt": "2026-12-14T20:09:24.431Z"
     },
     "sk": {
       "currency": "EUR",
       "items": [
-        {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "17,00 €",
-          "amount": 17
-        },
         {
           "name": "Pollo Weekly Premium",
           "price": "6,99 €",
@@ -7921,6 +7916,11 @@
           "name": "100 Pollo credits",
           "price": "7,99 €",
           "amount": 7.99
+        },
+        {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "17,00 €",
+          "amount": 17
         },
         {
           "name": "300 Pollo Credits",
@@ -7958,7 +7958,7 @@
           "amount": 349.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:18.910Z"
+      "fetchedAt": "2026-12-14T20:09:25.877Z"
     },
     "sl": {
       "currency": "USD",
@@ -8014,7 +8014,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:20.378Z"
+      "fetchedAt": "2026-12-14T20:09:27.477Z"
     },
     "sn": {
       "currency": "USD",
@@ -8070,7 +8070,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:22.036Z"
+      "fetchedAt": "2026-12-14T20:09:28.951Z"
     },
     "sr": {
       "currency": "USD",
@@ -8126,7 +8126,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:23.561Z"
+      "fetchedAt": "2026-12-14T20:09:30.406Z"
     },
     "st": {
       "currency": "USD",
@@ -8182,7 +8182,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:25.018Z"
+      "fetchedAt": "2026-12-14T20:09:31.891Z"
     },
     "sv": {
       "currency": "USD",
@@ -8191,11 +8191,6 @@
           "name": "Pollo Semanal Premium",
           "price": "USD 5.99",
           "amount": 5.99
-        },
-        {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "USD 15.00",
-          "amount": 15
         },
         {
           "name": "Pollo Pro - Monthly Plan",
@@ -8211,6 +8206,11 @@
           "name": "300 créditos Pollo",
           "price": "USD 17.99",
           "amount": 17.99
+        },
+        {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "USD 15.00",
+          "amount": 15
         },
         {
           "name": "20000 Pollo Credits",
@@ -8238,7 +8238,7 @@
           "amount": 89
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:26.512Z"
+      "fetchedAt": "2026-12-14T20:09:33.393Z"
     },
     "sz": {
       "currency": "USD",
@@ -8294,7 +8294,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:28.092Z"
+      "fetchedAt": "2026-12-14T20:09:34.892Z"
     },
     "tc": {
       "currency": "USD",
@@ -8350,7 +8350,7 @@
           "amount": 119.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:29.415Z"
+      "fetchedAt": "2026-12-14T20:09:36.427Z"
     },
     "td": {
       "currency": "USD",
@@ -8406,7 +8406,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:30.808Z"
+      "fetchedAt": "2026-12-14T20:09:37.881Z"
     },
     "th": {
       "currency": "THB",
@@ -8417,29 +8417,9 @@
           "amount": 199
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "฿999.00",
-          "amount": 999
-        },
-        {
           "name": "300 Pollo Credits",
           "price": "฿699.00",
           "amount": 699
-        },
-        {
-          "name": "2000 Pollo Credits",
-          "price": "฿2,490.00",
-          "amount": 2490
-        },
-        {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "฿499.00",
-          "amount": 499
-        },
-        {
-          "name": "100 Pollo credits",
-          "price": "฿249.00",
-          "amount": 249
         },
         {
           "name": "800 Pollo Credits",
@@ -8447,9 +8427,24 @@
           "amount": 1290
         },
         {
-          "name": "Pollo Annual Premium",
-          "price": "฿3,990.00",
-          "amount": 3990
+          "name": "2000 Pollo Credits",
+          "price": "฿2,490.00",
+          "amount": 2490
+        },
+        {
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "฿999.00",
+          "amount": 999
+        },
+        {
+          "name": "100 Pollo credits",
+          "price": "฿249.00",
+          "amount": 249
+        },
+        {
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "฿499.00",
+          "amount": 499
         },
         {
           "name": "Monthly Subscription Lite",
@@ -8457,12 +8452,17 @@
           "amount": 699
         },
         {
+          "name": "Pollo Annual Premium",
+          "price": "฿3,990.00",
+          "amount": 3990
+        },
+        {
           "name": "Pollo Weekly Premium",
           "price": "฿199.00",
           "amount": 199
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:32.561Z"
+      "fetchedAt": "2026-12-14T20:09:39.422Z"
     },
     "tj": {
       "currency": "USD",
@@ -8518,7 +8518,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:33.831Z"
+      "fetchedAt": "2026-12-14T20:09:40.906Z"
     },
     "tm": {
       "currency": "USD",
@@ -8574,7 +8574,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:35.575Z"
+      "fetchedAt": "2026-12-14T20:09:42.442Z"
     },
     "tn": {
       "currency": "USD",
@@ -8630,7 +8630,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:36.921Z"
+      "fetchedAt": "2026-12-14T20:09:43.923Z"
     },
     "to": {
       "currency": "USD",
@@ -8686,7 +8686,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:38.339Z"
+      "fetchedAt": "2026-12-14T20:09:45.597Z"
     },
     "tr": {
       "currency": "TRY",
@@ -8717,14 +8717,14 @@
           "amount": 2299.99
         },
         {
-          "name": "100 Pollo credits",
-          "price": "₺399,99",
-          "amount": 399.99
-        },
-        {
           "name": "2000 Pollo Credits",
           "price": "₺4.999,99",
           "amount": 4999.99
+        },
+        {
+          "name": "100 Pollo credits",
+          "price": "₺399,99",
+          "amount": 399.99
         },
         {
           "name": "Pollo Ultra - Monthly Plan",
@@ -8732,17 +8732,17 @@
           "amount": 4999.99
         },
         {
-          "name": "Pollo Pro - Annual Plan",
-          "price": "₺9.999,99",
-          "amount": 9999.99
+          "name": "Pollo Weekly Premium",
+          "price": "₺249,99",
+          "amount": 249.99
         },
         {
-          "name": "Pollo Lite - Annual Plan",
-          "price": "₺5.999,99",
-          "amount": 5999.99
+          "name": "Monthly Subscription Lite",
+          "price": "₺799,99",
+          "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:39.831Z"
+      "fetchedAt": "2026-12-14T20:09:46.898Z"
     },
     "tt": {
       "currency": "USD",
@@ -8798,7 +8798,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:41.374Z"
+      "fetchedAt": "2026-12-14T20:09:48.400Z"
     },
     "tw": {
       "currency": "TWD",
@@ -8814,19 +8814,14 @@
           "amount": 2290
         },
         {
-          "name": "Pollo Pro - Monthly Plan",
-          "price": "$990.00",
-          "amount": 990
-        },
-        {
           "name": "300 Pollo 積分",
           "price": "$590.00",
           "amount": 590
         },
         {
-          "name": "100 Pollo 積分",
-          "price": "$220.00",
-          "amount": 220
+          "name": "Pollo Pro - Monthly Plan",
+          "price": "$990.00",
+          "amount": 990
         },
         {
           "name": "Pollo Lite - Monthly Plan",
@@ -8834,27 +8829,32 @@
           "amount": 490
         },
         {
+          "name": "100 Pollo 積分",
+          "price": "$220.00",
+          "amount": 220
+        },
+        {
           "name": "800 Pollo 積分",
           "price": "$1,190.00",
           "amount": 1190
         },
         {
-          "name": "5000 Pollo Credits",
-          "price": "$4,990.00",
-          "amount": 4990
+          "name": "Pollo 年度高級版",
+          "price": "$2,990.00",
+          "amount": 2990
+        },
+        {
+          "name": "Monthly Subscription Lite",
+          "price": "$590.00",
+          "amount": 590
         },
         {
           "name": "Pollo Ultra - Monthly Plan",
           "price": "$2,990.00",
           "amount": 2990
-        },
-        {
-          "name": "Pollo 年度高級版",
-          "price": "$2,990.00",
-          "amount": 2990
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:42.953Z"
+      "fetchedAt": "2026-12-14T20:09:49.960Z"
     },
     "tz": {
       "currency": "TZS",
@@ -8910,7 +8910,7 @@
           "amount": 39900
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:44.517Z"
+      "fetchedAt": "2026-12-14T20:09:51.416Z"
     },
     "ua": {
       "currency": "USD",
@@ -8921,9 +8921,9 @@
           "amount": 19.99
         },
         {
-          "name": "800 Pollo Credits",
-          "price": "39,99 USD",
-          "amount": 39.99
+          "name": "Pollo Lite - Monthly Plan",
+          "price": "19,00 USD",
+          "amount": 19
         },
         {
           "name": "Pollo Weekly Premium",
@@ -8936,14 +8936,19 @@
           "amount": 7.99
         },
         {
+          "name": "Pollo Ultra - Monthly Plan",
+          "price": "99,00 USD",
+          "amount": 99
+        },
+        {
+          "name": "800 Pollo Credits",
+          "price": "39,99 USD",
+          "amount": 39.99
+        },
+        {
           "name": "Pollo Pro - Monthly Plan",
           "price": "35,00 USD",
           "amount": 35
-        },
-        {
-          "name": "Pollo Lite - Monthly Plan",
-          "price": "19,00 USD",
-          "amount": 19
         },
         {
           "name": "20000 Pollo Credits",
@@ -8959,14 +8964,9 @@
           "name": "5000 Pollo Credits",
           "price": "199,99 USD",
           "amount": 199.99
-        },
-        {
-          "name": "Pollo Ultra - Annual Plan",
-          "price": "999,00 USD",
-          "amount": 999
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:45.875Z"
+      "fetchedAt": "2026-12-14T20:09:53.270Z"
     },
     "ug": {
       "currency": "USD",
@@ -9022,7 +9022,7 @@
           "amount": 149.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:47.273Z"
+      "fetchedAt": "2026-12-14T20:09:54.430Z"
     },
     "us": {
       "currency": "USD",
@@ -9078,7 +9078,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:18:01.795Z"
+      "fetchedAt": "2026-12-14T20:09:55.994Z"
     },
     "uy": {
       "currency": "USD",
@@ -9097,6 +9097,11 @@
           "name": "100 Pollo credits",
           "price": "USD 6.99",
           "amount": 6.99
+        },
+        {
+          "name": "800 Pollo Credits",
+          "price": "USD 35.99",
+          "amount": 35.99
         },
         {
           "name": "300 Pollo Credits",
@@ -9124,17 +9129,12 @@
           "amount": 29
         },
         {
-          "name": "800 Pollo Credits",
-          "price": "USD 35.99",
-          "amount": 35.99
-        },
-        {
           "name": "5000 Pollo Credits",
           "price": "USD 164.99",
           "amount": 164.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:50.444Z"
+      "fetchedAt": "2026-12-14T20:09:57.472Z"
     },
     "uz": {
       "currency": "USD",
@@ -9145,6 +9145,11 @@
           "amount": 17
         },
         {
+          "name": "Pollo Weekly Premium",
+          "price": "USD 6.99",
+          "amount": 6.99
+        },
+        {
           "name": "300 Pollo Credits",
           "price": "USD 19.99",
           "amount": 19.99
@@ -9153,11 +9158,6 @@
           "name": "Pollo Pro - Monthly Plan",
           "price": "USD 29.00",
           "amount": 29
-        },
-        {
-          "name": "Pollo Weekly Premium",
-          "price": "USD 6.99",
-          "amount": 6.99
         },
         {
           "name": "100 Pollo credits",
@@ -9190,7 +9190,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:51.792Z"
+      "fetchedAt": "2026-12-14T20:09:58.978Z"
     },
     "vc": {
       "currency": "USD",
@@ -9246,7 +9246,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:53.807Z"
+      "fetchedAt": "2026-12-14T20:10:00.432Z"
     },
     "ve": {
       "currency": "USD",
@@ -9302,7 +9302,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:55.087Z"
+      "fetchedAt": "2026-12-14T20:10:01.920Z"
     },
     "vg": {
       "currency": "USD",
@@ -9358,7 +9358,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:56.696Z"
+      "fetchedAt": "2026-12-14T20:10:03.420Z"
     },
     "vn": {
       "currency": "VND",
@@ -9414,7 +9414,7 @@
           "amount": 9999000
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:58.301Z"
+      "fetchedAt": "2026-12-14T20:10:04.908Z"
     },
     "vu": {
       "currency": "USD",
@@ -9470,20 +9470,20 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:12:59.709Z"
+      "fetchedAt": "2026-12-14T20:10:06.505Z"
     },
     "xk": {
       "currency": "EUR",
       "items": [
         {
-          "name": "Pollo Weekly Premium",
-          "price": "6,99 €",
-          "amount": 6.99
-        },
-        {
           "name": "Pollo Lite - Monthly Plan",
           "price": "17,00 €",
           "amount": 17
+        },
+        {
+          "name": "Pollo Weekly Premium",
+          "price": "6,99 €",
+          "amount": 6.99
         },
         {
           "name": "Pollo Pro - Monthly Plan",
@@ -9526,20 +9526,20 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:13:00.940Z"
+      "fetchedAt": "2026-12-14T20:10:07.936Z"
     },
     "ye": {
       "currency": "USD",
       "items": [
         {
-          "name": "Pollo Weekly Premium",
-          "price": "$5.99",
-          "amount": 5.99
-        },
-        {
           "name": "Pollo Pro - Monthly Plan",
           "price": "$29.00",
           "amount": 29
+        },
+        {
+          "name": "Pollo Weekly Premium",
+          "price": "$5.99",
+          "amount": 5.99
         },
         {
           "name": "20000 Pollo Credits",
@@ -9582,7 +9582,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-07T14:13:02.349Z"
+      "fetchedAt": "2026-12-14T20:10:09.489Z"
     },
     "za": {
       "currency": "ZAR",
@@ -9598,6 +9598,11 @@
           "amount": 399.99
         },
         {
+          "name": "800 Pollo Credits",
+          "price": "R699.99",
+          "amount": 699.99
+        },
+        {
           "name": "100 Pollo credits",
           "price": "R149.99",
           "amount": 149.99
@@ -9606,11 +9611,6 @@
           "name": "Pollo Lite - Monthly Plan",
           "price": "R299.99",
           "amount": 299.99
-        },
-        {
-          "name": "800 Pollo Credits",
-          "price": "R699.99",
-          "amount": 699.99
         },
         {
           "name": "2000 Pollo Credits",
@@ -9638,7 +9638,7 @@
           "amount": 9999.99
         }
       ],
-      "fetchedAt": "2026-12-07T14:13:04.032Z"
+      "fetchedAt": "2026-12-14T20:10:10.898Z"
     },
     "zm": {
       "currency": "USD",
@@ -9694,7 +9694,7 @@
           "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-07T14:13:05.351Z"
+      "fetchedAt": "2026-12-14T20:10:12.451Z"
     },
     "zw": {
       "currency": "USD",
@@ -9750,7 +9750,7 @@
           "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-07T14:13:06.894Z"
+      "fetchedAt": "2026-12-14T20:10:13.921Z"
     }
   }
 }
