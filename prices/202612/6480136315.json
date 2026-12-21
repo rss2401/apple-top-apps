@@ -1,8 +1,8 @@
 {
   "id": "6480136315",
-  "name": "Suno - AI Songs & Music",
+  "name": "Music & Song Creator: Suno",
   "month": "202612",
-  "fetchedAt": "2026-12-21T09:27:32.460Z",
+  "fetchedAt": "2026-12-21T10:22:37.464Z",
   "storefronts": {
     "ae": {
       "currency": "AED",
@@ -23,14 +23,14 @@
           "amount": 399.99
         },
         {
+          "name": "1 Download Credit",
+          "price": "AED 12.99",
+          "amount": 12.99
+        },
+        {
           "name": "500 Credits",
           "price": "AED 14.99",
           "amount": 14.99
-        },
-        {
-          "name": "1000 Credits",
-          "price": "AED 29.99",
-          "amount": 29.99
         },
         {
           "name": "1 Download Credit",
@@ -38,14 +38,9 @@
           "amount": 19.99
         },
         {
-          "name": "1 Download Credit",
-          "price": "AED 12.99",
-          "amount": 12.99
-        },
-        {
-          "name": "5500 Visual Credits",
-          "price": "AED 149.99",
-          "amount": 149.99
+          "name": "1000 Credits",
+          "price": "AED 29.99",
+          "amount": 29.99
         },
         {
           "name": "Premier Plan",
@@ -53,12 +48,17 @@
           "amount": 999.99
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "AED 79.99",
-          "amount": 79.99
+          "name": "5500 Visual Credits",
+          "price": "AED 149.99",
+          "amount": 149.99
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "AED 34.99",
+          "amount": 34.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:26.736Z"
+      "fetchedAt": "2026-12-21T10:17:13.866Z"
     },
     "af": {
       "available": false,
@@ -68,14 +68,19 @@
       "currency": "USD",
       "items": [
         {
+          "name": "Pro Plan",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
           "name": "Premier Plan",
           "price": "USD 30.00",
           "amount": 30
         },
         {
-          "name": "Pro Plan",
-          "price": "USD 10.00",
-          "amount": 10
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
         },
         {
           "name": "Pro Plan",
@@ -111,14 +116,9 @@
           "name": "5500 Visual Credits",
           "price": "USD 39.99",
           "amount": 39.99
-        },
-        {
-          "name": "83000 Visual Credits",
-          "price": "USD 499.99",
-          "amount": 499.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:27.947Z"
+      "fetchedAt": "2026-12-21T10:17:15.322Z"
     },
     "ai": {
       "currency": "USD",
@@ -174,7 +174,7 @@
           "amount": 29.9
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:29.632Z"
+      "fetchedAt": "2026-12-21T10:17:16.926Z"
     },
     "al": {
       "currency": "USD",
@@ -185,24 +185,14 @@
           "amount": 12
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
-          "name": "500 Credits",
-          "price": "USD 5.00",
-          "amount": 5
-        },
-        {
           "name": "Pro Plan",
           "price": "USD 119.00",
           "amount": 119
         },
         {
-          "name": "1000 Credits",
-          "price": "USD 9.00",
-          "amount": 9
+          "name": "Premier Plan",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "1 Download Credit",
@@ -210,9 +200,19 @@
           "amount": 5.99
         },
         {
-          "name": "3 Download Credits",
-          "price": "USD 9.95",
-          "amount": 9.95
+          "name": "500 Credits",
+          "price": "USD 5.00",
+          "amount": 5
+        },
+        {
+          "name": "1000 Credits",
+          "price": "USD 9.00",
+          "amount": 9
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "USD 22.99",
+          "amount": 22.99
         },
         {
           "name": "4000 Credits",
@@ -220,17 +220,17 @@
           "amount": 40
         },
         {
-          "name": "10 Download Credits",
-          "price": "USD 34.90",
-          "amount": 34.9
-        },
-        {
           "name": "Premier Plan",
           "price": "USD 349.00",
           "amount": 349
+        },
+        {
+          "name": "10 Download Credits",
+          "price": "USD 34.90",
+          "amount": 34.9
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:31.101Z"
+      "fetchedAt": "2026-12-21T10:17:18.353Z"
     },
     "am": {
       "currency": "USD",
@@ -246,14 +246,19 @@
           "amount": 40
         },
         {
-          "name": "1000 Credits",
-          "price": "USD 9.00",
-          "amount": 9
-        },
-        {
           "name": "Pro Plan",
           "price": "USD 119.00",
           "amount": 119
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "USD 22.99",
+          "amount": 22.99
+        },
+        {
+          "name": "1000 Credits",
+          "price": "USD 9.00",
+          "amount": 9
         },
         {
           "name": "1 Download Credit",
@@ -261,32 +266,27 @@
           "amount": 5.99
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 3.99",
-          "amount": 3.99
-        },
-        {
           "name": "500 Credits",
           "price": "USD 5.00",
           "amount": 5
         },
         {
-          "name": "2000 Credits",
-          "price": "USD 19.00",
-          "amount": 19
-        },
-        {
-          "name": "10 Download Credits",
-          "price": "USD 34.90",
-          "amount": 34.9
+          "name": "1 Download Credit",
+          "price": "USD 3.99",
+          "amount": 3.99
         },
         {
           "name": "Premier Plan",
           "price": "USD 349.00",
           "amount": 349
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "USD 9.95",
+          "amount": 9.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:32.695Z"
+      "fetchedAt": "2026-12-21T10:17:19.833Z"
     },
     "ao": {
       "currency": "USD",
@@ -302,19 +302,29 @@
           "amount": 30
         },
         {
+          "name": "1000 Credits",
+          "price": "USD 8.00",
+          "amount": 8
+        },
+        {
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
         },
         {
+          "name": "3 Download Credits",
+          "price": "USD 8.95",
+          "amount": 8.95
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 2.99",
+          "amount": 2.99
+        },
+        {
           "name": "500 Credits",
           "price": "USD 4.00",
           "amount": 4
-        },
-        {
-          "name": "1000 Credits",
-          "price": "USD 8.00",
-          "amount": 8
         },
         {
           "name": "1 Download Credit",
@@ -330,19 +340,9 @@
           "name": "4000 Credits",
           "price": "USD 30.00",
           "amount": 30
-        },
-        {
-          "name": "55000 Visual Credits",
-          "price": "USD 349.99",
-          "amount": 349.99
-        },
-        {
-          "name": "40000 Visual Credits",
-          "price": "USD 249.99",
-          "amount": 249.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:34.139Z"
+      "fetchedAt": "2026-12-21T10:17:21.319Z"
     },
     "ar": {
       "currency": "USD",
@@ -353,14 +353,14 @@
           "amount": 10
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 30.00",
-          "amount": 30
-        },
-        {
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
+        },
+        {
+          "name": "Premier Plan",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "1 Download Credit",
@@ -388,17 +388,17 @@
           "amount": 2.99
         },
         {
-          "name": "3 Download Credits",
-          "price": "USD 8.95",
-          "amount": 8.95
+          "name": "5500 Visual Credits",
+          "price": "USD 39.99",
+          "amount": 39.99
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "USD 19.99",
-          "amount": 19.99
+          "name": "5 Download Credits",
+          "price": "USD 14.95",
+          "amount": 14.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:35.600Z"
+      "fetchedAt": "2026-12-21T10:17:23.008Z"
     },
     "at": {
       "currency": "EUR",
@@ -450,11 +450,11 @@
         },
         {
           "name": "3 Download Credits",
-          "price": "17,95 €",
-          "amount": 17.95
+          "price": "9,95 €",
+          "amount": 9.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:37.120Z"
+      "fetchedAt": "2026-12-21T10:17:24.325Z"
     },
     "au": {
       "currency": "AUD",
@@ -476,13 +476,13 @@
         },
         {
           "name": "1 Download Credit",
-          "price": "$4.99",
-          "amount": 4.99
-        },
-        {
-          "name": "1 Download Credit",
           "price": "$7.99",
           "amount": 7.99
+        },
+        {
+          "name": "500 Credits",
+          "price": "$6.00",
+          "amount": 6
         },
         {
           "name": "1000 Credits",
@@ -490,9 +490,9 @@
           "amount": 12
         },
         {
-          "name": "500 Credits",
-          "price": "$6.00",
-          "amount": 6
+          "name": "1 Download Credit",
+          "price": "$4.99",
+          "amount": 4.99
         },
         {
           "name": "2500 Visual Credits",
@@ -505,12 +505,12 @@
           "amount": 59.99
         },
         {
-          "name": "Premier Plan",
-          "price": "$499.00",
-          "amount": 499
+          "name": "3 Download Credits",
+          "price": "$14.95",
+          "amount": 14.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:38.593Z"
+      "fetchedAt": "2026-12-21T10:17:25.859Z"
     },
     "az": {
       "currency": "USD",
@@ -531,16 +531,6 @@
           "amount": 9
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 5.99",
-          "amount": 5.99
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 3.99",
-          "amount": 3.99
-        },
-        {
           "name": "500 Credits",
           "price": "USD 5.00",
           "amount": 5
@@ -551,22 +541,32 @@
           "amount": 119
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "USD 22.99",
-          "amount": 22.99
+          "name": "1 Download Credit",
+          "price": "USD 3.99",
+          "amount": 3.99
         },
         {
-          "name": "5500 Visual Credits",
-          "price": "USD 49.99",
-          "amount": 49.99
+          "name": "1 Download Credit",
+          "price": "USD 5.99",
+          "amount": 5.99
         },
         {
           "name": "2000 Credits",
           "price": "USD 19.00",
           "amount": 19
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "USD 22.99",
+          "amount": 22.99
+        },
+        {
+          "name": "Premier Plan",
+          "price": "USD 349.00",
+          "amount": 349
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:40.120Z"
+      "fetchedAt": "2026-12-21T10:17:27.348Z"
     },
     "ba": {
       "currency": "EUR",
@@ -580,6 +580,21 @@
           "name": "Premier Plan",
           "price": "35,00 €",
           "amount": 35
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "5,99 €",
+          "amount": 5.99
+        },
+        {
+          "name": "1000 Credits",
+          "price": "9,00 €",
+          "amount": 9
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "2,99 €",
+          "amount": 2.99
         },
         {
           "name": "Pro Plan",
@@ -597,32 +612,17 @@
           "amount": 299
         },
         {
-          "name": "1000 Credits",
-          "price": "9,00 €",
-          "amount": 9
-        },
-        {
-          "name": "2500 Visual Credits",
-          "price": "22,99 €",
-          "amount": 22.99
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "2,99 €",
-          "amount": 2.99
-        },
-        {
           "name": "2000 Credits",
           "price": "18,00 €",
           "amount": 18
         },
         {
-          "name": "1 Download Credit",
-          "price": "5,99 €",
-          "amount": 5.99
+          "name": "2500 Visual Credits",
+          "price": "22,99 €",
+          "amount": 22.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:41.627Z"
+      "fetchedAt": "2026-12-21T10:17:28.864Z"
     },
     "bb": {
       "currency": "USD",
@@ -633,9 +633,9 @@
           "amount": 12
         },
         {
-          "name": "500 Credits",
-          "price": "USD 5.00",
-          "amount": 5
+          "name": "1000 Credits",
+          "price": "USD 9.00",
+          "amount": 9
         },
         {
           "name": "Pro Plan",
@@ -648,9 +648,9 @@
           "amount": 40
         },
         {
-          "name": "1000 Credits",
-          "price": "USD 9.00",
-          "amount": 9
+          "name": "500 Credits",
+          "price": "USD 5.00",
+          "amount": 5
         },
         {
           "name": "2000 Credits",
@@ -678,7 +678,7 @@
           "amount": 149.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:43.108Z"
+      "fetchedAt": "2026-12-21T10:17:30.435Z"
     },
     "be": {
       "currency": "EUR",
@@ -704,6 +704,11 @@
           "amount": 5.99
         },
         {
+          "name": "1 Download Credit",
+          "price": "2,99 €",
+          "amount": 2.99
+        },
+        {
           "name": "500 Credits",
           "price": "5,00 €",
           "amount": 5
@@ -712,11 +717,6 @@
           "name": "1000 Credits",
           "price": "9,00 €",
           "amount": 9
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "2,99 €",
-          "amount": 2.99
         },
         {
           "name": "2500 Visual Credits",
@@ -729,12 +729,12 @@
           "amount": 299
         },
         {
-          "name": "3 Download Credits",
-          "price": "9,95 €",
-          "amount": 9.95
+          "name": "5500 Visual Credits",
+          "price": "44,99 €",
+          "amount": 44.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:44.599Z"
+      "fetchedAt": "2026-12-21T10:17:31.868Z"
     },
     "bf": {
       "currency": "USD",
@@ -755,11 +755,6 @@
           "amount": 96
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "USD 19.99",
-          "amount": 19.99
-        },
-        {
           "name": "1000 Credits",
           "price": "USD 8.00",
           "amount": 8
@@ -773,6 +768,11 @@
           "name": "1 Download Credit",
           "price": "USD 4.99",
           "amount": 4.99
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "USD 19.99",
+          "amount": 19.99
         },
         {
           "name": "3 Download Credits",
@@ -790,7 +790,7 @@
           "amount": 30
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:46.137Z"
+      "fetchedAt": "2026-12-21T10:17:33.327Z"
     },
     "bg": {
       "currency": "EUR",
@@ -811,19 +811,9 @@
           "amount": 5.99
         },
         {
-          "name": "500 Credits",
-          "price": "4,00 €",
-          "amount": 4
-        },
-        {
           "name": "Pro Plan",
           "price": "99,00 €",
           "amount": 99
-        },
-        {
-          "name": "1000 Credits",
-          "price": "9,00 €",
-          "amount": 9
         },
         {
           "name": "1 Download Credit",
@@ -831,9 +821,19 @@
           "amount": 2.99
         },
         {
-          "name": "5500 Visual Credits",
-          "price": "44,99 €",
-          "amount": 44.99
+          "name": "500 Credits",
+          "price": "4,00 €",
+          "amount": 4
+        },
+        {
+          "name": "1000 Credits",
+          "price": "9,00 €",
+          "amount": 9
+        },
+        {
+          "name": "Premier Plan",
+          "price": "299,00 €",
+          "amount": 299
         },
         {
           "name": "2000 Credits",
@@ -841,12 +841,12 @@
           "amount": 19
         },
         {
-          "name": "3 Download Credits",
-          "price": "17,95 €",
-          "amount": 17.95
+          "name": "4000 Credits",
+          "price": "35,00 €",
+          "amount": 35
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:47.600Z"
+      "fetchedAt": "2026-12-21T10:17:34.926Z"
     },
     "bh": {
       "currency": "USD",
@@ -872,19 +872,14 @@
           "amount": 2.99
         },
         {
-          "name": "500 Credits",
-          "price": "$4.00",
-          "amount": 4
-        },
-        {
-          "name": "1000 Credits",
-          "price": "$9.00",
-          "amount": 9
-        },
-        {
           "name": "1 Download Credit",
           "price": "$4.99",
           "amount": 4.99
+        },
+        {
+          "name": "500 Credits",
+          "price": "$4.00",
+          "amount": 4
         },
         {
           "name": "Premier Plan",
@@ -892,17 +887,22 @@
           "amount": 299
         },
         {
+          "name": "1000 Credits",
+          "price": "$9.00",
+          "amount": 9
+        },
+        {
+          "name": "5 Download Credits",
+          "price": "$14.95",
+          "amount": 14.95
+        },
+        {
           "name": "2500 Visual Credits",
           "price": "$19.99",
           "amount": 19.99
-        },
-        {
-          "name": "10 Download Credits",
-          "price": "$29.90",
-          "amount": 29.9
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:49.130Z"
+      "fetchedAt": "2026-12-21T10:17:36.429Z"
     },
     "bj": {
       "currency": "USD",
@@ -918,11 +918,6 @@
           "amount": 5.99
         },
         {
-          "name": "500 Credits",
-          "price": "USD 5.00",
-          "amount": 5
-        },
-        {
           "name": "1000 Credits",
           "price": "USD 9.00",
           "amount": 9
@@ -931,6 +926,11 @@
           "name": "Premier Plan",
           "price": "USD 40.00",
           "amount": 40
+        },
+        {
+          "name": "500 Credits",
+          "price": "USD 5.00",
+          "amount": 5
         },
         {
           "name": "Pro Plan",
@@ -958,7 +958,7 @@
           "amount": 149.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:50.621Z"
+      "fetchedAt": "2026-12-21T10:17:38.142Z"
     },
     "bm": {
       "currency": "USD",
@@ -1014,7 +1014,7 @@
           "amount": 134.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:52.094Z"
+      "fetchedAt": "2026-12-21T10:17:39.323Z"
     },
     "bn": {
       "currency": "USD",
@@ -1030,19 +1030,14 @@
           "amount": 96
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 30.00",
-          "amount": 30
-        },
-        {
           "name": "1 Download Credit",
           "price": "USD 4.99",
           "amount": 4.99
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "USD 19.99",
-          "amount": 19.99
+          "name": "Premier Plan",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "1 Download Credit",
@@ -1060,6 +1055,11 @@
           "amount": 8
         },
         {
+          "name": "2500 Visual Credits",
+          "price": "USD 19.99",
+          "amount": 19.99
+        },
+        {
           "name": "55000 Visual Credits",
           "price": "USD 349.99",
           "amount": 349.99
@@ -1070,7 +1070,7 @@
           "amount": 249.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:53.610Z"
+      "fetchedAt": "2026-12-21T10:17:40.833Z"
     },
     "bo": {
       "currency": "USD",
@@ -1086,24 +1086,14 @@
           "amount": 30
         },
         {
-          "name": "1000 Credits",
-          "price": "USD 8.00",
-          "amount": 8
-        },
-        {
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
         },
         {
-          "name": "500 Credits",
-          "price": "USD 4.00",
-          "amount": 4
-        },
-        {
-          "name": "Premier Plan",
-          "price": "USD 289.00",
-          "amount": 289
+          "name": "1000 Credits",
+          "price": "USD 8.00",
+          "amount": 8
         },
         {
           "name": "1 Download Credit",
@@ -1116,6 +1106,16 @@
           "amount": 4.99
         },
         {
+          "name": "500 Credits",
+          "price": "USD 4.00",
+          "amount": 4
+        },
+        {
+          "name": "Premier Plan",
+          "price": "USD 289.00",
+          "amount": 289
+        },
+        {
           "name": "55000 Visual Credits",
           "price": "USD 349.99",
           "amount": 349.99
@@ -1126,7 +1126,7 @@
           "amount": 249.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:55.105Z"
+      "fetchedAt": "2026-12-21T10:17:42.389Z"
     },
     "br": {
       "currency": "BRL",
@@ -1172,17 +1172,17 @@
           "amount": 1999.9
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "R$ 129,90",
-          "amount": 129.9
-        },
-        {
           "name": "3 Download Credits",
           "price": "R$ 59,90",
           "amount": 59.9
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "R$ 129,90",
+          "amount": 129.9
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:56.428Z"
+      "fetchedAt": "2026-12-21T10:17:43.883Z"
     },
     "bs": {
       "currency": "USD",
@@ -1193,24 +1193,24 @@
           "amount": 10
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 30.00",
-          "amount": 30
-        },
-        {
           "name": "Pro Plan",
           "price": "USD 99.00",
           "amount": 99
         },
         {
-          "name": "500 Credits",
-          "price": "USD 4.00",
-          "amount": 4
+          "name": "Premier Plan",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "1 Download Credit",
           "price": "USD 4.99",
           "amount": 4.99
+        },
+        {
+          "name": "500 Credits",
+          "price": "USD 4.00",
+          "amount": 4
         },
         {
           "name": "1000 Credits",
@@ -1238,7 +1238,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:58.124Z"
+      "fetchedAt": "2026-12-21T10:17:45.334Z"
     },
     "bt": {
       "currency": "USD",
@@ -1294,7 +1294,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:46:59.712Z"
+      "fetchedAt": "2026-12-21T10:17:46.856Z"
     },
     "bw": {
       "currency": "USD",
@@ -1350,7 +1350,7 @@
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:01.119Z"
+      "fetchedAt": "2026-12-21T10:17:48.509Z"
     },
     "by": {
       "currency": "USD",
@@ -1371,19 +1371,9 @@
           "amount": 40
         },
         {
-          "name": "Pro Plan",
-          "price": "USD 119.00",
-          "amount": 119
-        },
-        {
           "name": "500 Credits",
           "price": "USD 5.00",
           "amount": 5
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 5.99",
-          "amount": 5.99
         },
         {
           "name": "2500 Visual Credits",
@@ -1396,21 +1386,36 @@
           "amount": 3.99
         },
         {
+          "name": "Pro Plan",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 5.99",
+          "amount": 5.99
+        },
+        {
           "name": "3 Download Credits",
           "price": "USD 9.95",
           "amount": 9.95
         },
         {
-          "name": "5 Download Credits",
-          "price": "USD 17.95",
-          "amount": 17.95
+          "name": "Premier Plan",
+          "price": "USD 349.00",
+          "amount": 349
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:02.624Z"
+      "fetchedAt": "2026-12-21T10:17:49.885Z"
     },
     "bz": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Premier Plan",
+          "price": "USD 30.00",
+          "amount": 30
+        },
         {
           "name": "Pro Plan",
           "price": "USD 10.00",
@@ -1420,11 +1425,6 @@
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
-        },
-        {
-          "name": "Premier Plan",
-          "price": "USD 30.00",
-          "amount": 30
         },
         {
           "name": "55000 Visual Credits",
@@ -1462,7 +1462,7 @@
           "amount": 29.9
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:04.115Z"
+      "fetchedAt": "2026-12-21T10:17:51.377Z"
     },
     "ca": {
       "currency": "CAD",
@@ -1508,17 +1508,17 @@
           "amount": 24.99
         },
         {
-          "name": "5500 Visual Credits",
-          "price": "$49.99",
-          "amount": 49.99
-        },
-        {
           "name": "Premier Plan",
           "price": "$399.00",
           "amount": 399
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "$11.95",
+          "amount": 11.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:05.605Z"
+      "fetchedAt": "2026-12-21T10:17:52.878Z"
     },
     "cd": {
       "currency": "USD",
@@ -1529,19 +1529,14 @@
           "amount": 10
         },
         {
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
+        },
+        {
           "name": "Premier Plan",
           "price": "USD 30.00",
           "amount": 30
-        },
-        {
-          "name": "500 Credits",
-          "price": "USD 4.00",
-          "amount": 4
-        },
-        {
-          "name": "Pro Plan",
-          "price": "USD 96.00",
-          "amount": 96
         },
         {
           "name": "1 Download Credit",
@@ -1549,9 +1544,14 @@
           "amount": 2.99
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 4.99",
-          "amount": 4.99
+          "name": "Pro Plan",
+          "price": "USD 96.00",
+          "amount": 96
+        },
+        {
+          "name": "500 Credits",
+          "price": "USD 4.00",
+          "amount": 4
         },
         {
           "name": "1000 Credits",
@@ -1574,7 +1574,7 @@
           "amount": 14.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:07.145Z"
+      "fetchedAt": "2026-12-21T10:17:54.435Z"
     },
     "cg": {
       "currency": "USD",
@@ -1586,6 +1586,16 @@
         },
         {
           "name": "Premier Plan",
+          "price": "USD 30.00",
+          "amount": 30
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "Premier Plan",
           "price": "USD 289.00",
           "amount": 289
         },
@@ -1593,21 +1603,6 @@
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
-        },
-        {
-          "name": "Premier Plan",
-          "price": "USD 30.00",
-          "amount": 30
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 5.99",
-          "amount": 5.99
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 3.99",
-          "amount": 3.99
         },
         {
           "name": "2000 Credits",
@@ -1628,9 +1623,14 @@
           "name": "1000 Credits",
           "price": "USD 9.00",
           "amount": 9
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 5.99",
+          "amount": 5.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:08.610Z"
+      "fetchedAt": "2026-12-21T10:17:55.847Z"
     },
     "ch": {
       "currency": "CHF",
@@ -1651,29 +1651,29 @@
           "amount": 80
         },
         {
-          "name": "1 Download Credit",
-          "price": "CHF 4.00",
-          "amount": 4
-        },
-        {
           "name": "500 Credits",
           "price": "CHF 3.00",
           "amount": 3
         },
         {
           "name": "1 Download Credit",
-          "price": "CHF 3.00",
-          "amount": 3
+          "price": "CHF 4.00",
+          "amount": 4
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "CHF 18.00",
-          "amount": 18
+          "name": "1 Download Credit",
+          "price": "CHF 3.00",
+          "amount": 3
         },
         {
           "name": "1000 Credits",
           "price": "CHF 7.00",
           "amount": 7
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "CHF 18.00",
+          "amount": 18
         },
         {
           "name": "5500 Visual Credits",
@@ -1686,7 +1686,7 @@
           "amount": 250
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:10.129Z"
+      "fetchedAt": "2026-12-21T10:17:57.470Z"
     },
     "ci": {
       "currency": "USD",
@@ -1712,14 +1712,9 @@
           "amount": 5
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "22,99 $US",
-          "amount": 22.99
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "3,99 $US",
-          "amount": 3.99
+          "name": "1000 Credits",
+          "price": "9,00 $US",
+          "amount": 9
         },
         {
           "name": "Pro Plan",
@@ -1727,9 +1722,14 @@
           "amount": 119
         },
         {
-          "name": "1000 Credits",
-          "price": "9,00 $US",
-          "amount": 9
+          "name": "1 Download Credit",
+          "price": "3,99 $US",
+          "amount": 3.99
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "22,99 $US",
+          "amount": 22.99
         },
         {
           "name": "5500 Visual Credits",
@@ -1742,7 +1742,7 @@
           "amount": 9.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:11.641Z"
+      "fetchedAt": "2026-12-21T10:17:58.831Z"
     },
     "cl": {
       "currency": "CLP",
@@ -1793,12 +1793,12 @@
           "amount": 22990
         },
         {
-          "name": "2000 Credits",
-          "price": "$19.990",
-          "amount": 19990
+          "name": "3 Download Credits",
+          "price": "$9.990",
+          "amount": 9990
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:13.146Z"
+      "fetchedAt": "2026-12-21T10:18:00.325Z"
     },
     "cm": {
       "currency": "USD",
@@ -1819,6 +1819,11 @@
           "amount": 3.99
         },
         {
+          "name": "1000 Credits",
+          "price": "9,00 $US",
+          "amount": 9
+        },
+        {
           "name": "1 Download Credit",
           "price": "5,99 $US",
           "amount": 5.99
@@ -1832,11 +1837,6 @@
           "name": "Pro Plan",
           "price": "119,00 $US",
           "amount": 119
-        },
-        {
-          "name": "1000 Credits",
-          "price": "9,00 $US",
-          "amount": 9
         },
         {
           "name": "3 Download Credits",
@@ -1854,7 +1854,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:14.617Z"
+      "fetchedAt": "2026-12-21T10:18:32.158Z"
     },
     "cn": {
       "currency": "CNY",
@@ -1890,27 +1890,27 @@
           "amount": 58
         },
         {
-          "name": "1 Download Credit",
-          "price": "¥38.00",
-          "amount": 38
-        },
-        {
           "name": "4000 Credits",
           "price": "¥198.00",
           "amount": 198
         },
         {
           "name": "1 Download Credit",
-          "price": "¥22.00",
-          "amount": 22
+          "price": "¥38.00",
+          "amount": 38
         },
         {
           "name": "2000 Credits",
           "price": "¥98.00",
           "amount": 98
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "¥22.00",
+          "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-21T09:27:26.444Z"
+      "fetchedAt": "2026-12-21T10:18:33.451Z"
     },
     "co": {
       "currency": "COP",
@@ -1931,11 +1931,6 @@
           "amount": 19900
         },
         {
-          "name": "1 Download Credit",
-          "price": "$ 9.900,00",
-          "amount": 9900
-        },
-        {
           "name": "Pro Plan",
           "price": "$ 449.900,00",
           "amount": 449900
@@ -1946,14 +1941,14 @@
           "amount": 14900
         },
         {
+          "name": "1 Download Credit",
+          "price": "$ 9.900,00",
+          "amount": 9900
+        },
+        {
           "name": "1000 Credits",
           "price": "$ 29.900,00",
           "amount": 29900
-        },
-        {
-          "name": "10 Download Credits",
-          "price": "$ 99.900,00",
-          "amount": 99900
         },
         {
           "name": "2000 Credits",
@@ -1961,12 +1956,17 @@
           "amount": 59900
         },
         {
-          "name": "5 Download Credits",
-          "price": "$ 59.900,00",
-          "amount": 59900
+          "name": "Premier Plan",
+          "price": "$ 1.299.900,00",
+          "amount": 1299900
+        },
+        {
+          "name": "10 Download Credits",
+          "price": "$ 99.900,00",
+          "amount": 99900
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:17.578Z"
+      "fetchedAt": "2026-12-21T10:18:34.979Z"
     },
     "cr": {
       "currency": "USD",
@@ -1992,16 +1992,6 @@
           "amount": 4.99
         },
         {
-          "name": "1000 Credits",
-          "price": "USD 8.00",
-          "amount": 8
-        },
-        {
-          "name": "500 Credits",
-          "price": "USD 4.00",
-          "amount": 4
-        },
-        {
           "name": "1 Download Credit",
           "price": "USD 2.99",
           "amount": 2.99
@@ -2012,17 +2002,27 @@
           "amount": 19.99
         },
         {
+          "name": "500 Credits",
+          "price": "USD 4.00",
+          "amount": 4
+        },
+        {
+          "name": "1000 Credits",
+          "price": "USD 8.00",
+          "amount": 8
+        },
+        {
           "name": "Premier Plan",
           "price": "USD 289.00",
           "amount": 289
         },
         {
-          "name": "2000 Credits",
-          "price": "USD 16.00",
-          "amount": 16
+          "name": "5500 Visual Credits",
+          "price": "USD 39.99",
+          "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:19.117Z"
+      "fetchedAt": "2026-12-21T10:18:36.627Z"
     },
     "cv": {
       "currency": "USD",
@@ -2078,7 +2078,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:20.625Z"
+      "fetchedAt": "2026-12-21T10:18:38.023Z"
     },
     "cy": {
       "currency": "EUR",
@@ -2094,16 +2094,6 @@
           "amount": 35
         },
         {
-          "name": "1 Download Credit",
-          "price": "2,99 €",
-          "amount": 2.99
-        },
-        {
-          "name": "1000 Credits",
-          "price": "9,00 €",
-          "amount": 9
-        },
-        {
           "name": "Pro Plan",
           "price": "99,00 €",
           "amount": 99
@@ -2114,9 +2104,9 @@
           "amount": 5
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "22,99 €",
-          "amount": 22.99
+          "name": "1000 Credits",
+          "price": "9,00 €",
+          "amount": 9
         },
         {
           "name": "1 Download Credit",
@@ -2124,17 +2114,27 @@
           "amount": 5.99
         },
         {
+          "name": "1 Download Credit",
+          "price": "2,99 €",
+          "amount": 2.99
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "9,95 €",
+          "amount": 9.95
+        },
+        {
+          "name": "Premier Plan",
+          "price": "299,00 €",
+          "amount": 299
+        },
+        {
           "name": "5500 Visual Credits",
           "price": "44,99 €",
           "amount": 44.99
-        },
-        {
-          "name": "2000 Credits",
-          "price": "18,00 €",
-          "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:22.139Z"
+      "fetchedAt": "2026-12-21T10:18:39.436Z"
     },
     "cz": {
       "currency": "CZK",
@@ -2150,14 +2150,14 @@
           "amount": 799
         },
         {
-          "name": "Pro Plan",
-          "price": "2 490,00 Kč",
-          "amount": 2490
-        },
-        {
           "name": "1 Download Credit",
           "price": "129,00 Kč",
           "amount": 129
+        },
+        {
+          "name": "Pro Plan",
+          "price": "2 490,00 Kč",
+          "amount": 2490
         },
         {
           "name": "1 Download Credit",
@@ -2175,6 +2175,11 @@
           "amount": 199
         },
         {
+          "name": "5500 Visual Credits",
+          "price": "999,00 Kč",
+          "amount": 999
+        },
+        {
           "name": "2500 Visual Credits",
           "price": "499,00 Kč",
           "amount": 499
@@ -2183,14 +2188,9 @@
           "name": "3 Download Credits",
           "price": "249,00 Kč",
           "amount": 249
-        },
-        {
-          "name": "5500 Visual Credits",
-          "price": "999,00 Kč",
-          "amount": 999
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:23.592Z"
+      "fetchedAt": "2026-12-21T10:18:40.999Z"
     },
     "de": {
       "currency": "EUR",
@@ -2246,7 +2246,7 @@
           "amount": 9.95
         }
       ],
-      "fetchedAt": "2026-12-21T09:27:28.032Z"
+      "fetchedAt": "2026-12-21T10:18:42.653Z"
     },
     "dk": {
       "currency": "DKK",
@@ -2272,19 +2272,14 @@
           "amount": 39
         },
         {
-          "name": "1000 Credits",
-          "price": "69,00 kr",
-          "amount": 69
-        },
-        {
           "name": "500 Credits",
           "price": "39,00 kr",
           "amount": 39
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "179,00 kr",
-          "amount": 179
+          "name": "1000 Credits",
+          "price": "69,00 kr",
+          "amount": 69
         },
         {
           "name": "1 Download Credit",
@@ -2292,17 +2287,22 @@
           "amount": 29
         },
         {
+          "name": "2500 Visual Credits",
+          "price": "179,00 kr",
+          "amount": 179
+        },
+        {
           "name": "2000 Credits",
           "price": "129,00 kr",
           "amount": 129
         },
         {
-          "name": "5500 Visual Credits",
-          "price": "349,00 kr",
-          "amount": 349
+          "name": "Premier Plan",
+          "price": "2.499,00 kr",
+          "amount": 2499
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:26.606Z"
+      "fetchedAt": "2026-12-21T10:18:44.180Z"
     },
     "dm": {
       "currency": "USD",
@@ -2358,7 +2358,7 @@
           "amount": 8.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:28.156Z"
+      "fetchedAt": "2026-12-21T10:18:45.444Z"
     },
     "do": {
       "currency": "USD",
@@ -2374,6 +2374,11 @@
           "amount": 30
         },
         {
+          "name": "1 Download Credit",
+          "price": "USD 2.99",
+          "amount": 2.99
+        },
+        {
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
@@ -2384,14 +2389,19 @@
           "amount": 4.99
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 2.99",
-          "amount": 2.99
-        },
-        {
           "name": "500 Credits",
           "price": "USD 4.00",
           "amount": 4
+        },
+        {
+          "name": "Premier Plan",
+          "price": "USD 289.00",
+          "amount": 289
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "USD 8.95",
+          "amount": 8.95
         },
         {
           "name": "1000 Credits",
@@ -2399,22 +2409,12 @@
           "amount": 8
         },
         {
-          "name": "5 Download Credits",
-          "price": "USD 14.95",
-          "amount": 14.95
-        },
-        {
-          "name": "2500 Visual Credits",
-          "price": "USD 19.99",
-          "amount": 19.99
-        },
-        {
-          "name": "Premier Plan",
-          "price": "USD 289.00",
-          "amount": 289
+          "name": "5500 Visual Credits",
+          "price": "USD 39.99",
+          "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:29.617Z"
+      "fetchedAt": "2026-12-21T10:18:46.986Z"
     },
     "dz": {
       "currency": "USD",
@@ -2425,14 +2425,14 @@
           "amount": 10
         },
         {
-          "name": "Premier Plan",
-          "price": "$30.00",
-          "amount": 30
-        },
-        {
           "name": "Pro Plan",
           "price": "$96.00",
           "amount": 96
+        },
+        {
+          "name": "Premier Plan",
+          "price": "$30.00",
+          "amount": 30
         },
         {
           "name": "1000 Credits",
@@ -2470,7 +2470,7 @@
           "amount": 134.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:31.145Z"
+      "fetchedAt": "2026-12-21T10:18:48.649Z"
     },
     "ec": {
       "currency": "USD",
@@ -2496,19 +2496,14 @@
           "amount": 4.99
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 2.99",
-          "amount": 2.99
-        },
-        {
           "name": "500 Credits",
           "price": "USD 4.00",
           "amount": 4
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 289.00",
-          "amount": 289
+          "name": "1 Download Credit",
+          "price": "USD 2.99",
+          "amount": 2.99
         },
         {
           "name": "2500 Visual Credits",
@@ -2521,12 +2516,17 @@
           "amount": 8
         },
         {
-          "name": "5500 Visual Credits",
-          "price": "USD 39.99",
-          "amount": 39.99
+          "name": "Premier Plan",
+          "price": "USD 289.00",
+          "amount": 289
+        },
+        {
+          "name": "Pro Plan",
+          "price": "USD 13.00",
+          "amount": 13
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:32.681Z"
+      "fetchedAt": "2026-12-21T10:18:49.952Z"
     },
     "ee": {
       "currency": "EUR",
@@ -2542,24 +2542,24 @@
           "amount": 35
         },
         {
-          "name": "1 Download Credit",
-          "price": "2,99 €",
-          "amount": 2.99
-        },
-        {
           "name": "500 Credits",
           "price": "5,00 €",
           "amount": 5
         },
         {
-          "name": "Pro Plan",
-          "price": "99,00 €",
-          "amount": 99
-        },
-        {
           "name": "1000 Credits",
           "price": "9,00 €",
           "amount": 9
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "2,99 €",
+          "amount": 2.99
+        },
+        {
+          "name": "Pro Plan",
+          "price": "99,00 €",
+          "amount": 99
         },
         {
           "name": "1 Download Credit",
@@ -2582,7 +2582,7 @@
           "amount": 299
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:34.098Z"
+      "fetchedAt": "2026-12-21T10:18:51.470Z"
     },
     "eg": {
       "currency": "EGP",
@@ -2603,11 +2603,6 @@
           "amount": 4999.99
         },
         {
-          "name": "1 Download Credit",
-          "price": "EGP 199.99",
-          "amount": 199.99
-        },
-        {
           "name": "500 Credits",
           "price": "EGP 249.99",
           "amount": 249.99
@@ -2619,8 +2614,8 @@
         },
         {
           "name": "1 Download Credit",
-          "price": "EGP 299.99",
-          "amount": 299.99
+          "price": "EGP 199.99",
+          "amount": 199.99
         },
         {
           "name": "2500 Visual Credits",
@@ -2628,17 +2623,22 @@
           "amount": 1199.99
         },
         {
+          "name": "1 Download Credit",
+          "price": "EGP 299.99",
+          "amount": 299.99
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "EGP 599.99",
+          "amount": 599.99
+        },
+        {
           "name": "Premier Plan",
           "price": "EGP 14,999.99",
           "amount": 14999.99
-        },
-        {
-          "name": "2000 Credits",
-          "price": "EGP 999.99",
-          "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:35.649Z"
+      "fetchedAt": "2026-12-21T10:18:52.973Z"
     },
     "es": {
       "currency": "EUR",
@@ -2694,7 +2694,7 @@
           "amount": 9.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:37.137Z"
+      "fetchedAt": "2026-12-21T10:18:54.405Z"
     },
     "fi": {
       "currency": "EUR",
@@ -2725,11 +2725,6 @@
           "amount": 2.99
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "22,99 €",
-          "amount": 22.99
-        },
-        {
           "name": "1 Download Credit",
           "price": "5,99 €",
           "amount": 5.99
@@ -2740,17 +2735,22 @@
           "amount": 9
         },
         {
+          "name": "2500 Visual Credits",
+          "price": "22,99 €",
+          "amount": 22.99
+        },
+        {
           "name": "Premier Plan",
           "price": "299,00 €",
           "amount": 299
         },
         {
           "name": "3 Download Credits",
-          "price": "17,95 €",
-          "amount": 17.95
+          "price": "9,95 €",
+          "amount": 9.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:38.762Z"
+      "fetchedAt": "2026-12-21T10:19:01.028Z"
     },
     "fj": {
       "currency": "USD",
@@ -2761,6 +2761,21 @@
           "amount": 10
         },
         {
+          "name": "Premier Plan",
+          "price": "USD 30.00",
+          "amount": 30
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 2.99",
+          "amount": 2.99
+        },
+        {
+          "name": "Pro Plan",
+          "price": "USD 96.00",
+          "amount": 96
+        },
+        {
           "name": "500 Credits",
           "price": "USD 4.00",
           "amount": 4
@@ -2769,21 +2784,6 @@
           "name": "1000 Credits",
           "price": "USD 8.00",
           "amount": 8
-        },
-        {
-          "name": "Premier Plan",
-          "price": "USD 30.00",
-          "amount": 30
-        },
-        {
-          "name": "Pro Plan",
-          "price": "USD 96.00",
-          "amount": 96
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 2.99",
-          "amount": 2.99
         },
         {
           "name": "1 Download Credit",
@@ -2806,7 +2806,7 @@
           "amount": 249.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:40.096Z"
+      "fetchedAt": "2026-12-21T10:19:02.575Z"
     },
     "fm": {
       "currency": "USD",
@@ -2862,7 +2862,7 @@
           "amount": 8.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:41.610Z"
+      "fetchedAt": "2026-12-21T10:19:03.947Z"
     },
     "fr": {
       "currency": "EUR",
@@ -2893,14 +2893,14 @@
           "amount": 5
         },
         {
-          "name": "1000 Credits",
-          "price": "9,00 €",
-          "amount": 9
-        },
-        {
           "name": "1 Download Credit",
           "price": "5,99 €",
           "amount": 5.99
+        },
+        {
+          "name": "1000 Credits",
+          "price": "9,00 €",
+          "amount": 9
         },
         {
           "name": "2500 Visual Credits",
@@ -2918,7 +2918,7 @@
           "amount": 9.95
         }
       ],
-      "fetchedAt": "2026-12-21T09:27:29.464Z"
+      "fetchedAt": "2026-12-21T10:19:05.451Z"
     },
     "ga": {
       "currency": "USD",
@@ -2974,7 +2974,7 @@
           "amount": 134.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:44.603Z"
+      "fetchedAt": "2026-12-21T10:19:06.963Z"
     },
     "gb": {
       "currency": "GBP",
@@ -3030,7 +3030,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:27:30.986Z"
+      "fetchedAt": "2026-12-21T10:19:08.433Z"
     },
     "gd": {
       "currency": "USD",
@@ -3086,7 +3086,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:47.647Z"
+      "fetchedAt": "2026-12-21T10:19:09.936Z"
     },
     "ge": {
       "currency": "USD",
@@ -3102,9 +3102,24 @@
           "amount": 40
         },
         {
+          "name": "1 Download Credit",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
           "name": "500 Credits",
           "price": "USD 5.00",
           "amount": 5
+        },
+        {
+          "name": "Pro Plan",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "USD 9.95",
+          "amount": 9.95
         },
         {
           "name": "1000 Credits",
@@ -3113,36 +3128,21 @@
         },
         {
           "name": "1 Download Credit",
-          "price": "USD 3.99",
-          "amount": 3.99
-        },
-        {
-          "name": "3 Download Credits",
-          "price": "USD 9.95",
-          "amount": 9.95
-        },
-        {
-          "name": "Pro Plan",
-          "price": "USD 119.00",
-          "amount": 119
-        },
-        {
-          "name": "1 Download Credit",
           "price": "USD 5.99",
           "amount": 5.99
-        },
-        {
-          "name": "2500 Visual Credits",
-          "price": "USD 22.99",
-          "amount": 22.99
         },
         {
           "name": "5500 Visual Credits",
           "price": "USD 49.99",
           "amount": 49.99
+        },
+        {
+          "name": "Premier Plan",
+          "price": "USD 349.00",
+          "amount": 349
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:49.098Z"
+      "fetchedAt": "2026-12-21T10:19:11.443Z"
     },
     "gh": {
       "currency": "USD",
@@ -3154,13 +3154,8 @@
         },
         {
           "name": "1 Download Credit",
-          "price": "USD 5.99",
-          "amount": 5.99
-        },
-        {
-          "name": "Pro Plan",
-          "price": "USD 119.00",
-          "amount": 119
+          "price": "USD 3.99",
+          "amount": 3.99
         },
         {
           "name": "Premier Plan",
@@ -3168,24 +3163,19 @@
           "amount": 40
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 349.00",
-          "amount": 349
-        },
-        {
-          "name": "3 Download Credits",
-          "price": "USD 9.95",
-          "amount": 9.95
+          "name": "Pro Plan",
+          "price": "USD 119.00",
+          "amount": 119
         },
         {
           "name": "1 Download Credit",
-          "price": "USD 3.99",
-          "amount": 3.99
+          "price": "USD 5.99",
+          "amount": 5.99
         },
         {
-          "name": "500 Credits",
-          "price": "USD 5.00",
-          "amount": 5
+          "name": "3 Download Credits",
+          "price": "USD 17.95",
+          "amount": 17.95
         },
         {
           "name": "2500 Visual Credits",
@@ -3193,12 +3183,22 @@
           "amount": 22.99
         },
         {
-          "name": "1000 Credits",
-          "price": "USD 9.00",
-          "amount": 9
+          "name": "3 Download Credits",
+          "price": "USD 9.95",
+          "amount": 9.95
+        },
+        {
+          "name": "500 Credits",
+          "price": "USD 5.00",
+          "amount": 5
+        },
+        {
+          "name": "10 Download Credits",
+          "price": "USD 34.90",
+          "amount": 34.9
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:50.915Z"
+      "fetchedAt": "2026-12-21T10:19:12.914Z"
     },
     "gm": {
       "currency": "USD",
@@ -3254,7 +3254,7 @@
           "amount": 14.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:52.082Z"
+      "fetchedAt": "2026-12-21T10:19:14.630Z"
     },
     "gr": {
       "currency": "EUR",
@@ -3275,6 +3275,11 @@
           "amount": 99
         },
         {
+          "name": "1000 Credits",
+          "price": "9,00 €",
+          "amount": 9
+        },
+        {
           "name": "1 Download Credit",
           "price": "2,99 €",
           "amount": 2.99
@@ -3283,11 +3288,6 @@
           "name": "500 Credits",
           "price": "5,00 €",
           "amount": 5
-        },
-        {
-          "name": "1000 Credits",
-          "price": "9,00 €",
-          "amount": 9
         },
         {
           "name": "1 Download Credit",
@@ -3310,7 +3310,7 @@
           "amount": 22.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:53.633Z"
+      "fetchedAt": "2026-12-21T10:19:15.924Z"
     },
     "gt": {
       "currency": "USD",
@@ -3331,14 +3331,19 @@
           "amount": 96
         },
         {
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
+        },
+        {
           "name": "500 Credits",
           "price": "USD 4.00",
           "amount": 4
         },
         {
           "name": "1 Download Credit",
-          "price": "USD 4.99",
-          "amount": 4.99
+          "price": "USD 2.99",
+          "amount": 2.99
         },
         {
           "name": "1000 Credits",
@@ -3347,13 +3352,8 @@
         },
         {
           "name": "3 Download Credits",
-          "price": "USD 8.95",
-          "amount": 8.95
-        },
-        {
-          "name": "2500 Visual Credits",
-          "price": "USD 19.99",
-          "amount": 19.99
+          "price": "USD 14.95",
+          "amount": 14.95
         },
         {
           "name": "Premier Plan",
@@ -3361,12 +3361,12 @@
           "amount": 289
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 2.99",
-          "amount": 2.99
+          "name": "3 Download Credits",
+          "price": "USD 8.95",
+          "amount": 8.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:55.074Z"
+      "fetchedAt": "2026-12-21T10:19:17.455Z"
     },
     "gw": {
       "currency": "USD",
@@ -3422,7 +3422,7 @@
           "amount": 14.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:56.619Z"
+      "fetchedAt": "2026-12-21T10:19:18.974Z"
     },
     "gy": {
       "currency": "USD",
@@ -3433,14 +3433,14 @@
           "amount": 10
         },
         {
-          "name": "Pro Plan",
-          "price": "USD 96.00",
-          "amount": 96
-        },
-        {
           "name": "Premier Plan",
           "price": "USD 30.00",
           "amount": 30
+        },
+        {
+          "name": "Pro Plan",
+          "price": "USD 96.00",
+          "amount": 96
         },
         {
           "name": "55000 Visual Credits",
@@ -3478,7 +3478,7 @@
           "amount": 29.9
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:58.116Z"
+      "fetchedAt": "2026-12-21T10:19:20.423Z"
     },
     "hk": {
       "currency": "HKD",
@@ -3489,19 +3489,14 @@
           "amount": 88
         },
         {
-          "name": "Pro Plan",
-          "price": "HK$ 688.00",
-          "amount": 688
-        },
-        {
           "name": "Premier Plan",
           "price": "HK$ 228.00",
           "amount": 228
         },
         {
-          "name": "1000 Credits",
-          "price": "HK$ 58.00",
-          "amount": 58
+          "name": "Pro Plan",
+          "price": "HK$ 688.00",
+          "amount": 688
         },
         {
           "name": "Premier Plan",
@@ -3509,14 +3504,14 @@
           "amount": 2288
         },
         {
+          "name": "1000 Credits",
+          "price": "HK$ 58.00",
+          "amount": 58
+        },
+        {
           "name": "500 Credits",
           "price": "HK$ 32.00",
           "amount": 32
-        },
-        {
-          "name": "5500 Visual Credits",
-          "price": "HK$ 288.00",
-          "amount": 288
         },
         {
           "name": "1 Download Credit",
@@ -3524,17 +3519,22 @@
           "amount": 38
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "HK$ 148.00",
-          "amount": 148
+          "name": "5500 Visual Credits",
+          "price": "HK$ 288.00",
+          "amount": 288
         },
         {
           "name": "4000 Credits",
           "price": "HK$ 228.00",
           "amount": 228
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "HK$ 148.00",
+          "amount": 148
         }
       ],
-      "fetchedAt": "2026-12-14T18:47:59.591Z"
+      "fetchedAt": "2026-12-21T10:19:22.002Z"
     },
     "hn": {
       "currency": "USD",
@@ -3543,11 +3543,6 @@
           "name": "Pro Plan",
           "price": "USD 10.00",
           "amount": 10
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 4.99",
-          "amount": 4.99
         },
         {
           "name": "Pro Plan",
@@ -3560,6 +3555,16 @@
           "amount": 30
         },
         {
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
+        },
+        {
+          "name": "500 Credits",
+          "price": "USD 4.00",
+          "amount": 4
+        },
+        {
           "name": "1000 Credits",
           "price": "USD 8.00",
           "amount": 8
@@ -3570,27 +3575,22 @@
           "amount": 2.99
         },
         {
-          "name": "500 Credits",
-          "price": "USD 4.00",
-          "amount": 4
-        },
-        {
           "name": "4000 Credits",
           "price": "USD 30.00",
           "amount": 30
         },
         {
-          "name": "2000 Credits",
-          "price": "USD 16.00",
-          "amount": 16
-        },
-        {
           "name": "Premier Plan",
           "price": "USD 289.00",
           "amount": 289
+        },
+        {
+          "name": "2000 Credits",
+          "price": "USD 16.00",
+          "amount": 16
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:01.099Z"
+      "fetchedAt": "2026-12-21T10:19:23.567Z"
     },
     "hr": {
       "currency": "EUR",
@@ -3606,11 +3606,6 @@
           "amount": 35
         },
         {
-          "name": "1 Download Credit",
-          "price": "2,99 €",
-          "amount": 2.99
-        },
-        {
           "name": "Pro Plan",
           "price": "99,00 €",
           "amount": 99
@@ -3621,9 +3616,19 @@
           "amount": 5.99
         },
         {
+          "name": "1 Download Credit",
+          "price": "2,99 €",
+          "amount": 2.99
+        },
+        {
           "name": "1000 Credits",
           "price": "9,00 €",
           "amount": 9
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "9,95 €",
+          "amount": 9.95
         },
         {
           "name": "500 Credits",
@@ -3639,14 +3644,9 @@
           "name": "2500 Visual Credits",
           "price": "22,99 €",
           "amount": 22.99
-        },
-        {
-          "name": "3 Download Credits",
-          "price": "9,95 €",
-          "amount": 9.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:02.615Z"
+      "fetchedAt": "2026-12-21T10:19:24.992Z"
     },
     "hu": {
       "currency": "HUF",
@@ -3677,14 +3677,19 @@
           "amount": 39990
         },
         {
+          "name": "1 Download Credit",
+          "price": "HUF1,490.00",
+          "amount": 1490
+        },
+        {
           "name": "1000 Credits",
           "price": "HUF3,490.00",
           "amount": 3490
         },
         {
-          "name": "1 Download Credit",
-          "price": "HUF1,490.00",
-          "amount": 1490
+          "name": "3 Download Credits",
+          "price": "HUF3,990.00",
+          "amount": 3990
         },
         {
           "name": "2500 Visual Credits",
@@ -3695,14 +3700,9 @@
           "name": "Premier Plan",
           "price": "HUF129,990.00",
           "amount": 129990
-        },
-        {
-          "name": "3 Download Credits",
-          "price": "HUF3,990.00",
-          "amount": 3990
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:04.192Z"
+      "fetchedAt": "2026-12-21T10:19:26.490Z"
     },
     "id": {
       "currency": "IDR",
@@ -3723,11 +3723,6 @@
           "amount": 79
         },
         {
-          "name": "Pro Plan",
-          "price": "Rp 1,699juta",
-          "amount": 1699
-        },
-        {
           "name": "1 Download Credit",
           "price": "Rp 99ribu",
           "amount": 99
@@ -3738,14 +3733,19 @@
           "amount": 149
         },
         {
+          "name": "Pro Plan",
+          "price": "Rp 1,699juta",
+          "amount": 1699
+        },
+        {
           "name": "1 Download Credit",
           "price": "Rp 59ribu",
           "amount": 59
         },
         {
-          "name": "Premier Plan",
-          "price": "Rp 4,999juta",
-          "amount": 4999
+          "name": "5500 Visual Credits",
+          "price": "Rp 799ribu",
+          "amount": 799
         },
         {
           "name": "2500 Visual Credits",
@@ -3753,12 +3753,12 @@
           "amount": 399
         },
         {
-          "name": "5500 Visual Credits",
-          "price": "Rp 799ribu",
-          "amount": 799
+          "name": "3 Download Credits",
+          "price": "Rp 179ribu",
+          "amount": 179
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:05.656Z"
+      "fetchedAt": "2026-12-21T10:19:27.945Z"
     },
     "ie": {
       "currency": "EUR",
@@ -3774,11 +3774,6 @@
           "amount": 35
         },
         {
-          "name": "1 Download Credit",
-          "price": "€2.99",
-          "amount": 2.99
-        },
-        {
           "name": "Pro Plan",
           "price": "€99.00",
           "amount": 99
@@ -3787,6 +3782,11 @@
           "name": "1 Download Credit",
           "price": "€5.99",
           "amount": 5.99
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "€2.99",
+          "amount": 2.99
         },
         {
           "name": "500 Credits",
@@ -3804,17 +3804,17 @@
           "amount": 9
         },
         {
-          "name": "Premier Plan",
-          "price": "€299.00",
-          "amount": 299
-        },
-        {
           "name": "5 Download Credits",
           "price": "€17.95",
           "amount": 17.95
+        },
+        {
+          "name": "5500 Visual Credits",
+          "price": "€44.99",
+          "amount": 44.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:07.097Z"
+      "fetchedAt": "2026-12-21T10:19:29.456Z"
     },
     "il": {
       "currency": "ILS",
@@ -3840,24 +3840,24 @@
           "amount": 9.9
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "₪59.90",
-          "amount": 59.9
-        },
-        {
           "name": "1 Download Credit",
           "price": "₪14.90",
           "amount": 14.9
         },
         {
-          "name": "Premier Plan",
-          "price": "₪999.90",
-          "amount": 999.9
-        },
-        {
           "name": "500 Credits",
           "price": "₪12.90",
           "amount": 12.9
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "₪59.90",
+          "amount": 59.9
+        },
+        {
+          "name": "Premier Plan",
+          "price": "₪999.90",
+          "amount": 999.9
         },
         {
           "name": "1000 Credits",
@@ -3870,7 +3870,7 @@
           "amount": 119.9
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:08.649Z"
+      "fetchedAt": "2026-12-21T10:19:31.026Z"
     },
     "in": {
       "currency": "INR",
@@ -3916,17 +3916,17 @@
           "amount": 1999
         },
         {
-          "name": "3 Download Credits",
-          "price": "₹ 999",
-          "amount": 999
-        },
-        {
           "name": "Premier Plan",
           "price": "₹ 29,900",
           "amount": 29900
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "₹ 999",
+          "amount": 999
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:10.106Z"
+      "fetchedAt": "2026-12-21T10:19:32.440Z"
     },
     "iq": {
       "currency": "USD",
@@ -3942,19 +3942,9 @@
           "amount": 30
         },
         {
-          "name": "Pro Plan",
-          "price": "$96.00",
-          "amount": 96
-        },
-        {
           "name": "500 Credits",
           "price": "$4.00",
           "amount": 4
-        },
-        {
-          "name": "2500 Visual Credits",
-          "price": "$19.99",
-          "amount": 19.99
         },
         {
           "name": "1000 Credits",
@@ -3962,14 +3952,24 @@
           "amount": 8
         },
         {
-          "name": "1 Download Credit",
-          "price": "$2.99",
-          "amount": 2.99
+          "name": "Pro Plan",
+          "price": "$96.00",
+          "amount": 96
         },
         {
           "name": "1 Download Credit",
           "price": "$4.99",
           "amount": 4.99
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "$2.99",
+          "amount": 2.99
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "$19.99",
+          "amount": 19.99
         },
         {
           "name": "Premier Plan",
@@ -3982,7 +3982,7 @@
           "amount": 14.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:11.606Z"
+      "fetchedAt": "2026-12-21T10:19:33.975Z"
     },
     "is": {
       "currency": "USD",
@@ -4008,19 +4008,14 @@
           "amount": 5
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 3.99",
-          "amount": 3.99
-        },
-        {
           "name": "1000 Credits",
           "price": "USD 9.00",
           "amount": 9
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "USD 22.99",
-          "amount": 22.99
+          "name": "1 Download Credit",
+          "price": "USD 3.99",
+          "amount": 3.99
         },
         {
           "name": "1 Download Credit",
@@ -4028,17 +4023,22 @@
           "amount": 5.99
         },
         {
+          "name": "2500 Visual Credits",
+          "price": "USD 22.99",
+          "amount": 22.99
+        },
+        {
           "name": "Premier Plan",
           "price": "USD 349.00",
           "amount": 349
         },
         {
-          "name": "3 Download Credits",
-          "price": "USD 17.95",
-          "amount": 17.95
+          "name": "2000 Credits",
+          "price": "USD 19.00",
+          "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:13.119Z"
+      "fetchedAt": "2026-12-21T10:19:35.528Z"
     },
     "it": {
       "currency": "EUR",
@@ -4060,13 +4060,13 @@
         },
         {
           "name": "1 Download Credit",
-          "price": "2,99 €",
-          "amount": 2.99
+          "price": "5,99 €",
+          "amount": 5.99
         },
         {
           "name": "1 Download Credit",
-          "price": "5,99 €",
-          "amount": 5.99
+          "price": "2,99 €",
+          "amount": 2.99
         },
         {
           "name": "500 Credits",
@@ -4084,9 +4084,9 @@
           "amount": 22.99
         },
         {
-          "name": "Premier Plan",
-          "price": "299,00 €",
-          "amount": 299
+          "name": "3 Download Credits",
+          "price": "9,95 €",
+          "amount": 9.95
         },
         {
           "name": "5500 Visual Credits",
@@ -4094,7 +4094,7 @@
           "amount": 44.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:14.595Z"
+      "fetchedAt": "2026-12-21T10:19:36.964Z"
     },
     "jm": {
       "currency": "USD",
@@ -4120,6 +4120,16 @@
           "amount": 96
         },
         {
+          "name": "1 Download Credit",
+          "price": "USD 2.99",
+          "amount": 2.99
+        },
+        {
+          "name": "1000 Credits",
+          "price": "USD 8.00",
+          "amount": 8
+        },
+        {
           "name": "500 Credits",
           "price": "USD 4.00",
           "amount": 4
@@ -4135,22 +4145,12 @@
           "amount": 19.99
         },
         {
-          "name": "1000 Credits",
-          "price": "USD 8.00",
-          "amount": 8
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 2.99",
-          "amount": 2.99
-        },
-        {
           "name": "3 Download Credits",
           "price": "USD 8.95",
           "amount": 8.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:16.122Z"
+      "fetchedAt": "2026-12-21T10:19:38.579Z"
     },
     "jo": {
       "currency": "USD",
@@ -4166,9 +4166,9 @@
           "amount": 30
         },
         {
-          "name": "Pro Plan",
-          "price": "$96.00",
-          "amount": 96
+          "name": "1 Download Credit",
+          "price": "$4.99",
+          "amount": 4.99
         },
         {
           "name": "500 Credits",
@@ -4176,14 +4176,9 @@
           "amount": 4
         },
         {
-          "name": "1 Download Credit",
-          "price": "$4.99",
-          "amount": 4.99
-        },
-        {
-          "name": "Premier Plan",
-          "price": "$289.00",
-          "amount": 289
+          "name": "Pro Plan",
+          "price": "$96.00",
+          "amount": 96
         },
         {
           "name": "1000 Credits",
@@ -4191,22 +4186,27 @@
           "amount": 8
         },
         {
+          "name": "10 Download Credits",
+          "price": "$29.90",
+          "amount": 29.9
+        },
+        {
+          "name": "Premier Plan",
+          "price": "$289.00",
+          "amount": 289
+        },
+        {
           "name": "1 Download Credit",
           "price": "$2.99",
           "amount": 2.99
         },
         {
-          "name": "5500 Visual Credits",
-          "price": "$39.99",
-          "amount": 39.99
-        },
-        {
-          "name": "10 Download Credits",
-          "price": "$29.90",
-          "amount": 29.9
+          "name": "2000 Credits",
+          "price": "$16.00",
+          "amount": 16
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:17.617Z"
+      "fetchedAt": "2026-12-21T10:19:40.094Z"
     },
     "jp": {
       "currency": "JPY",
@@ -4242,14 +4242,14 @@
           "amount": 1300
         },
         {
-          "name": "Premier Plan",
-          "price": "¥45,000",
-          "amount": 45000
-        },
-        {
           "name": "1 Download Credit",
           "price": "¥800",
           "amount": 800
+        },
+        {
+          "name": "Premier Plan",
+          "price": "¥45,000",
+          "amount": 45000
         },
         {
           "name": "2500 Visual Credits",
@@ -4262,7 +4262,7 @@
           "amount": 6000
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:19.125Z"
+      "fetchedAt": "2026-12-21T10:19:41.469Z"
     },
     "ke": {
       "currency": "USD",
@@ -4273,19 +4273,14 @@
           "amount": 12
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
           "name": "1 Download Credit",
           "price": "USD 3.99",
           "amount": 3.99
         },
         {
-          "name": "Pro Plan",
-          "price": "USD 119.00",
-          "amount": 119
+          "name": "Premier Plan",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "3 Download Credits",
@@ -4293,14 +4288,9 @@
           "amount": 9.95
         },
         {
-          "name": "1000 Credits",
-          "price": "USD 9.00",
-          "amount": 9
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 5.99",
-          "amount": 5.99
+          "name": "Pro Plan",
+          "price": "USD 119.00",
+          "amount": 119
         },
         {
           "name": "500 Credits",
@@ -4308,17 +4298,27 @@
           "amount": 5
         },
         {
+          "name": "1000 Credits",
+          "price": "USD 9.00",
+          "amount": 9
+        },
+        {
+          "name": "2000 Credits",
+          "price": "USD 19.00",
+          "amount": 19
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 5.99",
+          "amount": 5.99
+        },
+        {
           "name": "Premier Plan",
           "price": "USD 349.00",
           "amount": 349
-        },
-        {
-          "name": "2500 Visual Credits",
-          "price": "USD 22.99",
-          "amount": 22.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:20.617Z"
+      "fetchedAt": "2026-12-21T10:19:43.072Z"
     },
     "kg": {
       "currency": "USD",
@@ -4335,8 +4335,8 @@
         },
         {
           "name": "1 Download Credit",
-          "price": "USD 4.99",
-          "amount": 4.99
+          "price": "USD 2.99",
+          "amount": 2.99
         },
         {
           "name": "Pro Plan",
@@ -4344,19 +4344,14 @@
           "amount": 99
         },
         {
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
+        },
+        {
           "name": "500 Credits",
           "price": "USD 4.00",
           "amount": 4
-        },
-        {
-          "name": "Premier Plan",
-          "price": "USD 299.00",
-          "amount": 299
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 2.99",
-          "amount": 2.99
         },
         {
           "name": "1000 Credits",
@@ -4364,17 +4359,22 @@
           "amount": 9
         },
         {
+          "name": "2500 Visual Credits",
+          "price": "USD 19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "Premier Plan",
+          "price": "USD 299.00",
+          "amount": 299
+        },
+        {
           "name": "4000 Credits",
           "price": "USD 30.00",
           "amount": 30
-        },
-        {
-          "name": "2000 Credits",
-          "price": "USD 19.00",
-          "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:22.143Z"
+      "fetchedAt": "2026-12-21T10:19:44.425Z"
     },
     "kh": {
       "currency": "USD",
@@ -4390,14 +4390,14 @@
           "amount": 30
         },
         {
-          "name": "500 Credits",
-          "price": "USD 4.00",
-          "amount": 4
-        },
-        {
           "name": "Pro Plan",
           "price": "USD 99.00",
           "amount": 99
+        },
+        {
+          "name": "500 Credits",
+          "price": "USD 4.00",
+          "amount": 4
         },
         {
           "name": "1000 Credits",
@@ -4405,14 +4405,14 @@
           "amount": 9
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 2.99",
-          "amount": 2.99
-        },
-        {
           "name": "2500 Visual Credits",
           "price": "USD 19.99",
           "amount": 19.99
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 2.99",
+          "amount": 2.99
         },
         {
           "name": "3 Download Credits",
@@ -4420,17 +4420,17 @@
           "amount": 9.95
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 299.00",
-          "amount": 299
-        },
-        {
           "name": "4000 Credits",
           "price": "USD 30.00",
           "amount": 30
+        },
+        {
+          "name": "Premier Plan",
+          "price": "USD 299.00",
+          "amount": 299
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:23.598Z"
+      "fetchedAt": "2026-12-21T10:19:45.959Z"
     },
     "kn": {
       "currency": "USD",
@@ -4486,7 +4486,7 @@
           "amount": 14.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:25.130Z"
+      "fetchedAt": "2026-12-21T10:19:47.454Z"
     },
     "kr": {
       "currency": "KRW",
@@ -4532,17 +4532,17 @@
           "amount": 449000
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "￦33,000",
-          "amount": 33000
-        },
-        {
           "name": "3 Download Credits",
           "price": "￦15,000",
           "amount": 15000
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "￦33,000",
+          "amount": 33000
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:26.594Z"
+      "fetchedAt": "2026-12-21T10:19:48.957Z"
     },
     "kw": {
       "currency": "USD",
@@ -4563,19 +4563,9 @@
           "amount": 96
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "$19.99",
-          "amount": 19.99
-        },
-        {
           "name": "500 Credits",
           "price": "$4.00",
           "amount": 4
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "$2.99",
-          "amount": 2.99
         },
         {
           "name": "1000 Credits",
@@ -4584,21 +4574,31 @@
         },
         {
           "name": "1 Download Credit",
-          "price": "$4.99",
-          "amount": 4.99
+          "price": "$2.99",
+          "amount": 2.99
+        },
+        {
+          "name": "5500 Visual Credits",
+          "price": "$39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "$8.95",
+          "amount": 8.95
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "$19.99",
+          "amount": 19.99
         },
         {
           "name": "Premier Plan",
           "price": "$289.00",
           "amount": 289
-        },
-        {
-          "name": "2000 Credits",
-          "price": "$16.00",
-          "amount": 16
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:28.112Z"
+      "fetchedAt": "2026-12-21T10:19:50.533Z"
     },
     "ky": {
       "currency": "USD",
@@ -4612,6 +4612,11 @@
           "name": "Premier Plan",
           "price": "USD 30.00",
           "amount": 30
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
         },
         {
           "name": "Pro Plan",
@@ -4647,14 +4652,9 @@
           "name": "20000 Visual Credits",
           "price": "USD 134.99",
           "amount": 134.99
-        },
-        {
-          "name": "5500 Visual Credits",
-          "price": "USD 39.99",
-          "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:29.606Z"
+      "fetchedAt": "2026-12-21T10:19:52.295Z"
     },
     "kz": {
       "currency": "KZT",
@@ -4670,14 +4670,14 @@
           "amount": 17990
         },
         {
-          "name": "1 Download Credit",
-          "price": "2,990.00₸",
-          "amount": 2990
-        },
-        {
           "name": "500 Credits",
           "price": "2,490.00₸",
           "amount": 2490
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "2,990.00₸",
+          "amount": 2990
         },
         {
           "name": "1 Download Credit",
@@ -4700,17 +4700,17 @@
           "amount": 11990
         },
         {
+          "name": "5500 Visual Credits",
+          "price": "22,990.00₸",
+          "amount": 22990
+        },
+        {
           "name": "3 Download Credits",
           "price": "4,990.00₸",
           "amount": 4990
-        },
-        {
-          "name": "2000 Credits",
-          "price": "9,990.00₸",
-          "amount": 9990
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:31.137Z"
+      "fetchedAt": "2026-12-21T10:19:53.413Z"
     },
     "la": {
       "currency": "USD",
@@ -4719,6 +4719,11 @@
           "name": "Pro Plan",
           "price": "USD 10.00",
           "amount": 10
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 2.99",
+          "amount": 2.99
         },
         {
           "name": "Premier Plan",
@@ -4746,11 +4751,6 @@
           "amount": 4.99
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 2.99",
-          "amount": 2.99
-        },
-        {
           "name": "4000 Credits",
           "price": "USD 30.00",
           "amount": 30
@@ -4766,7 +4766,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:32.657Z"
+      "fetchedAt": "2026-12-21T10:19:54.927Z"
     },
     "lb": {
       "currency": "USD",
@@ -4787,24 +4787,14 @@
           "amount": 8
         },
         {
-          "name": "500 Credits",
-          "price": "$4.00",
-          "amount": 4
-        },
-        {
           "name": "Pro Plan",
           "price": "$96.00",
           "amount": 96
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "$19.99",
-          "amount": 19.99
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "$4.99",
-          "amount": 4.99
+          "name": "500 Credits",
+          "price": "$4.00",
+          "amount": 4
         },
         {
           "name": "1 Download Credit",
@@ -4817,12 +4807,22 @@
           "amount": 8.95
         },
         {
-          "name": "Premier Plan",
-          "price": "$289.00",
-          "amount": 289
+          "name": "5500 Visual Credits",
+          "price": "$39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "$4.99",
+          "amount": 4.99
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "$19.99",
+          "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:34.104Z"
+      "fetchedAt": "2026-12-21T10:19:56.447Z"
     },
     "lc": {
       "currency": "USD",
@@ -4833,14 +4833,14 @@
           "amount": 10
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 30.00",
-          "amount": 30
-        },
-        {
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
+        },
+        {
+          "name": "Premier Plan",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "Premier Plan",
@@ -4878,7 +4878,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:35.648Z"
+      "fetchedAt": "2026-12-21T10:19:57.932Z"
     },
     "lk": {
       "currency": "USD",
@@ -4895,18 +4895,8 @@
         },
         {
           "name": "1 Download Credit",
-          "price": "USD 4.99",
-          "amount": 4.99
-        },
-        {
-          "name": "1000 Credits",
-          "price": "USD 8.00",
-          "amount": 8
-        },
-        {
-          "name": "5500 Visual Credits",
-          "price": "USD 39.99",
-          "amount": 39.99
+          "price": "USD 2.99",
+          "amount": 2.99
         },
         {
           "name": "Pro Plan",
@@ -4914,9 +4904,19 @@
           "amount": 96
         },
         {
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
+        },
+        {
           "name": "500 Credits",
           "price": "USD 4.00",
           "amount": 4
+        },
+        {
+          "name": "1000 Credits",
+          "price": "USD 8.00",
+          "amount": 8
         },
         {
           "name": "2500 Visual Credits",
@@ -4924,17 +4924,17 @@
           "amount": 19.99
         },
         {
+          "name": "5500 Visual Credits",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
           "name": "Premier Plan",
           "price": "USD 289.00",
           "amount": 289
-        },
-        {
-          "name": "2000 Credits",
-          "price": "USD 16.00",
-          "amount": 16
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:37.114Z"
+      "fetchedAt": "2026-12-21T10:19:59.422Z"
     },
     "lr": {
       "currency": "USD",
@@ -4990,7 +4990,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:38.699Z"
+      "fetchedAt": "2026-12-21T10:20:00.997Z"
     },
     "lt": {
       "currency": "EUR",
@@ -5006,6 +5006,16 @@
           "amount": 35
         },
         {
+          "name": "Pro Plan",
+          "price": "99,00 €",
+          "amount": 99
+        },
+        {
+          "name": "500 Credits",
+          "price": "5,00 €",
+          "amount": 5
+        },
+        {
           "name": "1 Download Credit",
           "price": "5,99 €",
           "amount": 5.99
@@ -5016,37 +5026,27 @@
           "amount": 9
         },
         {
-          "name": "500 Credits",
-          "price": "5,00 €",
-          "amount": 5
-        },
-        {
-          "name": "Pro Plan",
-          "price": "99,00 €",
-          "amount": 99
-        },
-        {
           "name": "1 Download Credit",
           "price": "2,99 €",
           "amount": 2.99
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "22,99 €",
-          "amount": 22.99
-        },
-        {
-          "name": "3 Download Credits",
-          "price": "17,95 €",
-          "amount": 17.95
+          "name": "Premier Plan",
+          "price": "299,00 €",
+          "amount": 299
         },
         {
           "name": "3 Download Credits",
           "price": "9,95 €",
           "amount": 9.95
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "22,99 €",
+          "amount": 22.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:40.117Z"
+      "fetchedAt": "2026-12-21T10:20:02.512Z"
     },
     "lu": {
       "currency": "EUR",
@@ -5067,24 +5067,9 @@
           "amount": 99
         },
         {
-          "name": "1 Download Credit",
-          "price": "2,99 €",
-          "amount": 2.99
-        },
-        {
-          "name": "500 Credits",
-          "price": "5,00 €",
-          "amount": 5
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "5,99 €",
-          "amount": 5.99
-        },
-        {
-          "name": "3 Download Credits",
-          "price": "9,95 €",
-          "amount": 9.95
+          "name": "Premier Plan",
+          "price": "299,00 €",
+          "amount": 299
         },
         {
           "name": "1000 Credits",
@@ -5092,17 +5077,32 @@
           "amount": 9
         },
         {
-          "name": "10 Download Credits",
-          "price": "34,90 €",
-          "amount": 34.9
-        },
-        {
           "name": "4000 Credits",
           "price": "34,00 €",
           "amount": 34
+        },
+        {
+          "name": "2000 Credits",
+          "price": "18,00 €",
+          "amount": 18
+        },
+        {
+          "name": "500 Credits",
+          "price": "5,00 €",
+          "amount": 5
+        },
+        {
+          "name": "Premier Plan",
+          "price": "35,00 €",
+          "amount": 35
+        },
+        {
+          "name": "Premier Plan",
+          "price": "299,00 €",
+          "amount": 299
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:41.689Z"
+      "fetchedAt": "2026-12-21T10:20:04.012Z"
     },
     "lv": {
       "currency": "EUR",
@@ -5118,14 +5118,19 @@
           "amount": 35
         },
         {
+          "name": "500 Credits",
+          "price": "5,00 €",
+          "amount": 5
+        },
+        {
           "name": "1 Download Credit",
           "price": "2,99 €",
           "amount": 2.99
         },
         {
-          "name": "500 Credits",
-          "price": "5,00 €",
-          "amount": 5
+          "name": "1000 Credits",
+          "price": "9,00 €",
+          "amount": 9
         },
         {
           "name": "Pro Plan",
@@ -5136,11 +5141,6 @@
           "name": "1 Download Credit",
           "price": "5,99 €",
           "amount": 5.99
-        },
-        {
-          "name": "1000 Credits",
-          "price": "9,00 €",
-          "amount": 9
         },
         {
           "name": "3 Download Credits",
@@ -5158,7 +5158,7 @@
           "amount": 299
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:43.142Z"
+      "fetchedAt": "2026-12-21T10:20:05.546Z"
     },
     "ly": {
       "currency": "USD",
@@ -5214,7 +5214,7 @@
           "amount": 14.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:44.643Z"
+      "fetchedAt": "2026-12-21T10:20:06.927Z"
     },
     "ma": {
       "available": false,
@@ -5230,23 +5230,18 @@
         },
         {
           "name": "1 Download Credit",
-          "price": "USD 3.99",
-          "amount": 3.99
-        },
-        {
-          "name": "1 Download Credit",
           "price": "USD 5.99",
           "amount": 5.99
-        },
-        {
-          "name": "Premier Plan",
-          "price": "USD 40.00",
-          "amount": 40
         },
         {
           "name": "Pro Plan",
           "price": "USD 119.00",
           "amount": 119
+        },
+        {
+          "name": "Premier Plan",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "1000 Credits",
@@ -5257,6 +5252,11 @@
           "name": "500 Credits",
           "price": "USD 5.00",
           "amount": 5
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 3.99",
+          "amount": 3.99
         },
         {
           "name": "2500 Visual Credits",
@@ -5274,7 +5274,7 @@
           "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:46.134Z"
+      "fetchedAt": "2026-12-21T10:20:08.458Z"
     },
     "me": {
       "currency": "EUR",
@@ -5291,13 +5291,13 @@
         },
         {
           "name": "1 Download Credit",
-          "price": "4,99 €",
-          "amount": 4.99
+          "price": "2,99 €",
+          "amount": 2.99
         },
         {
           "name": "1 Download Credit",
-          "price": "2,99 €",
-          "amount": 2.99
+          "price": "4,99 €",
+          "amount": 4.99
         },
         {
           "name": "1000 Credits",
@@ -5305,14 +5305,9 @@
           "amount": 7
         },
         {
-          "name": "Pro Plan",
-          "price": "99,00 €",
-          "amount": 99
-        },
-        {
-          "name": "500 Credits",
-          "price": "4,00 €",
-          "amount": 4
+          "name": "4000 Credits",
+          "price": "29,00 €",
+          "amount": 29
         },
         {
           "name": "2000 Credits",
@@ -5320,9 +5315,14 @@
           "amount": 15
         },
         {
-          "name": "4000 Credits",
-          "price": "29,00 €",
-          "amount": 29
+          "name": "500 Credits",
+          "price": "4,00 €",
+          "amount": 4
+        },
+        {
+          "name": "Pro Plan",
+          "price": "99,00 €",
+          "amount": 99
         },
         {
           "name": "Premier Plan",
@@ -5330,7 +5330,7 @@
           "amount": 299
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:47.642Z"
+      "fetchedAt": "2026-12-21T10:20:09.959Z"
     },
     "mg": {
       "currency": "USD",
@@ -5341,14 +5341,14 @@
           "amount": 10
         },
         {
-          "name": "Pro Plan",
-          "price": "USD 96.00",
-          "amount": 96
-        },
-        {
           "name": "Premier Plan",
           "price": "USD 30.00",
           "amount": 30
+        },
+        {
+          "name": "Pro Plan",
+          "price": "USD 96.00",
+          "amount": 96
         },
         {
           "name": "500 Credits",
@@ -5386,7 +5386,7 @@
           "amount": 134.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:49.113Z"
+      "fetchedAt": "2026-12-21T10:20:11.563Z"
     },
     "mk": {
       "currency": "USD",
@@ -5412,14 +5412,24 @@
           "amount": 4.99
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "USD 19.99",
-          "amount": 19.99
+          "name": "5500 Visual Credits",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "4000 Credits",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "500 Credits",
           "price": "USD 4.00",
           "amount": 4
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "USD 19.99",
+          "amount": 19.99
         },
         {
           "name": "1000 Credits",
@@ -5430,19 +5440,9 @@
           "name": "1 Download Credit",
           "price": "USD 2.99",
           "amount": 2.99
-        },
-        {
-          "name": "Premier Plan",
-          "price": "USD 289.00",
-          "amount": 289
-        },
-        {
-          "name": "4000 Credits",
-          "price": "USD 30.00",
-          "amount": 30
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:50.652Z"
+      "fetchedAt": "2026-12-21T10:20:12.997Z"
     },
     "ml": {
       "currency": "USD",
@@ -5453,24 +5453,9 @@
           "amount": 10
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 2.99",
-          "amount": 2.99
-        },
-        {
           "name": "Premier Plan",
           "price": "USD 30.00",
           "amount": 30
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 4.99",
-          "amount": 4.99
-        },
-        {
-          "name": "2000 Credits",
-          "price": "USD 16.00",
-          "amount": 16
         },
         {
           "name": "1000 Credits",
@@ -5478,9 +5463,24 @@
           "amount": 8
         },
         {
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
+        },
+        {
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 2.99",
+          "amount": 2.99
+        },
+        {
+          "name": "2000 Credits",
+          "price": "USD 16.00",
+          "amount": 16
         },
         {
           "name": "500 Credits",
@@ -5498,7 +5498,7 @@
           "amount": 349.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:52.141Z"
+      "fetchedAt": "2026-12-21T10:20:14.471Z"
     },
     "mm": {
       "currency": "USD",
@@ -5509,16 +5509,6 @@
           "amount": 10
         },
         {
-          "name": "500 Credits",
-          "price": "USD 4.00",
-          "amount": 4
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 4.99",
-          "amount": 4.99
-        },
-        {
           "name": "Premier Plan",
           "price": "USD 30.00",
           "amount": 30
@@ -5527,6 +5517,16 @@
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
+        },
+        {
+          "name": "500 Credits",
+          "price": "USD 4.00",
+          "amount": 4
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
         },
         {
           "name": "1000 Credits",
@@ -5554,7 +5554,7 @@
           "amount": 249.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:53.611Z"
+      "fetchedAt": "2026-12-21T10:20:15.997Z"
     },
     "mn": {
       "currency": "USD",
@@ -5570,9 +5570,9 @@
           "amount": 30
         },
         {
-          "name": "Pro Plan",
-          "price": "USD 96.00",
-          "amount": 96
+          "name": "1000 Credits",
+          "price": "USD 8.00",
+          "amount": 8
         },
         {
           "name": "1 Download Credit",
@@ -5590,9 +5590,9 @@
           "amount": 19.99
         },
         {
-          "name": "1000 Credits",
-          "price": "USD 8.00",
-          "amount": 8
+          "name": "Pro Plan",
+          "price": "USD 96.00",
+          "amount": 96
         },
         {
           "name": "5500 Visual Credits",
@@ -5610,7 +5610,7 @@
           "amount": 289
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:55.130Z"
+      "fetchedAt": "2026-12-21T10:20:17.468Z"
     },
     "mo": {
       "currency": "USD",
@@ -5621,9 +5621,39 @@
           "amount": 10
         },
         {
+          "name": "Premier Plan",
+          "price": "USD 30.00",
+          "amount": 30
+        },
+        {
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
+        },
+        {
+          "name": "Premier Plan",
+          "price": "USD 289.00",
+          "amount": 289
+        },
+        {
+          "name": "1000 Credits",
+          "price": "USD 8.00",
+          "amount": 8
+        },
+        {
+          "name": "4000 Credits",
+          "price": "USD 30.00",
+          "amount": 30
+        },
+        {
+          "name": "2000 Credits",
+          "price": "USD 16.00",
+          "amount": 16
+        },
+        {
+          "name": "500 Credits",
+          "price": "USD 4.00",
+          "amount": 4
         },
         {
           "name": "Premier Plan",
@@ -5634,52 +5664,22 @@
           "name": "Premier Plan",
           "price": "USD 289.00",
           "amount": 289
-        },
-        {
-          "name": "500 Credits",
-          "price": "USD 4.00",
-          "amount": 4
-        },
-        {
-          "name": "1000 Credits",
-          "price": "USD 8.00",
-          "amount": 8
-        },
-        {
-          "name": "55000 Visual Credits",
-          "price": "USD 349.99",
-          "amount": 349.99
-        },
-        {
-          "name": "40000 Visual Credits",
-          "price": "USD 249.99",
-          "amount": 249.99
-        },
-        {
-          "name": "20000 Visual Credits",
-          "price": "USD 134.99",
-          "amount": 134.99
-        },
-        {
-          "name": "5500 Visual Credits",
-          "price": "USD 39.99",
-          "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:56.594Z"
+      "fetchedAt": "2026-12-21T10:20:18.968Z"
     },
     "mr": {
       "currency": "USD",
       "items": [
         {
           "name": "Pro Plan",
-          "price": "$96.00",
-          "amount": 96
+          "price": "$10.00",
+          "amount": 10
         },
         {
           "name": "Pro Plan",
-          "price": "$10.00",
-          "amount": 10
+          "price": "$96.00",
+          "amount": 96
         },
         {
           "name": "Premier Plan",
@@ -5722,7 +5722,7 @@
           "amount": 29.9
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:58.159Z"
+      "fetchedAt": "2026-12-21T10:20:20.573Z"
     },
     "ms": {
       "currency": "USD",
@@ -5778,7 +5778,7 @@
           "amount": 2.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:48:59.608Z"
+      "fetchedAt": "2026-12-21T10:20:22.044Z"
     },
     "mt": {
       "currency": "EUR",
@@ -5789,29 +5789,14 @@
           "amount": 10
         },
         {
-          "name": "Pro Plan",
-          "price": "99,00 €",
-          "amount": 99
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "5,99 €",
-          "amount": 5.99
-        },
-        {
           "name": "Premier Plan",
           "price": "35,00 €",
           "amount": 35
         },
         {
-          "name": "500 Credits",
-          "price": "5,00 €",
-          "amount": 5
-        },
-        {
-          "name": "1000 Credits",
-          "price": "9,00 €",
-          "amount": 9
+          "name": "Pro Plan",
+          "price": "99,00 €",
+          "amount": 99
         },
         {
           "name": "1 Download Credit",
@@ -5819,22 +5804,37 @@
           "amount": 2.99
         },
         {
-          "name": "Premier Plan",
-          "price": "299,00 €",
-          "amount": 299
-        },
-        {
-          "name": "5500 Visual Credits",
-          "price": "44,99 €",
-          "amount": 44.99
+          "name": "1 Download Credit",
+          "price": "5,99 €",
+          "amount": 5.99
         },
         {
           "name": "2500 Visual Credits",
           "price": "22,99 €",
           "amount": 22.99
+        },
+        {
+          "name": "1000 Credits",
+          "price": "9,00 €",
+          "amount": 9
+        },
+        {
+          "name": "2000 Credits",
+          "price": "18,00 €",
+          "amount": 18
+        },
+        {
+          "name": "500 Credits",
+          "price": "5,00 €",
+          "amount": 5
+        },
+        {
+          "name": "Premier Plan",
+          "price": "299,00 €",
+          "amount": 299
         }
       ],
-      "fetchedAt": "2026-12-14T18:49:01.188Z"
+      "fetchedAt": "2026-12-21T10:20:23.522Z"
     },
     "mu": {
       "currency": "USD",
@@ -5850,14 +5850,14 @@
           "amount": 119
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 5.99",
-          "amount": 5.99
-        },
-        {
           "name": "Premier Plan",
           "price": "USD 40.00",
           "amount": 40
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 5.99",
+          "amount": 5.99
         },
         {
           "name": "500 Credits",
@@ -5890,7 +5890,7 @@
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:49:02.638Z"
+      "fetchedAt": "2026-12-21T10:20:24.976Z"
     },
     "mv": {
       "currency": "USD",
@@ -5901,6 +5901,11 @@
           "amount": 10
         },
         {
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
+        },
+        {
           "name": "Premier Plan",
           "price": "USD 30.00",
           "amount": 30
@@ -5909,11 +5914,6 @@
           "name": "500 Credits",
           "price": "USD 4.00",
           "amount": 4
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 4.99",
-          "amount": 4.99
         },
         {
           "name": "Pro Plan",
@@ -5946,7 +5946,7 @@
           "amount": 349.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:49:04.135Z"
+      "fetchedAt": "2026-12-21T10:20:26.503Z"
     },
     "mw": {
       "currency": "USD",
@@ -6002,7 +6002,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:49:36.171Z"
+      "fetchedAt": "2026-12-21T10:20:27.982Z"
     },
     "mx": {
       "currency": "MXN",
@@ -6054,11 +6054,11 @@
         },
         {
           "name": "3 Download Credits",
-          "price": "$299.00",
-          "amount": 299
+          "price": "$199.00",
+          "amount": 199
         }
       ],
-      "fetchedAt": "2026-12-14T18:49:39.496Z"
+      "fetchedAt": "2026-12-21T10:20:29.474Z"
     },
     "my": {
       "currency": "MYR",
@@ -6079,19 +6079,9 @@
           "amount": 449.9
         },
         {
-          "name": "1 Download Credit",
-          "price": "RM22.90",
-          "amount": 22.9
-        },
-        {
           "name": "500 Credits",
           "price": "RM19.90",
           "amount": 19.9
-        },
-        {
-          "name": "1000 Credits",
-          "price": "RM39.90",
-          "amount": 39.9
         },
         {
           "name": "1 Download Credit",
@@ -6099,9 +6089,14 @@
           "amount": 14.9
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "RM99.90",
-          "amount": 99.9
+          "name": "1 Download Credit",
+          "price": "RM22.90",
+          "amount": 22.9
+        },
+        {
+          "name": "1000 Credits",
+          "price": "RM39.90",
+          "amount": 39.9
         },
         {
           "name": "3 Download Credits",
@@ -6109,12 +6104,17 @@
           "amount": 39.9
         },
         {
-          "name": "5500 Visual Credits",
-          "price": "RM199.90",
-          "amount": 199.9
+          "name": "2500 Visual Credits",
+          "price": "RM99.90",
+          "amount": 99.9
+        },
+        {
+          "name": "2000 Credits",
+          "price": "RM69.90",
+          "amount": 69.9
         }
       ],
-      "fetchedAt": "2026-12-14T18:49:40.029Z"
+      "fetchedAt": "2026-12-21T10:20:31.076Z"
     },
     "mz": {
       "currency": "USD",
@@ -6125,24 +6125,14 @@
           "amount": 10
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 30.00",
-          "amount": 30
-        },
-        {
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
         },
         {
-          "name": "5500 Visual Credits",
-          "price": "USD 39.99",
-          "amount": 39.99
-        },
-        {
-          "name": "500 Credits",
-          "price": "USD 4.00",
-          "amount": 4
+          "name": "Premier Plan",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "1 Download Credit",
@@ -6155,14 +6145,24 @@
           "amount": 29.9
         },
         {
-          "name": "1000 Credits",
-          "price": "USD 8.00",
-          "amount": 8
-        },
-        {
           "name": "1 Download Credit",
           "price": "USD 2.99",
           "amount": 2.99
+        },
+        {
+          "name": "500 Credits",
+          "price": "USD 4.00",
+          "amount": 4
+        },
+        {
+          "name": "5500 Visual Credits",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "1000 Credits",
+          "price": "USD 8.00",
+          "amount": 8
         },
         {
           "name": "Premier Plan",
@@ -6170,7 +6170,7 @@
           "amount": 289
         }
       ],
-      "fetchedAt": "2026-12-14T18:49:41.604Z"
+      "fetchedAt": "2026-12-21T10:20:32.583Z"
     },
     "na": {
       "currency": "USD",
@@ -6181,6 +6181,11 @@
           "amount": 10
         },
         {
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
+        },
+        {
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
@@ -6189,16 +6194,6 @@
           "name": "Premier Plan",
           "price": "USD 30.00",
           "amount": 30
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 2.99",
-          "amount": 2.99
-        },
-        {
-          "name": "1000 Credits",
-          "price": "USD 8.00",
-          "amount": 8
         },
         {
           "name": "3 Download Credits",
@@ -6212,8 +6207,13 @@
         },
         {
           "name": "1 Download Credit",
-          "price": "USD 4.99",
-          "amount": 4.99
+          "price": "USD 2.99",
+          "amount": 2.99
+        },
+        {
+          "name": "1000 Credits",
+          "price": "USD 8.00",
+          "amount": 8
         },
         {
           "name": "Premier Plan",
@@ -6226,7 +6226,7 @@
           "amount": 16
         }
       ],
-      "fetchedAt": "2026-12-14T18:49:42.970Z"
+      "fetchedAt": "2026-12-21T10:20:33.984Z"
     },
     "ne": {
       "currency": "USD",
@@ -6237,6 +6237,11 @@
           "amount": 10
         },
         {
+          "name": "Premier Plan",
+          "price": "USD 30.00",
+          "amount": 30
+        },
+        {
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
@@ -6245,11 +6250,6 @@
           "name": "500 Credits",
           "price": "USD 4.00",
           "amount": 4
-        },
-        {
-          "name": "Premier Plan",
-          "price": "USD 30.00",
-          "amount": 30
         },
         {
           "name": "55000 Visual Credits",
@@ -6282,7 +6282,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:49:44.767Z"
+      "fetchedAt": "2026-12-21T10:20:35.485Z"
     },
     "ng": {
       "currency": "NGN",
@@ -6303,14 +6303,14 @@
           "amount": 4900
         },
         {
-          "name": "1 Download Credit",
-          "price": "₦ 7,900.00",
-          "amount": 7900
-        },
-        {
           "name": "500 Credits",
           "price": "₦ 6,900.00",
           "amount": 6900
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "₦ 7,900.00",
+          "amount": 7900
         },
         {
           "name": "Pro Plan",
@@ -6323,22 +6323,22 @@
           "amount": 12900
         },
         {
+          "name": "4000 Credits",
+          "price": "₦ 49,900.00",
+          "amount": 49900
+        },
+        {
           "name": "2500 Visual Credits",
           "price": "₦ 29,900.00",
           "amount": 29900
         },
         {
-          "name": "3 Download Credits",
-          "price": "₦ 14,900.00",
-          "amount": 14900
-        },
-        {
-          "name": "Premier Plan",
-          "price": "₦ 499,900.00",
-          "amount": 499900
+          "name": "5500 Visual Credits",
+          "price": "₦ 69,900.00",
+          "amount": 69900
         }
       ],
-      "fetchedAt": "2026-12-14T18:49:46.038Z"
+      "fetchedAt": "2026-12-21T10:21:07.421Z"
     },
     "ni": {
       "currency": "USD",
@@ -6354,14 +6354,14 @@
           "amount": 96
         },
         {
+          "name": "1000 Credits",
+          "price": "USD 8.00",
+          "amount": 8
+        },
+        {
           "name": "Premier Plan",
           "price": "USD 30.00",
           "amount": 30
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 4.99",
-          "amount": 4.99
         },
         {
           "name": "500 Credits",
@@ -6369,9 +6369,9 @@
           "amount": 4
         },
         {
-          "name": "1000 Credits",
-          "price": "USD 8.00",
-          "amount": 8
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
         },
         {
           "name": "1 Download Credit",
@@ -6394,7 +6394,7 @@
           "amount": 249.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:49:47.716Z"
+      "fetchedAt": "2026-12-21T10:21:08.860Z"
     },
     "nl": {
       "currency": "EUR",
@@ -6416,13 +6416,13 @@
         },
         {
           "name": "1 Download Credit",
-          "price": "€ 5,99",
-          "amount": 5.99
+          "price": "€ 2,99",
+          "amount": 2.99
         },
         {
           "name": "1 Download Credit",
-          "price": "€ 2,99",
-          "amount": 2.99
+          "price": "€ 5,99",
+          "amount": 5.99
         },
         {
           "name": "500 Credits",
@@ -6440,9 +6440,9 @@
           "amount": 22.99
         },
         {
-          "name": "5500 Visual Credits",
-          "price": "€ 44,99",
-          "amount": 44.99
+          "name": "4000 Credits",
+          "price": "€ 34,00",
+          "amount": 34
         },
         {
           "name": "Premier Plan",
@@ -6450,7 +6450,7 @@
           "amount": 299
         }
       ],
-      "fetchedAt": "2026-12-14T18:49:49.064Z"
+      "fetchedAt": "2026-12-21T10:21:10.351Z"
     },
     "no": {
       "currency": "NOK",
@@ -6471,19 +6471,24 @@
           "amount": 1190
         },
         {
-          "name": "1 Download Credit",
-          "price": "39,00 kr",
-          "amount": 39
-        },
-        {
           "name": "500 Credits",
           "price": "49,00 kr",
           "amount": 49
         },
         {
+          "name": "1 Download Credit",
+          "price": "59,00 kr",
+          "amount": 59
+        },
+        {
           "name": "1000 Credits",
           "price": "99,00 kr",
           "amount": 99
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "39,00 kr",
+          "amount": 39
         },
         {
           "name": "2500 Visual Credits",
@@ -6496,17 +6501,12 @@
           "amount": 99
         },
         {
-          "name": "1 Download Credit",
-          "price": "59,00 kr",
-          "amount": 59
-        },
-        {
           "name": "5500 Visual Credits",
           "price": "499,00 kr",
           "amount": 499
         }
       ],
-      "fetchedAt": "2026-12-14T18:49:50.712Z"
+      "fetchedAt": "2026-12-21T10:21:11.802Z"
     },
     "np": {
       "currency": "USD",
@@ -6522,14 +6522,14 @@
           "amount": 119
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
           "name": "500 Credits",
           "price": "USD 5.00",
           "amount": 5
+        },
+        {
+          "name": "Premier Plan",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "1000 Credits",
@@ -6562,7 +6562,7 @@
           "amount": 599.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:49:52.032Z"
+      "fetchedAt": "2026-12-21T10:21:13.292Z"
     },
     "nr": {
       "currency": "USD",
@@ -6618,7 +6618,7 @@
           "amount": 499.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:49:53.499Z"
+      "fetchedAt": "2026-12-21T10:21:14.838Z"
     },
     "nz": {
       "currency": "NZD",
@@ -6659,22 +6659,22 @@
           "amount": 4.99
         },
         {
-          "name": "4000 Credits",
-          "price": "$50.00",
-          "amount": 50
-        },
-        {
           "name": "2500 Visual Credits",
           "price": "$39.99",
           "amount": 39.99
         },
         {
-          "name": "Premier Plan",
-          "price": "$499.00",
-          "amount": 499
+          "name": "3 Download Credits",
+          "price": "$14.95",
+          "amount": 14.95
+        },
+        {
+          "name": "2000 Credits",
+          "price": "$29.00",
+          "amount": 29
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:01.116Z"
+      "fetchedAt": "2026-12-21T10:21:16.385Z"
     },
     "om": {
       "currency": "USD",
@@ -6690,19 +6690,14 @@
           "amount": 30
         },
         {
-          "name": "1 Download Credit",
-          "price": "$4.99",
-          "amount": 4.99
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "$2.99",
-          "amount": 2.99
-        },
-        {
           "name": "Pro Plan",
           "price": "$96.00",
           "amount": 96
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "$4.99",
+          "amount": 4.99
         },
         {
           "name": "500 Credits",
@@ -6710,14 +6705,19 @@
           "amount": 4
         },
         {
+          "name": "1 Download Credit",
+          "price": "$2.99",
+          "amount": 2.99
+        },
+        {
           "name": "1000 Credits",
           "price": "$8.00",
           "amount": 8
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "$19.99",
-          "amount": 19.99
+          "name": "5 Download Credits",
+          "price": "$14.95",
+          "amount": 14.95
         },
         {
           "name": "Premier Plan",
@@ -6725,12 +6725,12 @@
           "amount": 289
         },
         {
-          "name": "3 Download Credits",
-          "price": "$8.95",
-          "amount": 8.95
+          "name": "2500 Visual Credits",
+          "price": "$19.99",
+          "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:02.546Z"
+      "fetchedAt": "2026-12-21T10:21:17.808Z"
     },
     "pa": {
       "currency": "USD",
@@ -6751,19 +6751,14 @@
           "amount": 96
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 4.99",
-          "amount": 4.99
-        },
-        {
           "name": "500 Credits",
           "price": "USD 4.00",
           "amount": 4
         },
         {
-          "name": "3 Download Credits",
-          "price": "USD 8.95",
-          "amount": 8.95
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
         },
         {
           "name": "1000 Credits",
@@ -6771,22 +6766,27 @@
           "amount": 8
         },
         {
-          "name": "2000 Credits",
-          "price": "USD 16.00",
-          "amount": 16
-        },
-        {
           "name": "Premier Plan",
           "price": "USD 289.00",
           "amount": 289
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "USD 19.99",
-          "amount": 19.99
+          "name": "2000 Credits",
+          "price": "USD 16.00",
+          "amount": 16
+        },
+        {
+          "name": "5500 Visual Credits",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "USD 8.95",
+          "amount": 8.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:04.073Z"
+      "fetchedAt": "2026-12-21T10:21:19.500Z"
     },
     "pe": {
       "currency": "PEN",
@@ -6817,9 +6817,9 @@
           "amount": 17.9
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "S/ 89.90",
-          "amount": 89.9
+          "name": "1 Download Credit",
+          "price": "S/ 12.90",
+          "amount": 12.9
         },
         {
           "name": "1000 Credits",
@@ -6827,14 +6827,14 @@
           "amount": 34.9
         },
         {
-          "name": "1 Download Credit",
-          "price": "S/ 12.90",
-          "amount": 12.9
+          "name": "3 Download Credits",
+          "price": "S/ 69.90",
+          "amount": 69.9
         },
         {
-          "name": "4000 Credits",
-          "price": "S/ 129.90",
-          "amount": 129.9
+          "name": "2500 Visual Credits",
+          "price": "S/ 89.90",
+          "amount": 89.9
         },
         {
           "name": "2000 Credits",
@@ -6842,7 +6842,7 @@
           "amount": 69.9
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:05.557Z"
+      "fetchedAt": "2026-12-21T10:21:20.814Z"
     },
     "pg": {
       "currency": "USD",
@@ -6853,14 +6853,14 @@
           "amount": 10
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 30.00",
-          "amount": 30
-        },
-        {
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
+        },
+        {
+          "name": "Premier Plan",
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "500 Credits",
@@ -6898,7 +6898,7 @@
           "amount": 249.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:07.066Z"
+      "fetchedAt": "2026-12-21T10:21:22.318Z"
     },
     "ph": {
       "currency": "PHP",
@@ -6949,12 +6949,12 @@
           "amount": 1290
         },
         {
-          "name": "10 Download Credits",
-          "price": "₱ 1,990.00",
-          "amount": 1990
+          "name": "3 Download Credits",
+          "price": "₱ 599.00",
+          "amount": 599
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:08.678Z"
+      "fetchedAt": "2026-12-21T10:21:23.743Z"
     },
     "pk": {
       "currency": "PKR",
@@ -6980,24 +6980,19 @@
           "amount": 2200
         },
         {
-          "name": "500 Credits",
-          "price": "Rs 1,100.00",
-          "amount": 1100
-        },
-        {
-          "name": "Premier Plan",
-          "price": "Rs 79,900.00",
-          "amount": 79900
-        },
-        {
           "name": "1 Download Credit",
           "price": "Rs 1,300.00",
           "amount": 1300
         },
         {
-          "name": "3 Download Credits",
-          "price": "Rs 2,500.00",
-          "amount": 2500
+          "name": "500 Credits",
+          "price": "Rs 1,100.00",
+          "amount": 1100
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "Rs 4,900.00",
+          "amount": 4900
         },
         {
           "name": "1 Download Credit",
@@ -7005,12 +7000,17 @@
           "amount": 900
         },
         {
-          "name": "2000 Credits",
-          "price": "Rs 3,900.00",
-          "amount": 3900
+          "name": "Premier Plan",
+          "price": "Rs 79,900.00",
+          "amount": 79900
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "Rs 2,500.00",
+          "amount": 2500
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:10.036Z"
+      "fetchedAt": "2026-12-21T10:21:25.369Z"
     },
     "pl": {
       "currency": "PLN",
@@ -7041,17 +7041,12 @@
           "amount": 19.99
         },
         {
-          "name": "1000 Credits",
-          "price": "39,99 zł",
-          "amount": 39.99
-        },
-        {
           "name": "1 Download Credit",
           "price": "14,99 zł",
           "amount": 14.99
         },
         {
-          "name": "3 Download Credits",
+          "name": "1000 Credits",
           "price": "39,99 zł",
           "amount": 39.99
         },
@@ -7061,12 +7056,17 @@
           "amount": 99.99
         },
         {
-          "name": "2000 Credits",
+          "name": "3 Download Credits",
+          "price": "39,99 zł",
+          "amount": 39.99
+        },
+        {
+          "name": "3 Download Credits",
           "price": "69,99 zł",
           "amount": 69.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:11.570Z"
+      "fetchedAt": "2026-12-21T10:21:26.810Z"
     },
     "pt": {
       "currency": "EUR",
@@ -7112,17 +7112,17 @@
           "amount": 22.99
         },
         {
-          "name": "Premier Plan",
-          "price": "299,00 €",
-          "amount": 299
-        },
-        {
           "name": "3 Download Credits",
           "price": "9,95 €",
           "amount": 9.95
+        },
+        {
+          "name": "Premier Plan",
+          "price": "299,00 €",
+          "amount": 299
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:13.008Z"
+      "fetchedAt": "2026-12-21T10:21:28.356Z"
     },
     "pw": {
       "currency": "USD",
@@ -7178,7 +7178,7 @@
           "amount": 29.9
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:14.505Z"
+      "fetchedAt": "2026-12-21T10:21:29.952Z"
     },
     "py": {
       "currency": "USD",
@@ -7204,24 +7204,14 @@
           "amount": 4.99
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 289.00",
-          "amount": 289
-        },
-        {
-          "name": "5500 Visual Credits",
-          "price": "USD 39.99",
-          "amount": 39.99
-        },
-        {
           "name": "1 Download Credit",
           "price": "USD 2.99",
           "amount": 2.99
         },
         {
-          "name": "500 Credits",
-          "price": "USD 4.00",
-          "amount": 4
+          "name": "3 Download Credits",
+          "price": "USD 14.95",
+          "amount": 14.95
         },
         {
           "name": "2500 Visual Credits",
@@ -7229,12 +7219,22 @@
           "amount": 19.99
         },
         {
+          "name": "500 Credits",
+          "price": "USD 4.00",
+          "amount": 4
+        },
+        {
+          "name": "Premier Plan",
+          "price": "USD 289.00",
+          "amount": 289
+        },
+        {
           "name": "4000 Credits",
           "price": "USD 30.00",
           "amount": 30
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:16.114Z"
+      "fetchedAt": "2026-12-21T10:21:31.518Z"
     },
     "qa": {
       "currency": "QAR",
@@ -7260,24 +7260,14 @@
           "amount": 19.99
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "QAR 69.99",
-          "amount": 69.99
-        },
-        {
           "name": "500 Credits",
           "price": "QAR 14.99",
           "amount": 14.99
         },
         {
-          "name": "1 Download Credit",
-          "price": "QAR 9.99",
-          "amount": 9.99
-        },
-        {
-          "name": "5500 Visual Credits",
-          "price": "QAR 149.99",
-          "amount": 149.99
+          "name": "Premier Plan",
+          "price": "QAR 999.99",
+          "amount": 999.99
         },
         {
           "name": "1000 Credits",
@@ -7285,12 +7275,22 @@
           "amount": 29.99
         },
         {
-          "name": "Premier Plan",
-          "price": "QAR 999.99",
-          "amount": 999.99
+          "name": "2500 Visual Credits",
+          "price": "QAR 69.99",
+          "amount": 69.99
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "QAR 29.99",
+          "amount": 29.99
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "QAR 9.99",
+          "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:17.540Z"
+      "fetchedAt": "2026-12-21T10:21:32.795Z"
     },
     "ro": {
       "currency": "RON",
@@ -7306,14 +7306,14 @@
           "amount": 149.99
         },
         {
-          "name": "500 Credits",
-          "price": "19,99 lei",
-          "amount": 19.99
-        },
-        {
           "name": "1 Download Credit",
           "price": "14,99 lei",
           "amount": 14.99
+        },
+        {
+          "name": "500 Credits",
+          "price": "19,99 lei",
+          "amount": 19.99
         },
         {
           "name": "1 Download Credit",
@@ -7346,7 +7346,7 @@
           "amount": 1499.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:19.051Z"
+      "fetchedAt": "2026-12-21T10:21:34.348Z"
     },
     "rs": {
       "currency": "EUR",
@@ -7367,9 +7367,9 @@
           "amount": 99
         },
         {
-          "name": "1 Download Credit",
-          "price": "2,99 €",
-          "amount": 2.99
+          "name": "500 Credits",
+          "price": "5,00 €",
+          "amount": 5
         },
         {
           "name": "1000 Credits",
@@ -7377,32 +7377,32 @@
           "amount": 9
         },
         {
-          "name": "500 Credits",
-          "price": "5,00 €",
-          "amount": 5
-        },
-        {
-          "name": "2500 Visual Credits",
-          "price": "22,99 €",
-          "amount": 22.99
-        },
-        {
           "name": "1 Download Credit",
           "price": "5,99 €",
           "amount": 5.99
         },
         {
-          "name": "2000 Credits",
-          "price": "18,00 €",
-          "amount": 18
+          "name": "1 Download Credit",
+          "price": "2,99 €",
+          "amount": 2.99
         },
         {
-          "name": "Premier Plan",
-          "price": "299,00 €",
-          "amount": 299
+          "name": "5500 Visual Credits",
+          "price": "44,99 €",
+          "amount": 44.99
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "9,95 €",
+          "amount": 9.95
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "17,95 €",
+          "amount": 17.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:20.622Z"
+      "fetchedAt": "2026-12-21T10:21:35.895Z"
     },
     "ru": {
       "currency": "RUB",
@@ -7448,9 +7448,9 @@
           "amount": 1490
         },
         {
-          "name": "Premier Plan",
-          "price": "24 990,00 ₽",
-          "amount": 24990
+          "name": "2500 Visual Credits",
+          "price": "1 790,00 ₽",
+          "amount": 1790
         },
         {
           "name": "4000 Credits",
@@ -7458,7 +7458,7 @@
           "amount": 2490
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:22.041Z"
+      "fetchedAt": "2026-12-21T10:21:37.375Z"
     },
     "rw": {
       "currency": "USD",
@@ -7469,11 +7469,6 @@
           "amount": 10
         },
         {
-          "name": "1000 Credits",
-          "price": "USD 9.00",
-          "amount": 9
-        },
-        {
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
@@ -7482,6 +7477,11 @@
           "name": "Premier Plan",
           "price": "USD 30.00",
           "amount": 30
+        },
+        {
+          "name": "1000 Credits",
+          "price": "USD 9.00",
+          "amount": 9
         },
         {
           "name": "500 Credits",
@@ -7514,7 +7514,7 @@
           "amount": 49.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:24.115Z"
+      "fetchedAt": "2026-12-21T10:21:38.894Z"
     },
     "sa": {
       "currency": "SAR",
@@ -7546,31 +7546,31 @@
         },
         {
           "name": "1 Download Credit",
-          "price": "SAR 19.99",
-          "amount": 19.99
-        },
-        {
-          "name": "1 Download Credit",
           "price": "SAR 12.99",
           "amount": 12.99
         },
         {
-          "name": "2000 Credits",
-          "price": "SAR 69.99",
-          "amount": 69.99
-        },
-        {
-          "name": "5500 Visual Credits",
-          "price": "SAR 179.99",
-          "amount": 179.99
+          "name": "1 Download Credit",
+          "price": "SAR 19.99",
+          "amount": 19.99
         },
         {
           "name": "2500 Visual Credits",
           "price": "SAR 89.99",
           "amount": 89.99
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "SAR 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "2000 Credits",
+          "price": "SAR 69.99",
+          "amount": 69.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:25.080Z"
+      "fetchedAt": "2026-12-21T10:21:40.349Z"
     },
     "sb": {
       "currency": "USD",
@@ -7581,24 +7581,24 @@
           "amount": 10
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 2.99",
-          "amount": 2.99
-        },
-        {
           "name": "Premier Plan",
           "price": "USD 30.00",
           "amount": 30
         },
         {
-          "name": "1000 Credits",
-          "price": "USD 8.00",
-          "amount": 8
+          "name": "1 Download Credit",
+          "price": "USD 2.99",
+          "amount": 2.99
         },
         {
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
+        },
+        {
+          "name": "1000 Credits",
+          "price": "USD 8.00",
+          "amount": 8
         },
         {
           "name": "500 Credits",
@@ -7626,7 +7626,7 @@
           "amount": 134.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:26.538Z"
+      "fetchedAt": "2026-12-21T10:21:41.830Z"
     },
     "sc": {
       "currency": "USD",
@@ -7637,9 +7637,9 @@
           "amount": 10
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 4.99",
-          "amount": 4.99
+          "name": "1000 Credits",
+          "price": "USD 8.00",
+          "amount": 8
         },
         {
           "name": "Pro Plan",
@@ -7667,9 +7667,9 @@
           "amount": 8.95
         },
         {
-          "name": "1000 Credits",
-          "price": "USD 8.00",
-          "amount": 8
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
         },
         {
           "name": "55000 Visual Credits",
@@ -7682,7 +7682,7 @@
           "amount": 249.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:28.048Z"
+      "fetchedAt": "2026-12-21T10:21:43.322Z"
     },
     "se": {
       "currency": "SEK",
@@ -7714,13 +7714,13 @@
         },
         {
           "name": "1 Download Credit",
-          "price": "39,00 kr",
-          "amount": 39
+          "price": "69,00 kr",
+          "amount": 69
         },
         {
           "name": "1 Download Credit",
-          "price": "69,00 kr",
-          "amount": 69
+          "price": "39,00 kr",
+          "amount": 39
         },
         {
           "name": "2500 Visual Credits",
@@ -7728,17 +7728,17 @@
           "amount": 249
         },
         {
-          "name": "5500 Visual Credits",
-          "price": "499,00 kr",
-          "amount": 499
-        },
-        {
           "name": "Premier Plan",
           "price": "3 995,00 kr",
           "amount": 3995
+        },
+        {
+          "name": "2000 Credits",
+          "price": "199,00 kr",
+          "amount": 199
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:29.501Z"
+      "fetchedAt": "2026-12-21T10:21:44.770Z"
     },
     "sg": {
       "currency": "SGD",
@@ -7784,17 +7784,17 @@
           "amount": 3.98
         },
         {
+          "name": "3 Download Credits",
+          "price": "S$ 12.98",
+          "amount": 12.98
+        },
+        {
           "name": "Premier Plan",
           "price": "S$ 399.98",
           "amount": 399.98
-        },
-        {
-          "name": "5500 Visual Credits",
-          "price": "S$ 59.98",
-          "amount": 59.98
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:31.055Z"
+      "fetchedAt": "2026-12-21T10:21:46.367Z"
     },
     "si": {
       "currency": "EUR",
@@ -7820,24 +7820,14 @@
           "amount": 5.99
         },
         {
-          "name": "500 Credits",
-          "price": "5,00 €",
-          "amount": 5
-        },
-        {
-          "name": "3 Download Credits",
-          "price": "9,95 €",
-          "amount": 9.95
-        },
-        {
           "name": "1 Download Credit",
           "price": "2,99 €",
           "amount": 2.99
         },
         {
-          "name": "2000 Credits",
-          "price": "18,00 €",
-          "amount": 18
+          "name": "500 Credits",
+          "price": "5,00 €",
+          "amount": 5
         },
         {
           "name": "1000 Credits",
@@ -7845,12 +7835,22 @@
           "amount": 9
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "22,99 €",
-          "amount": 22.99
+          "name": "Premier Plan",
+          "price": "299,00 €",
+          "amount": 299
+        },
+        {
+          "name": "2000 Credits",
+          "price": "18,00 €",
+          "amount": 18
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "9,95 €",
+          "amount": 9.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:32.535Z"
+      "fetchedAt": "2026-12-21T10:21:47.793Z"
     },
     "sk": {
       "currency": "EUR",
@@ -7866,24 +7866,24 @@
           "amount": 35
         },
         {
-          "name": "1 Download Credit",
-          "price": "5,99 €",
-          "amount": 5.99
-        },
-        {
           "name": "Pro Plan",
           "price": "99,00 €",
           "amount": 99
         },
         {
           "name": "1 Download Credit",
-          "price": "2,99 €",
-          "amount": 2.99
+          "price": "5,99 €",
+          "amount": 5.99
         },
         {
           "name": "1000 Credits",
           "price": "9,00 €",
           "amount": 9
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "2,99 €",
+          "amount": 2.99
         },
         {
           "name": "500 Credits",
@@ -7896,17 +7896,17 @@
           "amount": 22.99
         },
         {
-          "name": "3 Download Credits",
-          "price": "17,95 €",
-          "amount": 17.95
+          "name": "Premier Plan",
+          "price": "299,00 €",
+          "amount": 299
         },
         {
-          "name": "5500 Visual Credits",
-          "price": "44,99 €",
-          "amount": 44.99
+          "name": "3 Download Credits",
+          "price": "9,95 €",
+          "amount": 9.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:34.100Z"
+      "fetchedAt": "2026-12-21T10:21:49.360Z"
     },
     "sl": {
       "currency": "USD",
@@ -7962,7 +7962,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:35.538Z"
+      "fetchedAt": "2026-12-21T10:21:50.795Z"
     },
     "sn": {
       "currency": "USD",
@@ -7973,9 +7973,14 @@
           "amount": 12
         },
         {
-          "name": "1000 Credits",
-          "price": "USD 9.00",
-          "amount": 9
+          "name": "Pro Plan",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "USD 9.95",
+          "amount": 9.95
         },
         {
           "name": "500 Credits",
@@ -7983,19 +7988,19 @@
           "amount": 5
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 5.99",
-          "amount": 5.99
-        },
-        {
-          "name": "Pro Plan",
-          "price": "USD 119.00",
-          "amount": 119
-        },
-        {
           "name": "Premier Plan",
           "price": "USD 40.00",
           "amount": 40
+        },
+        {
+          "name": "1000 Credits",
+          "price": "USD 9.00",
+          "amount": 9
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 5.99",
+          "amount": 5.99
         },
         {
           "name": "1 Download Credit",
@@ -8011,22 +8016,32 @@
           "name": "Premier Plan",
           "price": "USD 349.00",
           "amount": 349
-        },
-        {
-          "name": "55000 Visual Credits",
-          "price": "USD 399.99",
-          "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:37.043Z"
+      "fetchedAt": "2026-12-21T10:21:52.387Z"
     },
     "sr": {
       "currency": "USD",
       "items": [
         {
+          "name": "1 Download Credit",
+          "price": "USD 2.99",
+          "amount": 2.99
+        },
+        {
           "name": "Pro Plan",
           "price": "USD 10.00",
           "amount": 10
+        },
+        {
+          "name": "1000 Credits",
+          "price": "USD 9.00",
+          "amount": 9
+        },
+        {
+          "name": "5 Download Credits",
+          "price": "USD 14.95",
+          "amount": 14.95
         },
         {
           "name": "Pro Plan",
@@ -8037,11 +8052,6 @@
           "name": "Premier Plan",
           "price": "USD 30.00",
           "amount": 30
-        },
-        {
-          "name": "1000 Credits",
-          "price": "USD 9.00",
-          "amount": 9
         },
         {
           "name": "55000 Visual Credits",
@@ -8062,19 +8072,9 @@
           "name": "5500 Visual Credits",
           "price": "USD 39.99",
           "amount": 39.99
-        },
-        {
-          "name": "83000 Visual Credits",
-          "price": "USD 499.99",
-          "amount": 499.99
-        },
-        {
-          "name": "2500 Visual Credits",
-          "price": "USD 19.99",
-          "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:38.601Z"
+      "fetchedAt": "2026-12-21T10:21:53.873Z"
     },
     "st": {
       "currency": "USD",
@@ -8130,7 +8130,7 @@
           "amount": 2.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:40.067Z"
+      "fetchedAt": "2026-12-21T10:21:55.349Z"
     },
     "sv": {
       "currency": "USD",
@@ -8141,34 +8141,19 @@
           "amount": 10
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 30.00",
-          "amount": 30
-        },
-        {
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
         },
         {
           "name": "Premier Plan",
-          "price": "USD 289.00",
-          "amount": 289
-        },
-        {
-          "name": "1000 Credits",
-          "price": "USD 8.00",
-          "amount": 8
-        },
-        {
-          "name": "4000 Credits",
           "price": "USD 30.00",
           "amount": 30
         },
         {
-          "name": "2000 Credits",
-          "price": "USD 16.00",
-          "amount": 16
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
         },
         {
           "name": "500 Credits",
@@ -8176,9 +8161,24 @@
           "amount": 4
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 30.00",
-          "amount": 30
+          "name": "3 Download Credits",
+          "price": "USD 8.95",
+          "amount": 8.95
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 2.99",
+          "amount": 2.99
+        },
+        {
+          "name": "1000 Credits",
+          "price": "USD 8.00",
+          "amount": 8
+        },
+        {
+          "name": "2000 Credits",
+          "price": "USD 16.00",
+          "amount": 16
         },
         {
           "name": "Premier Plan",
@@ -8186,7 +8186,7 @@
           "amount": 289
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:41.525Z"
+      "fetchedAt": "2026-12-21T10:21:56.892Z"
     },
     "sz": {
       "currency": "USD",
@@ -8242,7 +8242,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:43.043Z"
+      "fetchedAt": "2026-12-21T10:21:58.552Z"
     },
     "tc": {
       "currency": "USD",
@@ -8298,7 +8298,7 @@
           "amount": 499.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:44.554Z"
+      "fetchedAt": "2026-12-21T10:21:59.843Z"
     },
     "td": {
       "currency": "USD",
@@ -8309,6 +8309,11 @@
           "amount": 10
         },
         {
+          "name": "500 Credits",
+          "price": "USD 4.00",
+          "amount": 4
+        },
+        {
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
@@ -8317,11 +8322,6 @@
           "name": "Premier Plan",
           "price": "USD 30.00",
           "amount": 30
-        },
-        {
-          "name": "500 Credits",
-          "price": "USD 4.00",
-          "amount": 4
         },
         {
           "name": "1000 Credits",
@@ -8354,7 +8354,7 @@
           "amount": 499.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:46.073Z"
+      "fetchedAt": "2026-12-21T10:22:01.266Z"
     },
     "th": {
       "currency": "THB",
@@ -8370,11 +8370,6 @@
           "amount": 999
         },
         {
-          "name": "1 Download Credit",
-          "price": "฿99.00",
-          "amount": 99
-        },
-        {
           "name": "Pro Plan",
           "price": "฿3,490.00",
           "amount": 3490
@@ -8386,11 +8381,21 @@
         },
         {
           "name": "1 Download Credit",
+          "price": "฿99.00",
+          "amount": 99
+        },
+        {
+          "name": "1000 Credits",
+          "price": "฿299.00",
+          "amount": 299
+        },
+        {
+          "name": "1 Download Credit",
           "price": "฿199.00",
           "amount": 199
         },
         {
-          "name": "1000 Credits",
+          "name": "3 Download Credits",
           "price": "฿299.00",
           "amount": 299
         },
@@ -8400,17 +8405,12 @@
           "amount": 1490
         },
         {
-          "name": "3 Download Credits",
-          "price": "฿299.00",
-          "amount": 299
-        },
-        {
           "name": "2500 Visual Credits",
           "price": "฿699.00",
           "amount": 699
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:47.560Z"
+      "fetchedAt": "2026-12-21T10:22:02.942Z"
     },
     "tj": {
       "currency": "USD",
@@ -8426,24 +8426,24 @@
           "amount": 30
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 2.99",
-          "amount": 2.99
-        },
-        {
-          "name": "500 Credits",
-          "price": "USD 4.00",
-          "amount": 4
-        },
-        {
           "name": "Pro Plan",
           "price": "USD 99.00",
           "amount": 99
         },
         {
           "name": "1 Download Credit",
+          "price": "USD 2.99",
+          "amount": 2.99
+        },
+        {
+          "name": "1 Download Credit",
           "price": "USD 4.99",
           "amount": 4.99
+        },
+        {
+          "name": "500 Credits",
+          "price": "USD 4.00",
+          "amount": 4
         },
         {
           "name": "1000 Credits",
@@ -8466,7 +8466,7 @@
           "amount": 9.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:49.087Z"
+      "fetchedAt": "2026-12-21T10:22:04.360Z"
     },
     "tm": {
       "currency": "USD",
@@ -8522,7 +8522,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:50.521Z"
+      "fetchedAt": "2026-12-21T10:22:05.874Z"
     },
     "tn": {
       "currency": "USD",
@@ -8578,7 +8578,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:52.038Z"
+      "fetchedAt": "2026-12-21T10:22:07.359Z"
     },
     "to": {
       "currency": "USD",
@@ -8634,7 +8634,7 @@
           "amount": 29.9
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:53.767Z"
+      "fetchedAt": "2026-12-21T10:22:08.833Z"
     },
     "tr": {
       "currency": "TRY",
@@ -8661,11 +8661,6 @@
         },
         {
           "name": "1 Download Credit",
-          "price": "₺199,99",
-          "amount": 199.99
-        },
-        {
-          "name": "1 Download Credit",
           "price": "₺299,99",
           "amount": 299.99
         },
@@ -8673,6 +8668,11 @@
           "name": "1000 Credits",
           "price": "₺499,99",
           "amount": 499.99
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "₺199,99",
+          "amount": 199.99
         },
         {
           "name": "Premier Plan",
@@ -8690,7 +8690,7 @@
           "amount": 599.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:55.038Z"
+      "fetchedAt": "2026-12-21T10:22:10.432Z"
     },
     "tt": {
       "currency": "USD",
@@ -8701,19 +8701,19 @@
           "amount": 10
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 4.99",
-          "amount": 4.99
-        },
-        {
-          "name": "10 Download Credits",
-          "price": "USD 29.90",
-          "amount": 29.9
-        },
-        {
           "name": "Premier Plan",
           "price": "USD 30.00",
           "amount": 30
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 2.99",
+          "amount": 2.99
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
         },
         {
           "name": "Pro Plan",
@@ -8721,14 +8721,14 @@
           "amount": 96
         },
         {
-          "name": "4000 Credits",
-          "price": "USD 30.00",
-          "amount": 30
-        },
-        {
           "name": "1000 Credits",
           "price": "USD 8.00",
           "amount": 8
+        },
+        {
+          "name": "10 Download Credits",
+          "price": "USD 29.90",
+          "amount": 29.9
         },
         {
           "name": "500 Credits",
@@ -8736,17 +8736,17 @@
           "amount": 4
         },
         {
+          "name": "4000 Credits",
+          "price": "USD 30.00",
+          "amount": 30
+        },
+        {
           "name": "Premier Plan",
           "price": "USD 289.00",
           "amount": 289
-        },
-        {
-          "name": "2500 Visual Credits",
-          "price": "USD 19.99",
-          "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:56.588Z"
+      "fetchedAt": "2026-12-21T10:22:11.854Z"
     },
     "tw": {
       "currency": "TWD",
@@ -8787,14 +8787,14 @@
           "amount": 290
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "$690.00",
-          "amount": 690
-        },
-        {
           "name": "Premier Plan",
           "price": "$9,990.00",
           "amount": 9990
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "$690.00",
+          "amount": 690
         },
         {
           "name": "3 Download Credits",
@@ -8802,7 +8802,7 @@
           "amount": 290
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:58.033Z"
+      "fetchedAt": "2026-12-21T10:22:13.311Z"
     },
     "tz": {
       "currency": "TZS",
@@ -8818,14 +8818,9 @@
           "amount": 89900
         },
         {
-          "name": "10 Download Credits",
-          "price": "89,900.00 TZS",
-          "amount": 89900
-        },
-        {
-          "name": "500 Credits",
-          "price": "11,900.00 TZS",
-          "amount": 11900
+          "name": "1 Download Credit",
+          "price": "14,900.00 TZS",
+          "amount": 14900
         },
         {
           "name": "Pro Plan",
@@ -8833,14 +8828,24 @@
           "amount": 299900
         },
         {
+          "name": "3 Download Credits",
+          "price": "24,900.00 TZS",
+          "amount": 24900
+        },
+        {
+          "name": "500 Credits",
+          "price": "11,900.00 TZS",
+          "amount": 11900
+        },
+        {
           "name": "1000 Credits",
           "price": "22,900.00 TZS",
           "amount": 22900
         },
         {
-          "name": "1 Download Credit",
-          "price": "14,900.00 TZS",
-          "amount": 14900
+          "name": "10 Download Credits",
+          "price": "89,900.00 TZS",
+          "amount": 89900
         },
         {
           "name": "1 Download Credit",
@@ -8848,17 +8853,12 @@
           "amount": 9900
         },
         {
-          "name": "5500 Visual Credits",
-          "price": "99,900.00 TZS",
-          "amount": 99900
-        },
-        {
-          "name": "3 Download Credits",
-          "price": "24,900.00 TZS",
-          "amount": 24900
+          "name": "Premier Plan",
+          "price": "799,900.00 TZS",
+          "amount": 799900
         }
       ],
-      "fetchedAt": "2026-12-14T18:50:59.480Z"
+      "fetchedAt": "2026-12-21T10:22:14.900Z"
     },
     "ua": {
       "currency": "USD",
@@ -8869,14 +8869,14 @@
           "amount": 12
         },
         {
-          "name": "1 Download Credit",
-          "price": "5,99 USD",
-          "amount": 5.99
-        },
-        {
           "name": "Premier Plan",
           "price": "40,00 USD",
           "amount": 40
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "5,99 USD",
+          "amount": 5.99
         },
         {
           "name": "500 Credits",
@@ -8884,14 +8884,14 @@
           "amount": 5
         },
         {
-          "name": "Pro Plan",
-          "price": "119,00 USD",
-          "amount": 119
-        },
-        {
           "name": "1 Download Credit",
           "price": "3,99 USD",
           "amount": 3.99
+        },
+        {
+          "name": "Pro Plan",
+          "price": "119,00 USD",
+          "amount": 119
         },
         {
           "name": "1000 Credits",
@@ -8899,22 +8899,22 @@
           "amount": 9
         },
         {
-          "name": "2500 Visual Credits",
-          "price": "22,99 USD",
-          "amount": 22.99
-        },
-        {
           "name": "3 Download Credits",
           "price": "9,95 USD",
           "amount": 9.95
         },
         {
-          "name": "Premier Plan",
-          "price": "349,00 USD",
-          "amount": 349
+          "name": "2500 Visual Credits",
+          "price": "22,99 USD",
+          "amount": 22.99
+        },
+        {
+          "name": "2000 Credits",
+          "price": "19,00 USD",
+          "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-14T18:51:01.064Z"
+      "fetchedAt": "2026-12-21T10:22:16.516Z"
     },
     "ug": {
       "currency": "USD",
@@ -8925,9 +8925,9 @@
           "amount": 12
         },
         {
-          "name": "Pro Plan",
-          "price": "USD 119.00",
-          "amount": 119
+          "name": "1 Download Credit",
+          "price": "USD 5.99",
+          "amount": 5.99
         },
         {
           "name": "500 Credits",
@@ -8935,19 +8935,19 @@
           "amount": 5
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 5.99",
-          "amount": 5.99
-        },
-        {
           "name": "3 Download Credits",
           "price": "USD 9.95",
           "amount": 9.95
+        },
+        {
+          "name": "Pro Plan",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "Premier Plan",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "1000 Credits",
@@ -8970,7 +8970,7 @@
           "amount": 399.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:51:02.557Z"
+      "fetchedAt": "2026-12-21T10:22:17.844Z"
     },
     "us": {
       "currency": "USD",
@@ -9026,7 +9026,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:27:32.459Z"
+      "fetchedAt": "2026-12-21T10:22:19.169Z"
     },
     "uy": {
       "currency": "USD",
@@ -9047,19 +9047,24 @@
           "amount": 96
         },
         {
+          "name": "1 Download Credit",
+          "price": "USD 4.99",
+          "amount": 4.99
+        },
+        {
           "name": "1000 Credits",
           "price": "USD 8.00",
           "amount": 8
         },
         {
-          "name": "3 Download Credits",
-          "price": "USD 8.95",
-          "amount": 8.95
+          "name": "1 Download Credit",
+          "price": "USD 2.99",
+          "amount": 2.99
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 4.99",
-          "amount": 4.99
+          "name": "Premier Plan",
+          "price": "USD 289.00",
+          "amount": 289
         },
         {
           "name": "2500 Visual Credits",
@@ -9072,17 +9077,12 @@
           "amount": 4
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 289.00",
-          "amount": 289
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 2.99",
-          "amount": 2.99
+          "name": "3 Download Credits",
+          "price": "USD 14.95",
+          "amount": 14.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:51:05.585Z"
+      "fetchedAt": "2026-12-21T10:22:20.860Z"
     },
     "uz": {
       "currency": "USD",
@@ -9128,17 +9128,17 @@
           "amount": 19.99
         },
         {
-          "name": "Premier Plan",
-          "price": "USD 299.00",
-          "amount": 299
+          "name": "2000 Credits",
+          "price": "USD 19.00",
+          "amount": 19
         },
         {
-          "name": "4000 Credits",
-          "price": "USD 30.00",
-          "amount": 30
+          "name": "3 Download Credits",
+          "price": "USD 9.95",
+          "amount": 9.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:51:07.046Z"
+      "fetchedAt": "2026-12-21T10:22:22.313Z"
     },
     "vc": {
       "currency": "USD",
@@ -9194,7 +9194,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:51:08.638Z"
+      "fetchedAt": "2026-12-21T10:22:23.863Z"
     },
     "ve": {
       "currency": "USD",
@@ -9203,6 +9203,11 @@
           "name": "Pro Plan",
           "price": "USD 10.00",
           "amount": 10
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 2.99",
+          "amount": 2.99
         },
         {
           "name": "Premier Plan",
@@ -9243,14 +9248,9 @@
           "name": "20000 Visual Credits",
           "price": "USD 134.99",
           "amount": 134.99
-        },
-        {
-          "name": "5500 Visual Credits",
-          "price": "USD 39.99",
-          "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:51:10.054Z"
+      "fetchedAt": "2026-12-21T10:22:25.336Z"
     },
     "vg": {
       "currency": "USD",
@@ -9306,7 +9306,7 @@
           "amount": 14.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:51:11.603Z"
+      "fetchedAt": "2026-12-21T10:22:26.920Z"
     },
     "vn": {
       "currency": "VND",
@@ -9317,14 +9317,19 @@
           "amount": 299000
         },
         {
+          "name": "1 Download Credit",
+          "price": "149.000đ",
+          "amount": 149000
+        },
+        {
           "name": "Premier Plan",
           "price": "999.000đ",
           "amount": 999000
         },
         {
           "name": "1 Download Credit",
-          "price": "149.000đ",
-          "amount": 149000
+          "price": "99.000đ",
+          "amount": 99000
         },
         {
           "name": "500 Credits",
@@ -9337,32 +9342,27 @@
           "amount": 2999000
         },
         {
-          "name": "1 Download Credit",
-          "price": "99.000đ",
-          "amount": 99000
-        },
-        {
           "name": "1000 Credits",
           "price": "249.000đ",
           "amount": 249000
         },
         {
-          "name": "5500 Visual Credits",
-          "price": "1.199.000đ",
-          "amount": 1199000
-        },
-        {
-          "name": "10 Download Credits",
-          "price": "999.000đ",
-          "amount": 999000
-        },
-        {
           "name": "3 Download Credits",
           "price": "499.000đ",
           "amount": 499000
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "299.000đ",
+          "amount": 299000
+        },
+        {
+          "name": "Premier Plan",
+          "price": "8.999.000đ",
+          "amount": 8999000
         }
       ],
-      "fetchedAt": "2026-12-14T18:51:13.017Z"
+      "fetchedAt": "2026-12-21T10:22:28.334Z"
     },
     "vu": {
       "currency": "USD",
@@ -9376,6 +9376,16 @@
           "name": "Pro Plan",
           "price": "USD 96.00",
           "amount": 96
+        },
+        {
+          "name": "3 Download Credits",
+          "price": "USD 8.95",
+          "amount": 8.95
+        },
+        {
+          "name": "2500 Visual Credits",
+          "price": "USD 19.99",
+          "amount": 19.99
         },
         {
           "name": "Premier Plan",
@@ -9406,19 +9416,9 @@
           "name": "20000 Visual Credits",
           "price": "USD 134.99",
           "amount": 134.99
-        },
-        {
-          "name": "5500 Visual Credits",
-          "price": "USD 39.99",
-          "amount": 39.99
-        },
-        {
-          "name": "83000 Visual Credits",
-          "price": "USD 499.99",
-          "amount": 499.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:51:14.562Z"
+      "fetchedAt": "2026-12-21T10:22:29.811Z"
     },
     "xk": {
       "currency": "EUR",
@@ -9429,14 +9429,14 @@
           "amount": 10
         },
         {
-          "name": "Pro Plan",
-          "price": "99,00 €",
-          "amount": 99
-        },
-        {
           "name": "Premier Plan",
           "price": "35,00 €",
           "amount": 35
+        },
+        {
+          "name": "Pro Plan",
+          "price": "99,00 €",
+          "amount": 99
         },
         {
           "name": "500 Credits",
@@ -9444,19 +9444,19 @@
           "amount": 4
         },
         {
+          "name": "4000 Credits",
+          "price": "35,00 €",
+          "amount": 35
+        },
+        {
           "name": "2000 Credits",
           "price": "19,00 €",
           "amount": 19
         },
         {
-          "name": "1000 Credits",
-          "price": "9,00 €",
-          "amount": 9
-        },
-        {
-          "name": "Premier Plan",
-          "price": "299,00 €",
-          "amount": 299
+          "name": "1 Download Credit",
+          "price": "2,99 €",
+          "amount": 2.99
         },
         {
           "name": "2500 Visual Credits",
@@ -9464,17 +9464,17 @@
           "amount": 22.99
         },
         {
-          "name": "1 Download Credit",
-          "price": "5,99 €",
-          "amount": 5.99
+          "name": "Premier Plan",
+          "price": "299,00 €",
+          "amount": 299
         },
         {
-          "name": "1 Download Credit",
-          "price": "2,99 €",
-          "amount": 2.99
+          "name": "1000 Credits",
+          "price": "9,00 €",
+          "amount": 9
         }
       ],
-      "fetchedAt": "2026-12-14T18:51:16.008Z"
+      "fetchedAt": "2026-12-21T10:22:31.293Z"
     },
     "ye": {
       "currency": "USD",
@@ -9530,7 +9530,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:51:17.495Z"
+      "fetchedAt": "2026-12-21T10:22:32.800Z"
     },
     "za": {
       "currency": "ZAR",
@@ -9551,14 +9551,14 @@
           "amount": 1999.99
         },
         {
-          "name": "500 Credits",
-          "price": "R79.99",
-          "amount": 79.99
-        },
-        {
           "name": "1 Download Credit",
           "price": "R99.99",
           "amount": 99.99
+        },
+        {
+          "name": "500 Credits",
+          "price": "R79.99",
+          "amount": 79.99
         },
         {
           "name": "1 Download Credit",
@@ -9576,9 +9576,9 @@
           "amount": 399.99
         },
         {
-          "name": "5 Download Credits",
-          "price": "R299.99",
-          "amount": 299.99
+          "name": "10 Download Credits",
+          "price": "R599.99",
+          "amount": 599.99
         },
         {
           "name": "2000 Credits",
@@ -9586,7 +9586,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:51:19.044Z"
+      "fetchedAt": "2026-12-21T10:22:34.313Z"
     },
     "zm": {
       "currency": "USD",
@@ -9597,6 +9597,11 @@
           "amount": 12
         },
         {
+          "name": "1 Download Credit",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
           "name": "Premier Plan",
           "price": "USD 40.00",
           "amount": 40
@@ -9605,11 +9610,6 @@
           "name": "Pro Plan",
           "price": "USD 119.00",
           "amount": 119
-        },
-        {
-          "name": "1 Download Credit",
-          "price": "USD 3.99",
-          "amount": 3.99
         },
         {
           "name": "500 Credits",
@@ -9642,7 +9642,7 @@
           "amount": 149.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:51:20.568Z"
+      "fetchedAt": "2026-12-21T10:22:35.783Z"
     },
     "zw": {
       "currency": "USD",
@@ -9658,14 +9658,9 @@
           "amount": 40
         },
         {
-          "name": "1 Download Credit",
-          "price": "USD 5.99",
-          "amount": 5.99
-        },
-        {
-          "name": "2500 Visual Credits",
-          "price": "USD 22.99",
-          "amount": 22.99
+          "name": "500 Credits",
+          "price": "USD 5.00",
+          "amount": 5
         },
         {
           "name": "Pro Plan",
@@ -9673,9 +9668,14 @@
           "amount": 119
         },
         {
-          "name": "500 Credits",
-          "price": "USD 5.00",
-          "amount": 5
+          "name": "1 Download Credit",
+          "price": "USD 3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "1 Download Credit",
+          "price": "USD 5.99",
+          "amount": 5.99
         },
         {
           "name": "1000 Credits",
@@ -9683,9 +9683,9 @@
           "amount": 9
         },
         {
-          "name": "3 Download Credits",
-          "price": "USD 9.95",
-          "amount": 9.95
+          "name": "2500 Visual Credits",
+          "price": "USD 22.99",
+          "amount": 22.99
         },
         {
           "name": "Premier Plan",
@@ -9693,12 +9693,12 @@
           "amount": 349
         },
         {
-          "name": "55000 Visual Credits",
-          "price": "USD 399.99",
-          "amount": 399.99
+          "name": "3 Download Credits",
+          "price": "USD 9.95",
+          "amount": 9.95
         }
       ],
-      "fetchedAt": "2026-12-14T18:51:22.118Z"
+      "fetchedAt": "2026-12-21T10:22:37.464Z"
     }
   }
 }

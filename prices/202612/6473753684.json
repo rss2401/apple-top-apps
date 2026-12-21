@@ -2,7 +2,7 @@
   "id": "6473753684",
   "name": "Claude by Anthropic",
   "month": "202612",
-  "fetchedAt": "2026-12-21T09:24:39.753Z",
+  "fetchedAt": "2026-12-21T10:49:34.277Z",
   "storefronts": {
     "ae": {
       "currency": "AED",
@@ -43,14 +43,14 @@
           "amount": 79.99
         },
         {
-          "name": "Usage Credits (1000)",
-          "price": "AED 2,499.99",
-          "amount": 2499.99
-        },
-        {
           "name": "Usage Credits (250)",
           "price": "AED 799.99",
           "amount": 799.99
+        },
+        {
+          "name": "Usage Credits (50)",
+          "price": "AED 179.99",
+          "amount": 179.99
         },
         {
           "name": "Usage Credits (100)",
@@ -58,7 +58,7 @@
           "amount": 349.99
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:31.957Z"
+      "fetchedAt": "2026-12-21T10:44:49.781Z"
     },
     "af": {
       "available": false,
@@ -73,6 +73,11 @@
           "amount": 20
         },
         {
+          "name": "Claude Pro - Annual",
+          "price": "USD 214.99",
+          "amount": 214.99
+        },
+        {
           "name": "Claude Ultra - Monthly",
           "price": "USD 249.99",
           "amount": 249.99
@@ -81,11 +86,6 @@
           "name": "Claude Max - Monthly",
           "price": "USD 124.99",
           "amount": 124.99
-        },
-        {
-          "name": "Claude Pro - Annual",
-          "price": "USD 214.99",
-          "amount": 214.99
         },
         {
           "name": "1000 Credits",
@@ -118,7 +118,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:33.475Z"
+      "fetchedAt": "2026-12-21T10:44:51.129Z"
     },
     "ai": {
       "currency": "USD",
@@ -174,7 +174,7 @@
           "amount": 45
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:35.245Z"
+      "fetchedAt": "2026-12-21T10:44:52.662Z"
     },
     "al": {
       "currency": "USD",
@@ -230,7 +230,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:36.279Z"
+      "fetchedAt": "2026-12-21T10:44:53.893Z"
     },
     "am": {
       "currency": "USD",
@@ -286,7 +286,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:37.779Z"
+      "fetchedAt": "2026-12-21T10:44:55.413Z"
     },
     "ao": {
       "currency": "USD",
@@ -302,14 +302,14 @@
           "amount": 124.99
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "USD 214.99",
-          "amount": 214.99
-        },
-        {
           "name": "Claude Ultra - Monthly",
           "price": "USD 249.99",
           "amount": 249.99
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "USD 214.99",
+          "amount": 214.99
         },
         {
           "name": "1000 Credits",
@@ -342,7 +342,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:39.618Z"
+      "fetchedAt": "2026-12-21T10:44:57.164Z"
     },
     "ar": {
       "currency": "USD",
@@ -368,6 +368,11 @@
           "amount": 249.99
         },
         {
+          "name": "20 Credits",
+          "price": "USD 20.00",
+          "amount": 20
+        },
+        {
           "name": "1000 Credits",
           "price": "USD 700.00",
           "amount": 700
@@ -391,14 +396,9 @@
           "name": "100 Credits",
           "price": "USD 90.00",
           "amount": 90
-        },
-        {
-          "name": "20 Credits",
-          "price": "USD 20.00",
-          "amount": 20
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:41.493Z"
+      "fetchedAt": "2026-12-21T10:44:58.778Z"
     },
     "at": {
       "currency": "EUR",
@@ -454,7 +454,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:43.040Z"
+      "fetchedAt": "2026-12-21T10:45:00.433Z"
     },
     "au": {
       "currency": "AUD",
@@ -485,9 +485,19 @@
           "amount": 30
         },
         {
+          "name": "100 Credits",
+          "price": "$150.00",
+          "amount": 150
+        },
+        {
           "name": "Usage Credits (20)",
           "price": "$30.00",
           "amount": 30
+        },
+        {
+          "name": "Usage Credits (50)",
+          "price": "$69.00",
+          "amount": 69
         },
         {
           "name": "Usage Credits (100)",
@@ -498,19 +508,9 @@
           "name": "Usage Credits (250)",
           "price": "$300.00",
           "amount": 300
-        },
-        {
-          "name": "Usage Credits (50)",
-          "price": "$69.00",
-          "amount": 69
-        },
-        {
-          "name": "Usage Credits (1000)",
-          "price": "$1,000.00",
-          "amount": 1000
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:43.977Z"
+      "fetchedAt": "2026-12-21T10:45:01.700Z"
     },
     "az": {
       "currency": "USD",
@@ -566,7 +566,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:45.227Z"
+      "fetchedAt": "2026-12-21T10:45:02.977Z"
     },
     "ba": {
       "currency": "EUR",
@@ -582,14 +582,14 @@
           "amount": 149.99
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "249,99 €",
-          "amount": 249.99
-        },
-        {
           "name": "Claude Ultra - Monthly",
           "price": "299,99 €",
           "amount": 299.99
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "249,99 €",
+          "amount": 249.99
         },
         {
           "name": "1000 Credits",
@@ -622,7 +622,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:46.944Z"
+      "fetchedAt": "2026-12-21T10:45:04.432Z"
     },
     "bb": {
       "currency": "USD",
@@ -633,14 +633,14 @@
           "amount": 25
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "USD 249.99",
-          "amount": 249.99
-        },
-        {
           "name": "Claude Max - Monthly",
           "price": "USD 149.99",
           "amount": 149.99
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "USD 249.99",
+          "amount": 249.99
         },
         {
           "name": "Claude Ultra - Monthly",
@@ -678,7 +678,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:48.506Z"
+      "fetchedAt": "2026-12-21T10:45:06.111Z"
     },
     "be": {
       "currency": "EUR",
@@ -704,14 +704,19 @@
           "amount": 299.99
         },
         {
-          "name": "Usage Credits (100)",
-          "price": "100,00 €",
-          "amount": 100
+          "name": "20 Credits",
+          "price": "22,00 €",
+          "amount": 22
         },
         {
           "name": "Usage Credits (20)",
           "price": "22,00 €",
           "amount": 22
+        },
+        {
+          "name": "Usage Credits (100)",
+          "price": "100,00 €",
+          "amount": 100
         },
         {
           "name": "1000 Credits",
@@ -727,14 +732,9 @@
           "name": "100 Credits",
           "price": "100,00 €",
           "amount": 100
-        },
-        {
-          "name": "20 Credits",
-          "price": "22,00 €",
-          "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:50.306Z"
+      "fetchedAt": "2026-12-21T10:45:07.972Z"
     },
     "bf": {
       "currency": "USD",
@@ -790,7 +790,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:51.455Z"
+      "fetchedAt": "2026-12-21T10:45:09.169Z"
     },
     "bg": {
       "currency": "EUR",
@@ -816,14 +816,14 @@
           "amount": 249.99
         },
         {
-          "name": "Usage Credits (20)",
-          "price": "22,00 €",
-          "amount": 22
-        },
-        {
           "name": "Usage Credits (50)",
           "price": "49,00 €",
           "amount": 49
+        },
+        {
+          "name": "Usage Credits (20)",
+          "price": "22,00 €",
+          "amount": 22
         },
         {
           "name": "1000 Credits",
@@ -846,7 +846,7 @@
           "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:52.882Z"
+      "fetchedAt": "2026-12-21T10:45:10.448Z"
     },
     "bh": {
       "currency": "USD",
@@ -862,14 +862,14 @@
           "amount": 129.99
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "$229.99",
-          "amount": 229.99
-        },
-        {
           "name": "Claude Ultra - Monthly",
           "price": "$299.99",
           "amount": 299.99
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "$229.99",
+          "amount": 229.99
         },
         {
           "name": "1000 Credits",
@@ -902,7 +902,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:54.504Z"
+      "fetchedAt": "2026-12-21T10:45:12.154Z"
     },
     "bj": {
       "currency": "USD",
@@ -958,7 +958,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:55.993Z"
+      "fetchedAt": "2026-12-21T10:45:13.655Z"
     },
     "bm": {
       "currency": "USD",
@@ -1014,7 +1014,7 @@
           "amount": 350
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:57.641Z"
+      "fetchedAt": "2026-12-21T10:45:15.047Z"
     },
     "bn": {
       "currency": "USD",
@@ -1070,7 +1070,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:12:59.959Z"
+      "fetchedAt": "2026-12-21T10:45:16.722Z"
     },
     "bo": {
       "currency": "USD",
@@ -1126,7 +1126,7 @@
           "amount": 350
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:01.472Z"
+      "fetchedAt": "2026-12-21T10:45:18.248Z"
     },
     "br": {
       "currency": "BRL",
@@ -1152,9 +1152,19 @@
           "amount": 1499.9
         },
         {
+          "name": "100 Credits",
+          "price": "R$ 599,90",
+          "amount": 599.9
+        },
+        {
           "name": "20 Credits",
           "price": "R$ 129,90",
           "amount": 129.9
+        },
+        {
+          "name": "250 Credits",
+          "price": "R$ 1.299,90",
+          "amount": 1299.9
         },
         {
           "name": "Usage Credits (20)",
@@ -1170,19 +1180,9 @@
           "name": "Usage Credits (50)",
           "price": "R$ 299,90",
           "amount": 299.9
-        },
-        {
-          "name": "1000 Credits",
-          "price": "R$ 4.999,90",
-          "amount": 4999.9
-        },
-        {
-          "name": "250 Credits",
-          "price": "R$ 1.299,90",
-          "amount": 1299.9
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:01.839Z"
+      "fetchedAt": "2026-12-21T10:45:19.410Z"
     },
     "bs": {
       "currency": "USD",
@@ -1193,14 +1193,14 @@
           "amount": 22
         },
         {
-          "name": "Claude Max - Monthly",
-          "price": "USD 129.99",
-          "amount": 129.99
-        },
-        {
           "name": "Claude Pro - Annual",
           "price": "USD 229.99",
           "amount": 229.99
+        },
+        {
+          "name": "Claude Max - Monthly",
+          "price": "USD 129.99",
+          "amount": 129.99
         },
         {
           "name": "Claude Ultra - Monthly",
@@ -1238,7 +1238,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:03.727Z"
+      "fetchedAt": "2026-12-21T10:45:21.094Z"
     },
     "bt": {
       "currency": "USD",
@@ -1294,7 +1294,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:05.282Z"
+      "fetchedAt": "2026-12-21T10:45:22.656Z"
     },
     "bw": {
       "currency": "USD",
@@ -1350,7 +1350,7 @@
           "amount": 400
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:06.675Z"
+      "fetchedAt": "2026-12-21T10:45:24.116Z"
     },
     "by": {
       "available": false,
@@ -1410,7 +1410,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:08.309Z"
+      "fetchedAt": "2026-12-21T10:45:25.780Z"
     },
     "ca": {
       "currency": "CAD",
@@ -1437,18 +1437,13 @@
         },
         {
           "name": "Usage Credits (20)",
-          "price": "$25.00",
-          "amount": 25
+          "price": "$28.00",
+          "amount": 28
         },
         {
           "name": "Usage Credits (100)",
-          "price": "$119.00",
-          "amount": 119
-        },
-        {
-          "name": "Usage Credits (250)",
-          "price": "$249.00",
-          "amount": 249
+          "price": "$125.99",
+          "amount": 125.99
         },
         {
           "name": "Usage Credits (50)",
@@ -1456,17 +1451,22 @@
           "amount": 59
         },
         {
+          "name": "Usage Credits (250)",
+          "price": "$279.99",
+          "amount": 279.99
+        },
+        {
           "name": "1000 Credits",
-          "price": "$1,000.00",
-          "amount": 1000
+          "price": "$979.99",
+          "amount": 979.99
         },
         {
           "name": "250 Credits",
-          "price": "$249.00",
-          "amount": 249
+          "price": "$279.99",
+          "amount": 279.99
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:10.791Z"
+      "fetchedAt": "2026-12-21T10:45:27.418Z"
     },
     "cd": {
       "currency": "USD",
@@ -1477,14 +1477,14 @@
           "amount": 20
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "USD 214.99",
-          "amount": 214.99
-        },
-        {
           "name": "Claude Max - Monthly",
           "price": "USD 124.99",
           "amount": 124.99
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "USD 214.99",
+          "amount": 214.99
         },
         {
           "name": "Claude Ultra - Monthly",
@@ -1492,7 +1492,7 @@
           "amount": 249.99
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:11.663Z"
+      "fetchedAt": "2026-12-21T10:45:28.647Z"
     },
     "cg": {
       "currency": "USD",
@@ -1508,14 +1508,14 @@
           "amount": 124.99
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "USD 214.99",
-          "amount": 214.99
-        },
-        {
           "name": "Claude Ultra - Monthly",
           "price": "USD 249.99",
           "amount": 249.99
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "USD 214.99",
+          "amount": 214.99
         },
         {
           "name": "1000 Credits",
@@ -1548,7 +1548,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:12.988Z"
+      "fetchedAt": "2026-12-21T10:45:30.116Z"
     },
     "ch": {
       "currency": "CHF",
@@ -1579,6 +1579,16 @@
           "amount": 18
         },
         {
+          "name": "Usage Credits (50)",
+          "price": "CHF 40.00",
+          "amount": 40
+        },
+        {
+          "name": "Usage Credits (100)",
+          "price": "CHF 80.00",
+          "amount": 80
+        },
+        {
           "name": "Usage Credits (20)",
           "price": "CHF 18.00",
           "amount": 18
@@ -1589,22 +1599,12 @@
           "amount": 600
         },
         {
-          "name": "Usage Credits (100)",
-          "price": "CHF 80.00",
-          "amount": 80
-        },
-        {
-          "name": "Usage Credits (50)",
-          "price": "CHF 40.00",
-          "amount": 40
-        },
-        {
           "name": "1000 Credits",
           "price": "CHF 600.00",
           "amount": 600
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:16.334Z"
+      "fetchedAt": "2026-12-21T10:45:31.981Z"
     },
     "ci": {
       "currency": "USD",
@@ -1620,14 +1620,14 @@
           "amount": 149.99
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "249,99 $US",
-          "amount": 249.99
-        },
-        {
           "name": "Claude Ultra - Monthly",
           "price": "299,99 $US",
           "amount": 299.99
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "249,99 $US",
+          "amount": 249.99
         },
         {
           "name": "Usage Credits (20)",
@@ -1660,7 +1660,7 @@
           "amount": 400
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:17.029Z"
+      "fetchedAt": "2026-12-21T10:45:33.151Z"
     },
     "cl": {
       "currency": "CLP",
@@ -1716,7 +1716,7 @@
           "amount": 99990
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:18.757Z"
+      "fetchedAt": "2026-12-21T10:45:34.817Z"
     },
     "cm": {
       "currency": "USD",
@@ -1772,7 +1772,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:20.168Z"
+      "fetchedAt": "2026-12-21T10:45:36.183Z"
     },
     "cn": {
       "available": false,
@@ -1832,7 +1832,7 @@
           "amount": 349900
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:21.673Z"
+      "fetchedAt": "2026-12-21T10:45:37.913Z"
     },
     "cr": {
       "currency": "USD",
@@ -1888,7 +1888,7 @@
           "amount": 350
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:23.295Z"
+      "fetchedAt": "2026-12-21T10:45:39.379Z"
     },
     "cv": {
       "currency": "USD",
@@ -1944,7 +1944,7 @@
           "amount": 200
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:24.534Z"
+      "fetchedAt": "2026-12-21T10:45:40.575Z"
     },
     "cy": {
       "currency": "EUR",
@@ -2000,7 +2000,7 @@
           "amount": 400
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:25.703Z"
+      "fetchedAt": "2026-12-21T10:45:41.903Z"
     },
     "cz": {
       "currency": "CZK",
@@ -2056,7 +2056,7 @@
           "amount": 499
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:27.399Z"
+      "fetchedAt": "2026-12-21T10:45:43.413Z"
     },
     "de": {
       "currency": "EUR",
@@ -2112,7 +2112,7 @@
           "amount": 229
         }
       ],
-      "fetchedAt": "2026-12-21T09:24:34.009Z"
+      "fetchedAt": "2026-12-21T10:45:45.550Z"
     },
     "dk": {
       "currency": "DKK",
@@ -2168,7 +2168,7 @@
           "amount": 2999
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:31.039Z"
+      "fetchedAt": "2026-12-21T10:45:47.169Z"
     },
     "dm": {
       "currency": "USD",
@@ -2224,7 +2224,7 @@
           "amount": 45
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:32.041Z"
+      "fetchedAt": "2026-12-21T10:45:48.116Z"
     },
     "do": {
       "currency": "USD",
@@ -2280,7 +2280,7 @@
           "amount": 350
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:33.746Z"
+      "fetchedAt": "2026-12-21T10:45:49.716Z"
     },
     "dz": {
       "currency": "USD",
@@ -2336,7 +2336,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:35.082Z"
+      "fetchedAt": "2026-12-21T10:45:51.077Z"
     },
     "ec": {
       "currency": "USD",
@@ -2392,7 +2392,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:36.675Z"
+      "fetchedAt": "2026-12-21T10:45:52.707Z"
     },
     "ee": {
       "currency": "EUR",
@@ -2448,7 +2448,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:37.903Z"
+      "fetchedAt": "2026-12-21T10:45:54.463Z"
     },
     "eg": {
       "currency": "EGP",
@@ -2479,14 +2479,14 @@
           "amount": 1199.99
         },
         {
-          "name": "Usage Credits (20)",
-          "price": "EGP 1,199.99",
-          "amount": 1199.99
-        },
-        {
           "name": "Usage Credits (100)",
           "price": "EGP 5,999.99",
           "amount": 5999.99
+        },
+        {
+          "name": "Usage Credits (20)",
+          "price": "EGP 1,199.99",
+          "amount": 1199.99
         },
         {
           "name": "1000 Credits",
@@ -2504,7 +2504,7 @@
           "amount": 5999.99
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:39.584Z"
+      "fetchedAt": "2026-12-21T10:45:55.592Z"
     },
     "es": {
       "currency": "EUR",
@@ -2520,14 +2520,14 @@
           "amount": 149.99
         },
         {
-          "name": "Claude Ultra - Monthly",
-          "price": "299,99 €",
-          "amount": 299.99
-        },
-        {
           "name": "Claude Pro - Annual",
           "price": "249,99 €",
           "amount": 249.99
+        },
+        {
+          "name": "Claude Ultra - Monthly",
+          "price": "299,99 €",
+          "amount": 299.99
         },
         {
           "name": "20 Credits",
@@ -2545,11 +2545,6 @@
           "amount": 22
         },
         {
-          "name": "Usage Credits (250)",
-          "price": "229,00 €",
-          "amount": 229
-        },
-        {
           "name": "Usage Credits (50)",
           "price": "49,00 €",
           "amount": 49
@@ -2558,9 +2553,14 @@
           "name": "Usage Credits (100)",
           "price": "100,00 €",
           "amount": 100
+        },
+        {
+          "name": "Usage Credits (250)",
+          "price": "229,00 €",
+          "amount": 229
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:41.470Z"
+      "fetchedAt": "2026-12-21T10:45:57.083Z"
     },
     "fi": {
       "currency": "EUR",
@@ -2616,7 +2616,7 @@
           "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:42.950Z"
+      "fetchedAt": "2026-12-21T10:45:59.048Z"
     },
     "fj": {
       "currency": "USD",
@@ -2672,7 +2672,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:44.024Z"
+      "fetchedAt": "2026-12-21T10:46:00.102Z"
     },
     "fm": {
       "currency": "USD",
@@ -2728,7 +2728,7 @@
           "amount": 45
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:45.668Z"
+      "fetchedAt": "2026-12-21T10:46:01.610Z"
     },
     "fr": {
       "currency": "EUR",
@@ -2784,7 +2784,7 @@
           "amount": 229
         }
       ],
-      "fetchedAt": "2026-12-21T09:24:36.050Z"
+      "fetchedAt": "2026-12-21T10:46:03.392Z"
     },
     "ga": {
       "currency": "USD",
@@ -2795,6 +2795,11 @@
           "amount": 20
         },
         {
+          "name": "Claude Max - Monthly",
+          "price": "USD 124.99",
+          "amount": 124.99
+        },
+        {
           "name": "Claude Ultra - Monthly",
           "price": "USD 249.99",
           "amount": 249.99
@@ -2803,11 +2808,6 @@
           "name": "Claude Pro - Annual",
           "price": "USD 214.99",
           "amount": 214.99
-        },
-        {
-          "name": "Claude Max - Monthly",
-          "price": "USD 124.99",
-          "amount": 124.99
         },
         {
           "name": "1000 Credits",
@@ -2840,7 +2840,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:48.547Z"
+      "fetchedAt": "2026-12-21T10:46:04.610Z"
     },
     "gb": {
       "currency": "GBP",
@@ -2896,7 +2896,7 @@
           "amount": 200
         }
       ],
-      "fetchedAt": "2026-12-21T09:24:36.967Z"
+      "fetchedAt": "2026-12-21T10:46:06.607Z"
     },
     "gd": {
       "currency": "USD",
@@ -2907,14 +2907,14 @@
           "amount": 20
         },
         {
-          "name": "Claude Max - Monthly",
-          "price": "USD 124.99",
-          "amount": 124.99
-        },
-        {
           "name": "Claude Pro - Annual",
           "price": "USD 214.99",
           "amount": 214.99
+        },
+        {
+          "name": "Claude Max - Monthly",
+          "price": "USD 124.99",
+          "amount": 124.99
         },
         {
           "name": "Claude Ultra - Monthly",
@@ -2922,37 +2922,37 @@
           "amount": 249.99
         },
         {
-          "name": "1000 Credits",
-          "price": "USD 700.00",
-          "amount": 700
-        },
-        {
-          "name": "250 Credits",
-          "price": "USD 200.00",
-          "amount": 200
-        },
-        {
-          "name": "100 Credits",
-          "price": "USD 90.00",
-          "amount": 90
-        },
-        {
-          "name": "20 Credits",
+          "name": "Usage Credits (20)",
           "price": "USD 20.00",
           "amount": 20
         },
         {
-          "name": "Usage Credits (500)",
-          "price": "USD 350.00",
-          "amount": 350
+          "name": "Usage Credits (50)",
+          "price": "USD 45.00",
+          "amount": 45
+        },
+        {
+          "name": "Usage Credits (250)",
+          "price": "USD 200.00",
+          "amount": 200
+        },
+        {
+          "name": "Usage Credits (1000)",
+          "price": "USD 700.00",
+          "amount": 700
         },
         {
           "name": "Usage Credits (100)",
           "price": "USD 90.00",
           "amount": 90
+        },
+        {
+          "name": "Usage Credits (500)",
+          "price": "USD 350.00",
+          "amount": 350
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:51.557Z"
+      "fetchedAt": "2026-12-21T10:46:07.650Z"
     },
     "ge": {
       "currency": "USD",
@@ -3008,7 +3008,7 @@
           "amount": 250
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:52.869Z"
+      "fetchedAt": "2026-12-21T10:46:08.912Z"
     },
     "gh": {
       "currency": "USD",
@@ -3064,7 +3064,7 @@
           "amount": 400
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:54.895Z"
+      "fetchedAt": "2026-12-21T10:46:10.755Z"
     },
     "gm": {
       "currency": "USD",
@@ -3120,7 +3120,7 @@
           "amount": 700
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:56.153Z"
+      "fetchedAt": "2026-12-21T10:46:12.085Z"
     },
     "gr": {
       "currency": "EUR",
@@ -3176,7 +3176,7 @@
           "amount": 400
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:58.454Z"
+      "fetchedAt": "2026-12-21T10:46:13.435Z"
     },
     "gt": {
       "currency": "USD",
@@ -3232,7 +3232,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:13:59.329Z"
+      "fetchedAt": "2026-12-21T10:46:15.280Z"
     },
     "gw": {
       "currency": "USD",
@@ -3288,7 +3288,7 @@
           "amount": 200
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:00.647Z"
+      "fetchedAt": "2026-12-21T10:46:16.691Z"
     },
     "gy": {
       "currency": "USD",
@@ -3344,7 +3344,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:02.103Z"
+      "fetchedAt": "2026-12-21T10:46:18.083Z"
     },
     "hk": {
       "available": false,
@@ -3404,7 +3404,7 @@
           "amount": 20
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:03.883Z"
+      "fetchedAt": "2026-12-21T10:46:19.762Z"
     },
     "hr": {
       "currency": "EUR",
@@ -3460,7 +3460,7 @@
           "amount": 400
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:05.426Z"
+      "fetchedAt": "2026-12-21T10:46:20.900Z"
     },
     "hu": {
       "currency": "HUF",
@@ -3516,7 +3516,7 @@
           "amount": 8990
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:06.510Z"
+      "fetchedAt": "2026-12-21T10:46:22.441Z"
     },
     "id": {
       "currency": "IDR",
@@ -3572,7 +3572,7 @@
           "amount": 6999
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:08.325Z"
+      "fetchedAt": "2026-12-21T10:46:24.276Z"
     },
     "ie": {
       "currency": "EUR",
@@ -3628,7 +3628,7 @@
           "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:10.154Z"
+      "fetchedAt": "2026-12-21T10:46:26.382Z"
     },
     "il": {
       "currency": "ILS",
@@ -3664,27 +3664,27 @@
           "amount": 59.9
         },
         {
-          "name": "Usage Credits (100)",
-          "price": "₪299.90",
-          "amount": 299.9
-        },
-        {
           "name": "Usage Credits (50)",
           "price": "₪129.90",
           "amount": 129.9
         },
         {
-          "name": "Usage Credits (250)",
-          "price": "₪599.90",
-          "amount": 599.9
+          "name": "Usage Credits (100)",
+          "price": "₪299.90",
+          "amount": 299.9
         },
         {
           "name": "Usage Credits (500)",
           "price": "₪999.90",
           "amount": 999.9
+        },
+        {
+          "name": "Usage Credits (250)",
+          "price": "₪599.90",
+          "amount": 599.9
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:12.071Z"
+      "fetchedAt": "2026-12-21T10:46:27.456Z"
     },
     "in": {
       "currency": "INR",
@@ -3710,12 +3710,12 @@
           "amount": 24900
         },
         {
-          "name": "Usage Credits (20)",
+          "name": "20 Credits",
           "price": "₹ 1,999",
           "amount": 1999
         },
         {
-          "name": "20 Credits",
+          "name": "Usage Credits (20)",
           "price": "₹ 1,999",
           "amount": 1999
         },
@@ -3740,7 +3740,7 @@
           "amount": 19900
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:13.129Z"
+      "fetchedAt": "2026-12-21T10:46:28.754Z"
     },
     "iq": {
       "currency": "USD",
@@ -3796,7 +3796,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:14.300Z"
+      "fetchedAt": "2026-12-21T10:46:30.148Z"
     },
     "is": {
       "currency": "USD",
@@ -3852,7 +3852,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:17.176Z"
+      "fetchedAt": "2026-12-21T10:46:31.885Z"
     },
     "it": {
       "currency": "EUR",
@@ -3878,24 +3878,9 @@
           "amount": 299.99
         },
         {
-          "name": "Usage Credits (20)",
+          "name": "20 Credits",
           "price": "22,00 €",
           "amount": 22
-        },
-        {
-          "name": "Usage Credits (100)",
-          "price": "100,00 €",
-          "amount": 100
-        },
-        {
-          "name": "Usage Credits (50)",
-          "price": "49,00 €",
-          "amount": 49
-        },
-        {
-          "name": "1000 Credits",
-          "price": "800,00 €",
-          "amount": 800
         },
         {
           "name": "250 Credits",
@@ -3903,12 +3888,27 @@
           "amount": 229
         },
         {
-          "name": "100 Credits",
+          "name": "Usage Credits (20)",
+          "price": "22,00 €",
+          "amount": 22
+        },
+        {
+          "name": "Usage Credits (50)",
+          "price": "49,00 €",
+          "amount": 49
+        },
+        {
+          "name": "Usage Credits (100)",
           "price": "100,00 €",
           "amount": 100
+        },
+        {
+          "name": "1000 Credits",
+          "price": "800,00 €",
+          "amount": 800
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:18.322Z"
+      "fetchedAt": "2026-12-21T10:46:33.405Z"
     },
     "jm": {
       "currency": "USD",
@@ -3924,14 +3924,14 @@
           "amount": 124.99
         },
         {
-          "name": "Claude Ultra - Monthly",
-          "price": "USD 249.99",
-          "amount": 249.99
-        },
-        {
           "name": "Claude Pro - Annual",
           "price": "USD 214.99",
           "amount": 214.99
+        },
+        {
+          "name": "Claude Ultra - Monthly",
+          "price": "USD 249.99",
+          "amount": 249.99
         },
         {
           "name": "1000 Credits",
@@ -3964,7 +3964,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:19.349Z"
+      "fetchedAt": "2026-12-21T10:46:34.600Z"
     },
     "jo": {
       "currency": "USD",
@@ -4020,7 +4020,7 @@
           "amount": 20
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:20.863Z"
+      "fetchedAt": "2026-12-21T10:46:36.093Z"
     },
     "jp": {
       "currency": "JPY",
@@ -4046,7 +4046,7 @@
           "amount": 40000
         }
       ],
-      "fetchedAt": "2026-12-21T09:24:38.400Z"
+      "fetchedAt": "2026-12-21T10:46:37.514Z"
     },
     "ke": {
       "currency": "USD",
@@ -4062,14 +4062,14 @@
           "amount": 149.99
         },
         {
-          "name": "Claude Ultra - Monthly",
-          "price": "USD 299.99",
-          "amount": 299.99
-        },
-        {
           "name": "Claude Pro - Annual",
           "price": "USD 249.99",
           "amount": 249.99
+        },
+        {
+          "name": "Claude Ultra - Monthly",
+          "price": "USD 299.99",
+          "amount": 299.99
         },
         {
           "name": "Usage Credits (50)",
@@ -4102,7 +4102,7 @@
           "amount": 400
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:23.861Z"
+      "fetchedAt": "2026-12-21T10:46:39.070Z"
     },
     "kg": {
       "currency": "USD",
@@ -4128,6 +4128,16 @@
           "amount": 229.99
         },
         {
+          "name": "20 Credits",
+          "price": "USD 22.00",
+          "amount": 22
+        },
+        {
+          "name": "250 Credits",
+          "price": "USD 200.00",
+          "amount": 200
+        },
+        {
           "name": "Usage Credits (20)",
           "price": "USD 22.00",
           "amount": 22
@@ -4143,22 +4153,12 @@
           "amount": 800
         },
         {
-          "name": "250 Credits",
-          "price": "USD 200.00",
-          "amount": 200
-        },
-        {
           "name": "100 Credits",
           "price": "USD 100.00",
           "amount": 100
-        },
-        {
-          "name": "20 Credits",
-          "price": "USD 22.00",
-          "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:25.225Z"
+      "fetchedAt": "2026-12-21T10:46:40.461Z"
     },
     "kh": {
       "currency": "USD",
@@ -4174,14 +4174,14 @@
           "amount": 129.99
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "USD 229.99",
-          "amount": 229.99
-        },
-        {
           "name": "Claude Ultra - Monthly",
           "price": "USD 299.99",
           "amount": 299.99
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "USD 229.99",
+          "amount": 229.99
         },
         {
           "name": "1000 Credits",
@@ -4214,7 +4214,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:27.036Z"
+      "fetchedAt": "2026-12-21T10:46:42.214Z"
     },
     "kn": {
       "currency": "USD",
@@ -4270,7 +4270,7 @@
           "amount": 700
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:28.439Z"
+      "fetchedAt": "2026-12-21T10:46:43.602Z"
     },
     "kr": {
       "currency": "KRW",
@@ -4326,7 +4326,7 @@
           "amount": 77000
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:29.674Z"
+      "fetchedAt": "2026-12-21T10:46:44.820Z"
     },
     "kw": {
       "currency": "USD",
@@ -4382,7 +4382,7 @@
           "amount": 20
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:32.122Z"
+      "fetchedAt": "2026-12-21T10:46:46.684Z"
     },
     "ky": {
       "currency": "USD",
@@ -4393,14 +4393,14 @@
           "amount": 20
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "USD 214.99",
-          "amount": 214.99
-        },
-        {
           "name": "Claude Max - Monthly",
           "price": "USD 124.99",
           "amount": 124.99
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "USD 214.99",
+          "amount": 214.99
         },
         {
           "name": "1000 Credits",
@@ -4438,7 +4438,7 @@
           "amount": 700
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:32.815Z"
+      "fetchedAt": "2026-12-21T10:46:48.075Z"
     },
     "kz": {
       "currency": "KZT",
@@ -4494,7 +4494,7 @@
           "amount": 399990
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:34.407Z"
+      "fetchedAt": "2026-12-21T10:46:49.467Z"
     },
     "la": {
       "currency": "USD",
@@ -4510,14 +4510,14 @@
           "amount": 129.99
         },
         {
-          "name": "Claude Ultra - Monthly",
-          "price": "USD 299.99",
-          "amount": 299.99
-        },
-        {
           "name": "Claude Pro - Annual",
           "price": "USD 229.99",
           "amount": 229.99
+        },
+        {
+          "name": "Claude Ultra - Monthly",
+          "price": "USD 299.99",
+          "amount": 299.99
         },
         {
           "name": "1000 Credits",
@@ -4550,7 +4550,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:35.985Z"
+      "fetchedAt": "2026-12-21T10:46:51.462Z"
     },
     "lb": {
       "currency": "USD",
@@ -4566,14 +4566,14 @@
           "amount": 124.99
         },
         {
-          "name": "Claude Ultra - Monthly",
-          "price": "$249.99",
-          "amount": 249.99
-        },
-        {
           "name": "Claude Pro - Annual",
           "price": "$214.99",
           "amount": 214.99
+        },
+        {
+          "name": "Claude Ultra - Monthly",
+          "price": "$249.99",
+          "amount": 249.99
         },
         {
           "name": "1000 Credits",
@@ -4606,7 +4606,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:37.467Z"
+      "fetchedAt": "2026-12-21T10:46:52.659Z"
     },
     "lc": {
       "currency": "USD",
@@ -4662,7 +4662,7 @@
           "amount": 700
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:38.897Z"
+      "fetchedAt": "2026-12-21T10:46:54.179Z"
     },
     "lk": {
       "currency": "USD",
@@ -4718,7 +4718,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:40.520Z"
+      "fetchedAt": "2026-12-21T10:46:55.770Z"
     },
     "lr": {
       "currency": "USD",
@@ -4729,14 +4729,14 @@
           "amount": 20
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "USD 214.99",
-          "amount": 214.99
-        },
-        {
           "name": "Claude Max - Monthly",
           "price": "USD 124.99",
           "amount": 124.99
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "USD 214.99",
+          "amount": 214.99
         },
         {
           "name": "Claude Ultra - Monthly",
@@ -4774,7 +4774,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:41.969Z"
+      "fetchedAt": "2026-12-21T10:46:57.101Z"
     },
     "lt": {
       "currency": "EUR",
@@ -4830,7 +4830,7 @@
           "amount": 400
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:43.156Z"
+      "fetchedAt": "2026-12-21T10:46:58.464Z"
     },
     "lu": {
       "currency": "EUR",
@@ -4886,7 +4886,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:45.208Z"
+      "fetchedAt": "2026-12-21T10:47:00.472Z"
     },
     "lv": {
       "currency": "EUR",
@@ -4942,7 +4942,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:46.299Z"
+      "fetchedAt": "2026-12-21T10:47:01.634Z"
     },
     "ly": {
       "currency": "USD",
@@ -4998,7 +4998,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:47.977Z"
+      "fetchedAt": "2026-12-21T10:47:03.200Z"
     },
     "ma": {
       "currency": "USD",
@@ -5054,7 +5054,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:49.389Z"
+      "fetchedAt": "2026-12-21T10:47:04.643Z"
     },
     "md": {
       "currency": "USD",
@@ -5110,7 +5110,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:50.691Z"
+      "fetchedAt": "2026-12-21T10:47:05.890Z"
     },
     "me": {
       "currency": "EUR",
@@ -5126,14 +5126,14 @@
           "amount": 119.99
         },
         {
-          "name": "Claude Ultra - Monthly",
-          "price": "229,99 €",
-          "amount": 229.99
-        },
-        {
           "name": "Claude Pro - Annual",
           "price": "199,99 €",
           "amount": 199.99
+        },
+        {
+          "name": "Claude Ultra - Monthly",
+          "price": "229,99 €",
+          "amount": 229.99
         },
         {
           "name": "1000 Credits",
@@ -5166,7 +5166,7 @@
           "amount": 80
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:52.188Z"
+      "fetchedAt": "2026-12-21T10:47:07.390Z"
     },
     "mg": {
       "currency": "USD",
@@ -5222,7 +5222,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:53.905Z"
+      "fetchedAt": "2026-12-21T10:47:09.082Z"
     },
     "mk": {
       "currency": "USD",
@@ -5238,14 +5238,14 @@
           "amount": 124.99
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "USD 214.99",
-          "amount": 214.99
-        },
-        {
           "name": "Claude Ultra - Monthly",
           "price": "USD 249.99",
           "amount": 249.99
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "USD 214.99",
+          "amount": 214.99
         },
         {
           "name": "1000 Credits",
@@ -5278,7 +5278,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:55.269Z"
+      "fetchedAt": "2026-12-21T10:47:10.414Z"
     },
     "ml": {
       "currency": "USD",
@@ -5294,14 +5294,14 @@
           "amount": 124.99
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "USD 214.99",
-          "amount": 214.99
-        },
-        {
           "name": "Claude Ultra - Monthly",
           "price": "USD 249.99",
           "amount": 249.99
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "USD 214.99",
+          "amount": 214.99
         },
         {
           "name": "1000 Credits",
@@ -5334,7 +5334,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:56.640Z"
+      "fetchedAt": "2026-12-21T10:47:12.109Z"
     },
     "mm": {
       "available": false,
@@ -5394,7 +5394,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:58.376Z"
+      "fetchedAt": "2026-12-21T10:47:13.683Z"
     },
     "mo": {
       "available": false,
@@ -5454,7 +5454,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:14:59.936Z"
+      "fetchedAt": "2026-12-21T10:47:15.146Z"
     },
     "ms": {
       "currency": "USD",
@@ -5510,7 +5510,7 @@
           "amount": 20
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:01.438Z"
+      "fetchedAt": "2026-12-21T10:47:46.858Z"
     },
     "mt": {
       "currency": "EUR",
@@ -5566,7 +5566,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:02.917Z"
+      "fetchedAt": "2026-12-21T10:47:47.906Z"
     },
     "mu": {
       "currency": "USD",
@@ -5582,14 +5582,14 @@
           "amount": 149.99
         },
         {
-          "name": "Claude Ultra - Monthly",
-          "price": "USD 299.99",
-          "amount": 299.99
-        },
-        {
           "name": "Claude Pro - Annual",
           "price": "USD 249.99",
           "amount": 249.99
+        },
+        {
+          "name": "Claude Ultra - Monthly",
+          "price": "USD 299.99",
+          "amount": 299.99
         },
         {
           "name": "1000 Credits",
@@ -5622,7 +5622,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:04.374Z"
+      "fetchedAt": "2026-12-21T10:47:49.690Z"
     },
     "mv": {
       "currency": "USD",
@@ -5638,14 +5638,14 @@
           "amount": 124.99
         },
         {
-          "name": "Claude Ultra - Monthly",
-          "price": "USD 249.99",
-          "amount": 249.99
-        },
-        {
           "name": "Claude Pro - Annual",
           "price": "USD 214.99",
           "amount": 214.99
+        },
+        {
+          "name": "Claude Ultra - Monthly",
+          "price": "USD 249.99",
+          "amount": 249.99
         },
         {
           "name": "1000 Credits",
@@ -5678,7 +5678,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:05.964Z"
+      "fetchedAt": "2026-12-21T10:47:51.245Z"
     },
     "mw": {
       "currency": "USD",
@@ -5734,7 +5734,7 @@
           "amount": 200
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:07.550Z"
+      "fetchedAt": "2026-12-21T10:47:52.640Z"
     },
     "mx": {
       "currency": "MXN",
@@ -5765,14 +5765,14 @@
           "amount": 399
         },
         {
+          "name": "100 Credits",
+          "price": "$1,999.00",
+          "amount": 1999
+        },
+        {
           "name": "Usage Credits (20)",
           "price": "$399.00",
           "amount": 399
-        },
-        {
-          "name": "Usage Credits (100)",
-          "price": "$1,999.00",
-          "amount": 1999
         },
         {
           "name": "Usage Credits (50)",
@@ -5780,17 +5780,17 @@
           "amount": 999
         },
         {
+          "name": "Usage Credits (100)",
+          "price": "$1,999.00",
+          "amount": 1999
+        },
+        {
           "name": "Usage Credits (250)",
           "price": "$3,999.00",
           "amount": 3999
-        },
-        {
-          "name": "1000 Credits",
-          "price": "$14,999.00",
-          "amount": 14999
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:09.353Z"
+      "fetchedAt": "2026-12-21T10:48:01.594Z"
     },
     "my": {
       "currency": "MYR",
@@ -5846,7 +5846,7 @@
           "amount": 1499.9
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:10.709Z"
+      "fetchedAt": "2026-12-21T10:48:02.774Z"
     },
     "mz": {
       "currency": "USD",
@@ -5902,7 +5902,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:11.898Z"
+      "fetchedAt": "2026-12-21T10:48:04.226Z"
     },
     "na": {
       "currency": "USD",
@@ -5958,7 +5958,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:13.533Z"
+      "fetchedAt": "2026-12-21T10:48:05.701Z"
     },
     "ne": {
       "currency": "USD",
@@ -6014,7 +6014,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:15.001Z"
+      "fetchedAt": "2026-12-21T10:48:07.170Z"
     },
     "ng": {
       "currency": "NGN",
@@ -6070,7 +6070,7 @@
           "amount": 29900
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:16.609Z"
+      "fetchedAt": "2026-12-21T10:48:08.353Z"
     },
     "ni": {
       "currency": "USD",
@@ -6126,7 +6126,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:18.124Z"
+      "fetchedAt": "2026-12-21T10:48:10.325Z"
     },
     "nl": {
       "currency": "EUR",
@@ -6152,6 +6152,11 @@
           "amount": 299.99
         },
         {
+          "name": "20 Credits",
+          "price": "€ 22,00",
+          "amount": 22
+        },
+        {
           "name": "Usage Credits (20)",
           "price": "€ 22,00",
           "amount": 22
@@ -6175,14 +6180,9 @@
           "name": "250 Credits",
           "price": "€ 229,00",
           "amount": 229
-        },
-        {
-          "name": "100 Credits",
-          "price": "€ 100,00",
-          "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:19.797Z"
+      "fetchedAt": "2026-12-21T10:48:11.980Z"
     },
     "no": {
       "currency": "NOK",
@@ -6238,7 +6238,7 @@
           "amount": 999
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:21.430Z"
+      "fetchedAt": "2026-12-21T10:48:13.604Z"
     },
     "np": {
       "currency": "USD",
@@ -6249,11 +6249,6 @@
           "amount": 25
         },
         {
-          "name": "Claude Ultra - Monthly",
-          "price": "USD 299.99",
-          "amount": 299.99
-        },
-        {
           "name": "Claude Pro - Annual",
           "price": "USD 249.99",
           "amount": 249.99
@@ -6262,6 +6257,11 @@
           "name": "Claude Max - Monthly",
           "price": "USD 149.99",
           "amount": 149.99
+        },
+        {
+          "name": "Claude Ultra - Monthly",
+          "price": "USD 299.99",
+          "amount": 299.99
         },
         {
           "name": "1000 Credits",
@@ -6294,7 +6294,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:22.439Z"
+      "fetchedAt": "2026-12-21T10:48:14.702Z"
     },
     "nr": {
       "currency": "USD",
@@ -6305,14 +6305,14 @@
           "amount": 20
         },
         {
-          "name": "Claude Max - Monthly",
-          "price": "USD 124.99",
-          "amount": 124.99
-        },
-        {
           "name": "Claude Ultra - Monthly",
           "price": "USD 249.99",
           "amount": 249.99
+        },
+        {
+          "name": "Claude Max - Monthly",
+          "price": "USD 124.99",
+          "amount": 124.99
         },
         {
           "name": "Claude Pro - Annual",
@@ -6350,7 +6350,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:23.989Z"
+      "fetchedAt": "2026-12-21T10:48:16.308Z"
     },
     "nz": {
       "currency": "NZD",
@@ -6406,7 +6406,7 @@
           "amount": 40
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:25.402Z"
+      "fetchedAt": "2026-12-21T10:48:17.656Z"
     },
     "om": {
       "currency": "USD",
@@ -6462,7 +6462,7 @@
           "amount": 350
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:27.018Z"
+      "fetchedAt": "2026-12-21T10:48:19.232Z"
     },
     "pa": {
       "currency": "USD",
@@ -6488,6 +6488,11 @@
           "amount": 249.99
         },
         {
+          "name": "20 Credits",
+          "price": "USD 20.00",
+          "amount": 20
+        },
+        {
           "name": "Usage Credits (20)",
           "price": "USD 20.00",
           "amount": 20
@@ -6511,14 +6516,9 @@
           "name": "100 Credits",
           "price": "USD 90.00",
           "amount": 90
-        },
-        {
-          "name": "20 Credits",
-          "price": "USD 20.00",
-          "amount": 20
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:28.658Z"
+      "fetchedAt": "2026-12-21T10:48:20.846Z"
     },
     "pe": {
       "currency": "PEN",
@@ -6574,7 +6574,7 @@
           "amount": 1499.9
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:30.087Z"
+      "fetchedAt": "2026-12-21T10:48:22.323Z"
     },
     "pg": {
       "currency": "USD",
@@ -6630,7 +6630,7 @@
           "amount": 700
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:31.343Z"
+      "fetchedAt": "2026-12-21T10:48:23.703Z"
     },
     "ph": {
       "currency": "PHP",
@@ -6686,7 +6686,7 @@
           "amount": 1290
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:33.219Z"
+      "fetchedAt": "2026-12-21T10:48:25.383Z"
     },
     "pk": {
       "currency": "PKR",
@@ -6712,6 +6712,11 @@
           "amount": 59900
         },
         {
+          "name": "20 Credits",
+          "price": "Rs 4,900.00",
+          "amount": 4900
+        },
+        {
           "name": "1000 Credits",
           "price": "Rs 199,900.00",
           "amount": 199900
@@ -6727,11 +6732,6 @@
           "amount": 24900
         },
         {
-          "name": "20 Credits",
-          "price": "Rs 4,900.00",
-          "amount": 4900
-        },
-        {
           "name": "Usage Credits (500)",
           "price": "Rs 99,900.00",
           "amount": 99900
@@ -6742,7 +6742,7 @@
           "amount": 24900
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:34.449Z"
+      "fetchedAt": "2026-12-21T10:48:26.435Z"
     },
     "pl": {
       "currency": "PLN",
@@ -6768,11 +6768,6 @@
           "amount": 999.99
         },
         {
-          "name": "Usage Credits (100)",
-          "price": "399,99 zł",
-          "amount": 399.99
-        },
-        {
           "name": "Usage Credits (50)",
           "price": "199,99 zł",
           "amount": 199.99
@@ -6781,6 +6776,11 @@
           "name": "Usage Credits (20)",
           "price": "99,99 zł",
           "amount": 99.99
+        },
+        {
+          "name": "Usage Credits (100)",
+          "price": "399,99 zł",
+          "amount": 399.99
         },
         {
           "name": "Usage Credits (250)",
@@ -6798,7 +6798,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:36.213Z"
+      "fetchedAt": "2026-12-21T10:48:28.625Z"
     },
     "pt": {
       "currency": "EUR",
@@ -6814,14 +6814,14 @@
           "amount": 149.99
         },
         {
-          "name": "Claude Ultra - Monthly",
-          "price": "299,99 €",
-          "amount": 299.99
-        },
-        {
           "name": "Claude Pro - Annual",
           "price": "249,99 €",
           "amount": 249.99
+        },
+        {
+          "name": "Claude Ultra - Monthly",
+          "price": "299,99 €",
+          "amount": 299.99
         },
         {
           "name": "Usage Credits (20)",
@@ -6854,7 +6854,7 @@
           "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:38.275Z"
+      "fetchedAt": "2026-12-21T10:48:30.054Z"
     },
     "pw": {
       "currency": "USD",
@@ -6910,7 +6910,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:38.930Z"
+      "fetchedAt": "2026-12-21T10:48:31.264Z"
     },
     "py": {
       "currency": "USD",
@@ -6926,14 +6926,14 @@
           "amount": 124.99
         },
         {
-          "name": "Claude Ultra - Monthly",
-          "price": "USD 249.99",
-          "amount": 249.99
-        },
-        {
           "name": "Claude Pro - Annual",
           "price": "USD 214.99",
           "amount": 214.99
+        },
+        {
+          "name": "Claude Ultra - Monthly",
+          "price": "USD 249.99",
+          "amount": 249.99
         },
         {
           "name": "1000 Credits",
@@ -6966,7 +6966,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:41.178Z"
+      "fetchedAt": "2026-12-21T10:48:33.000Z"
     },
     "qa": {
       "currency": "QAR",
@@ -6992,6 +6992,11 @@
           "amount": 799.99
         },
         {
+          "name": "100 Credits",
+          "price": "QAR 299.99",
+          "amount": 299.99
+        },
+        {
           "name": "Usage Credits (250)",
           "price": "QAR 699.99",
           "amount": 699.99
@@ -7015,14 +7020,9 @@
           "name": "250 Credits",
           "price": "QAR 699.99",
           "amount": 699.99
-        },
-        {
-          "name": "100 Credits",
-          "price": "QAR 299.99",
-          "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:42.064Z"
+      "fetchedAt": "2026-12-21T10:48:34.414Z"
     },
     "ro": {
       "currency": "RON",
@@ -7078,7 +7078,7 @@
           "amount": 1999.99
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:43.382Z"
+      "fetchedAt": "2026-12-21T10:48:35.295Z"
     },
     "rs": {
       "currency": "EUR",
@@ -7134,7 +7134,7 @@
           "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:44.812Z"
+      "fetchedAt": "2026-12-21T10:48:37.017Z"
     },
     "ru": {
       "available": false,
@@ -7194,7 +7194,7 @@
           "amount": 800
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:46.920Z"
+      "fetchedAt": "2026-12-21T10:48:38.884Z"
     },
     "sa": {
       "currency": "SAR",
@@ -7220,6 +7220,11 @@
           "amount": 999.99
         },
         {
+          "name": "20 Credits",
+          "price": "SAR 89.99",
+          "amount": 89.99
+        },
+        {
           "name": "Usage Credits (20)",
           "price": "SAR 89.99",
           "amount": 89.99
@@ -7243,14 +7248,9 @@
           "name": "100 Credits",
           "price": "SAR 399.99",
           "amount": 399.99
-        },
-        {
-          "name": "20 Credits",
-          "price": "SAR 89.99",
-          "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:48.028Z"
+      "fetchedAt": "2026-12-21T10:48:39.981Z"
     },
     "sb": {
       "currency": "USD",
@@ -7306,7 +7306,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:49.464Z"
+      "fetchedAt": "2026-12-21T10:48:41.843Z"
     },
     "sc": {
       "currency": "USD",
@@ -7317,11 +7317,6 @@
           "amount": 20
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "USD 214.99",
-          "amount": 214.99
-        },
-        {
           "name": "Claude Ultra - Monthly",
           "price": "USD 249.99",
           "amount": 249.99
@@ -7330,6 +7325,11 @@
           "name": "Claude Max - Monthly",
           "price": "USD 124.99",
           "amount": 124.99
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "USD 214.99",
+          "amount": 214.99
         },
         {
           "name": "1000 Credits",
@@ -7362,7 +7362,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:51.062Z"
+      "fetchedAt": "2026-12-21T10:48:43.248Z"
     },
     "se": {
       "currency": "SEK",
@@ -7418,7 +7418,7 @@
           "amount": 249
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:52.359Z"
+      "fetchedAt": "2026-12-21T10:48:45.041Z"
     },
     "sg": {
       "currency": "SGD",
@@ -7474,7 +7474,7 @@
           "amount": 29.98
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:53.763Z"
+      "fetchedAt": "2026-12-21T10:48:46.002Z"
     },
     "si": {
       "currency": "EUR",
@@ -7530,7 +7530,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:55.320Z"
+      "fetchedAt": "2026-12-21T10:48:47.651Z"
     },
     "sk": {
       "currency": "EUR",
@@ -7586,7 +7586,7 @@
           "amount": 400
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:56.847Z"
+      "fetchedAt": "2026-12-21T10:48:49.018Z"
     },
     "sl": {
       "currency": "USD",
@@ -7642,7 +7642,7 @@
           "amount": 700
         }
       ],
-      "fetchedAt": "2026-12-14T19:15:58.512Z"
+      "fetchedAt": "2026-12-21T10:48:50.695Z"
     },
     "sn": {
       "currency": "USD",
@@ -7698,7 +7698,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:00.324Z"
+      "fetchedAt": "2026-12-21T10:48:52.232Z"
     },
     "sr": {
       "currency": "USD",
@@ -7709,14 +7709,14 @@
           "amount": 22
         },
         {
-          "name": "Claude Ultra - Monthly",
-          "price": "USD 299.99",
-          "amount": 299.99
-        },
-        {
           "name": "Claude Max - Monthly",
           "price": "USD 129.99",
           "amount": 129.99
+        },
+        {
+          "name": "Claude Ultra - Monthly",
+          "price": "USD 299.99",
+          "amount": 299.99
         },
         {
           "name": "1000 Credits",
@@ -7754,7 +7754,7 @@
           "amount": 800
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:01.229Z"
+      "fetchedAt": "2026-12-21T10:48:53.740Z"
     },
     "st": {
       "currency": "USD",
@@ -7810,7 +7810,7 @@
           "amount": 20
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:03.022Z"
+      "fetchedAt": "2026-12-21T10:48:55.249Z"
     },
     "sv": {
       "currency": "USD",
@@ -7826,14 +7826,14 @@
           "amount": 124.99
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "USD 214.99",
-          "amount": 214.99
-        },
-        {
           "name": "Claude Ultra - Monthly",
           "price": "USD 249.99",
           "amount": 249.99
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "USD 214.99",
+          "amount": 214.99
         },
         {
           "name": "Usage Credits (20)",
@@ -7866,7 +7866,7 @@
           "amount": 350
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:04.718Z"
+      "fetchedAt": "2026-12-21T10:48:56.822Z"
     },
     "sz": {
       "currency": "USD",
@@ -7922,7 +7922,7 @@
           "amount": 700
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:06.141Z"
+      "fetchedAt": "2026-12-21T10:48:58.234Z"
     },
     "tc": {
       "currency": "USD",
@@ -7978,7 +7978,7 @@
           "amount": 700
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:07.556Z"
+      "fetchedAt": "2026-12-21T10:48:59.750Z"
     },
     "td": {
       "currency": "USD",
@@ -7989,6 +7989,11 @@
           "amount": 20
         },
         {
+          "name": "Claude Ultra - Monthly",
+          "price": "USD 249.99",
+          "amount": 249.99
+        },
+        {
           "name": "Claude Max - Monthly",
           "price": "USD 124.99",
           "amount": 124.99
@@ -7997,11 +8002,6 @@
           "name": "Claude Pro - Annual",
           "price": "USD 214.99",
           "amount": 214.99
-        },
-        {
-          "name": "Claude Ultra - Monthly",
-          "price": "USD 249.99",
-          "amount": 249.99
         },
         {
           "name": "1000 Credits",
@@ -8034,7 +8034,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:09.174Z"
+      "fetchedAt": "2026-12-21T10:49:01.304Z"
     },
     "th": {
       "currency": "THB",
@@ -8060,6 +8060,16 @@
           "amount": 9990
         },
         {
+          "name": "20 Credits",
+          "price": "฿699.00",
+          "amount": 699
+        },
+        {
+          "name": "100 Credits",
+          "price": "฿2,990.00",
+          "amount": 2990
+        },
+        {
           "name": "Usage Credits (20)",
           "price": "฿699.00",
           "amount": 699
@@ -8078,19 +8088,9 @@
           "name": "250 Credits",
           "price": "฿6,990.00",
           "amount": 6990
-        },
-        {
-          "name": "100 Credits",
-          "price": "฿2,990.00",
-          "amount": 2990
-        },
-        {
-          "name": "20 Credits",
-          "price": "฿699.00",
-          "amount": 699
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:10.703Z"
+      "fetchedAt": "2026-12-21T10:49:02.758Z"
     },
     "tj": {
       "currency": "USD",
@@ -8116,6 +8116,11 @@
           "amount": 229.99
         },
         {
+          "name": "20 Credits",
+          "price": "USD 22.00",
+          "amount": 22
+        },
+        {
           "name": "Usage Credits (20)",
           "price": "USD 22.00",
           "amount": 22
@@ -8136,17 +8141,12 @@
           "amount": 100
         },
         {
-          "name": "20 Credits",
-          "price": "USD 22.00",
-          "amount": 22
-        },
-        {
           "name": "Usage Credits (500)",
           "price": "USD 400.00",
           "amount": 400
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:11.875Z"
+      "fetchedAt": "2026-12-21T10:49:03.994Z"
     },
     "tm": {
       "currency": "USD",
@@ -8202,7 +8202,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:13.584Z"
+      "fetchedAt": "2026-12-21T10:49:05.746Z"
     },
     "tn": {
       "currency": "USD",
@@ -8213,14 +8213,14 @@
           "amount": 20
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "$214.99",
-          "amount": 214.99
-        },
-        {
           "name": "Claude Max - Monthly",
           "price": "$124.99",
           "amount": 124.99
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "$214.99",
+          "amount": 214.99
         },
         {
           "name": "Claude Ultra - Monthly",
@@ -8258,7 +8258,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:14.691Z"
+      "fetchedAt": "2026-12-21T10:49:07.002Z"
     },
     "to": {
       "currency": "USD",
@@ -8314,7 +8314,7 @@
           "amount": 45
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:16.570Z"
+      "fetchedAt": "2026-12-21T10:49:08.701Z"
     },
     "tr": {
       "currency": "TRY",
@@ -8345,19 +8345,19 @@
           "amount": 1299.99
         },
         {
-          "name": "250 Credits",
-          "price": "₺12.999,99",
-          "amount": 12999.99
-        },
-        {
           "name": "Usage Credits (20)",
           "price": "₺1.299,99",
           "amount": 1299.99
         },
         {
-          "name": "Usage Credits (250)",
+          "name": "250 Credits",
           "price": "₺12.999,99",
           "amount": 12999.99
+        },
+        {
+          "name": "100 Credits",
+          "price": "₺5.999,99",
+          "amount": 5999.99
         },
         {
           "name": "Usage Credits (50)",
@@ -8365,12 +8365,12 @@
           "amount": 2999.99
         },
         {
-          "name": "Usage Credits (100)",
-          "price": "₺5.999,99",
-          "amount": 5999.99
+          "name": "Usage Credits (250)",
+          "price": "₺12.999,99",
+          "amount": 12999.99
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:18.109Z"
+      "fetchedAt": "2026-12-21T10:49:09.949Z"
     },
     "tt": {
       "currency": "USD",
@@ -8426,7 +8426,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:19.786Z"
+      "fetchedAt": "2026-12-21T10:49:11.747Z"
     },
     "tw": {
       "currency": "TWD",
@@ -8457,14 +8457,14 @@
           "amount": 690
         },
         {
-          "name": "Usage Credits (50)",
-          "price": "$1,490.00",
-          "amount": 1490
-        },
-        {
           "name": "Usage Credits (100)",
           "price": "$2,990.00",
           "amount": 2990
+        },
+        {
+          "name": "Usage Credits (50)",
+          "price": "$1,490.00",
+          "amount": 1490
         },
         {
           "name": "Usage Credits (250)",
@@ -8482,7 +8482,7 @@
           "amount": 6990
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:20.874Z"
+      "fetchedAt": "2026-12-21T10:49:13.050Z"
     },
     "tz": {
       "currency": "TZS",
@@ -8498,14 +8498,14 @@
           "amount": 349900
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "599,900.00 TZS",
-          "amount": 599900
-        },
-        {
           "name": "Claude Ultra - Monthly",
           "price": "699,900.00 TZS",
           "amount": 699900
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "599,900.00 TZS",
+          "amount": 599900
         },
         {
           "name": "Usage Credits (20)",
@@ -8538,7 +8538,7 @@
           "amount": 999900
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:22.879Z"
+      "fetchedAt": "2026-12-21T10:49:14.672Z"
     },
     "ua": {
       "currency": "USD",
@@ -8564,7 +8564,7 @@
           "amount": 249.99
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:24.131Z"
+      "fetchedAt": "2026-12-21T10:49:16.007Z"
     },
     "ug": {
       "currency": "USD",
@@ -8620,7 +8620,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:25.717Z"
+      "fetchedAt": "2026-12-21T10:49:17.699Z"
     },
     "us": {
       "currency": "USD",
@@ -8676,7 +8676,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-21T09:24:39.752Z"
+      "fetchedAt": "2026-12-21T10:49:18.596Z"
     },
     "uy": {
       "currency": "USD",
@@ -8692,14 +8692,14 @@
           "amount": 124.99
         },
         {
-          "name": "Claude Pro - Annual",
-          "price": "USD 214.99",
-          "amount": 214.99
-        },
-        {
           "name": "Claude Ultra - Monthly",
           "price": "USD 249.99",
           "amount": 249.99
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "price": "USD 214.99",
+          "amount": 214.99
         },
         {
           "name": "Usage Credits (20)",
@@ -8732,7 +8732,7 @@
           "amount": 350
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:28.809Z"
+      "fetchedAt": "2026-12-21T10:49:20.885Z"
     },
     "uz": {
       "currency": "USD",
@@ -8788,7 +8788,7 @@
           "amount": 400
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:29.830Z"
+      "fetchedAt": "2026-12-21T10:49:22.006Z"
     },
     "vc": {
       "currency": "USD",
@@ -8844,7 +8844,7 @@
           "amount": 700
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:32.304Z"
+      "fetchedAt": "2026-12-21T10:49:23.666Z"
     },
     "ve": {
       "available": false,
@@ -8904,7 +8904,7 @@
           "amount": 700
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:33.060Z"
+      "fetchedAt": "2026-12-21T10:49:25.232Z"
     },
     "vn": {
       "currency": "VND",
@@ -8960,7 +8960,7 @@
           "amount": 2999000
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:34.616Z"
+      "fetchedAt": "2026-12-21T10:49:26.877Z"
     },
     "vu": {
       "currency": "USD",
@@ -9016,7 +9016,7 @@
           "amount": 700
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:36.087Z"
+      "fetchedAt": "2026-12-21T10:49:28.286Z"
     },
     "xk": {
       "currency": "EUR",
@@ -9027,6 +9027,11 @@
           "amount": 22
         },
         {
+          "name": "Claude Max - Monthly",
+          "price": "149,99 €",
+          "amount": 149.99
+        },
+        {
           "name": "Claude Pro - Annual",
           "price": "249,99 €",
           "amount": 249.99
@@ -9035,11 +9040,6 @@
           "name": "Claude Ultra - Monthly",
           "price": "299,99 €",
           "amount": 299.99
-        },
-        {
-          "name": "Claude Max - Monthly",
-          "price": "149,99 €",
-          "amount": 149.99
         },
         {
           "name": "1000 Credits",
@@ -9072,7 +9072,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:16:37.507Z"
+      "fetchedAt": "2026-12-21T10:49:29.516Z"
     },
     "ye": {
       "available": false,
@@ -9132,7 +9132,7 @@
           "amount": 6999.99
         }
       ],
-      "fetchedAt": "2026-12-14T19:17:10.315Z"
+      "fetchedAt": "2026-12-21T10:49:31.207Z"
     },
     "zm": {
       "currency": "USD",
@@ -9188,7 +9188,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:17:11.279Z"
+      "fetchedAt": "2026-12-21T10:49:32.804Z"
     },
     "zw": {
       "currency": "USD",
@@ -9244,7 +9244,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-14T19:17:12.724Z"
+      "fetchedAt": "2026-12-21T10:49:34.277Z"
     }
   }
 }
