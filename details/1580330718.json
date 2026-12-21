@@ -446,10 +446,16 @@
     },
     {
       "isGameCenterEnabled": false,
-      "kind": "software",
       "features": [
         "iosUniversal"
       ],
+      "advisories": [
+        "Scènes fréquentes/intenses réservées aux adultes (suggestives)",
+        "Coffres à butin",
+        "Scènes rares/modérées d’humour vulgaire ou blasphématoire",
+        "Scènes rares/modérées de violence (animation ou fantastique)"
+      ],
+      "kind": "software",
       "artistViewUrl": "https://apps.apple.com/fr/developer/wejoy-pte-ltd/id1559722257?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/d2/04/81d20491-852d-feb9-b525-dd58c4b2ee3b/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/d2/04/81d20491-852d-feb9-b525-dd58c4b2ee3b/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
@@ -611,39 +617,31 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "Scènes fréquentes/intenses réservées aux adultes (suggestives)",
-        "Coffres à butin",
-        "Scènes rares/modérées d’humour vulgaire ou blasphématoire",
-        "Scènes rares/modérées de violence (animation ou fantastique)"
-      ],
+      "releaseNotes": "Amélioré des expériences d'interaction et résolu des problèmes déjà connus.",
       "genres": [
         "Divertissement"
       ],
       "artistId": 1559722257,
       "artistName": "WEJOY PTE. LTD.",
+      "price": 0,
       "genreIds": [
         "6016"
       ],
-      "price": 0,
+      "minimumOsVersion": "15.0",
+      "releaseDate": "2023-04-07T07:00:00Z",
       "sellerName": "WEJOY  PTE. LTD.",
       "primaryGenreName": "Entertainment",
       "primaryGenreId": 6016,
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-11-28T12:01:03Z",
-      "releaseDate": "2023-04-07T07:00:00Z",
-      "releaseNotes": "Amélioré des expériences d'interaction et résolu des problèmes déjà connus.",
       "version": "6.8.2",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "【WePlay - Jeux de société en ligne】\nWePlay est une application de jeu de société vocale à laquelle les jeunes adorent jouer. Elle propose les « jeux de société casual » et les « interactions vocales » les plus populaires. Jouer en réfléchissant pour rendre le jeu encore plus amusant ! Plonger dans un monde en ligne captivant avec des discussions en direct, sans stress !\n\n【Jeux de société en ligne - Terrain de jeux pour tous】\nLoup-Garou Spatial : le nouveau jeu de raisonnement le plus en vogue. Plonge dans un duel captivant entre civils et loups !\nArrache le micro : un nouveau mode de chant. Divers tubes populaires t'attendent, ne les manque pas !\nLoup-Garou : un jeu de raisonnement qui te met à l'épreuve de la logique. Lance une bataille de raisonnement entre la vérité et le mensonge !\nQui est l'Espion : le jeu interactif préféré des stars des émissions de variétés. Rejoins tes amis pour jouer à ce jeu intense et amusant !\nDessine et devine : un concours de remue-méninges qui met à l'épreuve la compréhension tacite et les compétences en dessin. Amuse-toi à faire des graffitis et à deviner des énigmes !\n\n【Nouveau gameplay interactif - Montrer ta personnalité】\nAvatar & Costume : essaie diverses tenues pour créer ton propre avatar en 3D et montrer ta vraie personnalité !\n\nSur WePlay, tu peux jouer à des jeux de société, chanter au karaoké, discuter et faire beaucoup d'autres choses intéressantes.\nTous les jeux proposés sur WePlay sont exclusivement destinés au divertissement. La monnaie et les objets intégrés aux jeux sont virtuels et n’ont aucune valeur réelle\n\n\n\n---------------\nAprès l'activation du renouvellement automatique de VIP, les frais seront déduits de ton compte Apple et seront prélevés dans les 24 heures précédant la fin de l'abonnement en cours. Après l'achat, tu peux désactiver le renouvellement automatique à tout moment dans les \"Réglages\" de l'Apple Store. Pendant la période d'abonnement en cours, le service ne peut pas être annulé. Si tu n'actives pas le renouvellement automatique VIP, tu peux continuer à profiter des services gratuits de WePlay.\nAccord de renouvellement automatique : https://weplayapp.com/docs/1FroEQ8H\n\nTerms of Use (EULA)：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "bundleId": "com.wejoy.weplay.us",
-      "averageUserRating": 4.55614,
       "trackCensoredName": "WePlay - Jeu & Chat",
       "trackViewUrl": "https://apps.apple.com/fr/app/weplay-jeu-chat/id1580330718?uo=4",
       "contentAdvisoryRating": "17+",
-      "sellerUrl": "https://weplayapp.com/",
-      "averageUserRatingForCurrentVersion": 4.55614,
+      "averageUserRating": 4.55567,
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -665,12 +663,14 @@
       ],
       "fileSizeBytes": "740493312",
       "formattedPrice": "Gratuit",
-      "userRatingCountForCurrentVersion": 54194,
+      "userRatingCountForCurrentVersion": 55641,
       "trackContentRating": "17+",
-      "minimumOsVersion": "15.0",
+      "sellerUrl": "https://weplayapp.com/",
+      "averageUserRatingForCurrentVersion": 4.55567,
       "trackId": 1580330718,
       "trackName": "WePlay - Jeu & Chat",
-      "userRatingCount": 54194,
+      "bundleId": "com.wejoy.weplay.us",
+      "userRatingCount": 55641,
       "country": "FRA"
     }
   ]

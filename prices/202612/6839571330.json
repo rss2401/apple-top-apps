@@ -2,7 +2,7 @@
   "id": "6839571330",
   "name": "Moon Sweepers!",
   "month": "202612",
-  "fetchedAt": "2026-12-14T18:14:02.863Z",
+  "fetchedAt": "2026-12-21T09:41:02.746Z",
   "storefronts": {
     "de": {
       "currency": "EUR",
@@ -18,7 +18,23 @@
           "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:14:02.857Z"
+      "fetchedAt": "2026-12-21T09:41:01.235Z"
+    },
+    "us": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Multiplayer Mode",
+          "price": "$2.99",
+          "amount": 2.99
+        },
+        {
+          "name": "Unlock Lunar travel",
+          "price": "$1.99",
+          "amount": 1.99
+        }
+      ],
+      "fetchedAt": "2026-12-21T09:41:02.746Z"
     }
   }
 }

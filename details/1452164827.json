@@ -447,9 +447,20 @@
       "country": "JPN"
     },
     {
+      "artistViewUrl": "https://apps.apple.com/de/developer/inter-ikea-systems-b-v/id339722471?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/dc/a9/72dca9aa-c1ce-b577-da32-d13059cd8b44/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/dc/a9/72dca9aa-c1ce-b577-da32-d13059cd8b44/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/de/developer/inter-ikea-systems-b-v/id339722471?uo=4",
+      "isGameCenterEnabled": false,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/e2/51/7fe251e7-1609-5949-ba66-9ee44318d228/inspire_5.5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/73/f4/8573f4e3-88f5-326c-5a52-1919751dd7bc/rewards_5.5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/cc/51/e0cc514e-23aa-7a8c-9845-278f39937eef/DESIGN_5.5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/a7/5d/b5a75d1b-178c-034e-5584-9d118855e3fd/cards_5.5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/1c/11/6a1c118d-0ce4-06cb-a776-4dae7728792e/buy_5.5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/17/e2/0617e272-e23c-c11f-49a8-c6c6ff4af2f4/find_5.5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/8d/1a/1d8d1a72-bf4f-70c7-1609-e0bf672f2762/scan_5.5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/3d/71/1f3d7173-67f0-d8b2-cda3-d2848b49f929/list_5.5.png/392x696bb.png"
+      ],
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/e1/4f/0be14f6f-5256-1c0f-db41-ee6dd4261117/iPad_10.5_U0027_U0027_INSPIRE.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/6b/11/3a6b1187-c81e-e67a-5a85-f9582bade423/iPad_10.5_U0027_U0027_REWARDS.png/360x480bb.jpg",
@@ -462,17 +473,6 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/dc/a9/72dca9aa-c1ce-b577-da32-d13059cd8b44/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/e2/51/7fe251e7-1609-5949-ba66-9ee44318d228/inspire_5.5.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/73/f4/8573f4e3-88f5-326c-5a52-1919751dd7bc/rewards_5.5.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/cc/51/e0cc514e-23aa-7a8c-9845-278f39937eef/DESIGN_5.5.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/a7/5d/b5a75d1b-178c-034e-5584-9d118855e3fd/cards_5.5.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/1c/11/6a1c118d-0ce4-06cb-a776-4dae7728792e/buy_5.5.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/17/e2/0617e272-e23c-c11f-49a8-c6c6ff4af2f4/find_5.5.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/8d/1a/1d8d1a72-bf4f-70c7-1609-e0bf672f2762/scan_5.5.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/3d/71/1f3d7173-67f0-d8b2-cda3-d2848b49f929/list_5.5.png/392x696bb.png"
-      ],
-      "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
       ],
@@ -612,10 +612,11 @@
       ],
       "advisories": [],
       "kind": "software",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.72506,
       "trackCensoredName": "IKEA",
       "trackViewUrl": "https://apps.apple.com/de/app/ikea/id1452164827?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.7256,
+      "releaseNotes": "Fehlerbehebungen und Leistungsverbesserungen.",
       "sellerUrl": "http://www.ikea.com",
       "languageCodesISO2A": [
         "EU",
@@ -645,36 +646,35 @@
       ],
       "fileSizeBytes": "243189760",
       "formattedPrice": "Gratis",
-      "userRatingCountForCurrentVersion": 105446,
+      "userRatingCountForCurrentVersion": 105916,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.72506,
-      "currentVersionReleaseDate": "2026-12-07T19:11:04Z",
-      "releaseNotes": "Fehlerbehebungen und Leistungsverbesserungen.",
+      "averageUserRatingForCurrentVersion": 4.7256,
+      "artistId": 339722471,
+      "artistName": "Inter IKEA Systems B.V.",
       "genres": [
         "Shopping",
         "Lifestyle"
       ],
       "price": 0,
-      "minimumOsVersion": "16.0",
+      "bundleId": "com.ingka.ikea.app",
       "genreIds": [
         "6024",
         "6012"
       ],
-      "trackId": 1452164827,
-      "trackName": "IKEA",
-      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2020-06-01T07:00:00Z",
+      "minimumOsVersion": "16.0",
       "primaryGenreName": "Shopping",
       "primaryGenreId": 6024,
       "sellerName": "Inter IKEA Systems B.V.",
-      "releaseDate": "2020-06-01T07:00:00Z",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "trackId": 1452164827,
+      "trackName": "IKEA",
+      "currentVersionReleaseDate": "2026-12-07T19:11:04Z",
       "version": "5.16.0",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Lass dich inspirieren und mach das Beste aus deinem Zuhause. Entdecke neue Produkte, visualisiere deinen Traum und genieße einfacheres Einkaufen – von überall aus. \n\nIn der IKEA App findest du mehr als du dir vorstellen kannst:\n\n•\tEntdecke Angebote, neue Produkteinführungen und personalisierte Empfehlungen\n•\tSpeichere deine Lieblingsartikel in Merkzetteln, damit du alles an einem Ort findest\n•\tFinde dich mit einer leicht verständlichen Navigation im Einrichtungshaus zurecht\n•\tSammle Punkte, um Treueboni zu aktivieren und zu genießen\n•\tScanne Produkte selbst und bezahle schneller im Einrichtungshaus\n•\tGestalte deine Traumküche mit interaktiven Planern\n•\tScanne deinen Raum und füge Produkte hinzu, um sie in deinem Raum zu visualisieren\n•\tBezahle schnell und sicher beim Einkaufen in der App\n•\tVerfolge und verwalte deine Bestellung von überall aus\n•\tPrüfe die Verfügbarkeit und erhalte Benachrichtigungen, wenn ein Artikel wieder auf Lager ist\n•\tFinde digitale Belege und deine Kaufhistorie an einem Ort\n•\tÜberprüfe die Stoßzeiten im Einrichtungshaus und bereite dich auf deinen nächsten Besuch vor\n•\tSchau dir IKEA Live an und hol dir Tipps von unseren Expert:innen für Innenarchitektur\n\nEinige Funktionen sind möglicherweise nicht in jedem Land verfügbar, aber sie sind für die Veröffentlichung geplant. Wir empfehlen, die IKEA App auf dem neuesten Stand zu halten, damit du neue Funktionen nutzen kannst, wenn sie verfügbar sind.\n\nWir legen Wert auf deinen Datenschutz und glauben an die ethische Verwendung von Kundendaten. Deshalb hast du jederzeit die Kontrolle über deine Daten.",
-      "bundleId": "com.ingka.ikea.app",
-      "artistId": 339722471,
-      "artistName": "Inter IKEA Systems B.V.",
-      "userRatingCount": 105446,
+      "userRatingCount": 105916,
       "country": "DEU"
     },
     {

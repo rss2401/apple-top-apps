@@ -243,6 +243,7 @@
       "userRatingCount": 611
     },
     {
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/b2/21/f7b221ac-67ed-a22b-002e-81fb516e6596/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/70/a9/3c70a92f-280d-3dce-aab7-87525e86c0c8/0_APP_IPHONE_55_0.jpg/392x696bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/28/c7/8b28c7f0-5974-9738-d1fe-573c21c89464/1_APP_IPHONE_55_1.jpg/392x696bb.jpg",
@@ -260,11 +261,9 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/a3/40/1fa34094-ccbd-84c2-650c-6b9c3b14ec13/5_APP_IPAD_PRO_129_5.jpg/576x768bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/70/7f/09707f4f-0f91-8b6b-ba33-ea6df06f00f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
       "artistViewUrl": "https://apps.apple.com/fr/developer/badoo-software-ltd/id351331197?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/70/7f/09707f4f-0f91-8b6b-ba33-ea6df06f00f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/70/7f/09707f4f-0f91-8b6b-ba33-ea6df06f00f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/b2/21/f7b221ac-67ed-a22b-002e-81fb516e6596/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/b2/21/f7b221ac-67ed-a22b-002e-81fb516e6596/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -399,18 +398,18 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "Scènes rares/modérées d’humour vulgaire ou blasphématoire",
-        "Scènes rares/modérées à caractère sexuel ou de nudité",
-        "Scènes fréquentes/intenses réservées aux adultes (suggestives)",
-        "Scènes rares/modérées de consommation ou de référence à l’alcool, au tabac ou à la drogue"
-      ],
-      "kind": "software",
       "features": [
         "iosUniversal"
       ],
-      "averageUserRatingForCurrentVersion": 4.27419,
-      "sellerUrl": "http://badoo.com",
+      "isGameCenterEnabled": false,
+      "advisories": [
+        "Scènes fréquentes/intenses réservées aux adultes (suggestives)",
+        "Scènes rares/modérées à caractère sexuel ou de nudité",
+        "Scènes rares/modérées de consommation ou de référence à l’alcool, au tabac ou à la drogue",
+        "Scènes rares/modérées d’humour vulgaire ou blasphématoire"
+      ],
+      "kind": "software",
+      "averageUserRatingForCurrentVersion": 4.27447,
       "languageCodesISO2A": [
         "SQ",
         "BS",
@@ -452,41 +451,42 @@
         "UK",
         "VI"
       ],
-      "fileSizeBytes": "257958912",
+      "fileSizeBytes": "259699712",
       "formattedPrice": "2,99 €",
-      "userRatingCountForCurrentVersion": 620,
+      "userRatingCountForCurrentVersion": 623,
       "trackContentRating": "17+",
+      "sellerUrl": "http://badoo.com",
       "trackCensoredName": "Badoo Premium",
       "trackViewUrl": "https://apps.apple.com/fr/app/badoo-premium/id403684733?uo=4",
       "contentAdvisoryRating": "17+",
-      "averageUserRating": 4.27419,
-      "trackId": 403684733,
-      "trackName": "Badoo Premium",
-      "minimumOsVersion": "17.0",
+      "averageUserRating": 4.27447,
+      "artistId": 351331197,
+      "artistName": "Badoo Software Ltd",
       "genres": [
         "Réseaux sociaux",
         "Style de vie"
       ],
+      "price": 2.99,
+      "bundleId": "com.badoo.BadooSPP",
+      "trackId": 403684733,
+      "trackName": "Badoo Premium",
+      "releaseNotes": "Correction de bugs et amélioration de la performance.",
+      "releaseDate": "2010-12-21T12:58:03Z",
+      "minimumOsVersion": "17.0",
       "genreIds": [
         "6005",
         "6012"
       ],
-      "artistId": 351331197,
-      "artistName": "Badoo Software Ltd",
-      "price": 2.99,
-      "sellerName": "Badoo Software Ltd",
       "primaryGenreName": "Social Networking",
       "primaryGenreId": 6005,
+      "sellerName": "Badoo Software Ltd",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseDate": "2010-12-21T12:58:03Z",
-      "currentVersionReleaseDate": "2026-11-23T09:31:59Z",
-      "version": "5.489.0",
+      "currentVersionReleaseDate": "2026-12-14T09:58:33Z",
+      "version": "5.492.0",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Badoo, c'est le moyen idéal de faire des rencontres avec des millions d'utilisateurs partout dans le monde. Et tu peux maintenant t'abonner à Badoo Premium tout en profitant d'une super réduction ! C'est une offre à durée limitée : ne rate pas ta chance ! Grâce à Badoo Premium, tu sauras qui t'a donné un Like, tu pourras booster ton profil, et débloquer plein d'autres fonctions exclusives. \n\nTu verras que les options ne manquent pas : \n\n- Discute avec des millions de célibataires \n- Découvre les gens à proximité ou ceux que tu as croisés en chemin \n- Profite de nos dernières fonctions grâce à nos mises à jour fréquentes \n- Dis adieu aux profils fake : notre processus de vérification est le meilleur ! \n- Fais-toi toutes sortes d'amis comme bon te semble... et plus si affinités ! \n\nInscris-toi dès maintenant et viens faire de super rencontres sur Badoo ! Les paiements seront prélevés de ton compte iTunes. \n\nTon abonnement se renouvellera automatiquement, sauf si tu désactives cette option au moins 24 heures avant la fin de la période en cours. Tu peux annuler ton abonnement à tout moment à partir des paramètres de l’iTunes Store. Si tu choisis de ne pas t'abonner à Badoo Premium, tu peux continuer à utiliser Badoo gratuitement. \n\nTes données personnelles sont stockées sur Badoo en toute sécurité. Pense bien à lire notre Politique de Confidentialité et nos Conditions Générales d’Utilisation : \n\nhttps://www.badoo.com/privacy \nhttps://badoo.com/terms",
-      "bundleId": "com.badoo.BadooSPP",
-      "releaseNotes": "Correction de bugs et amélioration de la performance.",
-      "userRatingCount": 620,
+      "userRatingCount": 623,
       "country": "FRA"
     },
     {
@@ -738,9 +738,7 @@
       "country": "GBR"
     },
     {
-      "artistViewUrl": "https://apps.apple.com/de/developer/badoo-software-ltd/id351331197?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/b2/21/f7b221ac-67ed-a22b-002e-81fb516e6596/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/b2/21/f7b221ac-67ed-a22b-002e-81fb516e6596/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/b1/d2/53b1d299-08e6-58c0-1f9e-527530af1fbe/0_APP_IPHONE_55_0.jpg/392x696bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/2e/09/9e2e09c0-c3bc-2c8d-c79b-025104c658c4/1_APP_IPHONE_55_1.jpg/392x696bb.jpg",
@@ -759,7 +757,9 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/b2/21/f7b221ac-67ed-a22b-002e-81fb516e6596/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -894,9 +894,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
       "advisories": [
         "Häufig/stark ausgeprägt: Szenen mit erotischen Anspielungen",
         "Selten/schwach ausgeprägt: sexuelle Inhalte oder Nacktheit",
@@ -904,11 +901,9 @@
         "Selten/schwach ausgeprägt: obszöner oder vulgärer Humor"
       ],
       "kind": "software",
-      "trackCensoredName": "Badoo Premium",
-      "trackViewUrl": "https://apps.apple.com/de/app/badoo-premium/id403684733?uo=4",
-      "contentAdvisoryRating": "17+",
-      "averageUserRating": 4.45655,
-      "averageUserRatingForCurrentVersion": 4.45655,
+      "artistViewUrl": "https://apps.apple.com/de/developer/badoo-software-ltd/id351331197?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/b2/21/f7b221ac-67ed-a22b-002e-81fb516e6596/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/b2/21/f7b221ac-67ed-a22b-002e-81fb516e6596/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "languageCodesISO2A": [
         "SQ",
         "BS",
@@ -952,36 +947,41 @@
       ],
       "fileSizeBytes": "259699712",
       "formattedPrice": "2,99 €",
-      "userRatingCountForCurrentVersion": 863,
+      "userRatingCountForCurrentVersion": 867,
       "trackContentRating": "17+",
+      "averageUserRatingForCurrentVersion": 4.45675,
       "sellerUrl": "http://badoo.com",
-      "releaseNotes": "Bugs behoben und Leistung verbessert (Woohoo!)",
-      "trackId": 403684733,
-      "trackName": "Badoo Premium",
-      "artistId": 351331197,
-      "artistName": "Badoo Software Ltd",
       "genres": [
         "Soziale Netze",
         "Lifestyle"
       ],
+      "artistId": 351331197,
+      "artistName": "Badoo Software Ltd",
       "price": 2.99,
-      "bundleId": "com.badoo.BadooSPP",
+      "sellerName": "Badoo Software Ltd",
+      "releaseDate": "2011-01-05T13:56:18Z",
+      "minimumOsVersion": "17.0",
       "genreIds": [
         "6005",
         "6012"
       ],
-      "releaseDate": "2011-01-05T13:56:18Z",
-      "minimumOsVersion": "17.0",
+      "trackId": 403684733,
+      "trackName": "Badoo Premium",
       "primaryGenreName": "Social Networking",
       "primaryGenreId": 6005,
-      "sellerName": "Badoo Software Ltd",
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-12-14T09:58:33Z",
+      "releaseNotes": "Bugs behoben und Leistung verbessert (Woohoo!)",
       "version": "5.492.0",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Mit Millionen von Mitgliedern ist Badoo die größte Dating-Community der Welt. Und jeden Tag kommen zahlreiche neue Leute dazu, um zu chatten, zu flirten und zu daten. \nFür kurze Zeit hast du jetzt die Chance, dir Badoo Premium zum ermäßigten Preis zu holen! Mit Badoo Premium kannst du deinem Profil einen Boost geben, sehen, wem du gefällst und vieles mehr.\n\nAußerdem kannst du natürlich immer...\n\n•\tChatten, flirten und neue Leute kennenlernen.\n•\tSehen, wer gerade in deiner Nähe ist.\n•\tRegelmäßige Updates mit neuen Funktionen runterladen.\n•\tRelaxen – dank unserem Verifizierungsverfahren haben Fake-User nämlich keine Chance.\n•\tFröhlich nach links und rechts swipen.\n\nAlso hol dir die App und nutze deine Chance! \n\nDer Betrag wird über deinen iTunes-Account abgerechnet und dein Abo verlängert sich automatisch, wenn du das automatische Verlängern nicht mindestens 24 Stunden vor Ablauf des aktuellen Abo-Zeitraums deaktivierst. Du kannst das automatische Verlängern nach dem Kauf jederzeit in den iTunes-Store-Einstellungen deaktivieren. Wenn du dir Badoo Premium nicht holen willst, kannst du Badoo weiterhin kostenlos verwenden.\n\nDeine personenbezogenen Daten werden bei Badoo sicher verwahrt. Bitte lies dir dazu unsere Datenschutzrichtlinien und Geschäftsbedingungen durch:\nhttps://badoo.com/de/privacy\nhttps://badoo.com/de/terms",
-      "userRatingCount": 863,
+      "bundleId": "com.badoo.BadooSPP",
+      "trackCensoredName": "Badoo Premium",
+      "trackViewUrl": "https://apps.apple.com/de/app/badoo-premium/id403684733?uo=4",
+      "contentAdvisoryRating": "17+",
+      "averageUserRating": 4.45675,
+      "userRatingCount": 867,
       "country": "DEU"
     }
   ]

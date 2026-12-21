@@ -2,8 +2,34 @@
   "id": "503451073",
   "name": "Alibaba.com",
   "month": "202612",
-  "fetchedAt": "2026-12-14T17:54:47.308Z",
+  "fetchedAt": "2026-12-21T09:21:13.120Z",
   "storefronts": {
+    "de": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Elite (Jährlich)",
+          "price": "990,00 €",
+          "amount": 990
+        },
+        {
+          "name": "Elite (Monatlich)",
+          "price": "99,00 €",
+          "amount": 99
+        },
+        {
+          "name": "Pro (Jährlich)",
+          "price": "229,00 €",
+          "amount": 229
+        },
+        {
+          "name": "Pro (Monatlich)",
+          "price": "22,90 €",
+          "amount": 22.9
+        }
+      ],
+      "fetchedAt": "2026-12-21T09:21:08.608Z"
+    },
     "fr": {
       "currency": "EUR",
       "items": [
@@ -28,7 +54,7 @@
           "amount": 22.9
         }
       ],
-      "fetchedAt": "2026-12-14T17:54:44.693Z"
+      "fetchedAt": "2026-12-21T09:21:10.187Z"
     },
     "gb": {
       "currency": "GBP",
@@ -54,7 +80,7 @@
           "amount": 199
         }
       ],
-      "fetchedAt": "2026-12-14T17:54:46.009Z"
+      "fetchedAt": "2026-12-21T09:21:11.656Z"
     },
     "us": {
       "currency": "USD",
@@ -80,7 +106,7 @@
           "amount": 199
         }
       ],
-      "fetchedAt": "2026-12-14T17:54:47.307Z"
+      "fetchedAt": "2026-12-21T09:21:13.120Z"
     }
   }
 }

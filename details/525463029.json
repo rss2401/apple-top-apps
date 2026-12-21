@@ -225,6 +225,7 @@
       "userRatingCount": 2073094
     },
     {
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/79/f3/6e79f323-1464-8057-aac9-49aae8db9c1f/iPhone6p9-iOS27-USEN-Podcasts-Wrapper1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/98/51/0f98513f-981d-33c2-92fb-53f8c340c28b/iPhone6p9-iOS27-USEN-Podcasts-Wrapper2.png/320x480bb.jpg",
@@ -241,16 +242,8 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/81/5a/5c815a55-9527-cd1d-447e-0ae63055a66b/podcastsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
-      "advisories": [
-        "Infrequent/Mild Cartoon or Fantasy Violence",
-        "Infrequent/Mild Realistic Violence",
-        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
-        "Infrequent/Mild Mature/Suggestive Themes",
-        "Infrequent/Mild Horror/Fear Themes",
-        "Infrequent/Mild Sexual Content and Nudity",
-        "Infrequent/Mild Profanity or Crude Humor",
-        "Infrequent/Mild Medical/Treatment Information"
+      "features": [
+        "iosUniversal"
       ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
@@ -387,13 +380,20 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [
+        "Infrequent/Mild Cartoon or Fantasy Violence",
+        "Infrequent/Mild Realistic Violence",
+        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
+        "Infrequent/Mild Mature/Suggestive Themes",
+        "Infrequent/Mild Horror/Fear Themes",
+        "Infrequent/Mild Sexual Content and Nudity",
+        "Infrequent/Mild Profanity or Crude Humor",
+        "Infrequent/Mild Medical/Treatment Information"
+      ],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/us/developer/apple/id284417353?mt=12&uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/81/5a/5c815a55-9527-cd1d-447e-0ae63055a66b/podcastsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/81/5a/5c815a55-9527-cd1d-447e-0ae63055a66b/podcastsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
       "languageCodesISO2A": [
         "AR",
         "CA",
@@ -431,38 +431,38 @@
       ],
       "fileSizeBytes": "11510784",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 2076053,
+      "userRatingCountForCurrentVersion": 2076048,
       "trackContentRating": "12+",
-      "averageUserRatingForCurrentVersion": 4.86322,
-      "releaseNotes": "Bug Fixes and Feature Enhancements",
+      "averageUserRatingForCurrentVersion": 4.86319,
       "artistId": 284417353,
       "artistName": "Apple",
       "genres": [
         "Entertainment"
       ],
+      "sellerName": "Apple Inc.",
       "price": 0,
+      "trackId": 525463029,
+      "trackName": "Apple Podcasts",
       "bundleId": "com.apple.podcasts",
       "releaseDate": "2012-06-26T17:40:41Z",
-      "minimumOsVersion": "10.0",
+      "currentVersionReleaseDate": "2026-12-11T17:06:35Z",
+      "primaryGenreName": "Entertainment",
+      "primaryGenreId": 6016,
+      "releaseNotes": "Bug Fixes and Feature Enhancements",
       "genreIds": [
         "6016"
       ],
       "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "Apple Inc.",
-      "trackId": 525463029,
-      "trackName": "Apple Podcasts",
-      "primaryGenreName": "Entertainment",
-      "primaryGenreId": 6016,
-      "currentVersionReleaseDate": "2026-12-11T17:06:35Z",
       "version": "4.8",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Discover podcasts that entertain, inform, and inspire. Get recommendations curated by Apple Podcasts editors and dive deep into what interests you most. Seamlessly sync your shows across Apple devices.\n\nFeatures:\n\n• Listen and watch podcasts, download and play offline. \n• Explore new shows with personalized recommendations. \n• Find trending shows and episodes by category with Top Charts. \n• Find the best of what’s new and popular in podcasting with curated collections from Apple editors.\n• Follow and save your favorite shows to your library. \n• Use playback controls to build and manage your queue, control playback speed, and set sleep timers.\n• Hear voices in episodes more clearly with Enhance Dialogue.\n• Add your favorite categories to find shows that map to your unique tastes.\n• Access subscriber-only content, from the biggest names to the top independents.\n• Connect subscriptions to access shows from Apple Music, Apple News, and other top apps. \n• Read along with a transcript as your episode plays.\n• Share a specific moment in an episode from the transcript.\n• Get new episode notifications from shows you follow.\n• Pick up where you left off with seamless syncing across your Apple devices.\n• Listen on-the-go with CarPlay and Apple Watch.\n• Use customizable widgets to listen with just one tap.\n\nAvailability and features vary by country and region, plan, or device. https://support.apple.com/HT204411\n\nApple Podcasts app Terms and Conditions can be found at https://www.apple.com/legal/internet-services/itunes/",
       "trackCensoredName": "Apple Podcasts",
       "trackViewUrl": "https://apps.apple.com/us/app/apple-podcasts/id525463029?uo=4",
-      "averageUserRating": 4.86322,
       "contentAdvisoryRating": "12+",
-      "userRatingCount": 2076053,
+      "averageUserRating": 4.86319,
+      "minimumOsVersion": "10.0",
+      "userRatingCount": 2076048,
       "country": "USA"
     }
   ]

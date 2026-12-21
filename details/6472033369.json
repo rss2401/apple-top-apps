@@ -211,9 +211,6 @@
       "userRatingCount": 1
     },
     {
-      "artistViewUrl": "https://apps.apple.com/cn/developer/%E5%8B%87-%E5%88%98/id1687235692?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/40/81/d84081ba-8d55-cab3-98dc-0863e7b9a946/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/40/81/d84081ba-8d55-cab3-98dc-0863e7b9a946/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/b6/6e/38b66e93-781c-e1d1-0215-e635516e05a4/_U7f16_U7ec4_11.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/36/ed/c336ed28-07f9-5522-878e-417adc58c3a3/_U7f16_U7ec4_2.png/320x480bb.jpg",
@@ -233,8 +230,13 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/67/4a/5d674a2a-9ca8-5937-1435-996e34ffae37/_U7f16_U7ec4_16.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/40/81/d84081ba-8d55-cab3-98dc-0863e7b9a946/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "advisories": [
+        "无限制网页访问",
+        "偶尔/轻微的亵渎或低俗幽默",
+        "偶尔/轻微的成人或性暗示题材"
+      ],
       "isGameCenterEnabled": false,
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/40/81/d84081ba-8d55-cab3-98dc-0863e7b9a946/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "features": [
         "iosUniversal"
       ],
@@ -372,17 +374,14 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "无限制网页访问",
-        "偶尔/轻微的亵渎或低俗幽默",
-        "偶尔/轻微的成人或性暗示题材"
-      ],
       "kind": "software",
-      "trackCensoredName": "顶流",
-      "trackViewUrl": "https://apps.apple.com/cn/app/%E9%A1%B6%E6%B5%81/id6472033369?uo=4",
-      "contentAdvisoryRating": "17+",
-      "averageUserRating": 0,
+      "artistViewUrl": "https://apps.apple.com/cn/developer/%E5%8B%87-%E5%88%98/id1687235692?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/40/81/d84081ba-8d55-cab3-98dc-0863e7b9a946/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/40/81/d84081ba-8d55-cab3-98dc-0863e7b9a946/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
       "averageUserRatingForCurrentVersion": 0,
+      "sellerName": "勇 刘",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-12-05T02:29:30Z",
       "languageCodesISO2A": [
         "AR",
         "NL",
@@ -412,32 +411,33 @@
       "formattedPrice": "¥1.00",
       "userRatingCountForCurrentVersion": 0,
       "trackContentRating": "17+",
-      "releaseNotes": "1. 优化提升产品社交体验",
-      "artistName": "勇 刘",
-      "artistId": 1687235692,
       "genres": [
         "社交",
         "娱乐"
       ],
-      "price": 1,
+      "artistId": 1687235692,
+      "artistName": "勇 刘",
       "bundleId": "com.liuyong.TopStream",
-      "releaseDate": "2024-01-03T08:00:00Z",
       "trackId": 6472033369,
       "trackName": "顶流",
-      "minimumOsVersion": "15.6",
+      "releaseNotes": "1. 优化提升产品社交体验",
+      "releaseDate": "2024-01-03T08:00:00Z",
       "genreIds": [
         "6005",
         "6016"
       ],
       "primaryGenreName": "Social Networking",
       "primaryGenreId": 6005,
-      "sellerName": "勇 刘",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-12-05T02:29:30Z",
+      "minimumOsVersion": "15.6",
       "version": "1.27.7",
       "wrapperType": "software",
       "currency": "CNY",
       "description": "顶流 — 发现身边有趣的人\n\n在顶流，发现附近的人，分享生活点滴，开启轻松自然的社交体验。\n\n无论是寻找志趣相投的朋友，还是分享日常生活，都可以在这里找到属于自己的交流方式。\n\n主要功能\n\n- 附近的人：发现身边的人，拓展社交圈。\n- 即时聊天：与感兴趣的人轻松交流。\n- 动态分享：记录生活，分享日常。\n- 同城社交：认识同城朋友，发现更多共同话题。\n\n让社交回归简单，让每一次交流都更自然。\n\n联系我们：kfzcount@gmail.com",
+      "averageUserRating": 0,
+      "trackCensoredName": "顶流",
+      "trackViewUrl": "https://apps.apple.com/cn/app/%E9%A1%B6%E6%B5%81/id6472033369?uo=4",
+      "contentAdvisoryRating": "17+",
+      "price": 1,
       "userRatingCount": 0,
       "country": "CHN"
     }

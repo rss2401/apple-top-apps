@@ -221,10 +221,13 @@
       "userRatingCount": 17782
     },
     {
-      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "artistViewUrl": "https://apps.apple.com/us/developer/simulation-curriculum-corp/id791341744?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/9c/96/de9c964c-61a1-6141-936e-ae2ea6887730/BASIC-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/9c/96/de9c964c-61a1-6141-936e-ae2ea6887730/BASIC-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -387,37 +390,37 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/9c/96/de9c964c-61a1-6141-936e-ae2ea6887730/BASIC-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "averageUserRatingForCurrentVersion": 4.71658,
+      "averageUserRating": 4.71594,
       "trackCensoredName": "SkySafari",
       "trackViewUrl": "https://apps.apple.com/us/app/skysafari/id1257281849?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.71658,
+      "artistId": 791341744,
+      "artistName": "Simulation Curriculum Corp.",
       "genres": [
         "Reference",
         "Education"
       ],
-      "artistId": 791341744,
-      "artistName": "Simulation Curriculum Corp.",
       "price": 0.99,
-      "isVppDeviceBasedLicensingEnabled": true,
+      "bundleId": "com.simulationcurriculum.SkySafari6",
+      "releaseDate": "2017-12-22T19:54:37Z",
+      "trackId": 1257281849,
+      "trackName": "SkySafari",
+      "minimumOsVersion": "18.6",
       "genreIds": [
         "6006",
         "6017"
       ],
-      "releaseDate": "2017-12-22T19:54:37Z",
       "primaryGenreName": "Reference",
       "primaryGenreId": 6006,
-      "trackId": 1257281849,
-      "trackName": "SkySafari",
+      "sellerName": "Simulation Curriculum Corp.",
+      "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-11-04T15:38:17Z",
       "releaseNotes": "This update restores Astro Weather forecasts, improves search and the sky catalogs, and fixes several other issues reported since 8.1.1.\n\nBUG FIXES\n\n- Fixed Astro Weather forecasts failing to load. When the forecast couldn't be retrieved, SkySafari also kept retrying without pause; it now tries again only when you return to the forecast.\n- Fixed comet brightness for comets updated from the Minor Planet Center. These were predicted too bright when far from the Sun and too faint when close to it.\n- Fixed AirDrop no longer working after sharing an image from the Image Gallery until SkySafari was relaunched.\n- Fixed the Iris Nebula (NGC 7023) appearing twice, and the Triangulum and Cigar Galaxies showing their names twice.\n\nIMPROVEMENTS\n\n- Search now recognizes Bayer designations typed with Greek letters, such as \"γ Cas\" or \"α² CVn\", and SIMBAD-style abbreviations such as \"alf CMa\".\n- Find moons by provisional designation or Roman numeral, such as \"Uranus XXVIII\". Added Uranus's newly discovered moon S/2025 U 1.\n- Added \"Methuselah\" as a common name for the ancient star HD 140283, and corrected its spectral type and variability.\n- Updated for iOS 27.\n\nThank you for using SkySafari. Clear skies!",
       "version": "8.1.2",
       "wrapperType": "software",
       "currency": "USD",
       "description": "SkySafari 8 is a powerful planetarium that fits in your pocket, puts the universe at your fingertips, and is incredibly easy to use!\n\nSimply hold your device to the sky and quickly locate comets, planets, constellations, satellites, and millions of stars and deep sky objects. Whether you are a beginner or a longtime astronomy enthusiast, SkySafari 8 is your perfect stargazing companion, packed with interactive information, rich graphics, and a beautifully refined interface.\n\nWhat’s New in Version 8\n\n+ New Theme - A new look of the app with a fresh visual palette.\n\n+ Image Gallery - Explore the universe through astrophotography. Import images directly from AstroBin.\n\n+ Sky Tonight - Jump to the new Tonight section to see what’s visible in your sky right now. Expanded information has been designed to help plan your night and includes Moon & Sun info, calendar curations, and the best positioned deep sky and solar system objects.\n\nIf you're new to SkySafari 8, here’s what you can do:\n\n+ Point & Identify - Hold your device to the sky and instantly identify stars, constellations, planets, satellites, and more. The chart updates automatically with your movements.\n\n+ OneSky - See what other users are observing in real-time. This feature highlights objects in the sky chart and indicates how many users are looking at them.\n\n+ Orbit Mode - Lift off from Earth and travel to the planets, moons, and stars.\n\n+ Guided Audio Tours - Listen to more than four hours of audio narration to learn the history, mythology, and science of the heavens.\n\n+ Pronunciation Guide - Learn how to correctly pronounce the names of hundreds of celestial objects, from stars to constellations and planets.\n\n+ Simulate the Sky - See an eclipse in the past or future! Simulate the night sky from anywhere on Earth many years backward or forward in time.\n\n+ Night Vision - Preserve your eyesight after dark.\n\nSkySafari Premium Subscription Unlock amazing features with the optional Premium Subscription, including:\n\n+ Massive Database - Access a massive deep sky database.\n\n+ Custom Image Import - Upload and manage your own astrophotography images in the Image Gallery and show them in the sky chart. \n\n+ Enhanced Tools - Access curated news, events, connected stargazing features, a light pollution map, and more.\n\nFor telescope control and even more advanced features, check out SkySafari 8 Plus and SkySafari 8 Pro!\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ \nPrivacy Policy: https://www.livesky.com/privacy.html",
+      "averageUserRatingForCurrentVersion": 4.71594,
       "sellerUrl": "http://skysafariastronomy.com/",
       "languageCodesISO2A": [
         "EN",
@@ -437,12 +440,9 @@
       ],
       "fileSizeBytes": "902919168",
       "formattedPrice": "$0.99",
-      "userRatingCountForCurrentVersion": 17952,
+      "userRatingCountForCurrentVersion": 17954,
       "trackContentRating": "4+",
-      "minimumOsVersion": "18.6",
-      "sellerName": "Simulation Curriculum Corp.",
-      "bundleId": "com.simulationcurriculum.SkySafari6",
-      "userRatingCount": 17952,
+      "userRatingCount": 17954,
       "country": "USA"
     }
   ]

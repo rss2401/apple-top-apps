@@ -220,9 +220,6 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/5e/c4/765ec44c-cb81-097f-729b-1549bd8f6cba/08.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/67/ac/f967ac22-136a-90aa-d97e-732633fb6b55/09.png/320x480bb.jpg"
       ],
-      "artistViewUrl": "https://apps.apple.com/de/developer/entwicklungsschmiede-ug-co-kg/id322660753?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/e2/f5/07e2f557-7605-3e42-3851-3b5e88ec4dd0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/e2/f5/07e2f557-7605-3e42-3851-3b5e88ec4dd0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/95/8f/28958fbe-4e91-5aad-a319-e26303974908/ipad_01.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/70/95/e270954d-52f3-28dd-4133-e9a7a1038585/ipad_02.png/360x480bb.jpg",
@@ -233,10 +230,14 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/e2/f5/07e2f557-7605-3e42-3851-3b5e88ec4dd0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
-      "advisories": [],
+      "kind": "software",
       "features": [
         "iosUniversal"
       ],
+      "artistViewUrl": "https://apps.apple.com/de/developer/entwicklungsschmiede-ug-co-kg/id322660753?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/e2/f5/07e2f557-7605-3e42-3851-3b5e88ec4dd0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/e2/f5/07e2f557-7605-3e42-3851-3b5e88ec4dd0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -372,10 +373,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "kind": "software",
-      "trackCensoredName": "miCal - der Kalender",
-      "trackViewUrl": "https://apps.apple.com/de/app/mical-der-kalender/id777512000?uo=4",
-      "contentAdvisoryRating": "4+",
+      "averageUserRatingForCurrentVersion": 4.58207,
       "languageCodesISO2A": [
         "DA",
         "NL",
@@ -388,37 +386,39 @@
       ],
       "fileSizeBytes": "22373376",
       "formattedPrice": "2,69 €",
-      "userRatingCountForCurrentVersion": 28624,
+      "userRatingCountForCurrentVersion": 28641,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.58294,
-      "averageUserRating": 4.58294,
-      "releaseNotes": "Dieses Update behebt einen Absturz: Wurden Erinnerungen im Kalender angezeigt, konnte sich miCal beim Öffnen der Wochen- oder Monatsansicht beenden.",
-      "artistId": 322660753,
-      "artistName": "entwicklungsschmiede UG & Co KG",
       "genres": [
         "Produktivität",
         "Dienst­programme"
       ],
-      "price": 2.69,
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "isVppDeviceBasedLicensingEnabled": true,
-      "bundleId": "com.entwicklungsschmiede.miCal",
       "minimumOsVersion": "15.6",
+      "price": 2.69,
+      "trackId": 777512000,
+      "trackName": "miCal - der Kalender",
       "sellerName": "entwicklungsschmiede UG (haftungsbeschraenkt) & Co. KG",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-12-07T19:25:31Z",
       "genreIds": [
         "6007",
         "6002"
       ],
       "releaseDate": "2014-03-07T08:00:00Z",
-      "trackId": 777512000,
-      "trackName": "miCal - der Kalender",
-      "currentVersionReleaseDate": "2026-12-07T19:25:31Z",
+      "releaseNotes": "Dieses Update behebt einen Absturz: Wurden Erinnerungen im Kalender angezeigt, konnte sich miCal beim Öffnen der Wochen- oder Monatsansicht beenden.",
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
       "version": "9.0.1",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "miCal ist der Kalender, den Sie für Ihr iPhone und iPad schon immer gesucht haben. Er macht die Terminplanung einfacher, übersichtlicher – und schöner.\n\nNeu in 9.0\nmiCal ist komplett neu gestaltet: neue Farben und Schrift, Karten statt Listen, ein neues Dashboard und überarbeitete Ansichten für Tag, Woche, Monat und Jahr. Dazu Hell, Grau und Dunkel, kräftige Farben als eigener Schalter und vier Schriftgrößen. Neue Widgets zeigen Tag, Monat, Woche, den nächsten Termin und die Terminliste auf dem Home-Bildschirm. Und ein Handbuch steckt jetzt in der App.\n\nSchnelle Übersicht\nDas Dashboard zeigt Ihre aktuellen Termine, Aufgaben und Geburtstage an. Zusätzlich finden Sie dort Informationen zum aktuellen Wetter und einen Überblick über den aktuellen Monat.\n\nSchnell bedient\nWischen Sie durch die Ansichten, tippen Sie einen Tag oder einen Termin an. Wiederholung und Erinnerung sind vorbelegt und in einem Zug geändert; wer mehr will, findet jede Feineinstellung an derselben Stelle.\n\nmiCal versteht\nErstellen Sie Ihre Termine und Erinnerungen in ganz normalen Sätzen — getippt oder diktiert. Die Vorschau erscheint sofort als Karte, und was miCal verstanden hat, sehen Sie, bevor Sie speichern. Das gilt auch für die Apple Watch und für Kurzbefehle. (Erfordert iOS 16 oder neuer; Deutsch und Englisch werden am besten verstanden, andere Sprachen etwas weniger.)\n\nSieben Ansichten\nDer Tag, die Woche als Agenda und als Raster, der Monat als Agenda und als Raster, das Jahr — und eine Liste, in der Sie suchen. Die Kalenderwoche steht in jeder wichtigen Ansicht.\n\nAm Handgelenk\nAuf der Apple Watch sehen Sie Ihren Tag und Ihre nächsten Termine, legen neue an, aktualisieren, verschieben und löschen sie.\n\nHoch und quer\nMit miCal müssen Sie sich nicht verbiegen. miCal unterstützt in nahezu allen Ansichten das Hoch- sowie das Querformat. Nutzen Sie die Ansichten so, wie es Ihnen am bequemsten ist.\n\nAufgaben/Erinnerungen\nmiCal unterstützt die Erinnerungen von iOS. Legen Sie sich Erinnerungen für alle wichtigen Aufgaben Ihres privaten oder beruflichen Lebens an.\n\nGeburtstage\nVerpassen Sie nie wieder einen wichtigen Geburtstag. Lassen Sie sich zu einer bestimmten Zeit erinnern, mit einem Klang Ihrer Wahl.\n\nSchönes Wetter\nFünf-Tages-Wettervorhersage und zusätzlich Sonnenauf-/untergangszeiten, Luftfeuchtigkeit und Windstärke am aktuellen Tag. Im Dashboard werden Ihnen sowohl eine Kurzzusammenfassung des aktuellen Wetters als auch die Kurz-Prognosen für die nächsten Tage eingeblendet.\n\nUmfangreich\nKopieren, verschieben oder versenden Sie Ihre Termine. Teilen und exportieren Sie sie über das Teilen-Menü von iOS: als CSV für Excel & Co oder als ICS, dem Kalenderformat — mit der Zeitzone des Termins. Verwalten Sie Farben für Kalender und einzelne Termine oder weisen Sie nach Schlagwörtern im Titel Farben automatisch zu.\n\nAktuell und sicher\nmiCal kommuniziert mit dem integrierten Kalender Ihres Geräts. miCal funktioniert ohne zusätzliche Einrichtung für alle Kalenderdienste, die Ihr Gerät bislang schon unterstützt (iCloud, Google Calendar, Outlook, Exchange, Abonnements). So können Sie Ihre Daten wie gewohnt lokal oder über Ihre gewohnten Dienste nutzen. Außer für das Wetter — dafür fragt miCal mit Ihrem Ort beim Wetterdienst an — verlässt kein Datum Ihr Gerät: miCal sendet weder Termine noch Kontakte an eigene oder fremde Server.",
-      "userRatingCount": 28624,
+      "bundleId": "com.entwicklungsschmiede.miCal",
+      "averageUserRating": 4.58207,
+      "trackCensoredName": "miCal - der Kalender",
+      "trackViewUrl": "https://apps.apple.com/de/app/mical-der-kalender/id777512000?uo=4",
+      "contentAdvisoryRating": "4+",
+      "artistId": 322660753,
+      "artistName": "entwicklungsschmiede UG & Co KG",
+      "userRatingCount": 28641,
       "country": "DEU"
     }
   ]

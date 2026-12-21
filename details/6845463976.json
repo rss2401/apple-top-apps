@@ -202,9 +202,7 @@
       "country": "USA"
     },
     {
-      "artistViewUrl": "https://apps.apple.com/de/developer/pavel-nikolaevich-ivanchenko/id6828791960?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/bf/f1/3dbff17d-aa52-d8e4-4198-cd5ed4ca3593/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/bf/f1/3dbff17d-aa52-d8e4-4198-cd5ed4ca3593/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/01/32/bd/0132bd12-33e8-b556-113c-5de598b0c219/2622_1206_4.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/cb/9d/cfcb9dbc-06e5-dd77-47e0-868b717bbe74/2622_1206_2.jpg/320x480bb.jpg",
@@ -223,7 +221,9 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/bf/f1/3dbff17d-aa52-d8e4-4198-cd5ed4ca3593/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -358,16 +358,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
       "advisories": [],
       "kind": "software",
-      "trackCensoredName": "Put Out The Sun!",
-      "trackViewUrl": "https://apps.apple.com/de/app/put-out-the-sun/id6845463976?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 1,
-      "averageUserRatingForCurrentVersion": 1,
+      "artistViewUrl": "https://apps.apple.com/de/developer/pavel-nikolaevich-ivanchenko/id6828791960?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/bf/f1/3dbff17d-aa52-d8e4-4198-cd5ed4ca3593/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/bf/f1/3dbff17d-aa52-d8e4-4198-cd5ed4ca3593/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "languageCodesISO2A": [
         "EN"
       ],
@@ -375,29 +370,34 @@
       "formattedPrice": "2,99 €",
       "userRatingCountForCurrentVersion": 1,
       "trackContentRating": "4+",
-      "trackId": 6845463976,
-      "trackName": "Put Out The Sun!",
-      "artistId": 6828791960,
-      "artistName": "Pavel Nikolaevich Ivanchenko",
+      "averageUserRatingForCurrentVersion": 1,
       "genres": [
         "Unterhaltung"
       ],
+      "artistId": 6828791960,
+      "artistName": "Pavel Nikolaevich Ivanchenko",
       "price": 2.99,
-      "bundleId": "com.magi.putoutthesun",
+      "sellerName": "Pavel Nikolaevich Ivanchenko",
+      "releaseDate": "2026-12-11T08:00:00Z",
+      "minimumOsVersion": "15.0",
       "genreIds": [
         "6016"
       ],
-      "releaseDate": "2026-12-11T08:00:00Z",
-      "minimumOsVersion": "15.0",
+      "trackId": 6845463976,
+      "trackName": "Put Out The Sun!",
       "primaryGenreName": "Entertainment",
       "primaryGenreId": 6016,
-      "sellerName": "Pavel Nikolaevich Ivanchenko",
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-12-11T17:55:59Z",
       "version": "1.0",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Put Out The Sun is a co-op incremental game about one ridiculous job: extinguishing a star. Land on the Sun as a crew of four-armed aliens, spit and spray it dark, mine ice, build conveyor lines and turrets, and automate everything until the last flicker. For 1-6 players.",
+      "bundleId": "com.magi.putoutthesun",
+      "trackCensoredName": "Put Out The Sun!",
+      "trackViewUrl": "https://apps.apple.com/de/app/put-out-the-sun/id6845463976?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 1,
       "userRatingCount": 1,
       "country": "DEU"
     }

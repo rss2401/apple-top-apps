@@ -2,6 +2,9 @@
   "resultCount": 1,
   "results": [
     {
+      "artistViewUrl": "https://apps.apple.com/fr/developer/typi-dev/id1459082186?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/a6/bb/cca6bb06-2556-74fa-b3f6-079e0108f1b8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/a6/bb/cca6bb06-2556-74fa-b3f6-079e0108f1b8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
@@ -137,6 +140,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/88/a8/4288a838-d8f5-7b71-c720-f0b40805fdd0/fr-frame-1.png/320x480bb.jpg",
@@ -150,54 +154,50 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/e1/a1/51e1a110-afa0-caa0-a0a6-277e70df4873/fr-frame-3.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/a6/bb/cca6bb06-2556-74fa-b3f6-079e0108f1b8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/a6/bb/cca6bb06-2556-74fa-b3f6-079e0108f1b8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/a6/bb/cca6bb06-2556-74fa-b3f6-079e0108f1b8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/fr/developer/typi-dev/id1459082186?uo=4",
       "features": [
         "iosUniversal"
       ],
-      "advisories": [],
+      "releaseNotes": "Sur iPhone avec iOS 26, le champ de recherche passe en bas de l'écran, à portée de pouce. Une recherche sans résultat le signale désormais clairement.\n\nSur iPad, la touche Entrée ouvre la définition à droite, l'historique ne bouge plus pendant qu'on le consulte, et le mot sélectionné reste lisible en mode sombre.",
+      "trackCensoredName": "Dictionnaire de français TLFi",
+      "trackViewUrl": "https://apps.apple.com/fr/app/dictionnaire-de-fran%C3%A7ais-tlfi/id294194645?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.73003,
+      "bundleId": "com.samueldebacker.dictionnaire",
       "artistId": 1459082186,
       "artistName": "Typi Dev",
-      "sellerName": "Typi Dev",
-      "trackId": 294194645,
+      "genres": [
+        "Références",
+        "Éducation"
+      ],
+      "price": 1.99,
       "trackName": "Dictionnaire de français TLFi",
+      "trackId": 294194645,
+      "sellerName": "Typi Dev",
       "releaseDate": "2008-12-04T00:28:59Z",
-      "bundleId": "com.samueldebacker.dictionnaire",
-      "minimumOsVersion": "16.0",
       "genreIds": [
         "6006",
         "6017"
       ],
-      "primaryGenreName": "Reference",
-      "primaryGenreId": 6006,
+      "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-12-04T19:30:51Z",
-      "releaseNotes": "Sur iPhone avec iOS 26, le champ de recherche passe en bas de l'écran, à portée de pouce. Une recherche sans résultat le signale désormais clairement.\n\nSur iPad, la touche Entrée ouvre la définition à droite, l'historique ne bouge plus pendant qu'on le consulte, et le mot sélectionné reste lisible en mode sombre.",
       "version": "3.4.2",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Une référence parmi les dictionnaires de français : le TLFi.\n\nUne simple connexion internet suffit pour consulter la définition, l'étymologie, les synonymes, les antonymes, la morphologie d'un mot ou la conjugaison d'un verbe.\n\nLe Trésor de la langue française informatisé (TLFi) est la version numérisée d'un dictionnaire en seize volumes, comportant 270 000 définitions et 430 000 exemples puisés dans la littérature française. Un outil aussi précieux pour l'étudiant et le traducteur que pour le simple curieux des mots.\n\nLe TLFi s'intègre aussi à votre système : recherchez un mot via Spotlight ou consultez sa définition depuis n'importe quelle application en le sélectionnant, puis en touchant « Partager… ».\n\nAjoutez à votre écran d'accueil un widget qui affiche vos favoris ou vos derniers mots consultés, et touchez longuement l'icône de l'app pour lancer une recherche ou ouvrir directement vos favoris et votre historique.",
-      "averageUserRatingForCurrentVersion": 4.73224,
-      "averageUserRating": 4.73224,
-      "trackCensoredName": "Dictionnaire de français TLFi",
+      "averageUserRatingForCurrentVersion": 4.73003,
       "languageCodesISO2A": [
         "EN",
         "FR"
       ],
       "fileSizeBytes": "9400320",
       "formattedPrice": "1,99 €",
-      "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 3462,
-      "trackViewUrl": "https://apps.apple.com/fr/app/dictionnaire-de-fran%C3%A7ais-tlfi/id294194645?uo=4",
+      "userRatingCountForCurrentVersion": 3467,
       "trackContentRating": "4+",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "genres": [
-        "Références",
-        "Éducation"
-      ],
-      "price": 1.99,
-      "userRatingCount": 3462,
+      "minimumOsVersion": "16.0",
+      "primaryGenreName": "Reference",
+      "primaryGenreId": 6006,
+      "userRatingCount": 3467,
       "country": "FRA"
     }
   ]

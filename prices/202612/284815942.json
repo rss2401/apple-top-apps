@@ -2,11 +2,26 @@
   "id": "284815942",
   "name": "Google アプリ",
   "month": "202612",
-  "fetchedAt": "2026-12-14T17:45:48.182Z",
+  "fetchedAt": "2026-12-21T09:12:58.735Z",
   "storefronts": {
     "de": {
       "currency": "EUR",
       "items": [
+        {
+          "name": "100 GB (Monat)",
+          "price": "1,99 €",
+          "amount": 1.99
+        },
+        {
+          "name": "Google AI Pro (5 TB)",
+          "price": "21,99 €",
+          "amount": 21.99
+        },
+        {
+          "name": "Google AI Plus (2 TB)",
+          "price": "9,99 €",
+          "amount": 9.99
+        },
         {
           "name": "200 GB (Monat)",
           "price": "2,99 €",
@@ -18,39 +33,24 @@
           "amount": 19.99
         },
         {
-          "name": "100 GB (Monat)",
-          "price": "1,99 €",
-          "amount": 1.99
-        },
-        {
-          "name": "Google AI Plus (2 TB)",
-          "price": "9,99 €",
-          "amount": 9.99
-        },
-        {
           "name": "Google AI Pro (5 TB)",
           "price": "21,99 €",
           "amount": 21.99
         },
         {
-          "name": "Google AI Pro (10 TB)",
-          "price": "49,99 €",
-          "amount": 49.99
+          "name": "Google AI Plus (400 GB)",
+          "price": "4,99 €",
+          "amount": 4.99
         },
         {
-          "name": "Google AI Ultra (20 TB)",
-          "price": "99,99 €",
-          "amount": 99.99
+          "name": "Google AI Plus (400 GB)",
+          "price": "4,99 €",
+          "amount": 4.99
         },
         {
-          "name": "Google AI Ultra (30 TB)",
-          "price": "149,99 €",
-          "amount": 149.99
-        },
-        {
-          "name": "200 GB (Jahr)",
-          "price": "29,99 €",
-          "amount": 29.99
+          "name": "Google AI Plus (400 GB)",
+          "price": "4,99 €",
+          "amount": 4.99
         },
         {
           "name": "Google AI Plus (2 TB)",
@@ -58,7 +58,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-14T17:45:42.431Z"
+      "fetchedAt": "2026-12-21T09:12:53.203Z"
     },
     "fr": {
       "currency": "EUR",
@@ -114,7 +114,7 @@
           "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-12-14T17:45:44.142Z"
+      "fetchedAt": "2026-12-21T09:12:54.582Z"
     },
     "gb": {
       "currency": "GBP",
@@ -165,12 +165,12 @@
           "amount": 0.69
         },
         {
-          "name": "Google AI Pro (5 TB)",
-          "price": "£18.99",
-          "amount": 18.99
+          "name": "Google AI Plus (2 TB)",
+          "price": "£79.99",
+          "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-14T17:45:45.566Z"
+      "fetchedAt": "2026-12-21T09:12:56.158Z"
     },
     "jp": {
       "currency": "JPY",
@@ -206,14 +206,14 @@
           "amount": 720
         },
         {
-          "name": "Google AI Plus (400 GB)",
-          "price": "¥720",
-          "amount": 720
-        },
-        {
           "name": "Google AI Pro (5 TB)",
           "price": "¥2,900",
           "amount": 2900
+        },
+        {
+          "name": "Google AI Plus (400 GB)",
+          "price": "¥720",
+          "amount": 720
         },
         {
           "name": "Google AI Pro (5 TB)",
@@ -226,7 +226,7 @@
           "amount": 130
         }
       ],
-      "fetchedAt": "2026-12-14T17:45:47.109Z"
+      "fetchedAt": "2026-12-21T09:12:57.638Z"
     },
     "us": {
       "currency": "USD",
@@ -282,7 +282,7 @@
           "amount": 0.89
         }
       ],
-      "fetchedAt": "2026-12-14T17:45:48.180Z"
+      "fetchedAt": "2026-12-21T09:12:58.735Z"
     }
   }
 }

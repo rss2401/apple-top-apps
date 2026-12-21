@@ -2,7 +2,7 @@
   "id": "6514312894",
   "name": "FlickReels - AI Story & Drama",
   "month": "202612",
-  "fetchedAt": "2026-12-14T18:13:43.594Z",
+  "fetchedAt": "2026-12-21T09:40:29.755Z",
   "storefronts": {
     "de": {
       "currency": "EUR",
@@ -13,14 +13,14 @@
           "amount": 22.99
         },
         {
-          "name": "pay $9.99",
-          "price": "9,99 €",
-          "amount": 9.99
-        },
-        {
           "name": "pay $4.99",
           "price": "5,99 €",
           "amount": 5.99
+        },
+        {
+          "name": "pay $9.99",
+          "price": "9,99 €",
+          "amount": 9.99
         },
         {
           "name": "Weekly Membership",
@@ -31,11 +31,6 @@
           "name": "Monthly Membership",
           "price": "44,99 €",
           "amount": 44.99
-        },
-        {
-          "name": "Weekly Membership",
-          "price": "22,99 €",
-          "amount": 22.99
         },
         {
           "name": "pay  $19.99 ",
@@ -54,11 +49,16 @@
         },
         {
           "name": "Weekly Membership",
-          "price": "14,99 €",
-          "amount": 14.99
+          "price": "22,99 €",
+          "amount": 22.99
+        },
+        {
+          "name": "Weekly Membership",
+          "price": "22,99 €",
+          "amount": 22.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:13:38.918Z"
+      "fetchedAt": "2026-12-21T09:40:25.336Z"
     },
     "fr": {
       "currency": "EUR",
@@ -94,6 +94,11 @@
           "amount": 29.99
         },
         {
+          "name": "Weekly Membership",
+          "price": "14,99 €",
+          "amount": 14.99
+        },
+        {
           "name": "pay $14.99",
           "price": "17,99 €",
           "amount": 17.99
@@ -107,14 +112,9 @@
           "name": "Weekly Membership",
           "price": "6,99 €",
           "amount": 6.99
-        },
-        {
-          "name": "Weekly Membership",
-          "price": "14,99 €",
-          "amount": 14.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:13:40.474Z"
+      "fetchedAt": "2026-12-21T09:40:26.863Z"
     },
     "gb": {
       "currency": "GBP",
@@ -150,9 +150,9 @@
           "amount": 24.99
         },
         {
-          "name": "pay $14.99",
-          "price": "£14.99",
-          "amount": 14.99
+          "name": "Weekly Membership",
+          "price": "£12.99",
+          "amount": 12.99
         },
         {
           "name": "Weekly Membership",
@@ -165,12 +165,12 @@
           "amount": 4.99
         },
         {
-          "name": "Weekly Membership",
-          "price": "£12.99",
-          "amount": 12.99
+          "name": "pay $14.99",
+          "price": "£14.99",
+          "amount": 14.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:13:41.901Z"
+      "fetchedAt": "2026-12-21T09:40:28.026Z"
     },
     "us": {
       "currency": "USD",
@@ -226,7 +226,7 @@
           "amount": 12.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:13:43.594Z"
+      "fetchedAt": "2026-12-21T09:40:29.754Z"
     }
   }
 }

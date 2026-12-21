@@ -229,15 +229,10 @@
       "userRatingCount": 4092
     },
     {
-      "isGameCenterEnabled": false,
       "artistViewUrl": "https://apps.apple.com/us/developer/microsoft-corporation/id298856275?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/93/c0/fb93c08c-32c3-00fd-2bfb-0451610f60a2/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/93/c0/fb93c08c-32c3-00fd-2bfb-0451610f60a2/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
-      "kind": "software",
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/9c/70/a69c7008-7bcd-118a-59e7-78e4cba6fe51/93234399-7c2b-4d7e-b02a-7f3612ecef7f_Communities_-_iOS.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/c5/1b/80c51bf8-2184-15f3-13c1-b2025933622b/721f38b6-6f1b-445b-8e88-0beb05e76d84_LE_-_iOS.png/392x696bb.png",
@@ -254,6 +249,10 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/93/c0/fb93c08c-32c3-00fd-2bfb-0451610f60a2/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -388,37 +387,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "trackViewUrl": "https://apps.apple.com/us/app/viva-engage/id289559439?uo=4",
+      "kind": "software",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.55129,
       "trackCensoredName": "Viva Engage",
-      "artistId": 298856275,
-      "artistName": "Microsoft Corporation",
-      "genres": [
-        "Business",
-        "Productivity"
-      ],
-      "price": 0,
-      "bundleId": "wefwef",
-      "genreIds": [
-        "6000",
-        "6007"
-      ],
-      "sellerName": "Microsoft Corporation",
-      "primaryGenreName": "Business",
-      "primaryGenreId": 6000,
-      "minimumOsVersion": "17.6",
-      "trackId": 289559439,
-      "trackName": "Viva Engage",
-      "releaseDate": "2019-02-12T08:00:00Z",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-12-14T16:31:07Z",
-      "releaseNotes": "This update includes stability enhancements and bug fixes to improve your overall experience.",
-      "version": "11.68.0",
-      "wrapperType": "software",
-      "currency": "USD",
-      "description": "Viva Engage helps you connect with leaders and peers, express yourself, share and discover knowledge and engage in organization-wide communities that matter to you. Stay informed and in touch while on the go with the Viva Engage app. You will experience the same capabilities in a rich mobile design on Viva Engage for iOS, formerly Yammer.\n\nJoin Communities\n\nDiscover and participate in org-wide communities to connect with colleagues with similar interests and skillsets.\n\nEngage with Leadership\n\nViva Engage app enables leaders and employees to engage and co-create company culture.\n\nYou can watch and participate in Live Events, Townhalls, All-hands videos and to stay aligned with what’s top of mind for leadership.\n\nExpress Yourself\n\nShare your unique perspective at scale through your storyline.\n\nCreate rich posts that include links, videos, photos, and files. These posts reach and engage followers and colleagues in Microsoft Viva Connections, Outlook, and Teams.\n\nShare Knowledge\n\nAsk questions, share knowledge and feedback, crowdsource ideas using org-wide communities.\n\nStay Connected\n\nWith the Viva Engage app, you're just a tap away from leadership, coworkers, information, and conversations whether you are in the office or on the go.\n\nRich Intuitive Mobile Experience\n\nViva Engage enables you to engage on mobile in a way that is intuitive on iOS. Share photos and videos with your colleagues, respond with a quick GIF to welcome a new employee or praise someone.\n\nGet interactive notifications that are tuned to the right amount of information you need. Access these notifications from your lock screen.",
-      "averageUserRatingForCurrentVersion": 4.55129,
+      "trackViewUrl": "https://apps.apple.com/us/app/viva-engage/id289559439?uo=4",
+      "averageUserRatingForCurrentVersion": 4.55043,
       "sellerUrl": "https://about.yammer.com/",
       "languageCodesISO2A": [
         "AR",
@@ -456,9 +429,36 @@
       ],
       "fileSizeBytes": "154312704",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 4094,
+      "userRatingCountForCurrentVersion": 4095,
       "trackContentRating": "4+",
-      "userRatingCount": 4094,
+      "averageUserRating": 4.55043,
+      "price": 0,
+      "artistId": 298856275,
+      "artistName": "Microsoft Corporation",
+      "primaryGenreName": "Business",
+      "primaryGenreId": 6000,
+      "bundleId": "wefwef",
+      "sellerName": "Microsoft Corporation",
+      "genreIds": [
+        "6000",
+        "6007"
+      ],
+      "currentVersionReleaseDate": "2026-12-14T16:31:07Z",
+      "releaseDate": "2019-02-12T08:00:00Z",
+      "trackId": 289559439,
+      "trackName": "Viva Engage",
+      "releaseNotes": "This update includes stability enhancements and bug fixes to improve your overall experience.",
+      "version": "11.68.0",
+      "wrapperType": "software",
+      "currency": "USD",
+      "description": "Viva Engage helps you connect with leaders and peers, express yourself, share and discover knowledge and engage in organization-wide communities that matter to you. Stay informed and in touch while on the go with the Viva Engage app. You will experience the same capabilities in a rich mobile design on Viva Engage for iOS, formerly Yammer.\n\nJoin Communities\n\nDiscover and participate in org-wide communities to connect with colleagues with similar interests and skillsets.\n\nEngage with Leadership\n\nViva Engage app enables leaders and employees to engage and co-create company culture.\n\nYou can watch and participate in Live Events, Townhalls, All-hands videos and to stay aligned with what’s top of mind for leadership.\n\nExpress Yourself\n\nShare your unique perspective at scale through your storyline.\n\nCreate rich posts that include links, videos, photos, and files. These posts reach and engage followers and colleagues in Microsoft Viva Connections, Outlook, and Teams.\n\nShare Knowledge\n\nAsk questions, share knowledge and feedback, crowdsource ideas using org-wide communities.\n\nStay Connected\n\nWith the Viva Engage app, you're just a tap away from leadership, coworkers, information, and conversations whether you are in the office or on the go.\n\nRich Intuitive Mobile Experience\n\nViva Engage enables you to engage on mobile in a way that is intuitive on iOS. Share photos and videos with your colleagues, respond with a quick GIF to welcome a new employee or praise someone.\n\nGet interactive notifications that are tuned to the right amount of information you need. Access these notifications from your lock screen.",
+      "minimumOsVersion": "17.6",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "genres": [
+        "Business",
+        "Productivity"
+      ],
+      "userRatingCount": 4095,
       "country": "USA"
     }
   ]

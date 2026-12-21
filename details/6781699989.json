@@ -247,9 +247,7 @@
       "country": "FRA"
     },
     {
-      "artistViewUrl": "https://apps.apple.com/de/developer/luca-pasut/id6781642154?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/7f/85/dd7f85c8-bf01-bc68-2249-777c87e28e48/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/7f/85/dd7f85c8-bf01-bc68-2249-777c87e28e48/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/94/f9/7094f94f-c9bf-189d-b85f-d1e74106b53f/01-dashboard.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8a/d9/77/8ad977b7-6a6d-807d-488f-be49790a88f8/02-tracker.png/320x480bb.jpg",
@@ -275,8 +273,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/07/68/09076820-a54a-f277-8133-77a8eaa1e26c/10-age.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/7f/85/dd7f85c8-bf01-bc68-2249-777c87e28e48/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/33/78/e2337807-e112-8586-18ed-b170326406ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -412,16 +412,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
       "advisories": [],
       "kind": "software",
-      "trackCensoredName": "SportVitals: Daily Readiness",
-      "trackViewUrl": "https://apps.apple.com/de/app/sportvitals-daily-readiness/id6781699989?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.63157,
-      "averageUserRatingForCurrentVersion": 4.63157,
+      "artistViewUrl": "https://apps.apple.com/de/developer/luca-pasut/id6781642154?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/33/78/e2337807-e112-8586-18ed-b170326406ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/33/78/e2337807-e112-8586-18ed-b170326406ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "languageCodesISO2A": [
         "AR",
         "HY",
@@ -463,38 +458,43 @@
         "UK",
         "VI"
       ],
-      "fileSizeBytes": "252593152",
+      "fileSizeBytes": "241755136",
       "formattedPrice": "9,99 €",
-      "userRatingCountForCurrentVersion": 19,
+      "userRatingCountForCurrentVersion": 26,
       "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 4.69231,
       "sellerUrl": "https://www.lucapasut.com/sportvitals",
-      "releaseNotes": "Neu in Version 2.8.4:\n\nTRAININGS-DEDUPLIZIERUNG & DATENQUELLEN\n• Automatische Multi-Tracker-Deduplizierung: Filtert doppelte Apple Health-Trainings über Geräte und Apps (Apple Watch, Garmin Connect, WHOOP, Strava, Zwift, SportVitals), damit Belastung, Erholung, Verlauf, HF-Zonen und Tagesziele keine Einheit doppelt zählen.\n• Trainings-Datenquellen: Neuer Bildschirm Datenquellen (Einstellungen → Training → Datenquellen & Verlauf) zeigt gefilterte Duplikate, priorisiert oder blendet Quellen aus/ein, importiert neu und synchronisiert über iCloud und Apple Watch.\n\nKRAFT, AUTO-WIEDERHOLUNGSZÄHLER & HEVY PRO-SYNC\n• Apple Watch Auto-Wiederholungszähler (BETA): Optionaler On-Device-Zähler per Handgelenksbewegung mit Live-Wiederholungen, Time Under Tension (TUT) und haptischem Satzende—ignoriert Vorab-Bewegungen/Drehungen, verarbeitet Satzpausen, reaktiviert sich nach Gewichtsänderung, erhält Digital Crown-Eingaben, erkennt Maschinen mit ruhigem Handgelenk und synchronisiert BETA zwischen iPhone und Watch.\n• Krafteinheiten bearbeiten & 1-Tipp-Zuordnung: Bearbeite gespeicherte oder importierte Routinen (Watch-Sync, Schutz vor Hevy-Auto-Sync-Überschreibung) sowie Verlaufs-Workouts und ersetze unerkannte Übungen per 1-Tipp aus der Bibliothek über passende Sätze.\n• Hevy Pro-Sync & Lyfta CSV-Import: Optionaler schreibgeschützter iPhone-Sync (Einstellungen → Gesundheit & Daten → Datenquellen → Hevy) für bestehende Hevy Pro-Konten mit persönlichem API-Schlüssel (nur Schlüsselbund) und ausdrücklicher Einwilligung—importiert Trainings, Routinen (Supersätze, Pausen, Ziele) und eigene Übungen mit optionalem Auto-Sync, Verlaufsfenster und duplikatsicherem Speichern in Apple Health. Offline-CSV-Import unterstützt nun auch Lyfta neben Hevy und Strong, Aufwärmsatz-Schalter und Markierung vorhandener Routinen.\n\nSCHNELLES EKG-HRV (SPOT-RMSSD)\n• Spot-RMSSD & Apple Health-Speicherung: Die neue Karte Schnelle EKG-Messung in den HRV-Details liest 30-Sek.-EKGs der Apple Watch, schätzt den Spot-RMSSD vs. Baseline—ohne die Nacht-Baseline zu ändern (keine medizinische Diagnose)—zeigt Puls, R-R-Intervalle, Ausschlusshinweise für gestörte/nicht-sinusale Messungen und manuelles oder automatisches Speichern in Apple Health auf unterstützten iOS-Versionen.\n\nAPPLE WATCH-TRAININGS & COMPANION\n• Pausenhaptik, Nächste Übung & Digital Crown: Zuverlässige Doppel-Haptik am Pausenende (auch gedimmt oder im Stromsparmodus), Taste „Nächste Übung“ in Sätzen und Pausen sowie flüssigeres, schrittgenaues Scrollen mit der Digital Crown für Gewicht, Wiederholungen, Distanz und Kalorien.\n• Maximiertes Display & Beenden am iPhone: Neu gestaltete Live-Raster, Intervall-, Wettkampf-, Kartenfuß- und Kraftansichten mit größeren Zahlen—besonders auf der Apple Watch Ultra—dazu „Training beenden“ (Sichern/Verwerfen) am iPhone für gespiegelte Watch-Sessions und behobenes Schließen von Sensoren/Analyse auf der Watch.\n\nAI COACH, EXPORT & STABILITÄT\n• Abendliche Trainingsgewohnheiten & präzisere Insights: Biologischer Tagesplan, Tages-Insights, AI Coach Chat und Morgen-/Abendberichte passen sich regelmäßigen Abend-/Nachttrainings an, bewahren Schlaf-Fokus und nutzen strengere AI-Qualitätsprüfungen.\n• Gerätedaten in Strava, .FIT & .GPX: Zeigt das genaue Aufnahmegerät in Trainingsdetails, bettet Gerätemetadaten in .FIT/.GPX-Exporte ein und ergänzt eine Strava-Option für die Beschreibung.\n• Benchmarks & Zuverlässigkeit: Kalibrierte Athleten-Benchmarks (Standard, Größerer Text, RTL); Startkonflikte auf der Watch verhindert mit klaren Hinweisen und Auto-Sichern bei Unterbrechung; Absturz bei komplexen Trainingsdetails behoben; Watch-Hintergrundaktualisierung, Mitteilungen und Sync gehärtet; Menüs im Übungs-Editor auf dem iPhone verfeinert.",
-      "trackId": 6781699989,
-      "trackName": "SportVitals: Daily Readiness",
-      "artistId": 6781642154,
-      "artistName": "Luca Pasut",
       "genres": [
         "Gesundheit und Fitness",
         "Sport"
       ],
+      "artistId": 6781642154,
+      "artistName": "Luca Pasut",
       "price": 9.99,
-      "bundleId": "io.lucapasut.sportvitals.ios",
+      "sellerName": "Luca Pasut",
+      "releaseDate": "2026-06-26T07:00:00Z",
+      "minimumOsVersion": "18.0",
       "genreIds": [
         "6013",
         "6004"
       ],
-      "releaseDate": "2026-06-26T07:00:00Z",
-      "minimumOsVersion": "18.0",
+      "trackId": 6781699989,
+      "trackName": "SportVitals: Daily Readiness",
       "primaryGenreName": "Health & Fitness",
       "primaryGenreId": 6013,
-      "sellerName": "Luca Pasut",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-12-11T18:00:39Z",
-      "version": "2.8.4",
+      "currentVersionReleaseDate": "2026-12-20T11:51:24Z",
+      "releaseNotes": "Neuheiten in Version 2.8.5:\n\nSCHWIMMEN, TRIATHLON & E-MTB\n• Schwimmen: Aktiv-/Pausen-Splits, 100 m / 100 yd / Satz-Analysen, Bahnlänge in m oder yd, SWOLF, automatische Wassersperre und manueller Schwimmen/Pause-Umschalter.\n• Triathlon & Multisport: Voreinstellungen für Freiwasser-/Becken-Triathlon, Duathlon, Aquathlon und Swimrun mit Seiten je Abschnitt, Wechseln und Abschnittsübersichten.\n• E-MTB: Akku vor/nach der Fahrt (% & Wh), Live-Unterstützungsstufen auf der Apple Watch, Powermeter-Trittfrequenz, Sensor-Akkubadges, Reichweite/Effizienz und Nachbearbeitung.\n\nAPPLE WATCH WORKOUT-TRACKER\n• Pace & Distanz: Wähle Ausgewogen, Reaktionsschnelles GPS oder Rohes GPS für die Pace sowie Apple Watch- oder Direkt-GPS-Distanz mit absturzsicherer GPS-Aufzeichnung.\n• Navigation & Sensoren: Klareres Off-Route-HUD mit gelbem Rückkehrpfeil, Erkunden-Modus und minimalem Overlay; Bluetooth-Status vor dem Start und klareres „Auf Sensoren warten“ (inkl. Aktionstaste); flüssigeres Digital Crown-Scrollen mit präziser Haptik, vertikalen Seitenpunkten und direktem Rücksprung von Intervallen.\n• Kraft & Erholung: Verbesserter Auto-Wiederholungszähler (BETA, Startwert 0), ±100 m / ±10 m Schritte, Live-Bearbeitung & Parken von Übungen auf dem iPhone und auto RPE-Schätzung.\n\nEISBAD, SAUNA & HEATMAP\n• Eisbad & Sauna (alle Nutzer): Live auf der Watch (auto Wassertemp. ab Ultra / Series 10+ oder manuell per Crown) oder Timer/Log am iPhone; aus TRIMP, Trainingsbelastung und Erholungszeit ausgeschlossen.\n• Aktivitäts-Heatmap: Lokale Karte für Outdoor-Routen und Indoor-Orte mit Leuchteffekt, 3D-/Stil-Steuerung, Filtern und Trainingsdetails per Tipp.\n\nERNÄHRUNG, ENERGIE, STRESS & VO2 MAX\n• Ernährung (nur lesen): Tägliche Kalorien, 8 Nährstoffe, Makros, Stundenverlauf und Trends auf iPhone, Watch, Widgets und Komplikationen – abgestimmt auf deinen Tagesbeginn.\n• Energiereserve & Stress: Dynamische Farbverläufe, mehrtägige Lade-/Entladeanalyse, 30-Tage-Ruhepuls-Baseline für stabileren Stress bei Krankheit, auto Nachtstress-Update bei späten Drittanbieter-Syncs und korrigierte Farben für mittleren Stress.\n• VO2 Max, Muskeln & Gear: Allgemeine / Multisport-VO2 Max mit wählbarer Priorität, klarere Lauf-VO2 Max, Rad-Leistungsschätzungen, interaktive Muskelkarte und eigenes Zubehör.\n\nPLÄNE, SCHICHTMODUS & VERLAUF\n• Adaptive Pläne: Alle 9 Sportarten passen sich täglich an deine Bereitschaft an (Morgenbericht & Plankalender), mit Startdatum, Warm-up/Cool-down, Volumenschätzung, Routen-Vorauswahl, mehr Lauf-Workouts und Drag-and-Drop-Kraftroutinen.\n• Schichtmodus: Eigener Tagesbeginn, neue Tagschicht, mehrtägige freie Tage/Urlaub/Extraschichten, besserer Kalenderimport und schichtangepasste Schlafregelmäßigkeit.\n• Diagramme, Suche & Check-in: Globale iPhone-Suche, Zeitraum-Navigation mit Kalender, Durchschnitte, glatte Langzeitgrafen, Aktivkalorien-Analyse, Verlaufs-Summen, Tages-HRV, manuelles Routen-Matching, zielbasiertes Schlaf-Score/Bedarf und Stimmungen Gut / Okay / Wenig Energie.\n\nWIDGETS, ICLOUD & ZUVERLÄSSIGKEIT\n• Neue iPhone-Widgets (Belastung 7 Tage, Wöch. TRIMP, Ernährung, Aktivitätsziele) und Watch-Komplikationen (Ernährung, Schritte minimal, App öffnen, Aktivitätsziele).\n• iPhone-zu-iPad iCloud-Sync, verlässlicher Imperial/Metrisch-Sync auf Watch, Sprachansagen und Splits sowie Fixes für eigene Übungen und Dashboard-Ringe bei großer Schrift.",
+      "version": "2.8.5",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Verwandle deine Apple Health-Daten in klare Empfehlungen für Erholung, Schlaf, Kraft und Ausdauer – inklusive nativem Apple Watch Workout Tracker.\n\nSportVitals bringt Profi-Fitnessanalysen auf iPhone, iPad und Apple Watch ohne weiteres Wearable oder Abo. Zentrale Berechnungen und Erklärungen laufen lokal auf dem Gerät – ohne Konto, Werbung, Tracking-SDKs oder Entwickler-Cloud.\n\nBEREITSCHAFT, ENERGIE & VITALWERTE\n\n• Tägliche Bereitschaft (0–100): verbindet Schlaf, Erholungszeit, HRV, Stress, Trainingsbelastung und Muskelermüdung – optional auch Belastung außerhalb von Workouts.\n• Energie & Stress: Intraday-Verläufe für Energiereserve und Stress, Resilience Score sowie proaktive Gesundheitshinweise.\n• HRV & Vitalwerte: nächtliche RMSSD gegen 21-Tage-Basis, Vitalbereiche, Blutdruck, Gewicht/Körperfett, Netto-Energiebilanz, Achtsamkeit, Koffein und Hydration.\n\nSCHLAF & SCHICHTDIENST\n\n• Sleep Score, Schlafphasen, Effizienz, Fragmentierung, Sleep Bank, nächtlicher HR Dip, zirkadiane Tipps und manuelle Nickerchen per Kurzbefehle.\n• Nativer Wecker sowie feste oder rotierende Schichtpläne mit Apple Kalender-Sync.\n\nTRAINING, KRAFT & LEISTUNG\n\n• Belastung & Ausdauer: TRIMP, ATL, CTL, TSB, ACWR, tägliches Belastungsziel, Erholungszeit, Training Focus, Lauf- & Rad-VO₂ max, Endurance/Hill Score, Race Predictor, Laktatschwelle und geführte Lauf-/Rad-FTP-Tests.\n• Pläne & Kraft: Multisport-Pläne, Workout-Editor (WorkoutKit), 262 Übungen mit animierten 3D-Guides, 500 eigene Übungen, Offline-Hevy/Strong-CSV-Import sowie Foto-/Text-Import.\n• Verlauf & Ausrüstung: Strecken nach Tempo, Gespeicherte Routen, Auto-Runden, Laufdynamik, Radleistung, Tauchdaten, Schuh- & Radkilometer, .GPX/.FIT-Export und optionaler Strava-Export.\n\nWORKOUT TRACKER PRO (OPTIONALER EINMALKAUF)\n\n• Eigenständige Watch-Aufzeichnung für 80+ Sportarten mit Always-On Display, Ultra Action-Taste, 3–6 Datenfeldern und Live-iPhone-Spiegelung.\n• Offline-Topokarten (Höhenlinien & Schummerung), Offline-Routenplaner, GPX-Navigation mit Trackback, Multi-Runden-Wettkampfmodus und Live-Stamina.\n• Sätze/Wdh./Gewichte am Handgelenk, Pausentimer, Lauf-Metronom, Bluetooth-Sensoren (HF, CSC, Footpod, FTMS-Laufbänder) und Laufband-Kalibrierung.\n\nAI COACH, WATCH & DESIGN\n\n• Lokale Erklärungen, AI Coach und Workout-Tipps via Apple Intelligence – optional mit Private Cloud Compute oder eigenem API-Key.\n• Autonome Watch-Metriken, geschätztes Biologisches Alter, Tagesberichte, Reines Schwarz OLED, Widgets, Watch-Komplikationen, privater iCloud-Sync und 44 Sprachen.\n\nDATENSCHUTZ & EIGENTUM\n\nEinmalkauf – kein Abo, kein Konto, keine Werbung, keine Tracker. Alle Gesundheitsmetriken, Pläne und Analysen sind inklusive; Workout Tracker Pro ist ein optionales Einmal-Upgrade. iCloud, Wetter, Offline-Karten, Strava und Cloud-KI sind rein freiwillig.\n\nVORAUSSETZUNGEN\n\nErfordert iOS 18+ (watchOS 11+ für Watch) und Zugriff auf Apple Health. Für Schlaf und HRV empfiehlt sich das Tragen der Apple Watch über Nacht. Lokale Apple Intelligence setzt ein kompatibles Gerät mit iOS 26+ voraus.\n\nSportVitals bietet nur Fitness- und Wellness-Infos. Es ist kein Medizinprodukt und dient nicht der Diagnose, Behandlung oder Prävention. Konsultiere vor medizinischen Entscheidungen ärztliches Fachpersonal.",
-      "userRatingCount": 19,
+      "bundleId": "io.lucapasut.sportvitals.ios",
+      "trackCensoredName": "SportVitals: Daily Readiness",
+      "trackViewUrl": "https://apps.apple.com/de/app/sportvitals-daily-readiness/id6781699989?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.69231,
+      "userRatingCount": 26,
       "country": "DEU"
     }
   ]

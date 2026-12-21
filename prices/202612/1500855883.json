@@ -2,7 +2,7 @@
   "id": "1500855883",
   "name": "CapCut - 動画編集アプリ",
   "month": "202612",
-  "fetchedAt": "2026-12-14T17:48:19.223Z",
+  "fetchedAt": "2026-12-21T09:15:11.236Z",
   "storefronts": {
     "de": {
       "currency": "EUR",
@@ -28,12 +28,12 @@
           "amount": 11.99
         },
         {
-          "name": "Standard-Monatsabo",
+          "name": "Standard Monthly Subscription",
           "price": "11,99 €",
           "amount": 11.99
         },
         {
-          "name": "Standard Monthly Subscription",
+          "name": "Standard-Monatsabo",
           "price": "11,99 €",
           "amount": 11.99
         },
@@ -58,16 +58,11 @@
           "amount": 9.49
         }
       ],
-      "fetchedAt": "2026-12-14T17:48:13.278Z"
+      "fetchedAt": "2026-12-21T09:15:06.381Z"
     },
     "fr": {
       "currency": "EUR",
       "items": [
-        {
-          "name": "Pro Monthly Subscription",
-          "price": "23,99 €",
-          "amount": 23.99
-        },
         {
           "name": "Abonnement mensuel",
           "price": "11,99 €",
@@ -79,17 +74,22 @@
           "amount": 23.99
         },
         {
+          "name": "Pro Monthly Subscription",
+          "price": "23,99 €",
+          "amount": 23.99
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "11,99 €",
+          "amount": 11.99
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "11,99 €",
+          "amount": 11.99
+        },
+        {
           "name": "Abonnement Standard mensuel",
-          "price": "11,99 €",
-          "amount": 11.99
-        },
-        {
-          "name": "Standard Monthly Subscription",
-          "price": "11,99 €",
-          "amount": 11.99
-        },
-        {
-          "name": "Standard Monthly Subscription",
           "price": "11,99 €",
           "amount": 11.99
         },
@@ -114,18 +114,18 @@
           "amount": 23.99
         }
       ],
-      "fetchedAt": "2026-12-14T17:48:14.543Z"
+      "fetchedAt": "2026-12-21T09:15:07.921Z"
     },
     "gb": {
       "currency": "GBP",
       "items": [
         {
-          "name": "Standard Monthly Subscription",
+          "name": "Monthly Subscription",
           "price": "£10.99",
           "amount": 10.99
         },
         {
-          "name": "Monthly Subscription",
+          "name": "Standard Monthly Subscription",
           "price": "£10.99",
           "amount": 10.99
         },
@@ -170,7 +170,7 @@
           "amount": 1.19
         }
       ],
-      "fetchedAt": "2026-12-14T17:48:16.005Z"
+      "fetchedAt": "2026-12-21T09:15:09.285Z"
     },
     "jp": {
       "currency": "JPY",
@@ -181,12 +181,12 @@
           "amount": 1080
         },
         {
-          "name": "Standard 月間サブスクリプション",
+          "name": "毎月のサブスクリプション",
           "price": "¥1,080",
           "amount": 1080
         },
         {
-          "name": "毎月のサブスクリプション",
+          "name": "Standard 月間サブスクリプション",
           "price": "¥1,080",
           "amount": 1080
         },
@@ -226,7 +226,7 @@
           "amount": 1080
         }
       ],
-      "fetchedAt": "2026-12-14T17:48:17.019Z"
+      "fetchedAt": "2026-12-21T09:15:10.200Z"
     },
     "us": {
       "currency": "USD",
@@ -252,14 +252,14 @@
           "amount": 9.99
         },
         {
-          "name": "Standard Monthly Subscription",
-          "price": "$9.99",
-          "amount": 9.99
-        },
-        {
           "name": "Monthly Subscription",
           "price": "$19.99",
           "amount": 19.99
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "$9.99",
+          "amount": 9.99
         },
         {
           "name": "Standard Monthly Subscription",
@@ -282,7 +282,7 @@
           "amount": 7.99
         }
       ],
-      "fetchedAt": "2026-12-14T17:48:19.222Z"
+      "fetchedAt": "2026-12-21T09:15:11.236Z"
     }
   }
 }

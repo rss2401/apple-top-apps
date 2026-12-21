@@ -1,9 +1,65 @@
 {
   "id": "460177396",
-  "name": "Twitch : streaming en live",
+  "name": "Twitch: Live-Streaming",
   "month": "202612",
-  "fetchedAt": "2026-12-07T12:14:50.218Z",
+  "fetchedAt": "2026-12-21T09:40:35.008Z",
   "storefronts": {
+    "de": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "1 Abo-Token",
+          "price": "6,99 €",
+          "amount": 6.99
+        },
+        {
+          "name": "1 Abo-Token",
+          "price": "3,99 €",
+          "amount": 3.99
+        },
+        {
+          "name": "95 Bits",
+          "price": "1,99 €",
+          "amount": 1.99
+        },
+        {
+          "name": "245 Bits",
+          "price": "5,99 €",
+          "amount": 5.99
+        },
+        {
+          "name": "5 Abo-Token",
+          "price": "34,99 €",
+          "amount": 34.99
+        },
+        {
+          "name": "510 Bits",
+          "price": "9,99 €",
+          "amount": 9.99
+        },
+        {
+          "name": "1050 Bits",
+          "price": "22,99 €",
+          "amount": 22.99
+        },
+        {
+          "name": "5 Abo-Token",
+          "price": "22,99 €",
+          "amount": 22.99
+        },
+        {
+          "name": "500 Bits",
+          "price": "7,99 €",
+          "amount": 7.99
+        },
+        {
+          "name": "10 Abo-Token",
+          "price": "44,99 €",
+          "amount": 44.99
+        }
+      ],
+      "fetchedAt": "2026-12-21T09:40:33.632Z"
+    },
     "fr": {
       "currency": "EUR",
       "items": [
@@ -59,6 +115,62 @@
         }
       ],
       "fetchedAt": "2026-12-07T12:14:50.218Z"
+    },
+    "gb": {
+      "currency": "GBP",
+      "items": [
+        {
+          "name": "1 Sub Token",
+          "price": "£5.99",
+          "amount": 5.99
+        },
+        {
+          "name": "95 Bits",
+          "price": "£1.99",
+          "amount": 1.99
+        },
+        {
+          "name": "245 Bits",
+          "price": "£4.99",
+          "amount": 4.99
+        },
+        {
+          "name": "1 Sub Token T5",
+          "price": "£4.99",
+          "amount": 4.99
+        },
+        {
+          "name": "510 Bits",
+          "price": "£9.99",
+          "amount": 9.99
+        },
+        {
+          "name": "5 Sub Tokens",
+          "price": "£29.99",
+          "amount": 29.99
+        },
+        {
+          "name": "1050 Bits",
+          "price": "£19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "500 Bits",
+          "price": "£6.99",
+          "amount": 6.99
+        },
+        {
+          "name": "5 Sub Tokens",
+          "price": "£24.99",
+          "amount": 24.99
+        },
+        {
+          "name": "10 Sub Tokens",
+          "price": "£59.99",
+          "amount": 59.99
+        }
+      ],
+      "fetchedAt": "2026-12-21T09:40:35.002Z"
     }
   }
 }

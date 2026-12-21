@@ -232,6 +232,9 @@
       "artistViewUrl": "https://apps.apple.com/jp/developer/google/id281956209?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/100x100bb.jpg",
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/ef/c7/edefc7a5-2c9f-52b8-ba9a-da46acbc8f97/APP_IPHONE_55-0.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/e0/78/68e078e8-871d-82ee-3b56-9f199748ab3c/APP_IPHONE_55-1.png/392x696bb.png",
@@ -248,14 +251,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/ce/ad/c2ceadae-647d-9042-e435-62a7d3c76938/APP_IPAD_PRO_129-4.png/576x768bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/68/57/cc6857a2-2a95-79d2-e76b-8f174302319b/APP_IPAD_PRO_129-5.png/576x768bb.png"
       ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
       "advisories": [],
-      "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -390,7 +386,14 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "sellerUrl": "http://www.google.com/2step",
+      "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
+      "trackCensoredName": "Google Authenticator",
+      "trackViewUrl": "https://apps.apple.com/jp/app/google-authenticator/id388497605?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.67096,
       "languageCodesISO2A": [
         "AR",
         "CA",
@@ -427,50 +430,38 @@
       ],
       "fileSizeBytes": "45135872",
       "formattedPrice": "無料",
-      "userRatingCountForCurrentVersion": 176093,
+      "userRatingCountForCurrentVersion": 176921,
+      "averageUserRatingForCurrentVersion": 4.67096,
+      "sellerUrl": "http://www.google.com/2step",
       "trackContentRating": "4+",
-      "trackCensoredName": "Google Authenticator",
-      "trackViewUrl": "https://apps.apple.com/jp/app/google-authenticator/id388497605?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.67121,
-      "averageUserRatingForCurrentVersion": 4.67121,
-      "releaseNotes": "• バグの修正と機能の改善を行いました。",
-      "bundleId": "com.google.Authenticator",
       "artistId": 281956209,
       "artistName": "Google",
-      "genreIds": [
-        "6002"
-      ],
       "genres": [
         "ユーティリティ"
       ],
       "price": 0,
+      "isVppDeviceBasedLicensingEnabled": true,
+      "trackId": 388497605,
+      "trackName": "Google Authenticator",
+      "sellerName": "Google LLC",
+      "releaseDate": "2010-09-20T07:29:36Z",
+      "currentVersionReleaseDate": "2026-12-01T04:22:02Z",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
       "minimumOsVersion": "17.0",
-      "currentVersionReleaseDate": "2026-12-01T04:22:02Z",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "Google LLC",
-      "releaseDate": "2010-09-20T07:29:36Z",
-      "trackName": "Google Authenticator",
-      "trackId": 388497605,
+      "genreIds": [
+        "6002"
+      ],
+      "releaseNotes": "• バグの修正と機能の改善を行いました。",
       "version": "5.2.3",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "Google 認証システム機能を利用すると、ログイン時に 2 つ目の確認手順が追加されるため、オンライン アカウントのセキュリティをより一層強化できます。パスワードに加えて、スマートフォンの Google 認証システム アプリによって生成されたコードも入力する必要があります。\n\n確認コードは、ネットワークやモバイルデータに接続していなくても、スマートフォンの Google 認証システム アプリで生成できます。\n\n• 認証システムのコードを Google アカウントと複数のデバイス間で同期。これにより、スマートフォンを紛失した場合でも常にコードを利用できます。\n\n• QR コードによる認証システム アカウントの自動設定。すばやく簡単な操作で、コードを正しく設定できます。\n\n• 複数のアカウントに対応。認証システム アプリを使用すると複数のアカウントを管理できるため、ログインのたびにアプリを切り替える必要がなくなります。\n\n• 時間ベースとカウンタベースのコード生成に対応。ニーズに最適なコード生成方法を選択できます。\n\n• QR コードによるデバイス間のアカウント移行。アカウントを新しいデバイスに手軽に移行できます。\n\n\nGoogle で Google 認証システムを使用するには、お使いの Google アカウントで 2 段階認証プロセスを有効にする必要があります。有効にするには、http://www.google.com/2step にアクセスしてください",
-      "userRatingCount": 176093,
+      "bundleId": "com.google.Authenticator",
+      "userRatingCount": 176921,
       "country": "JPN"
     },
     {
-      "advisories": [],
-      "isGameCenterEnabled": false,
-      "artistViewUrl": "https://apps.apple.com/us/developer/google/id281956209?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/a3/36/10a3361d-e158-dbdf-4a13-ea45c6843495/APP_IPHONE_55-0.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/ad/7c/e7ad7c78-eb26-6c9e-1b13-0ebe1d5aa52b/APP_IPHONE_55-1.png/392x696bb.png",
@@ -489,6 +480,13 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/us/developer/google/id281956209?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -623,34 +621,17 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
+      "kind": "software",
+      "sellerUrl": "http://www.google.com/2step",
+      "formattedPrice": "Free",
+      "userRatingCountForCurrentVersion": 1252002,
+      "trackContentRating": "4+",
       "trackCensoredName": "Google Authenticator",
       "trackViewUrl": "https://apps.apple.com/us/app/google-authenticator/id388497605?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.84917,
-      "artistId": 281956209,
-      "artistName": "Google",
-      "genres": [
-        "Utilities"
-      ],
-      "price": 0,
-      "sellerName": "Google LLC",
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "minimumOsVersion": "17.0",
-      "bundleId": "com.google.Authenticator",
-      "genreIds": [
-        "6002"
-      ],
-      "isVppDeviceBasedLicensingEnabled": true,
-      "releaseDate": "2010-09-20T07:29:36Z",
-      "currentVersionReleaseDate": "2026-12-01T04:22:02Z",
+      "averageUserRating": 4.8492,
       "releaseNotes": "• Bug fixes and improvements.",
-      "version": "5.2.3",
-      "wrapperType": "software",
-      "currency": "USD",
-      "description": "Google Authenticator adds an extra layer of security to your online accounts by adding a second step of verification when you sign in. This means that in addition to your password, you'll also need to enter a code that is generated by the Google Authenticator app on your phone.\n\nThe verification code can be generated by the Google Authenticator app on your phone, even if you don't have a network or cellular connection.\n\n• Sync your Authenticator codes to your Google Account and across your devices. This way, you can always access them even if you lose your phone.\n\n• Set up your Authenticator accounts automatically with a QR code. This is quick and easy, and it helps to ensure that your codes are set up correctly.\n\n• Support for multiple accounts. You can use the Authenticator app to manage multiple accounts, so you don't have to switch between apps every time you need to sign in.\n\n• Support for time-based and counter-based code generation. You can choose the type of code generation that best suits your needs.\n\n• Transfer accounts between devices with a QR code. This is a convenient way to move your accounts to a new device.\n\n\nTo use Google Authenticator with Google, you need to enable 2-Step Verification on your Google Account. To get started visit http://www.google.com/2step",
-      "averageUserRatingForCurrentVersion": 4.84917,
-      "sellerUrl": "http://www.google.com/2step",
       "languageCodesISO2A": [
         "AR",
         "CA",
@@ -686,18 +667,46 @@
         "VI"
       ],
       "fileSizeBytes": "45135872",
-      "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 1246349,
-      "trackContentRating": "4+",
-      "trackName": "Google Authenticator",
+      "averageUserRatingForCurrentVersion": 4.8492,
+      "artistId": 281956209,
+      "artistName": "Google",
+      "genres": [
+        "Utilities"
+      ],
+      "price": 0,
+      "bundleId": "com.google.Authenticator",
+      "releaseDate": "2010-09-20T07:29:36Z",
+      "minimumOsVersion": "17.0",
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
+      "genreIds": [
+        "6002"
+      ],
       "trackId": 388497605,
-      "userRatingCount": 1246349,
+      "trackName": "Google Authenticator",
+      "sellerName": "Google LLC",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-12-01T04:22:02Z",
+      "version": "5.2.3",
+      "wrapperType": "software",
+      "currency": "USD",
+      "description": "Google Authenticator adds an extra layer of security to your online accounts by adding a second step of verification when you sign in. This means that in addition to your password, you'll also need to enter a code that is generated by the Google Authenticator app on your phone.\n\nThe verification code can be generated by the Google Authenticator app on your phone, even if you don't have a network or cellular connection.\n\n• Sync your Authenticator codes to your Google Account and across your devices. This way, you can always access them even if you lose your phone.\n\n• Set up your Authenticator accounts automatically with a QR code. This is quick and easy, and it helps to ensure that your codes are set up correctly.\n\n• Support for multiple accounts. You can use the Authenticator app to manage multiple accounts, so you don't have to switch between apps every time you need to sign in.\n\n• Support for time-based and counter-based code generation. You can choose the type of code generation that best suits your needs.\n\n• Transfer accounts between devices with a QR code. This is a convenient way to move your accounts to a new device.\n\n\nTo use Google Authenticator with Google, you need to enable 2-Step Verification on your Google Account. To get started visit http://www.google.com/2step",
+      "userRatingCount": 1252002,
       "country": "USA"
     },
     {
+      "artistViewUrl": "https://apps.apple.com/de/developer/google/id281956209?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/de/developer/google/id281956209?uo=4",
+      "isGameCenterEnabled": false,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/84/c4/5a84c453-4c3d-f74b-9c82-37daab9d4bc8/APP_IPHONE_55-0.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/2c/2c/202c2c44-aab4-90c8-34b5-2f2868d88db3/APP_IPHONE_55-1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/92/c9/bc92c962-0224-ca3c-a17e-714495494ad7/APP_IPHONE_55-2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/12/3e/cd123e56-c576-84ba-6def-c57c43aa01b0/APP_IPHONE_55-3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/47/b4/ca47b466-9d5e-a9a6-7514-e4472e9724c9/APP_IPHONE_55-4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/c5/a9/5dc5a940-2f74-9d5d-6f1c-beaa811baf3a/APP_IPHONE_55-5.png/392x696bb.png"
+      ],
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/02/c8/3b02c8da-20a8-2c5d-9f8a-e27bc86b7b93/APP_IPAD_PRO_129-0.png/576x768bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/49/26/084926dc-214c-9694-f860-db293107583e/APP_IPAD_PRO_129-1.png/576x768bb.png",
@@ -708,15 +717,6 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/84/c4/5a84c453-4c3d-f74b-9c82-37daab9d4bc8/APP_IPHONE_55-0.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/2c/2c/202c2c44-aab4-90c8-34b5-2f2868d88db3/APP_IPHONE_55-1.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/92/c9/bc92c962-0224-ca3c-a17e-714495494ad7/APP_IPHONE_55-2.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/12/3e/cd123e56-c576-84ba-6def-c57c43aa01b0/APP_IPHONE_55-3.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/47/b4/ca47b466-9d5e-a9a6-7514-e4472e9724c9/APP_IPHONE_55-4.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/c5/a9/5dc5a940-2f74-9d5d-6f1c-beaa811baf3a/APP_IPHONE_55-5.png/392x696bb.png"
-      ],
-      "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
       ],
@@ -856,10 +856,11 @@
       ],
       "advisories": [],
       "kind": "software",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.79688,
       "trackCensoredName": "Google Authenticator",
       "trackViewUrl": "https://apps.apple.com/de/app/google-authenticator/id388497605?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.79656,
+      "releaseNotes": "• Fehlerkorrekturen und Verbesserungen.",
       "sellerUrl": "http://www.google.com/2step",
       "languageCodesISO2A": [
         "AR",
@@ -897,34 +898,33 @@
       ],
       "fileSizeBytes": "45135872",
       "formattedPrice": "Gratis",
-      "userRatingCountForCurrentVersion": 170423,
+      "userRatingCountForCurrentVersion": 171342,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.79688,
-      "currentVersionReleaseDate": "2026-12-01T04:22:02Z",
-      "releaseNotes": "• Fehlerkorrekturen und Verbesserungen.",
+      "averageUserRatingForCurrentVersion": 4.79656,
+      "artistId": 281956209,
+      "artistName": "Google",
       "genres": [
         "Dienst­programme"
       ],
       "price": 0,
-      "minimumOsVersion": "17.0",
+      "bundleId": "com.google.Authenticator",
       "genreIds": [
         "6002"
       ],
-      "trackId": 388497605,
-      "trackName": "Google Authenticator",
-      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2010-09-20T07:29:36Z",
+      "minimumOsVersion": "17.0",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
       "sellerName": "Google LLC",
-      "releaseDate": "2010-09-20T07:29:36Z",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "trackId": 388497605,
+      "trackName": "Google Authenticator",
+      "currentVersionReleaseDate": "2026-12-01T04:22:02Z",
       "version": "5.2.3",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Google Authenticator erhöht die Sicherheit Ihrer Onlinekonten, da bei der Anmeldung ein zweiter Bestätigungsschritt erforderlich ist. Das bedeutet, dass Sie neben Ihrem Passwort auch einen Code eingeben müssen, der von der Google Authenticator App auf Ihrem Smartphone generiert wurde.\n\nDer Bestätigungscode kann über die Google Authenticator App auf Ihrem Smartphone erstellt werden, auch wenn keine Netzwerk- oder Mobilfunkverbindung besteht.\n\n• Synchronisieren Sie Ihre Authenticator-Codes mit Ihrem Google-Konto und auf allen Ihren Geräten. So können Sie jederzeit auf sie zugreifen, selbst wenn Sie Ihr Smartphone verlieren.\n\n• Richten Sie Ihre Authenticator-Konten automatisch mit einem QR-Code ein. Das geht schnell und einfach und hilft Ihnen, Ihre Codes korrekt einzurichten.\n\n• Unterstützung mehrerer Konten. Mit der Authenticator App können Sie mehrere Konten verwalten, sodass Sie nicht bei jeder Anmeldung zwischen Apps wechseln müssen.\n\n• Unterstützung einer zeit- und zählergesteuerten Codegenerierung. Sie können die Art der Codegenerierung auswählen, die Ihren Anforderungen am besten entspricht.\n\n• Übertragen Sie Konten mit einem QR-Code zwischen Geräten. So können Sie Ihre Konten ganz bequem auf ein neues Gerät verschieben.\n\n\nZur Verwendung von Google Authenticator müssen Sie die 2-Faktor-Authentifizierung in Ihrem Google-Konto aktivieren. Unter http://www.google.com/2step finden Sie weitere Informationen.",
-      "bundleId": "com.google.Authenticator",
-      "artistId": 281956209,
-      "artistName": "Google",
-      "userRatingCount": 170423,
+      "userRatingCount": 171342,
       "country": "DEU"
     },
     {

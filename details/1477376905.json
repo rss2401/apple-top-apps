@@ -2,6 +2,7 @@
   "resultCount": 1,
   "results": [
     {
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/7f/b9/897fb905-77c5-838d-e684-e5c155cf6191/iPhone_17_Pro_Max-0-Home.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/6d/bf/5d6dbf80-c92a-da4f-68f1-cc38d333226c/iPhone_17_Pro_Max-1-Inbox.png/320x480bb.jpg",
@@ -15,9 +16,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/d6/53/a5d653b0-6751-8162-938f-c1b0b9e491a7/iPad_Pro_13-inch__U0028M4_U0029-3-FilesChanged.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/cc/91/cfcc91ef-a921-6232-6eda-818c7167a8b1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
-      "advisories": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/8f/75/d38f75d4-f768-5449-ac01-1578f6ee7c54/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -152,14 +154,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/us/developer/github/id429758986?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/cc/91/cfcc91ef-a921-6232-6eda-818c7167a8b1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/cc/91/cfcc91ef-a921-6232-6eda-818c7167a8b1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "sellerUrl": "http://github.com/mobile",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/8f/75/d38f75d4-f768-5449-ac01-1578f6ee7c54/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/8f/75/d38f75d4-f768-5449-ac01-1578f6ee7c54/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "languageCodesISO2A": [
         "EN",
         "DE",
@@ -169,42 +168,43 @@
         "ZH",
         "ES"
       ],
-      "fileSizeBytes": "191541248",
+      "fileSizeBytes": "191987712",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 41551,
+      "userRatingCountForCurrentVersion": 41941,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.83324,
-      "releaseNotes": "What's new\n• Introducing Agent Merge! Turn it on from a pull request and let Copilot fix failing GitHub Actions workflows and resolve merge conflicts while you step away from your computer.\n• See severity labels on GitHub Copilot code review comments to spot which findings need your attention first.\n• New Copilot sessions retain context from your previously visited screen when drafting a new session.\n  \nBug fixes\n• Repositories with more than 1,000 release display an accurate release count.\n• The sizing of icons in the Inbox filters scale more appropriately with larger text sizes.\n• Clear the unread indicator when opening an existing Issue or Pull Request.",
+      "sellerUrl": "http://github.com/mobile",
+      "averageUserRatingForCurrentVersion": 4.83377,
       "artistId": 429758986,
       "artistName": "GitHub",
       "genres": [
         "Developer Tools",
         "Productivity"
       ],
+      "sellerName": "GitHub",
       "price": 0,
+      "trackId": 1477376905,
+      "trackName": "GitHub",
       "bundleId": "com.github.stormbreaker.prod",
       "releaseDate": "2020-03-17T07:00:00Z",
-      "minimumOsVersion": "17.0",
+      "currentVersionReleaseDate": "2026-12-17T20:48:22Z",
+      "primaryGenreName": "Developer Tools",
+      "primaryGenreId": 6026,
+      "releaseNotes": "What's new:\n\n• Introducing terminal support for Copilot cloud sessions! Open a terminal from a session's More menu to run commands right where Copilot is working.\n• Ask Copilot to generate images in your sessions and see them right in the conversation.\n• Read-only Copilot sessions show a lock icon in the sessions list, so they're easy to recognize.\n\nBug fixes:\n\n• Fixed a crash when opening links with multiple accounts signed in.\n• Long issue and pull request timelines scroll up smoothly without jumping.\n• Reopening an issue or pull request list shows only results that match your saved filters.\n• When typing a long description within a new draft issue, the line being edited stays visible above the formatting and property bars.\n• On iPhone Duo, issue and pull request actions sit beside your content instead of covering it.\n• Voice input stays available while you write a Copilot message, so you can dictate more than once before sending.\n• Closing the Favorites or Shortcuts editor on Home returns VoiceOver focus to its Edit button.",
       "genreIds": [
         "6026",
         "6007"
       ],
       "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "GitHub",
-      "trackId": 1477376905,
-      "trackName": "GitHub",
-      "primaryGenreName": "Developer Tools",
-      "primaryGenreId": 6026,
-      "currentVersionReleaseDate": "2026-12-11T21:53:25Z",
-      "version": "1.288.1",
+      "version": "1.289.0",
       "wrapperType": "software",
       "currency": "USD",
       "description": "There’s a lot you can do on GitHub that doesn’t require a complex development environment – like sharing feedback on a design discussion, or reviewing a few lines of code. GitHub for iOS lets you move work forward wherever you are. Stay in touch with your team, triage issues, and even merge, right from the app. We’re making these tasks easy for you to perform, no matter where you work, with a beautifully native experience.\n\nYou can use GitHub for iOS to:\n\n• Browse your latest notifications\n• Read, react, and reply to Issues and Pull Requests\n• Review and merge Pull Requests\n• Organize Issues with labels, assignees, projects, and more\n• Browse your files and code\n• Discover new and trending repositories\n\n———\n\nTerms of Service: https://docs.github.com/en/github/site-policy/github-terms-of-service\nPrivacy Policy: https://docs.github.com/en/github/site-policy/github-privacy-statement",
       "trackCensoredName": "GitHub",
       "trackViewUrl": "https://apps.apple.com/us/app/github/id1477376905?uo=4",
-      "averageUserRating": 4.83324,
       "contentAdvisoryRating": "4+",
-      "userRatingCount": 41551,
+      "averageUserRating": 4.83377,
+      "minimumOsVersion": "17.0",
+      "userRatingCount": 41941,
       "country": "USA"
     }
   ]

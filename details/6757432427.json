@@ -2,6 +2,7 @@
   "resultCount": 2,
   "results": [
     {
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/5f/03/865f034e-bd89-15e9-b128-375d8f2e55c0/Cover.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/16/f5/8616f540-472e-aa77-a7bf-429177653fe1/iPhone_6.9_Apple_-_9.png/320x480bb.jpg",
@@ -19,12 +20,9 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/de/e4/50dee45e-fe59-3380-ea78-99114e8d71f6/iPad_Apple_screenshots_-_14.jpg/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/66/53/9b66535c-acfd-50dd-5aa6-1227cabd12ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
-      "advisories": [
-        "Unrestricted Web Access",
-        "Infrequent/Mild Horror/Fear Themes",
-        "Infrequent/Mild Profanity or Crude Humor"
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/5f/34/dd5f34bb-c6db-3aaa-5191-07ffcb66c064/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "features": [
+        "iosUniversal"
       ],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
@@ -161,13 +159,15 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [
+        "Unrestricted Web Access",
+        "Infrequent/Mild Profanity or Crude Humor",
+        "Infrequent/Mild Horror/Fear Themes"
+      ],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/us/developer/base44/id1874966377?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/66/53/9b66535c-acfd-50dd-5aa6-1227cabd12ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/66/53/9b66535c-acfd-50dd-5aa6-1227cabd12ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/5f/34/dd5f34bb-c6db-3aaa-5191-07ffcb66c064/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/5f/34/dd5f34bb-c6db-3aaa-5191-07ffcb66c064/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -178,48 +178,46 @@
         "PT",
         "ES"
       ],
-      "fileSizeBytes": "87670784",
+      "fileSizeBytes": "89979904",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 222,
+      "userRatingCountForCurrentVersion": 332,
       "trackContentRating": "17+",
-      "averageUserRatingForCurrentVersion": 4.12613,
-      "releaseNotes": "Bug fixes, performance improvements and a smoother experience across Base44. Thanks for building with us!",
+      "averageUserRatingForCurrentVersion": 4.29216,
       "artistId": 1874966377,
       "artistName": "Base44",
       "genres": [
         "Productivity",
         "Utilities"
       ],
+      "sellerName": "BASE44 LTD",
       "price": 0,
+      "trackId": 6757432427,
+      "trackName": "Base44: Build with AI",
       "bundleId": "com.base44.ios",
       "releaseDate": "2026-04-10T07:00:00Z",
-      "minimumOsVersion": "16.4",
+      "currentVersionReleaseDate": "2026-12-20T01:30:07Z",
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
+      "releaseNotes": "Bug fixes, performance improvements and a smoother experience across Base44. Thanks for building with us!",
       "genreIds": [
         "6007",
         "6002"
       ],
       "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "BASE44 LTD",
-      "trackId": 6757432427,
-      "trackName": "Base44: Build with AI",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "currentVersionReleaseDate": "2026-12-03T10:19:14Z",
-      "version": "3.15.0",
+      "version": "3.16.0",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Base44 is a no-code AI platform for building apps, websites and AI agents. Describe what you need in plain words and it builds the screens, data, logins and logic in minutes.\n\nBUILD BY CHATTING\nType or say your idea and watch it take shape. Ask for changes the same way: a new page, a different look, another feature.\n\nAPPS AND WEBSITES\nBuild a client tracker, a booking page, a dashboard, an online store or a website for your business. Design, hosting and security are included.\n\nLIVE IN ONE TAP\nPublish and get a link to share with customers, your team or your community. Add your own domain when you are ready.\n\nSUPERAGENTS THAT WORK FOR YOU\nAdd AI agents that run tasks for you, on a schedule or whenever you ask, and connect them to the tools you already use.\n\nSTART FROM A TEMPLATE\nBrowse templates built by the community and make one your own.\n\nCONNECT YOUR TOOLS\nLink Google Workspace, Slack and more, with no keys or setup to manage.\n\nRUN IT FROM YOUR PHONE\nInvite teammates, control who has access, and follow visits and activity with built-in analytics.\n\nIf you can describe it, you can build it.",
       "trackCensoredName": "Base44: Build with AI",
       "trackViewUrl": "https://apps.apple.com/us/app/base44-build-with-ai/id6757432427?uo=4",
-      "averageUserRating": 4.12613,
       "contentAdvisoryRating": "17+",
-      "userRatingCount": 222,
+      "averageUserRating": 4.29216,
+      "minimumOsVersion": "16.4",
+      "userRatingCount": 332,
       "country": "USA"
     },
     {
-      "artistViewUrl": "https://apps.apple.com/cn/developer/base44/id1874966377?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/66/53/9b66535c-acfd-50dd-5aa6-1227cabd12ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/66/53/9b66535c-acfd-50dd-5aa6-1227cabd12ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/5f/03/865f034e-bd89-15e9-b128-375d8f2e55c0/Cover.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/16/f5/8616f540-472e-aa77-a7bf-429177653fe1/iPhone_6.9_Apple_-_9.png/320x480bb.jpg",
@@ -237,11 +235,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/de/e4/50dee45e-fe59-3380-ea78-99114e8d71f6/iPad_Apple_screenshots_-_14.jpg/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/66/53/9b66535c-acfd-50dd-5aa6-1227cabd12ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/5f/34/dd5f34bb-c6db-3aaa-5191-07ffcb66c064/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -379,15 +373,17 @@
       ],
       "advisories": [
         "无限制网页访问",
-        "偶尔/轻微的惊悚或恐怖题材",
-        "偶尔/轻微的亵渎或低俗幽默"
+        "偶尔/轻微的亵渎或低俗幽默",
+        "偶尔/轻微的惊悚或恐怖题材"
       ],
       "kind": "software",
-      "contentAdvisoryRating": "17+",
-      "averageUserRating": 5,
-      "trackCensoredName": "Base44: Build with AI",
-      "trackViewUrl": "https://apps.apple.com/cn/app/base44-build-with-ai/id6757432427?uo=4",
-      "releaseNotes": "Bug fixes, performance improvements and a smoother experience across Base44. Thanks for building with us!",
+      "artistViewUrl": "https://apps.apple.com/cn/developer/base44/id1874966377?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/5f/34/dd5f34bb-c6db-3aaa-5191-07ffcb66c064/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/5f/34/dd5f34bb-c6db-3aaa-5191-07ffcb66c064/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
+      "currentVersionReleaseDate": "2026-12-20T01:30:07Z",
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -398,7 +394,7 @@
         "PT",
         "ES"
       ],
-      "fileSizeBytes": "87670784",
+      "fileSizeBytes": "89979904",
       "formattedPrice": "免费",
       "userRatingCountForCurrentVersion": 1,
       "trackContentRating": "17+",
@@ -407,27 +403,31 @@
         "效率",
         "工具"
       ],
-      "price": 0,
       "artistId": 1874966377,
       "artistName": "Base44",
+      "bundleId": "com.base44.ios",
+      "price": 0,
       "trackId": 6757432427,
       "trackName": "Base44: Build with AI",
-      "isVppDeviceBasedLicensingEnabled": true,
+      "minimumOsVersion": "16.4",
       "genreIds": [
         "6007",
         "6002"
       ],
-      "minimumOsVersion": "16.4",
-      "sellerName": "BASE44 LTD",
       "primaryGenreName": "Productivity",
       "primaryGenreId": 6007,
-      "releaseDate": "2026-04-10T07:00:00Z",
-      "currentVersionReleaseDate": "2026-12-03T10:19:14Z",
-      "version": "3.15.0",
+      "sellerName": "BASE44 LTD",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "version": "3.16.0",
       "wrapperType": "software",
       "currency": "CNY",
       "description": "Base44 is a no-code AI platform for building apps, websites and AI agents. Describe what you need in plain words and it builds the screens, data, logins and logic in minutes.\n\nBUILD BY CHATTING\nType or say your idea and watch it take shape. Ask for changes the same way: a new page, a different look, another feature.\n\nAPPS AND WEBSITES\nBuild a client tracker, a booking page, a dashboard, an online store or a website for your business. Design, hosting and security are included.\n\nLIVE IN ONE TAP\nPublish and get a link to share with customers, your team or your community. Add your own domain when you are ready.\n\nSUPERAGENTS THAT WORK FOR YOU\nAdd AI agents that run tasks for you, on a schedule or whenever you ask, and connect them to the tools you already use.\n\nSTART FROM A TEMPLATE\nBrowse templates built by the community and make one your own.\n\nCONNECT YOUR TOOLS\nLink Google Workspace, Slack and more, with no keys or setup to manage.\n\nRUN IT FROM YOUR PHONE\nInvite teammates, control who has access, and follow visits and activity with built-in analytics.\n\nIf you can describe it, you can build it.",
-      "bundleId": "com.base44.ios",
+      "trackCensoredName": "Base44: Build with AI",
+      "trackViewUrl": "https://apps.apple.com/cn/app/base44-build-with-ai/id6757432427?uo=4",
+      "contentAdvisoryRating": "17+",
+      "averageUserRating": 5,
+      "releaseDate": "2026-04-10T07:00:00Z",
+      "releaseNotes": "Bug fixes, performance improvements and a smoother experience across Base44. Thanks for building with us!",
       "userRatingCount": 1,
       "country": "CHN"
     }

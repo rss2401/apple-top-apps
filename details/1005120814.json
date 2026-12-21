@@ -208,7 +208,13 @@
       "userRatingCount": 100
     },
     {
-      "advisories": [],
+      "artistViewUrl": "https://apps.apple.com/us/developer/google/id281956209?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/4d/d7/344dd7ab-0a1b-48d0-47b5-6a6f72f9a444/logo_google_cloud_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/4d/d7/344dd7ab-0a1b-48d0-47b5-6a6f72f9a444/logo_google_cloud_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -343,9 +349,8 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "isGameCenterEnabled": false,
+      "advisories": [],
       "kind": "software",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/8a/fa/608afa18-342c-b65d-3b2d-14ecb9dfcb18/logo_google_cloud_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/af/a5/36afa564-ac72-f970-5237-a154166a2815/APP_IPHONE_55-1.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/f5/ed/b4f5ed24-6936-4c01-dc6e-f437d592d3d2/APP_IPHONE_55-2.png/392x696bb.png",
@@ -361,39 +366,35 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/7c/c4/de7cc4d9-4491-7bf5-5751-cf4cbaee43ff/APP_IPAD_PRO_129-5.png/576x768bb.png"
       ],
       "appletvScreenshotUrls": [],
-      "features": [
-        "iosUniversal"
-      ],
-      "artistViewUrl": "https://apps.apple.com/us/developer/google/id281956209?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/8a/fa/608afa18-342c-b65d-3b2d-14ecb9dfcb18/logo_google_cloud_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/8a/fa/608afa18-342c-b65d-3b2d-14ecb9dfcb18/logo_google_cloud_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/100x100bb.jpg",
-      "currentVersionReleaseDate": "2026-12-06T22:24:34Z",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/4d/d7/344dd7ab-0a1b-48d0-47b5-6a6f72f9a444/logo_google_cloud_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+      "trackCensoredName": "Google Cloud",
+      "trackViewUrl": "https://apps.apple.com/us/app/google-cloud/id1005120814?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 3.3578,
       "releaseNotes": "• Bug fixes and performance improvements.",
+      "artistId": 281956209,
+      "artistName": "Google",
       "genres": [
         "Productivity",
         "Utilities"
       ],
-      "artistName": "Google",
       "price": 0,
-      "artistId": 281956209,
-      "releaseDate": "2015-07-23T18:43:36Z",
-      "trackId": 1005120814,
-      "trackName": "Google Cloud",
+      "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6007",
         "6002"
       ],
       "primaryGenreName": "Productivity",
       "primaryGenreId": 6007,
-      "isVppDeviceBasedLicensingEnabled": true,
+      "trackId": 1005120814,
+      "trackName": "Google Cloud",
       "sellerName": "Google LLC",
-      "minimumOsVersion": "17.0",
-      "version": "26.12.041600",
+      "releaseDate": "2015-07-23T18:43:36Z",
+      "currentVersionReleaseDate": "2026-12-16T00:28:32Z",
+      "version": "26.12.090801",
       "wrapperType": "software",
       "currency": "USD",
       "description": "The app helps you manage your services running on Google Cloud directly from your Apple iPhone or iPad:\n\n• Stay connected to the cloud and check billing, status, and critical issues.\n• Create your own custom dashboard to produce an overview of your Google Cloud services.\n• Monitor the state of your Compute Engine and App Engine resources with the ability to SSH into your VMs.\n• Access to Cloud Shell to perform any Google Cloud (gcloud) operation.\n• View and respond to incidents, errors, and logging.\n\nWe plan to ship new features regularly and continually improve your user experience. Please give us your feedback in the app by tapping the menu button in the upper-left corner, selecting Help & Feedback, and then Send feedback.",
-      "averageUserRatingForCurrentVersion": 3.3578,
-      "sellerUrl": "https://cloud.google.com/",
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -407,15 +408,14 @@
         "ES",
         "ZH"
       ],
-      "fileSizeBytes": "132340736",
+      "fileSizeBytes": "132354048",
       "formattedPrice": "Free",
       "userRatingCountForCurrentVersion": 109,
       "trackContentRating": "4+",
+      "sellerUrl": "https://cloud.google.com/",
+      "averageUserRatingForCurrentVersion": 3.3578,
       "bundleId": "com.google.Vespa",
-      "trackCensoredName": "Google Cloud",
-      "trackViewUrl": "https://apps.apple.com/us/app/google-cloud/id1005120814?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 3.3578,
+      "minimumOsVersion": "17.0",
       "userRatingCount": 109,
       "country": "USA"
     }

@@ -2,6 +2,7 @@
   "resultCount": 1,
   "results": [
     {
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/04/b8/ae04b850-11f1-9b34-3ad4-5fd0bf537a1d/iphone-6.9-001.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/f4/3b/6ff43bb5-2f9a-9786-3de0-6991443aeb28/iphone-6.9-002.png/320x480bb.jpg",
@@ -14,10 +15,9 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/16/a6/d316a6ab-34d4-0744-699d-2ba0a3d44332/ipad-13-002.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/a2/f9/e3a2f91b-d5e2-ee98-7112-9ab9863c49bd/app-icon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
-      "advisories": [
-        "Unrestricted Web Access"
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/00/fa/2700fa75-920b-337b-c08b-7608b7324ef7/app-icon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "features": [
+        "iosUniversal"
       ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
@@ -153,53 +153,63 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [
+        "Unrestricted Web Access"
+      ],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/us/developer/lovable-labs-incorporated/id1867170817?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/a2/f9/e3a2f91b-d5e2-ee98-7112-9ab9863c49bd/app-icon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/a2/f9/e3a2f91b-d5e2-ee98-7112-9ab9863c49bd/app-icon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "sellerUrl": "https://lovable.dev",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/00/fa/2700fa75-920b-337b-c08b-7608b7324ef7/app-icon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/00/fa/2700fa75-920b-337b-c08b-7608b7324ef7/app-icon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/100x100bb.jpg",
       "languageCodesISO2A": [
-        "EN"
+        "EN",
+        "FR",
+        "DE",
+        "HI",
+        "ID",
+        "IT",
+        "JA",
+        "KO",
+        "PT",
+        "ES",
+        "TH"
       ],
-      "fileSizeBytes": "119122944",
+      "fileSizeBytes": "121691136",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 3701,
+      "userRatingCountForCurrentVersion": 3859,
       "trackContentRating": "17+",
-      "averageUserRatingForCurrentVersion": 4.85517,
-      "releaseNotes": "We've redesigned the home screen. Your projects now appear as soon as you open Lovable, so you can get back to building faster.",
+      "sellerUrl": "https://lovable.dev",
+      "averageUserRatingForCurrentVersion": 4.85566,
       "artistId": 1867170817,
       "artistName": "Lovable Labs Incorporated",
       "genres": [
         "Productivity",
         "Developer Tools"
       ],
+      "sellerName": "Lovable Labs Incorporated",
       "price": 0,
+      "trackId": 6757471107,
+      "trackName": "Lovable: Build Apps With AI",
       "bundleId": "dev.lovable.build",
       "releaseDate": "2026-04-27T07:00:00Z",
-      "minimumOsVersion": "16.4",
+      "currentVersionReleaseDate": "2026-12-17T13:43:06Z",
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
+      "releaseNotes": "Bug fixes and performance improvements.",
       "genreIds": [
         "6007",
         "6026"
       ],
       "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "Lovable Labs Incorporated",
-      "trackId": 6757471107,
-      "trackName": "Lovable: Build Apps With AI",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "currentVersionReleaseDate": "2026-12-11T13:51:55Z",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Lovable turns your ideas into real, working apps and websites. Just describe what you want to make, and Lovable builds it — design, logic, backend, and all.\n\nYou don't need to know how to code. You don't need a technical co-founder. You don't need to wait months for a developer. If you can describe what you want, you can build it today.\n\nMillions of people are already using Lovable to create things they never thought they could. Founders have launched revenue-generating businesses. Marketing teams have shipped websites in an afternoon instead of waiting six weeks. Product managers bring working prototypes to meetings instead of slide decks.\n\nHere's how it works: open Lovable, describe your idea in plain language — or drop in a screenshot — and watch it come to life. Lovable generates a complete, working app with real code, beautiful design, and everything wired up. Then iterate by chatting: adjust the layout, add features, connect your payment system, refine until it's exactly right. When you're ready, deploy with one click.\n\nWhat people build on Lovable:\n- Web apps and mobile apps\n- Websites and landing pages\n- Internal tools and dashboards\n- SaaS products and marketplaces\n- Custom tools for their team\n\nIt connects to the tools you already use — Stripe for payments, GitHub for code, Notion for docs, Shopify for e-commerce, Slack for notifications, and dozens more. Authentication, database, and hosting are included from the start. No setup, no configuration, no infrastructure decisions.\n\nLovable was built from day one for people with ideas, not just engineers. That's why it feels different from other tools — simple from the first moment, with professional-quality results you'd be proud to share.\n\nOver 25 million projects have been built on the platform. Start building for free.\n\nTerms and policies: https://lovable.dev/terms",
       "trackCensoredName": "Lovable: Build Apps With AI",
       "trackViewUrl": "https://apps.apple.com/us/app/lovable-build-apps-with-ai/id6757471107?uo=4",
-      "averageUserRating": 4.85517,
       "contentAdvisoryRating": "17+",
-      "userRatingCount": 3701,
+      "averageUserRating": 4.85566,
+      "minimumOsVersion": "16.4",
+      "userRatingCount": 3859,
       "country": "USA"
     }
   ]

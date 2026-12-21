@@ -191,17 +191,10 @@
       "userRatingCount": 14
     },
     {
-      "isGameCenterEnabled": false,
       "artistViewUrl": "https://apps.apple.com/us/developer/microsoft-corporation/id298856275?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/5c/75/1d5c75c0-c495-d51a-cad9-03336ecbc3a5/AppIcon-0-1x_U007epad-0-1-0-85-220-0.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/5c/75/1d5c75c0-c495-d51a-cad9-03336ecbc3a5/AppIcon-0-1x_U007epad-0-1-0-85-220-0.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [
-        "Frequent/Intense Medical/Treatment Information"
-      ],
-      "kind": "software",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/c1/fa/f1c1fae9-3417-fd16-8635-d0715cc36776/AppIcon-0-1x_U007epad-0-1-0-85-220-0.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/c1/fa/f1c1fae9-3417-fd16-8635-d0715cc36776/AppIcon-0-1x_U007epad-0-1-0-85-220-0.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/1f/6e/4b1f6eb1-d607-4e59-b792-a736b8b71c77/iOS_PS_iPhone_6.5_Value_3_1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/5d/d4/1c5dd43a-de53-1893-ac11-547cf73146cf/iOS_PS_iPhone_6.5_Value_1_1.png/320x480bb.jpg",
@@ -215,7 +208,13 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/b0/bb/85b0bb96-6271-8f6b-a623-687059d11ed5/iPad_Value_1.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/5c/75/1d5c75c0-c495-d51a-cad9-03336ecbc3a5/AppIcon-0-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/c1/fa/f1c1fae9-3417-fd16-8635-d0715cc36776/AppIcon-0-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [
+        "Frequent/Intense Medical/Treatment Information"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -350,36 +349,10 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "trackViewUrl": "https://apps.apple.com/us/app/microsoft-dragon-copilot/id6737987442?uo=4",
+      "kind": "software",
       "contentAdvisoryRating": "17+",
-      "averageUserRating": 3.38889,
       "trackCensoredName": "Microsoft Dragon Copilot",
-      "artistId": 298856275,
-      "artistName": "Microsoft Corporation",
-      "genres": [
-        "Medical",
-        "Productivity"
-      ],
-      "price": 0,
-      "bundleId": "com.microsoft.ProjectFlame",
-      "genreIds": [
-        "6020",
-        "6007"
-      ],
-      "sellerName": "Microsoft Corporation",
-      "primaryGenreName": "Medical",
-      "primaryGenreId": 6020,
-      "minimumOsVersion": "17.0",
-      "trackId": 6737987442,
-      "trackName": "Microsoft Dragon Copilot",
-      "releaseDate": "2025-01-10T08:00:00Z",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-20T01:58:53Z",
-      "releaseNotes": "- Bug fixes and general improvements.",
-      "version": "6.0.0",
-      "wrapperType": "software",
-      "currency": "USD",
-      "description": "Microsoft Dragon Copilot, your AI assistant for clinical workflow, brings together the trusted voice dictation capabilities of Dragon Medical One and ambient listening capabilities of DAX Copilot with fine-tuned generative AI and healthcare-adapted safeguards. This unified experience integrates with EHRs and supports clinicians across all stages of their workflow. Part of Microsoft Cloud for Healthcare, it’s an extensible AI workspace that’s built on a secure modern architecture and helps promote clinician wellbeing, increase efficiency, enhance the patient experience, and drive meaningful financial impact.",
+      "trackViewUrl": "https://apps.apple.com/us/app/microsoft-dragon-copilot/id6737987442?uo=4",
       "averageUserRatingForCurrentVersion": 3.38889,
       "sellerUrl": "https://www.microsoft.com/en-us/health-solutions/clinical-workflow/dragon-copilot",
       "languageCodesISO2A": [
@@ -388,10 +361,37 @@
         "FR",
         "DE"
       ],
-      "fileSizeBytes": "96155648",
+      "fileSizeBytes": "116552704",
       "formattedPrice": "Free",
       "userRatingCountForCurrentVersion": 18,
       "trackContentRating": "17+",
+      "averageUserRating": 3.38889,
+      "price": 0,
+      "artistId": 298856275,
+      "artistName": "Microsoft Corporation",
+      "primaryGenreName": "Medical",
+      "primaryGenreId": 6020,
+      "bundleId": "com.microsoft.ProjectFlame",
+      "sellerName": "Microsoft Corporation",
+      "genreIds": [
+        "6020",
+        "6007"
+      ],
+      "currentVersionReleaseDate": "2026-12-18T02:02:24Z",
+      "releaseDate": "2025-01-10T08:00:00Z",
+      "trackId": 6737987442,
+      "trackName": "Microsoft Dragon Copilot",
+      "releaseNotes": "- Bug fixes and general improvements.",
+      "version": "6.1.0",
+      "wrapperType": "software",
+      "currency": "USD",
+      "description": "Microsoft Dragon Copilot, your AI assistant for clinical workflow, brings together the trusted voice dictation capabilities of Dragon Medical One and ambient listening capabilities of DAX Copilot with fine-tuned generative AI and healthcare-adapted safeguards. This unified experience integrates with EHRs and supports clinicians across all stages of their workflow. Part of Microsoft Cloud for Healthcare, it’s an extensible AI workspace that’s built on a secure modern architecture and helps promote clinician wellbeing, increase efficiency, enhance the patient experience, and drive meaningful financial impact.",
+      "minimumOsVersion": "17.0",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "genres": [
+        "Medical",
+        "Productivity"
+      ],
       "userRatingCount": 18,
       "country": "USA"
     }

@@ -258,6 +258,7 @@
       "userRatingCount": 50461
     },
     {
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/a1/64/54a1648e-6b2c-0131-b0aa-6f6129dd8697/GNB_AppStore_iOS_Mobile_Splash.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/d9/06/61d9068d-db96-bc4d-9417-097baa6b0987/GNB_AppStore_iOS_Mobile_Home.jpg/320x480bb.jpg",
@@ -275,17 +276,9 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/44/69/3f446955-847c-2a9c-3b2f-03f894056079/GNB_AppStore_iPadOS_ShareSheet.jpg/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/16/a8/e816a8b5-1175-63a9-3d33-f4466e2a4b21/gemini_notebook_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
-      "advisories": [
-        "Infrequent/Mild Medical/Treatment Information",
-        "Infrequent/Mild Horror/Fear Themes",
-        "Infrequent/Mild Mature/Suggestive Themes",
-        "Infrequent/Mild Profanity or Crude Humor",
-        "Infrequent/Mild Sexual Content and Nudity",
-        "Infrequent/Mild Cartoon or Fantasy Violence",
-        "Infrequent/Mild Realistic Violence",
-        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References"
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/c2/97/7fc29741-9e3b-15f8-0a3d-f0fe090a2339/gemini_notebook_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg",
+      "features": [
+        "iosUniversal"
       ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
@@ -421,14 +414,20 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [
+        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
+        "Infrequent/Mild Medical/Treatment Information",
+        "Infrequent/Mild Profanity or Crude Humor",
+        "Infrequent/Mild Realistic Violence",
+        "Infrequent/Mild Mature/Suggestive Themes",
+        "Infrequent/Mild Cartoon or Fantasy Violence",
+        "Infrequent/Mild Horror/Fear Themes",
+        "Infrequent/Mild Sexual Content and Nudity"
+      ],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/us/developer/google/id281956209?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/16/a8/e816a8b5-1175-63a9-3d33-f4466e2a4b21/gemini_notebook_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/16/a8/e816a8b5-1175-63a9-3d33-f4466e2a4b21/gemini_notebook_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "sellerUrl": "http://notebooklm.google",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/c2/97/7fc29741-9e3b-15f8-0a3d-f0fe090a2339/gemini_notebook_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/c2/97/7fc29741-9e3b-15f8-0a3d-f0fe090a2339/gemini_notebook_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.jpg",
       "languageCodesISO2A": [
         "AF",
         "SQ",
@@ -495,42 +494,43 @@
         "UR",
         "VI"
       ],
-      "fileSizeBytes": "223912960",
+      "fileSizeBytes": "225405952",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 66844,
+      "userRatingCountForCurrentVersion": 67294,
       "trackContentRating": "12+",
-      "averageUserRatingForCurrentVersion": 4.86305,
-      "releaseNotes": "Review slide and video outline\n- Review and refine video producer notes or slide deck outlines directly within the Chat or Studio panel prior to generation.\nMind Maps\n- Generate dynamic, interactive mind maps using your sources in the Studio tab.\nExpanded Quiz Formats\n- Tailor your study quizzes in the Studio tab with new question types, including Short Answer, Fill in the Blank, and Multiple Select.",
+      "sellerUrl": "http://notebooklm.google",
+      "averageUserRatingForCurrentVersion": 4.8632,
       "artistId": 281956209,
       "artistName": "Google",
       "genres": [
         "Productivity",
         "Education"
       ],
+      "sellerName": "Google LLC",
       "price": 0,
+      "trackId": 6737527615,
+      "trackName": "Gemini Notebook",
       "bundleId": "com.google.NotebookLM",
       "releaseDate": "2025-05-19T07:00:00Z",
-      "minimumOsVersion": "17.0",
+      "currentVersionReleaseDate": "2026-12-14T18:08:11Z",
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
+      "releaseNotes": "Refreshed Design\n- Experience a cleaner, redesigned interface across your home page, notebooks, chat composer, and Studio customization sheets in both light and dark modes.\n\nImmersive Audio Overviews\n- Turn your sources into immersive audio shows in the Studio tab by picking from suggested shows or customizing your own length and language.",
       "genreIds": [
         "6007",
         "6017"
       ],
       "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "Google LLC",
-      "trackId": 6737527615,
-      "trackName": "Gemini Notebook",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "currentVersionReleaseDate": "2026-12-04T14:45:30Z",
-      "version": "1.70.7",
+      "version": "1.71.7",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Turn complexity into clarity with Gemini Notebook, your brain’s new best friend. Join the millions of students, creators, researchers, professionals, CEOs, and more who are saving time, getting stuff done, and learning in new ways.\n\n“One of the most compelling and completely flabbergasting demonstrations of AI’s potential yet.” – The Wall Street Journal\n\nNow, with the Gemini Notebook app, you can create and access notebooks, ask questions whenever you think of them, and listen to your podcast-style Audio Overviews on the go with background playback and offline support.\n\nUPLOAD SOURCES\nUpload all your long and complex PDFs, websites, YouTube videos, or text into a notebook.\n\nINSIGHTS YOU CAN TRUST\nGemini Notebook becomes an expert on your sources, summarizing them and making interesting connections. Then, you can ask it questions about, well, anything — and you can trust the answers, since your sources are cited in-line.\n\nLEARN YOUR OWN WAY\nLong blocks of text not your preferred way to learn? Transform what you uploaded into something more your speed, like a podcast-style audio discussion with two engaging AI hosts. You can even join the show to ask questions or steer the conversation in a different direction.",
       "trackCensoredName": "Gemini Notebook",
       "trackViewUrl": "https://apps.apple.com/us/app/gemini-notebook/id6737527615?uo=4",
-      "averageUserRating": 4.86305,
       "contentAdvisoryRating": "12+",
-      "userRatingCount": 66844,
+      "averageUserRating": 4.8632,
+      "minimumOsVersion": "17.0",
+      "userRatingCount": 67294,
       "country": "USA"
     }
   ]

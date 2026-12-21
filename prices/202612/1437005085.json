@@ -1,9 +1,35 @@
 {
   "id": "1437005085",
-  "name": "Proton VPN: Fast & Secure",
+  "name": "Proton VPN: Privé et Rapide",
   "month": "202612",
-  "fetchedAt": "2026-12-14T18:06:02.576Z",
+  "fetchedAt": "2026-12-21T09:32:08.513Z",
   "storefronts": {
+    "fr": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "VPN Plus",
+          "price": "12,99 €",
+          "amount": 12.99
+        },
+        {
+          "name": "VPN Plus",
+          "price": "83,99 €",
+          "amount": 83.99
+        },
+        {
+          "name": "Proton Unlimited (1 month)",
+          "price": "14,99 €",
+          "amount": 14.99
+        },
+        {
+          "name": "Proton Unlimited",
+          "price": "119,99 €",
+          "amount": 119.99
+        }
+      ],
+      "fetchedAt": "2026-12-21T09:32:07.047Z"
+    },
     "gb": {
       "currency": "GBP",
       "items": [
@@ -28,7 +54,7 @@
           "amount": 96.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:06:02.572Z"
+      "fetchedAt": "2026-12-21T09:32:08.513Z"
     }
   }
 }

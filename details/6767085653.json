@@ -2,6 +2,7 @@
   "resultCount": 1,
   "results": [
     {
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/d3/7e/b3d37ef3-c52f-60cd-88a9-d6274b00618b/1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/20/d9/e420d9c8-98ae-0e75-abde-e0e24bad105c/2.png/320x480bb.jpg",
@@ -16,9 +17,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/56/4c/ee564c3e-6c73-054c-13b2-ba1f14c82c28/ipad_screenshot_1.3.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/d8/7d/c9d87da8-cc0d-ad8e-7141-833c5a051d3f/AppIcon-Light-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
-      "advisories": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/8f/8b/258f8b9f-2bd1-2b72-bd8c-524680170ce1/AppIcon-Light-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -153,51 +155,49 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/us/developer/x-corp/id296415947?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/d8/7d/c9d87da8-cc0d-ad8e-7141-833c5a051d3f/AppIcon-Light-0-0-1x_U007epad-0-1-sRGB-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/d8/7d/c9d87da8-cc0d-ad8e-7141-833c5a051d3f/AppIcon-Light-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "sellerUrl": "https://grok.com/build",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/8f/8b/258f8b9f-2bd1-2b72-bd8c-524680170ce1/AppIcon-Light-0-0-1x_U007epad-0-1-sRGB-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/8f/8b/258f8b9f-2bd1-2b72-bd8c-524680170ce1/AppIcon-Light-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.jpg",
       "languageCodesISO2A": [],
-      "fileSizeBytes": "383667200",
+      "fileSizeBytes": "403950592",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 1282,
+      "userRatingCountForCurrentVersion": 1324,
       "trackContentRating": "17+",
-      "averageUserRatingForCurrentVersion": 4.69735,
-      "releaseNotes": "Bug fixes and improvements",
+      "sellerUrl": "https://grok.com/build",
+      "averageUserRatingForCurrentVersion": 4.6994,
       "artistId": 296415947,
       "artistName": "X Corp.",
       "genres": [
         "Developer Tools",
         "Productivity"
       ],
+      "sellerName": "X Corp.",
       "price": 0,
+      "trackId": 6767085653,
+      "trackName": "Grok Build",
       "bundleId": "co.anysphere.cursor",
       "releaseDate": "2026-06-28T07:00:00Z",
-      "minimumOsVersion": "26.0",
+      "currentVersionReleaseDate": "2026-12-17T16:58:22Z",
+      "primaryGenreName": "Developer Tools",
+      "primaryGenreId": 6026,
+      "releaseNotes": "Bug fixes and improvements",
       "genreIds": [
         "6026",
         "6007"
       ],
       "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "X Corp.",
-      "trackId": 6767085653,
-      "trackName": "Grok Build",
-      "primaryGenreName": "Developer Tools",
-      "primaryGenreId": 6026,
-      "currentVersionReleaseDate": "2026-12-11T03:24:30Z",
-      "version": "1.22.0",
+      "version": "1.24.1",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Introducing Grok Build for iOS: the best way to build, review, and ship software from anywhere. Kick off and manage agents to implement changes, fix bugs, and keep projects moving forward while you're away from your desk.\n\nBUILD FROM ANYWHERE\n\nWith Grok Build in your pocket, you can start new work the moment inspiration strikes. Launch agents directly from your phone to implement features, investigate issues, or answer questions about your codebase. Track progress across long-running agents and review completed work no matter where you are. Grok Build helps you think through complex problems with a deep understanding of your codebase.\n\nVERIFY WORK WITH DEMOS\n\nAgents can test changes in their own sandbox and iterate until they've validated their output. Grok Build can produce artifacts like videos, screenshots, and logs, so you can quickly verify its work before moving to the next step. By giving agents their own virtual machines with full development environments, they are able to work more autonomously to create merge-ready PRs.\n\nPOINT AND DRAW TO FIX\n\nTake a screenshot, circle an issue, and drop comments to give agents visual feedback directly on images. Grok Build understands annotations and uses them as context to make precise updates. Visual inputs help shrink the distance between what you see and what the agent understands. This allows you to iterate faster when refining UI, fixing visual bugs, or communicating design changes.\n\nSHIP CODE FROM YOUR PHONE\n\nReview pull requests and inspect changes through a focused diff experience designed for mobile. From quick fixes to major features, Grok Build makes it easy to move between files and commits. Understand what changed and merge high-quality code with confidence.\n\nTALK TO GROK BUILD\n\nUse voice mode to communicate what you want without typing. Brainstorm ideas, explain bugs, plan features, tackle a difficult technical challenge, or request changes out loud. Grok Build turns conversations into actionable engineering work, allowing you to stay in flow and capture ideas as they come to you.\n\nBUILT FOR MODERN SOFTWARE TEAMS\n\nGrok Build is designed to help individuals and teams build ambitious software. Always use the best model for the task at hand with access to any frontier model from OpenAI, Anthropic, Google, and more. Grok Build own agentic model, Composer, delivers frontier-level intelligence while optimizing for speed and token-efficiency.\n\nWith Grok Build for iOS, you can:\n  • Launch coding agents from anywhere\n  • Track and manage active engineering work\n  • Review screenshots and videos of changes\n  • Annotate images to provide visual feedback\n  • Inspect diffs and merge pull requests\n  • Talk to agents with voice conversations\n  • Understand unfamiliar codebases faster\n\nWhether you’re maintaining production systems or building your next side project, Grok Build helps you turn your ideas into working software from anywhere.\n\n———\nTerms of Service & Privacy Policy: https://spacexsi.com/legal\n\n© 2026 SpaceX Super Intelligence LLC",
       "trackCensoredName": "Grok Build",
       "trackViewUrl": "https://apps.apple.com/us/app/grok-build/id6767085653?uo=4",
-      "averageUserRating": 4.69735,
       "contentAdvisoryRating": "17+",
-      "userRatingCount": 1282,
+      "averageUserRating": 4.6994,
+      "minimumOsVersion": "26.0",
+      "userRatingCount": 1324,
       "country": "USA"
     }
   ]

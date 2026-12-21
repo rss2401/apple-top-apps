@@ -2,8 +2,29 @@
   "id": "6739263703",
   "name": "Unora",
   "month": "202612",
-  "fetchedAt": "2026-12-14T18:07:13.382Z",
+  "fetchedAt": "2026-12-21T09:33:42.885Z",
   "storefronts": {
+    "de": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Monthly",
+          "price": "2,99 €",
+          "amount": 2.99
+        },
+        {
+          "name": "Yearly",
+          "price": "19,99 €",
+          "amount": 19.99
+        },
+        {
+          "name": "Monthly",
+          "price": "2,99 €",
+          "amount": 2.99
+        }
+      ],
+      "fetchedAt": "2026-12-21T09:33:41.423Z"
+    },
     "gb": {
       "currency": "GBP",
       "items": [
@@ -16,9 +37,14 @@
           "name": "Yearly",
           "price": "£17.99",
           "amount": 17.99
+        },
+        {
+          "name": "Monthly",
+          "price": "£1.99",
+          "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:07:13.381Z"
+      "fetchedAt": "2026-12-21T09:33:42.884Z"
     }
   }
 }

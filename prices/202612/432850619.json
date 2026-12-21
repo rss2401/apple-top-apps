@@ -2,7 +2,7 @@
   "id": "432850619",
   "name": "FL Studio Mobile",
   "month": "202612",
-  "fetchedAt": "2026-12-14T17:51:31.444Z",
+  "fetchedAt": "2026-12-21T09:18:12.752Z",
   "storefronts": {
     "cn": {
       "currency": "CNY",
@@ -18,6 +18,11 @@
           "amount": 8
         },
         {
+          "name": "Amped Guitar & Bass",
+          "price": "¥22.00",
+          "amount": 22
+        },
+        {
           "name": "Voices",
           "price": "¥8.00",
           "amount": 8
@@ -28,24 +33,19 @@
           "amount": 28
         },
         {
-          "name": "Amped Guitar & Bass",
-          "price": "¥22.00",
-          "amount": 22
-        },
-        {
           "name": "Synth Lead",
           "price": "¥15.00",
           "amount": 15
         },
         {
-          "name": "Sliced Beats",
-          "price": "¥8.00",
-          "amount": 8
-        },
-        {
           "name": "Groove Machine Synth",
           "price": "¥0.00",
           "amount": 0
+        },
+        {
+          "name": "Sliced Beats",
+          "price": "¥8.00",
+          "amount": 8
         },
         {
           "name": "Synth Plucks",
@@ -58,7 +58,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-14T17:51:25.368Z"
+      "fetchedAt": "2026-12-21T09:18:05.207Z"
     },
     "de": {
       "currency": "EUR",
@@ -104,17 +104,17 @@
           "amount": 0.99
         },
         {
+          "name": "Groove Machine Synth",
+          "price": "0,00 €",
+          "amount": 0
+        },
+        {
           "name": "Technocraft",
           "price": "1,99 €",
           "amount": 1.99
-        },
-        {
-          "name": "PsyTrance",
-          "price": "2,99 €",
-          "amount": 2.99
         }
       ],
-      "fetchedAt": "2026-12-07T11:57:36.083Z"
+      "fetchedAt": "2026-12-21T09:18:06.737Z"
     },
     "fr": {
       "currency": "EUR",
@@ -130,14 +130,14 @@
           "amount": 3.99
         },
         {
-          "name": "Amped Guitar & Bass",
-          "price": "2,99 €",
-          "amount": 2.99
-        },
-        {
           "name": "Synth Lead",
           "price": "1,99 €",
           "amount": 1.99
+        },
+        {
+          "name": "Amped Guitar & Bass",
+          "price": "2,99 €",
+          "amount": 2.99
         },
         {
           "name": "Voices",
@@ -170,16 +170,11 @@
           "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-12-14T17:51:26.838Z"
+      "fetchedAt": "2026-12-21T09:18:08.194Z"
     },
     "gb": {
       "currency": "GBP",
       "items": [
-        {
-          "name": "Sliced Beats",
-          "price": "£0.99",
-          "amount": 0.99
-        },
         {
           "name": "Varazdin Orchestral Mobile",
           "price": "£3.99",
@@ -191,14 +186,19 @@
           "amount": 0.99
         },
         {
-          "name": "Amped Guitar & Bass",
-          "price": "£2.99",
-          "amount": 2.99
+          "name": "Sliced Beats",
+          "price": "£0.99",
+          "amount": 0.99
         },
         {
           "name": "Synth Lead",
           "price": "£1.99",
           "amount": 1.99
+        },
+        {
+          "name": "Amped Guitar & Bass",
+          "price": "£2.99",
+          "amount": 2.99
         },
         {
           "name": "Voices",
@@ -211,14 +211,14 @@
           "amount": 0
         },
         {
-          "name": "Drumaxx",
-          "price": "£1.99",
-          "amount": 1.99
-        },
-        {
           "name": "Acoustic Guitars",
           "price": "£0.99",
           "amount": 0.99
+        },
+        {
+          "name": "Drumaxx",
+          "price": "£1.99",
+          "amount": 1.99
         },
         {
           "name": "Synth Plucks",
@@ -226,7 +226,7 @@
           "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-12-14T17:51:28.501Z"
+      "fetchedAt": "2026-12-21T09:18:09.716Z"
     },
     "jp": {
       "currency": "JPY",
@@ -242,14 +242,14 @@
           "amount": 150
         },
         {
-          "name": "Amped Guitar & Bass",
-          "price": "¥500",
-          "amount": 500
-        },
-        {
           "name": "Synth Lead",
           "price": "¥300",
           "amount": 300
+        },
+        {
+          "name": "Amped Guitar & Bass",
+          "price": "¥500",
+          "amount": 500
         },
         {
           "name": "Voices",
@@ -282,7 +282,7 @@
           "amount": 0
         }
       ],
-      "fetchedAt": "2026-12-14T17:51:29.809Z"
+      "fetchedAt": "2026-12-21T09:18:11.366Z"
     },
     "us": {
       "currency": "USD",
@@ -338,7 +338,7 @@
           "amount": 1.99
         }
       ],
-      "fetchedAt": "2026-12-14T17:51:31.435Z"
+      "fetchedAt": "2026-12-21T09:18:12.746Z"
     }
   }
 }
