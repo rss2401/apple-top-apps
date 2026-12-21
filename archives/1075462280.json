@@ -1,12 +1,12 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
       "country": "de",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 79,
+      "rank": 53,
       "artistName": "JRustonApps B.V.",
       "id": "1075462280",
       "name": "Polarlicht-Vorhersage Pro",
@@ -26,6 +26,32 @@
         }
       ],
       "url": "https://apps.apple.com/de/app/polarlicht-vorhersage-pro/id1075462280"
+    },
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "apps",
+      "feed": "top-paid",
+      "rank": 87,
+      "artistName": "JRustonApps B.V.",
+      "id": "1075462280",
+      "name": "My Aurora Forecast Pro",
+      "releaseDate": "2016-01-26",
+      "kind": "apps",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/8d/00/298d005f-75a7-404f-9b8b-7be444ec24ef/AppIcon-2-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "6001",
+          "name": "Météo",
+          "url": "https://itunes.apple.com/fr/genre/id6001"
+        },
+        {
+          "genreId": "6003",
+          "name": "Voyages",
+          "url": "https://itunes.apple.com/fr/genre/id6003"
+        }
+      ],
+      "url": "https://apps.apple.com/fr/app/my-aurora-forecast-pro/id1075462280"
     }
   ]
 }

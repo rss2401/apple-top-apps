@@ -73,14 +73,25 @@
       "country": "fr",
       "mediaType": "apps",
       "feed": "top-free",
-      "rank": 8,
+      "rank": 55,
       "artistName": "Boursorama",
       "id": "425368900",
       "name": "BoursoBank",
       "releaseDate": "2011-03-18",
       "kind": "apps",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/57/93/ff5793c0-86f1-2840-4b0b-ac2e0ef5e12c/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "genres": [],
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/9f/bd/529fbdf9-a2de-c28f-56fe-7f1f48fd933c/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "6015",
+          "name": "Finance",
+          "url": "https://itunes.apple.com/fr/genre/id6015"
+        },
+        {
+          "genreId": "6002",
+          "name": "Utilitaires",
+          "url": "https://itunes.apple.com/fr/genre/id6002"
+        }
+      ],
       "url": "https://apps.apple.com/fr/app/boursobank/id425368900"
     }
   ]

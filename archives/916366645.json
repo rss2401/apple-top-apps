@@ -599,7 +599,7 @@
       "country": "cn",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 15,
+      "rank": 17,
       "artistName": "Savage Interactive Pty Ltd",
       "id": "916366645",
       "name": "Procreate Pocket",
@@ -625,7 +625,7 @@
       "country": "de",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 18,
+      "rank": 20,
       "artistName": "Savage Interactive Pty Ltd",
       "id": "916366645",
       "name": "Procreate Pocket",
@@ -651,7 +651,7 @@
       "country": "fr",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 9,
+      "rank": 6,
       "artistName": "Savage Interactive Pty Ltd",
       "id": "916366645",
       "name": "Procreate Pocket",
@@ -666,14 +666,25 @@
       "country": "gb",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 10,
+      "rank": 12,
       "artistName": "Savage Interactive Pty Ltd",
       "id": "916366645",
       "name": "Procreate Pocket",
       "releaseDate": "2014-12-17",
       "kind": "apps",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/ec/1a/c7ec1a3f-fc0c-f1fd-5173-69b5da1cfd1d/AppIcon-pocket-0-0-1x_U007ephone-0-1-0-sRGB-0-85-220.png/100x100bb.png",
-      "genres": [],
+      "genres": [
+        {
+          "genreId": "6027",
+          "name": "Graphics & Design",
+          "url": "https://itunes.apple.com/gb/genre/id6027"
+        },
+        {
+          "genreId": "6007",
+          "name": "Productivity",
+          "url": "https://itunes.apple.com/gb/genre/id6007"
+        }
+      ],
       "url": "https://apps.apple.com/gb/app/procreate-pocket/id916366645"
     },
     {
@@ -681,7 +692,7 @@
       "country": "jp",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 13,
+      "rank": 16,
       "artistName": "Savage Interactive Pty Ltd",
       "id": "916366645",
       "name": "Procreate Pocket",
