@@ -2,7 +2,7 @@
   "id": "541164041",
   "name": "Microsoft Copilot",
   "month": "202612",
-  "fetchedAt": "2026-12-28T10:37:46.230Z",
+  "fetchedAt": "2026-12-28T10:51:05.497Z",
   "storefronts": {
     "ae": {
       "currency": "AED",
@@ -33,11 +33,6 @@
           "amount": 76.99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "AED 50.99",
-          "amount": 50.99
-        },
-        {
           "name": " Microsoft 365 Personal",
           "price": "AED 369.99",
           "amount": 369.99
@@ -49,16 +44,21 @@
         },
         {
           "name": "Microsoft 365 Family",
-          "price": "AED 509.99",
-          "amount": 509.99
+          "price": "AED 50.99",
+          "amount": 50.99
         },
         {
           "name": "Microsoft 365 Premium Monthly",
           "price": "AED 76.99",
           "amount": 76.99
+        },
+        {
+          "name": "Microsoft 365 Premium Annual",
+          "price": "AED 769.99",
+          "amount": 769.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:53:51.662Z"
+      "fetchedAt": "2026-12-28T10:44:56.427Z"
     },
     "af": {
       "currency": "USD",
@@ -114,7 +114,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:53:53.257Z"
+      "fetchedAt": "2026-12-28T10:44:57.833Z"
     },
     "ag": {
       "currency": "USD",
@@ -170,7 +170,7 @@
           "amount": 84.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:53:55.010Z"
+      "fetchedAt": "2026-12-28T10:44:59.680Z"
     },
     "ai": {
       "currency": "USD",
@@ -226,7 +226,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:53:56.127Z"
+      "fetchedAt": "2026-12-28T10:45:00.961Z"
     },
     "al": {
       "currency": "USD",
@@ -242,14 +242,14 @@
           "amount": 12.49
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "USD 1.99",
-          "amount": 1.99
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 19.99",
           "amount": 19.99
+        },
+        {
+          "name": "Microsoft 365 Basic",
+          "price": "USD 1.99",
+          "amount": 1.99
         },
         {
           "name": "Microsoft 365 Premium Monthly",
@@ -282,7 +282,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:53:57.684Z"
+      "fetchedAt": "2026-12-28T10:45:02.482Z"
     },
     "am": {
       "currency": "USD",
@@ -303,11 +303,6 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "USD 9.99",
-          "amount": 9.99
-        },
-        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
@@ -316,6 +311,11 @@
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 19.99",
           "amount": 19.99
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "USD 9.99",
+          "amount": 9.99
         },
         {
           "name": "Microsoft 365 Family",
@@ -338,7 +338,7 @@
           "amount": 109.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:53:59.230Z"
+      "fetchedAt": "2026-12-28T10:45:03.981Z"
     },
     "ao": {
       "currency": "USD",
@@ -359,14 +359,14 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "USD 1.99",
-          "amount": 1.99
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 19.99",
           "amount": 19.99
+        },
+        {
+          "name": "Microsoft 365 Basic",
+          "price": "USD 1.99",
+          "amount": 1.99
         },
         {
           "name": "Microsoft 365 Premium Monthly",
@@ -394,7 +394,7 @@
           "amount": 10.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:00.623Z"
+      "fetchedAt": "2026-12-28T10:45:05.426Z"
     },
     "ar": {
       "currency": "USD",
@@ -430,14 +430,14 @@
           "amount": 9.49
         },
         {
-          "name": " Microsoft 365 Personal",
-          "price": "USD 69.99",
-          "amount": 69.99
-        },
-        {
           "name": "Microsoft 365 Personal",
           "price": "USD 6.99",
           "amount": 6.99
+        },
+        {
+          "name": " Microsoft 365 Personal",
+          "price": "USD 69.99",
+          "amount": 69.99
         },
         {
           "name": "Microsoft 365 Family",
@@ -450,7 +450,7 @@
           "amount": 6.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:02.220Z"
+      "fetchedAt": "2026-12-28T10:45:07.336Z"
     },
     "at": {
       "currency": "EUR",
@@ -486,14 +486,14 @@
           "amount": 219
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "13,00 €",
-          "amount": 13
-        },
-        {
           "name": "Microsoft 365 Personal",
           "price": "10,00 €",
           "amount": 10
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "13,00 €",
+          "amount": 13
         },
         {
           "name": " Microsoft 365 Personal",
@@ -501,12 +501,12 @@
           "amount": 99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "129,00 €",
-          "amount": 129
+          "name": "Microsoft 365 Personal",
+          "price": "10,00 €",
+          "amount": 10
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:03.700Z"
+      "fetchedAt": "2026-12-28T10:45:08.437Z"
     },
     "au": {
       "currency": "AUD",
@@ -562,7 +562,7 @@
           "amount": 329
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:05.678Z"
+      "fetchedAt": "2026-12-28T10:45:10.572Z"
     },
     "az": {
       "currency": "USD",
@@ -588,14 +588,14 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "USD 10.49",
-          "amount": 10.49
-        },
-        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "USD 10.49",
+          "amount": 10.49
         },
         {
           "name": "Microsoft 365 Personal",
@@ -618,7 +618,7 @@
           "amount": 104.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:06.716Z"
+      "fetchedAt": "2026-12-28T10:45:11.370Z"
     },
     "ba": {
       "currency": "EUR",
@@ -674,7 +674,7 @@
           "amount": 8.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:08.183Z"
+      "fetchedAt": "2026-12-28T10:45:12.976Z"
     },
     "bb": {
       "currency": "USD",
@@ -690,14 +690,19 @@
           "amount": 11.49
         },
         {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 23.99",
+          "amount": 23.99
+        },
+        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 23.99",
-          "amount": 23.99
+          "name": "Microsoft 365 Family",
+          "price": "USD 11.49",
+          "amount": 11.49
         },
         {
           "name": "Microsoft 365 Personal",
@@ -723,14 +728,9 @@
           "name": "Microsoft 365 Family",
           "price": "USD 11.49",
           "amount": 11.49
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "USD 119.99",
-          "amount": 119.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:09.681Z"
+      "fetchedAt": "2026-12-28T10:45:14.373Z"
     },
     "be": {
       "currency": "EUR",
@@ -761,9 +761,9 @@
           "amount": 22
         },
         {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "219,00 €",
-          "amount": 219
+          "name": "Microsoft 365 Family",
+          "price": "13,00 €",
+          "amount": 13
         },
         {
           "name": "Microsoft 365 Personal",
@@ -776,17 +776,17 @@
           "amount": 13
         },
         {
+          "name": "Microsoft 365 Premium Annual",
+          "price": "219,00 €",
+          "amount": 219
+        },
+        {
           "name": " Microsoft 365 Personal",
           "price": "99,00 €",
           "amount": 99
-        },
-        {
-          "name": "Microsoft 365 Personal",
-          "price": "10,00 €",
-          "amount": 10
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:11.133Z"
+      "fetchedAt": "2026-12-28T10:45:15.978Z"
     },
     "bf": {
       "currency": "USD",
@@ -842,7 +842,7 @@
           "amount": 11.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:12.882Z"
+      "fetchedAt": "2026-12-28T10:45:17.686Z"
     },
     "bg": {
       "currency": "EUR",
@@ -863,14 +863,14 @@
           "amount": 20.99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "20,99 €",
-          "amount": 20.99
-        },
-        {
           "name": "Microsoft 365 Basic",
           "price": "1,49 €",
           "amount": 1.49
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "20,99 €",
+          "amount": 20.99
         },
         {
           "name": "Microsoft 365 Family",
@@ -898,7 +898,7 @@
           "amount": 12.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:14.234Z"
+      "fetchedAt": "2026-12-28T10:45:18.832Z"
     },
     "bh": {
       "currency": "USD",
@@ -929,6 +929,11 @@
           "amount": 20.99
         },
         {
+          "name": "Microsoft 365 Family",
+          "price": "$13.99",
+          "amount": 13.99
+        },
+        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "$20.99",
           "amount": 20.99
@@ -937,11 +942,6 @@
           "name": "Microsoft 365 Premium Annual",
           "price": "$209.99",
           "amount": 209.99
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "$13.99",
-          "amount": 13.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -954,7 +954,7 @@
           "amount": 139.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:15.649Z"
+      "fetchedAt": "2026-12-28T10:45:20.515Z"
     },
     "bj": {
       "currency": "USD",
@@ -970,29 +970,14 @@
           "amount": 10.49
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 19.99",
-          "amount": 19.99
-        },
-        {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 19.99",
-          "amount": 19.99
-        },
-        {
           "name": "Microsoft 365 Personal",
-          "price": "USD 8.49",
-          "amount": 8.49
+          "price": "USD 6.99",
+          "amount": 6.99
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "USD 84.99",
-          "amount": 84.99
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "USD 10.49",
-          "amount": 10.49
+          "name": "Microsoft 365 Basic",
+          "price": "USD 1.99",
+          "amount": 1.99
         },
         {
           "name": "Microsoft 365 Family",
@@ -1000,17 +985,32 @@
           "amount": 104.99
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "USD 8.49",
-          "amount": 8.49
-        },
-        {
-          "name": "Microsoft 365 Personal",
+          "name": " Microsoft 365 Personal",
           "price": "USD 84.99",
           "amount": 84.99
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "Microsoft 365 Premium Annual",
+          "price": "USD 199.99",
+          "amount": 199.99
+        },
+        {
+          "name": "Microsoft 365 Premium Annual",
+          "price": "USD 199.99",
+          "amount": 199.99
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 19.99",
+          "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:17.204Z"
+      "fetchedAt": "2026-12-28T10:45:21.928Z"
     },
     "bm": {
       "currency": "USD",
@@ -1031,14 +1031,14 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 19.99",
-          "amount": 19.99
-        },
-        {
           "name": "Microsoft 365 Personal",
           "price": "USD 9.99",
           "amount": 9.99
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 19.99",
+          "amount": 19.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -1066,7 +1066,7 @@
           "amount": 84.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:18.697Z"
+      "fetchedAt": "2026-12-28T10:45:23.661Z"
     },
     "bn": {
       "currency": "USD",
@@ -1087,14 +1087,14 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "USD 12.99",
-          "amount": 12.99
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 19.99",
           "amount": 19.99
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "USD 12.99",
+          "amount": 12.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -1122,7 +1122,7 @@
           "amount": 129.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:20.075Z"
+      "fetchedAt": "2026-12-28T10:45:24.933Z"
     },
     "bo": {
       "currency": "USD",
@@ -1148,14 +1148,14 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "USD 8.49",
-          "amount": 8.49
-        },
-        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "USD 8.49",
+          "amount": 8.49
         },
         {
           "name": "Microsoft 365 Family",
@@ -1178,7 +1178,7 @@
           "amount": 10.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:21.731Z"
+      "fetchedAt": "2026-12-28T10:45:26.414Z"
     },
     "br": {
       "currency": "BRL",
@@ -1214,16 +1214,6 @@
           "amount": 60
         },
         {
-          "name": " Microsoft 365 Personal",
-          "price": "R$ 509,00",
-          "amount": 509
-        },
-        {
-          "name": "Microsoft 365 Personal",
-          "price": "R$ 59,90",
-          "amount": 59.9
-        },
-        {
           "name": "Microsoft 365 Personal",
           "price": "R$ 50,90",
           "amount": 50.9
@@ -1232,9 +1222,19 @@
           "name": "Microsoft 365 Premium Annual",
           "price": "R$ 1.089,90",
           "amount": 1089.9
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "R$ 599,00",
+          "amount": 599
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "R$ 109,90",
+          "amount": 109.9
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:23.979Z"
+      "fetchedAt": "2026-12-28T10:45:28.636Z"
     },
     "bs": {
       "currency": "USD",
@@ -1255,6 +1255,11 @@
           "amount": 21.99
         },
         {
+          "name": "Microsoft 365 Personal",
+          "price": "USD 9.99",
+          "amount": 9.99
+        },
+        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
@@ -1263,11 +1268,6 @@
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 21.99",
           "amount": 21.99
-        },
-        {
-          "name": "Microsoft 365 Personal",
-          "price": "USD 9.99",
-          "amount": 9.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -1290,7 +1290,7 @@
           "amount": 119.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:24.692Z"
+      "fetchedAt": "2026-12-28T10:45:29.385Z"
     },
     "bt": {
       "currency": "USD",
@@ -1346,7 +1346,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:25.852Z"
+      "fetchedAt": "2026-12-28T10:45:30.922Z"
     },
     "bw": {
       "currency": "USD",
@@ -1367,14 +1367,14 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "USD 1.99",
-          "amount": 1.99
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 19.99",
           "amount": 19.99
+        },
+        {
+          "name": "Microsoft 365 Basic",
+          "price": "USD 1.99",
+          "amount": 1.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -1402,7 +1402,7 @@
           "amount": 8.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:27.746Z"
+      "fetchedAt": "2026-12-28T10:45:32.397Z"
     },
     "by": {
       "available": false,
@@ -1462,7 +1462,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:29.180Z"
+      "fetchedAt": "2026-12-28T10:45:33.876Z"
     },
     "ca": {
       "currency": "CAD",
@@ -1503,6 +1503,11 @@
           "amount": 11.49
         },
         {
+          "name": "Microsoft 365 Premium Annual",
+          "price": "$269.99",
+          "amount": 269.99
+        },
+        {
           "name": " Microsoft 365 Personal",
           "price": "$114.99",
           "amount": 114.99
@@ -1511,14 +1516,9 @@
           "name": "Microsoft 365 Personal",
           "price": "$11.49",
           "amount": 11.49
-        },
-        {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "$269.99",
-          "amount": 269.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:30.641Z"
+      "fetchedAt": "2026-12-28T10:45:35.396Z"
     },
     "cd": {
       "available": false,
@@ -1543,14 +1543,14 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "USD 1.99",
-          "amount": 1.99
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 19.99",
           "amount": 19.99
+        },
+        {
+          "name": "Microsoft 365 Basic",
+          "price": "USD 1.99",
+          "amount": 1.99
         },
         {
           "name": " Microsoft 365 Personal",
@@ -1578,7 +1578,7 @@
           "amount": 104.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:32.298Z"
+      "fetchedAt": "2026-12-28T10:45:36.869Z"
     },
     "ch": {
       "currency": "CHF",
@@ -1609,11 +1609,6 @@
           "amount": 19.95
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "CHF 13.95",
-          "amount": 13.95
-        },
-        {
           "name": " Microsoft 365 Personal",
           "price": "CHF 99.95",
           "amount": 99.95
@@ -1624,9 +1619,14 @@
           "amount": 199
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "CHF 9.95",
-          "amount": 9.95
+          "name": "Microsoft 365 Family",
+          "price": "CHF 13.95",
+          "amount": 13.95
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "CHF 19.95",
+          "amount": 19.95
         },
         {
           "name": "Microsoft 365 Personal",
@@ -1634,7 +1634,7 @@
           "amount": 9.95
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:33.695Z"
+      "fetchedAt": "2026-12-28T10:45:38.440Z"
     },
     "ci": {
       "currency": "USD",
@@ -1660,9 +1660,19 @@
           "amount": 19.99
         },
         {
+          "name": "Microsoft 365 Family",
+          "price": "10,49 $US",
+          "amount": 10.49
+        },
+        {
           "name": "Microsoft 365 Basic",
           "price": "1,99 $US",
           "amount": 1.99
+        },
+        {
+          "name": "Microsoft 365 Premium Annual",
+          "price": "199,99 $US",
+          "amount": 199.99
         },
         {
           "name": " Microsoft 365 Personal",
@@ -1671,26 +1681,16 @@
         },
         {
           "name": "Microsoft 365 Family",
-          "price": "10,49 $US",
-          "amount": 10.49
-        },
-        {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "199,99 $US",
-          "amount": 199.99
+          "price": "104,99 $US",
+          "amount": 104.99
         },
         {
           "name": "Microsoft 365 Personal",
           "price": "8,49 $US",
           "amount": 8.49
-        },
-        {
-          "name": "Microsoft 365 Personal",
-          "price": "84,99 $US",
-          "amount": 84.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:35.264Z"
+      "fetchedAt": "2026-12-28T10:45:40.033Z"
     },
     "cl": {
       "currency": "CLP",
@@ -1726,6 +1726,11 @@
           "amount": 10490
         },
         {
+          "name": "Microsoft 365 Personal",
+          "price": "$8.490",
+          "amount": 8490
+        },
+        {
           "name": " Microsoft 365 Personal",
           "price": "$84.990",
           "amount": 84990
@@ -1739,14 +1744,9 @@
           "name": "Microsoft 365 Personal",
           "price": "$8.490",
           "amount": 8490
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "$10.490",
-          "amount": 10490
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:36.785Z"
+      "fetchedAt": "2026-12-28T10:45:41.462Z"
     },
     "cm": {
       "currency": "USD",
@@ -1762,14 +1762,14 @@
           "amount": 14.49
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "1,99 $US",
-          "amount": 1.99
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "19,99 $US",
           "amount": 19.99
+        },
+        {
+          "name": "Microsoft 365 Basic",
+          "price": "1,99 $US",
+          "amount": 1.99
         },
         {
           "name": "Microsoft 365 Premium Monthly",
@@ -1802,7 +1802,7 @@
           "amount": 8.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:38.266Z"
+      "fetchedAt": "2026-12-28T10:45:42.919Z"
     },
     "cn": {
       "currency": "CNY",
@@ -1828,7 +1828,7 @@
           "amount": 50
         }
       ],
-      "fetchedAt": "2026-12-28T10:37:44.703Z"
+      "fetchedAt": "2026-12-28T10:45:44.018Z"
     },
     "co": {
       "currency": "COP",
@@ -1864,27 +1864,27 @@
           "amount": 45900
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "$ 45.900,00",
-          "amount": 45900
-        },
-        {
           "name": "Microsoft 365 Personal",
           "price": "$ 36.900,00",
           "amount": 36900
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "$ 84.900,00",
-          "amount": 84900
+          "name": "Microsoft 365 Family",
+          "price": "$ 45.900,00",
+          "amount": 45900
         },
         {
           "name": " Microsoft 365 Personal",
           "price": "$ 369.900,00",
           "amount": 369900
+        },
+        {
+          "name": "Microsoft 365 Premium Annual",
+          "price": "$ 849.900,00",
+          "amount": 849900
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:41.197Z"
+      "fetchedAt": "2026-12-28T10:45:45.969Z"
     },
     "cr": {
       "currency": "USD",
@@ -1915,19 +1915,9 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "USD 11.99",
-          "amount": 11.99
-        },
-        {
           "name": " Microsoft 365 Personal",
           "price": "USD 99.99",
           "amount": 99.99
-        },
-        {
-          "name": "Microsoft 365 Personal",
-          "price": "USD 8.49",
-          "amount": 8.49
         },
         {
           "name": "Microsoft 365 Personal",
@@ -1936,11 +1926,21 @@
         },
         {
           "name": "Microsoft 365 Family",
+          "price": "USD 11.99",
+          "amount": 11.99
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "USD 8.49",
+          "amount": 8.49
+        },
+        {
+          "name": "Microsoft 365 Family",
           "price": "USD 119.99",
           "amount": 119.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:42.843Z"
+      "fetchedAt": "2026-12-28T10:45:47.362Z"
     },
     "cv": {
       "currency": "USD",
@@ -1954,6 +1954,11 @@
           "name": "Microsoft 365 Family",
           "price": "USD 10.49",
           "amount": 10.49
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 19.99",
+          "amount": 19.99
         },
         {
           "name": "Microsoft 365 Basic",
@@ -1989,14 +1994,9 @@
           "name": "Microsoft 365 Personal",
           "price": "USD 84.99",
           "amount": 84.99
-        },
-        {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 19.99",
-          "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:44.359Z"
+      "fetchedAt": "2026-12-28T10:45:49.009Z"
     },
     "cy": {
       "currency": "EUR",
@@ -2012,14 +2012,19 @@
           "amount": 13
         },
         {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "22,00 €",
+          "amount": 22
+        },
+        {
           "name": "Microsoft 365 Basic",
           "price": "1,99 €",
           "amount": 1.99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "22,00 €",
-          "amount": 22
+          "name": "Microsoft 365 Family",
+          "price": "13,00 €",
+          "amount": 13
         },
         {
           "name": "Microsoft 365 Premium Monthly",
@@ -2030,11 +2035,6 @@
           "name": "Microsoft 365 Premium Annual",
           "price": "219,00 €",
           "amount": 219
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "13,00 €",
-          "amount": 13
         },
         {
           "name": " Microsoft 365 Personal",
@@ -2052,7 +2052,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:45.630Z"
+      "fetchedAt": "2026-12-28T10:45:50.416Z"
     },
     "cz": {
       "currency": "CZK",
@@ -2088,6 +2088,11 @@
           "amount": 269
         },
         {
+          "name": "Microsoft 365 Family",
+          "price": "349,00 Kč",
+          "amount": 349
+        },
+        {
           "name": " Microsoft 365 Personal",
           "price": "2 699,00 Kč",
           "amount": 2699
@@ -2101,14 +2106,9 @@
           "name": "Microsoft 365 Personal",
           "price": "269,00 Kč",
           "amount": 269
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "349,00 Kč",
-          "amount": 349
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:47.159Z"
+      "fetchedAt": "2026-12-28T10:45:51.851Z"
     },
     "de": {
       "currency": "EUR",
@@ -2159,12 +2159,12 @@
           "amount": 10
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "129,00 €",
-          "amount": 129
+          "name": "Microsoft 365 Personal",
+          "price": "10,00 €",
+          "amount": 10
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:48.723Z"
+      "fetchedAt": "2026-12-28T10:45:53.439Z"
     },
     "dk": {
       "currency": "DKK",
@@ -2205,6 +2205,11 @@
           "amount": 79
         },
         {
+          "name": "Microsoft 365 Family",
+          "price": "100,00 kr",
+          "amount": 100
+        },
+        {
           "name": "Microsoft 365 Personal",
           "price": "79,00 kr",
           "amount": 79
@@ -2213,14 +2218,9 @@
           "name": "Microsoft 365 Family",
           "price": "1.039,00 kr",
           "amount": 1039
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "100,00 kr",
-          "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:50.084Z"
+      "fetchedAt": "2026-12-28T10:45:54.946Z"
     },
     "dm": {
       "currency": "USD",
@@ -2276,7 +2276,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:51.700Z"
+      "fetchedAt": "2026-12-28T10:45:56.384Z"
     },
     "do": {
       "currency": "USD",
@@ -2297,14 +2297,24 @@
           "amount": 19.99
         },
         {
+          "name": "Microsoft 365 Basic",
+          "price": "USD 1.99",
+          "amount": 1.99
+        },
+        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 19.99",
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "USD 1.99",
-          "amount": 1.99
+          "name": "Microsoft 365 Personal",
+          "price": "USD 8.49",
+          "amount": 8.49
+        },
+        {
+          "name": " Microsoft 365 Personal",
+          "price": "USD 84.99",
+          "amount": 84.99
         },
         {
           "name": "Microsoft 365 Family",
@@ -2318,21 +2328,11 @@
         },
         {
           "name": "Microsoft 365 Personal",
-          "price": "USD 8.49",
-          "amount": 8.49
-        },
-        {
-          "name": " Microsoft 365 Personal",
-          "price": "USD 84.99",
-          "amount": 84.99
-        },
-        {
-          "name": "Microsoft 365 Personal",
           "price": "USD 84.99",
           "amount": 84.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:53.206Z"
+      "fetchedAt": "2026-12-28T10:45:58.145Z"
     },
     "dz": {
       "currency": "USD",
@@ -2388,7 +2388,7 @@
           "amount": 8.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:54.665Z"
+      "fetchedAt": "2026-12-28T10:46:29.565Z"
     },
     "ec": {
       "currency": "USD",
@@ -2404,14 +2404,19 @@
           "amount": 10.49
         },
         {
+          "name": "Microsoft 365 Basic",
+          "price": "USD 1.99",
+          "amount": 1.99
+        },
+        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 19.99",
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "USD 1.99",
-          "amount": 1.99
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 19.99",
+          "amount": 19.99
         },
         {
           "name": "Microsoft 365 Family",
@@ -2419,9 +2424,9 @@
           "amount": 10.49
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 19.99",
-          "amount": 19.99
+          "name": "Microsoft 365 Personal",
+          "price": "USD 8.49",
+          "amount": 8.49
         },
         {
           "name": " Microsoft 365 Personal",
@@ -2437,14 +2442,9 @@
           "name": "Microsoft 365 Family",
           "price": "USD 104.99",
           "amount": 104.99
-        },
-        {
-          "name": "Microsoft 365 Personal",
-          "price": "USD 8.49",
-          "amount": 8.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:56.211Z"
+      "fetchedAt": "2026-12-28T10:46:31.052Z"
     },
     "ee": {
       "currency": "EUR",
@@ -2500,7 +2500,7 @@
           "amount": 129
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:57.626Z"
+      "fetchedAt": "2026-12-28T10:46:32.602Z"
     },
     "eg": {
       "currency": "EGP",
@@ -2526,24 +2526,14 @@
           "amount": 699
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "EGP 59.00",
-          "amount": 59
-        },
-        {
           "name": "Microsoft 365 Family",
           "price": "EGP 289.00",
           "amount": 289
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "EGP 239.00",
-          "amount": 239
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "EGP 2,899.00",
-          "amount": 2899
+          "name": "Microsoft 365 Basic",
+          "price": "EGP 59.00",
+          "amount": 59
         },
         {
           "name": "Microsoft 365 Personal",
@@ -2554,9 +2544,19 @@
           "name": " Microsoft 365 Personal",
           "price": "EGP 2,399.00",
           "amount": 2399
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "EGP 2,899.00",
+          "amount": 2899
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "EGP 239.00",
+          "amount": 239
         }
       ],
-      "fetchedAt": "2026-12-21T09:54:59.277Z"
+      "fetchedAt": "2026-12-28T10:46:34.035Z"
     },
     "es": {
       "currency": "EUR",
@@ -2587,24 +2587,24 @@
           "amount": 22
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "13,00 €",
-          "amount": 13
-        },
-        {
           "name": " Microsoft 365 Personal",
           "price": "99,00 €",
           "amount": 99
         },
         {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "219,00 €",
-          "amount": 219
+          "name": "Microsoft 365 Family",
+          "price": "13,00 €",
+          "amount": 13
         },
         {
           "name": "Microsoft 365 Personal",
           "price": "10,00 €",
           "amount": 10
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "13,00 €",
+          "amount": 13
         },
         {
           "name": "Microsoft 365 Personal",
@@ -2612,7 +2612,7 @@
           "amount": 10
         }
       ],
-      "fetchedAt": "2026-12-21T09:55:00.642Z"
+      "fetchedAt": "2026-12-28T10:46:35.572Z"
     },
     "fi": {
       "currency": "EUR",
@@ -2648,27 +2648,27 @@
           "amount": 10
         },
         {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "229,00 €",
-          "amount": 229
-        },
-        {
           "name": "Microsoft 365 Family",
           "price": "13,00 €",
           "amount": 13
         },
         {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "229,00 €",
-          "amount": 229
-        },
-        {
           "name": " Microsoft 365 Personal",
           "price": "99,00 €",
           "amount": 99
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
+          "name": "Microsoft 365 Premium Annual",
+          "price": "229,00 €",
+          "amount": 229
         }
       ],
-      "fetchedAt": "2026-12-21T09:55:02.186Z"
+      "fetchedAt": "2026-12-28T10:46:37.097Z"
     },
     "fj": {
       "currency": "USD",
@@ -2684,19 +2684,19 @@
           "amount": 12.99
         },
         {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 19.99",
+          "amount": 19.99
+        },
+        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
-        },
-        {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 19.99",
-          "amount": 19.99
-        },
-        {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 19.99",
-          "amount": 19.99
         },
         {
           "name": "Microsoft 365 Premium Monthly",
@@ -2724,7 +2724,7 @@
           "amount": 129.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:55:03.687Z"
+      "fetchedAt": "2026-12-28T10:46:38.486Z"
     },
     "fm": {
       "currency": "USD",
@@ -2780,7 +2780,7 @@
           "amount": 12.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:55:35.278Z"
+      "fetchedAt": "2026-12-28T10:46:40.415Z"
     },
     "fr": {
       "currency": "EUR",
@@ -2816,11 +2816,6 @@
           "amount": 13
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "10,00 €",
-          "amount": 10
-        },
-        {
           "name": " Microsoft 365 Personal",
           "price": "99,00 €",
           "amount": 99
@@ -2834,9 +2829,14 @@
           "name": "Microsoft 365 Premium Annual",
           "price": "219,00 €",
           "amount": 219
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "10,00 €",
+          "amount": 10
         }
       ],
-      "fetchedAt": "2026-12-21T09:55:36.965Z"
+      "fetchedAt": "2026-12-28T10:46:41.555Z"
     },
     "ga": {
       "currency": "USD",
@@ -2892,7 +2892,7 @@
           "amount": 11.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:55:38.611Z"
+      "fetchedAt": "2026-12-28T10:46:43.078Z"
     },
     "gb": {
       "currency": "GBP",
@@ -2933,6 +2933,11 @@
           "amount": 8.49
         },
         {
+          "name": "Microsoft 365 Personal",
+          "price": "£8.49",
+          "amount": 8.49
+        },
+        {
           "name": " Microsoft 365 Personal",
           "price": "£84.99",
           "amount": 84.99
@@ -2941,14 +2946,9 @@
           "name": "Microsoft 365 Premium Annual",
           "price": "£189.99",
           "amount": 189.99
-        },
-        {
-          "name": "Microsoft 365 Personal",
-          "price": "£8.49",
-          "amount": 8.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:55:39.987Z"
+      "fetchedAt": "2026-12-28T10:46:44.530Z"
     },
     "gd": {
       "currency": "USD",
@@ -3004,7 +3004,7 @@
           "amount": 84.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:55:41.491Z"
+      "fetchedAt": "2026-12-28T10:46:46.005Z"
     },
     "ge": {
       "currency": "USD",
@@ -3030,9 +3030,9 @@
           "amount": 1.99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "USD 11.99",
-          "amount": 11.99
+          "name": " Microsoft 365 Personal",
+          "price": "USD 99.99",
+          "amount": 99.99
         },
         {
           "name": "Microsoft 365 Premium Monthly",
@@ -3045,9 +3045,9 @@
           "amount": 11.99
         },
         {
-          "name": " Microsoft 365 Personal",
-          "price": "USD 99.99",
-          "amount": 99.99
+          "name": "Microsoft 365 Family",
+          "price": "USD 11.99",
+          "amount": 11.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -3060,7 +3060,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:55:42.999Z"
+      "fetchedAt": "2026-12-28T10:46:47.465Z"
     },
     "gh": {
       "currency": "USD",
@@ -3096,14 +3096,14 @@
           "amount": 14.49
         },
         {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "USD 199.99",
-          "amount": 199.99
-        },
-        {
           "name": " Microsoft 365 Personal",
           "price": "USD 114.99",
           "amount": 114.99
+        },
+        {
+          "name": "Microsoft 365 Premium Annual",
+          "price": "USD 199.99",
+          "amount": 199.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -3116,7 +3116,7 @@
           "amount": 114.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:55:44.501Z"
+      "fetchedAt": "2026-12-28T10:46:49.046Z"
     },
     "gm": {
       "currency": "USD",
@@ -3172,7 +3172,7 @@
           "amount": 84.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:55:46.061Z"
+      "fetchedAt": "2026-12-28T10:46:50.508Z"
     },
     "gr": {
       "currency": "EUR",
@@ -3188,14 +3188,14 @@
           "amount": 13
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "1,99 €",
-          "amount": 1.99
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "23,00 €",
           "amount": 23
+        },
+        {
+          "name": "Microsoft 365 Basic",
+          "price": "1,99 €",
+          "amount": 1.99
         },
         {
           "name": "Microsoft 365 Premium Monthly",
@@ -3228,7 +3228,7 @@
           "amount": 10
         }
       ],
-      "fetchedAt": "2026-12-21T09:55:47.500Z"
+      "fetchedAt": "2026-12-28T10:46:51.974Z"
     },
     "gt": {
       "currency": "USD",
@@ -3284,7 +3284,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:55:49.077Z"
+      "fetchedAt": "2026-12-28T10:46:53.572Z"
     },
     "gw": {
       "currency": "USD",
@@ -3340,7 +3340,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:55:50.537Z"
+      "fetchedAt": "2026-12-28T10:46:54.958Z"
     },
     "gy": {
       "currency": "USD",
@@ -3376,6 +3376,11 @@
           "amount": 1.99
         },
         {
+          "name": "Microsoft 365 Premium Annual",
+          "price": "USD 199.99",
+          "amount": 199.99
+        },
+        {
           "name": " Microsoft 365 Personal",
           "price": "USD 84.99",
           "amount": 84.99
@@ -3389,14 +3394,9 @@
           "name": "Microsoft 365 Personal",
           "price": "USD 84.99",
           "amount": 84.99
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "USD 10.49",
-          "amount": 10.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:55:52.015Z"
+      "fetchedAt": "2026-12-28T10:47:00.565Z"
     },
     "hk": {
       "currency": "HKD",
@@ -3427,11 +3427,6 @@
           "amount": 18
         },
         {
-          "name": " Microsoft 365 Personal",
-          "price": "HK$ 780.00",
-          "amount": 780
-        },
-        {
           "name": "Microsoft 365 Family",
           "price": "HK$ 100.00",
           "amount": 100
@@ -3442,17 +3437,22 @@
           "amount": 78
         },
         {
+          "name": " Microsoft 365 Personal",
+          "price": "HK$ 780.00",
+          "amount": 780
+        },
+        {
           "name": "Microsoft 365 Premium Annual",
           "price": "HK$ 1,588.00",
           "amount": 1588
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "HK$ 1,020.00",
-          "amount": 1020
+          "name": "Microsoft 365 Personal",
+          "price": "HK$ 78.00",
+          "amount": 78
         }
       ],
-      "fetchedAt": "2026-12-21T09:55:53.823Z"
+      "fetchedAt": "2026-12-28T10:47:02.337Z"
     },
     "hn": {
       "currency": "USD",
@@ -3488,27 +3488,27 @@
           "amount": 84.99
         },
         {
+          "name": "Microsoft 365 Personal",
+          "price": "USD 8.49",
+          "amount": 8.49
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "USD 10.49",
+          "amount": 10.49
+        },
+        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 19.99",
           "amount": 19.99
         },
         {
           "name": "Microsoft 365 Family",
-          "price": "USD 10.49",
-          "amount": 10.49
-        },
-        {
-          "name": "Microsoft 365 Family",
           "price": "USD 104.99",
           "amount": 104.99
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "USD 10.49",
-          "amount": 10.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:01.066Z"
+      "fetchedAt": "2026-12-28T10:47:03.970Z"
     },
     "hr": {
       "currency": "EUR",
@@ -3539,14 +3539,14 @@
           "amount": 23
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "10,00 €",
-          "amount": 10
-        },
-        {
           "name": " Microsoft 365 Personal",
           "price": "99,00 €",
           "amount": 99
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "10,00 €",
+          "amount": 10
         },
         {
           "name": "Microsoft 365 Family",
@@ -3564,7 +3564,7 @@
           "amount": 13
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:02.628Z"
+      "fetchedAt": "2026-12-28T10:47:05.306Z"
     },
     "hu": {
       "currency": "HUF",
@@ -3595,9 +3595,9 @@
           "amount": 8790
         },
         {
-          "name": " Microsoft 365 Personal",
-          "price": "HUF35,900.00",
-          "amount": 35900
+          "name": "Microsoft 365 Personal",
+          "price": "HUF3,550.00",
+          "amount": 3550
         },
         {
           "name": "Microsoft 365 Family",
@@ -3605,22 +3605,22 @@
           "amount": 4650
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "HUF3,550.00",
-          "amount": 3550
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "HUF46,490.00",
-          "amount": 46490
+          "name": " Microsoft 365 Personal",
+          "price": "HUF35,900.00",
+          "amount": 35900
         },
         {
           "name": "Microsoft 365 Premium Annual",
           "price": "HUF87,900.00",
           "amount": 87900
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "HUF46,490.00",
+          "amount": 46490
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:04.017Z"
+      "fetchedAt": "2026-12-28T10:47:06.826Z"
     },
     "id": {
       "currency": "IDR",
@@ -3666,17 +3666,17 @@
           "amount": 136
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "Rp 1,699juta",
-          "amount": 1699
+          "name": "Microsoft 365 Personal",
+          "price": "Rp 136ribu",
+          "amount": 136
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "Rp 1,699juta",
-          "amount": 1699
+          "name": "Microsoft 365 Premium Annual",
+          "price": "Rp 3,299juta",
+          "amount": 3299
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:05.416Z"
+      "fetchedAt": "2026-12-28T10:47:08.320Z"
     },
     "ie": {
       "currency": "EUR",
@@ -3692,9 +3692,14 @@
           "amount": 13
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "€7.49",
-          "amount": 7.49
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "€22.00",
+          "amount": 22
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "€22.00",
+          "amount": 22
         },
         {
           "name": "Microsoft 365 Basic",
@@ -3702,9 +3707,14 @@
           "amount": 1.99
         },
         {
+          "name": "Microsoft 365 Personal",
+          "price": "€10.00",
+          "amount": 10
+        },
+        {
           "name": "Microsoft 365 Family",
-          "price": "€129.00",
-          "amount": 129
+          "price": "€13.00",
+          "amount": 13
         },
         {
           "name": " Microsoft 365 Personal",
@@ -3712,27 +3722,17 @@
           "amount": 99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "€22.00",
-          "amount": 22
+          "name": "Microsoft 365 Personal",
+          "price": "€7.49",
+          "amount": 7.49
         },
         {
           "name": "Microsoft 365 Premium Annual",
           "price": "€219.00",
           "amount": 219
-        },
-        {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "€219.00",
-          "amount": 219
-        },
-        {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "€22.00",
-          "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:06.922Z"
+      "fetchedAt": "2026-12-28T10:47:09.780Z"
     },
     "il": {
       "currency": "ILS",
@@ -3763,19 +3763,19 @@
           "amount": 75
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "₪53.00",
-          "amount": 53
-        },
-        {
           "name": " Microsoft 365 Personal",
           "price": "₪429.00",
           "amount": 429
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "₪43.00",
-          "amount": 43
+          "name": "Microsoft 365 Family",
+          "price": "₪53.00",
+          "amount": 53
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "₪549.00",
+          "amount": 549
         },
         {
           "name": "Microsoft 365 Premium Monthly",
@@ -3783,12 +3783,12 @@
           "amount": 75
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "₪549.00",
-          "amount": 549
+          "name": "Microsoft 365 Personal",
+          "price": "₪43.00",
+          "amount": 43
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:08.497Z"
+      "fetchedAt": "2026-12-28T10:47:11.310Z"
     },
     "in": {
       "currency": "INR",
@@ -3829,11 +3829,6 @@
           "amount": 819
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "₹ 1,999",
-          "amount": 1999
-        },
-        {
           "name": "Microsoft 365 Family",
           "price": "₹ 8,199",
           "amount": 8199
@@ -3842,9 +3837,14 @@
           "name": "Microsoft 365 Family",
           "price": "₹ 8,199",
           "amount": 8199
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "₹ 689",
+          "amount": 689
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:09.987Z"
+      "fetchedAt": "2026-12-28T10:47:12.844Z"
     },
     "iq": {
       "currency": "USD",
@@ -3900,7 +3900,7 @@
           "amount": 119.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:11.161Z"
+      "fetchedAt": "2026-12-28T10:47:14.313Z"
     },
     "is": {
       "currency": "USD",
@@ -3956,7 +3956,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:13.247Z"
+      "fetchedAt": "2026-12-28T10:47:15.833Z"
     },
     "it": {
       "currency": "EUR",
@@ -3992,9 +3992,9 @@
           "amount": 99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "13,00 €",
-          "amount": 13
+          "name": "Microsoft 365 Premium Annual",
+          "price": "219,00 €",
+          "amount": 219
         },
         {
           "name": "Microsoft 365 Personal",
@@ -4002,17 +4002,17 @@
           "amount": 10
         },
         {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "219,00 €",
-          "amount": 219
-        },
-        {
           "name": "Microsoft 365 Family",
           "price": "13,00 €",
           "amount": 13
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "129,00 €",
+          "amount": 129
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:14.419Z"
+      "fetchedAt": "2026-12-28T10:47:17.353Z"
     },
     "jm": {
       "currency": "USD",
@@ -4033,24 +4033,24 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 19.99",
-          "amount": 19.99
-        },
-        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "USD 8.49",
-          "amount": 8.49
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 19.99",
+          "amount": 19.99
         },
         {
           "name": "Microsoft 365 Family",
           "price": "USD 10.49",
           "amount": 10.49
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "USD 8.49",
+          "amount": 8.49
         },
         {
           "name": "Microsoft 365 Personal",
@@ -4068,7 +4068,7 @@
           "amount": 10.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:16.059Z"
+      "fetchedAt": "2026-12-28T10:47:18.883Z"
     },
     "jo": {
       "currency": "USD",
@@ -4089,14 +4089,14 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "$19.99",
-          "amount": 19.99
-        },
-        {
           "name": "Microsoft 365 Basic",
           "price": "$1.99",
           "amount": 1.99
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "$19.99",
+          "amount": 19.99
         },
         {
           "name": "Microsoft 365 Family",
@@ -4124,7 +4124,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:17.468Z"
+      "fetchedAt": "2026-12-28T10:47:20.309Z"
     },
     "jp": {
       "currency": "JPY",
@@ -4180,7 +4180,7 @@
           "amount": 32000
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:19.051Z"
+      "fetchedAt": "2026-12-28T10:47:21.895Z"
     },
     "ke": {
       "currency": "USD",
@@ -4236,7 +4236,7 @@
           "amount": 229.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:20.476Z"
+      "fetchedAt": "2026-12-28T10:47:23.449Z"
     },
     "kg": {
       "currency": "USD",
@@ -4292,7 +4292,7 @@
           "amount": 104.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:22.021Z"
+      "fetchedAt": "2026-12-28T10:47:24.864Z"
     },
     "kh": {
       "currency": "USD",
@@ -4313,6 +4313,11 @@
           "amount": 21.99
         },
         {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 21.99",
+          "amount": 21.99
+        },
+        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
@@ -4323,9 +4328,9 @@
           "amount": 93
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 21.99",
-          "amount": 21.99
+          "name": "Microsoft 365 Family",
+          "price": "USD 11.99",
+          "amount": 11.99
         },
         {
           "name": "Microsoft 365 Premium Annual",
@@ -4341,14 +4346,9 @@
           "name": "Microsoft 365 Personal",
           "price": "USD 93.00",
           "amount": 93
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "USD 11.99",
-          "amount": 11.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:23.433Z"
+      "fetchedAt": "2026-12-28T10:47:26.390Z"
     },
     "kn": {
       "currency": "USD",
@@ -4404,7 +4404,7 @@
           "amount": 84.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:24.987Z"
+      "fetchedAt": "2026-12-28T10:47:27.838Z"
     },
     "kr": {
       "currency": "KRW",
@@ -4435,14 +4435,19 @@
           "amount": 29000
         },
         {
+          "name": " Microsoft 365 Personal",
+          "price": "￦125,000",
+          "amount": 125000
+        },
+        {
           "name": "Microsoft 365 Family",
           "price": "￦15,500",
           "amount": 15500
         },
         {
-          "name": " Microsoft 365 Personal",
-          "price": "￦125,000",
-          "amount": 125000
+          "name": "Microsoft 365 Premium Annual",
+          "price": "￦290,000",
+          "amount": 290000
         },
         {
           "name": "Microsoft 365 Personal",
@@ -4450,17 +4455,12 @@
           "amount": 12500
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "￦9,500",
-          "amount": 9500
-        },
-        {
           "name": "Microsoft 365 Family",
           "price": "￦155,000",
           "amount": 155000
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:26.499Z"
+      "fetchedAt": "2026-12-28T10:47:29.444Z"
     },
     "kw": {
       "currency": "USD",
@@ -4496,6 +4496,11 @@
           "amount": 9.99
         },
         {
+          "name": " Microsoft 365 Personal",
+          "price": "$89.99",
+          "amount": 89.99
+        },
+        {
           "name": "Microsoft 365 Personal",
           "price": "$6.99",
           "amount": 6.99
@@ -4506,17 +4511,12 @@
           "amount": 9.99
         },
         {
-          "name": " Microsoft 365 Personal",
-          "price": "$89.99",
-          "amount": 89.99
-        },
-        {
           "name": "Microsoft 365 Premium Annual",
           "price": "$199.99",
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:27.990Z"
+      "fetchedAt": "2026-12-28T10:47:30.923Z"
     },
     "ky": {
       "currency": "USD",
@@ -4542,14 +4542,14 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "USD 8.49",
-          "amount": 8.49
-        },
-        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "USD 8.49",
+          "amount": 8.49
         },
         {
           "name": "Microsoft 365 Personal",
@@ -4572,7 +4572,7 @@
           "amount": 8.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:29.499Z"
+      "fetchedAt": "2026-12-28T10:47:32.316Z"
     },
     "kz": {
       "currency": "KZT",
@@ -4603,6 +4603,16 @@
           "amount": 999
         },
         {
+          "name": "Microsoft 365 Family",
+          "price": "5,090.00₸",
+          "amount": 5090
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "50,990.00₸",
+          "amount": 50990
+        },
+        {
           "name": " Microsoft 365 Personal",
           "price": "40,990.00₸",
           "amount": 40990
@@ -4616,19 +4626,9 @@
           "name": "Microsoft 365 Family",
           "price": "5,090.00₸",
           "amount": 5090
-        },
-        {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "100,990.00₸",
-          "amount": 100990
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "5,090.00₸",
-          "amount": 5090
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:30.985Z"
+      "fetchedAt": "2026-12-28T10:47:33.980Z"
     },
     "la": {
       "currency": "USD",
@@ -4684,7 +4684,7 @@
           "amount": 84.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:32.443Z"
+      "fetchedAt": "2026-12-28T10:47:35.325Z"
     },
     "lb": {
       "currency": "USD",
@@ -4710,7 +4710,7 @@
           "amount": 6.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:34.115Z"
+      "fetchedAt": "2026-12-28T10:47:36.959Z"
     },
     "lc": {
       "currency": "USD",
@@ -4731,14 +4731,14 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "USD 1.99",
-          "amount": 1.99
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 19.99",
           "amount": 19.99
+        },
+        {
+          "name": "Microsoft 365 Basic",
+          "price": "USD 1.99",
+          "amount": 1.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -4766,7 +4766,7 @@
           "amount": 8.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:35.562Z"
+      "fetchedAt": "2026-12-28T10:47:38.350Z"
     },
     "lk": {
       "currency": "USD",
@@ -4787,14 +4787,14 @@
           "amount": 22.99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 22.99",
-          "amount": 22.99
-        },
-        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 22.99",
+          "amount": 22.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -4822,7 +4822,7 @@
           "amount": 119.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:36.982Z"
+      "fetchedAt": "2026-12-28T10:47:39.844Z"
     },
     "lr": {
       "currency": "USD",
@@ -4878,7 +4878,7 @@
           "amount": 8.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:38.471Z"
+      "fetchedAt": "2026-12-28T10:47:41.332Z"
     },
     "lt": {
       "currency": "EUR",
@@ -4904,14 +4904,9 @@
           "amount": 1.99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "13,00 €",
-          "amount": 13
-        },
-        {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "22,00 €",
-          "amount": 22
+          "name": " Microsoft 365 Personal",
+          "price": "99,00 €",
+          "amount": 99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -4919,9 +4914,14 @@
           "amount": 10
         },
         {
-          "name": " Microsoft 365 Personal",
-          "price": "99,00 €",
-          "amount": 99
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "22,00 €",
+          "amount": 22
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "13,00 €",
+          "amount": 13
         },
         {
           "name": "Microsoft 365 Personal",
@@ -4934,7 +4934,7 @@
           "amount": 13
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:39.980Z"
+      "fetchedAt": "2026-12-28T10:47:42.847Z"
     },
     "lu": {
       "currency": "EUR",
@@ -4965,14 +4965,14 @@
           "amount": 1.99
         },
         {
-          "name": " Microsoft 365 Personal",
-          "price": "99,00 €",
-          "amount": 99
-        },
-        {
           "name": "Microsoft 365 Family",
           "price": "13,00 €",
           "amount": 13
+        },
+        {
+          "name": " Microsoft 365 Personal",
+          "price": "99,00 €",
+          "amount": 99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -4990,7 +4990,7 @@
           "amount": 13
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:41.482Z"
+      "fetchedAt": "2026-12-28T10:47:44.386Z"
     },
     "lv": {
       "currency": "EUR",
@@ -5016,14 +5016,14 @@
           "amount": 22
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "1,99 €",
-          "amount": 1.99
-        },
-        {
           "name": "Microsoft 365 Family",
           "price": "13,00 €",
           "amount": 13
+        },
+        {
+          "name": "Microsoft 365 Basic",
+          "price": "1,99 €",
+          "amount": 1.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -5046,7 +5046,7 @@
           "amount": 129
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:43.300Z"
+      "fetchedAt": "2026-12-28T10:47:45.865Z"
     },
     "ly": {
       "currency": "USD",
@@ -5057,14 +5057,14 @@
           "amount": 8.49
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "$19.99",
-          "amount": 19.99
-        },
-        {
           "name": "Microsoft 365 Family",
           "price": "$10.49",
           "amount": 10.49
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "$19.99",
+          "amount": 19.99
         },
         {
           "name": "Microsoft 365 Premium Monthly",
@@ -5102,7 +5102,7 @@
           "amount": 84.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:44.451Z"
+      "fetchedAt": "2026-12-28T10:47:47.449Z"
     },
     "ma": {
       "currency": "USD",
@@ -5133,14 +5133,14 @@
           "amount": 1.99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "$109.99",
-          "amount": 109.99
-        },
-        {
           "name": "Microsoft 365 Personal",
           "price": "$8.49",
           "amount": 8.49
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "$109.99",
+          "amount": 109.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -5158,7 +5158,7 @@
           "amount": 109.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:46.050Z"
+      "fetchedAt": "2026-12-28T10:47:48.839Z"
     },
     "md": {
       "currency": "USD",
@@ -5214,7 +5214,7 @@
           "amount": 12.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:47.502Z"
+      "fetchedAt": "2026-12-28T10:47:50.370Z"
     },
     "me": {
       "currency": "EUR",
@@ -5235,14 +5235,19 @@
           "amount": 17.99
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "1,99 €",
-          "amount": 1.99
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "17,99 €",
           "amount": 17.99
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "9,99 €",
+          "amount": 9.99
+        },
+        {
+          "name": "Microsoft 365 Basic",
+          "price": "1,99 €",
+          "amount": 1.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -5256,11 +5261,6 @@
         },
         {
           "name": "Microsoft 365 Family",
-          "price": "9,99 €",
-          "amount": 9.99
-        },
-        {
-          "name": "Microsoft 365 Family",
           "price": "99,99 €",
           "amount": 99.99
         },
@@ -5270,7 +5270,7 @@
           "amount": 6.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:48.974Z"
+      "fetchedAt": "2026-12-28T10:47:51.766Z"
     },
     "mg": {
       "currency": "USD",
@@ -5286,6 +5286,11 @@
           "amount": 12.99
         },
         {
+          "name": " Microsoft 365 Personal",
+          "price": "USD 109.99",
+          "amount": 109.99
+        },
+        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 19.99",
           "amount": 19.99
@@ -5294,11 +5299,6 @@
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
-        },
-        {
-          "name": " Microsoft 365 Personal",
-          "price": "USD 109.99",
-          "amount": 109.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -5326,7 +5326,7 @@
           "amount": 10.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:50.560Z"
+      "fetchedAt": "2026-12-28T10:47:53.418Z"
     },
     "mk": {
       "currency": "USD",
@@ -5347,14 +5347,14 @@
           "amount": 22.99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 22.99",
-          "amount": 22.99
-        },
-        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 22.99",
+          "amount": 22.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -5382,7 +5382,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:52.044Z"
+      "fetchedAt": "2026-12-28T10:47:54.920Z"
     },
     "ml": {
       "currency": "USD",
@@ -5438,7 +5438,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:53.608Z"
+      "fetchedAt": "2026-12-28T10:47:56.416Z"
     },
     "mm": {
       "currency": "USD",
@@ -5494,7 +5494,7 @@
           "amount": 84.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:54.967Z"
+      "fetchedAt": "2026-12-28T10:47:57.817Z"
     },
     "mn": {
       "currency": "USD",
@@ -5550,7 +5550,7 @@
           "amount": 8.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:56.674Z"
+      "fetchedAt": "2026-12-28T10:47:59.411Z"
     },
     "mo": {
       "currency": "USD",
@@ -5576,7 +5576,7 @@
           "amount": 6.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:57.976Z"
+      "fetchedAt": "2026-12-28T10:48:00.852Z"
     },
     "mr": {
       "currency": "USD",
@@ -5632,7 +5632,7 @@
           "amount": 134.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:56:59.561Z"
+      "fetchedAt": "2026-12-28T10:48:02.330Z"
     },
     "ms": {
       "currency": "USD",
@@ -5688,7 +5688,7 @@
           "amount": 104.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:00.994Z"
+      "fetchedAt": "2026-12-28T10:48:03.936Z"
     },
     "mt": {
       "currency": "EUR",
@@ -5744,7 +5744,7 @@
           "amount": 10
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:02.500Z"
+      "fetchedAt": "2026-12-28T10:48:05.290Z"
     },
     "mu": {
       "currency": "USD",
@@ -5760,6 +5760,11 @@
           "amount": 12.99
         },
         {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 19.99",
+          "amount": 19.99
+        },
+        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
@@ -5773,11 +5778,6 @@
           "name": "Microsoft 365 Family",
           "price": "USD 12.99",
           "amount": 12.99
-        },
-        {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 19.99",
-          "amount": 19.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -5800,7 +5800,7 @@
           "amount": 129.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:03.959Z"
+      "fetchedAt": "2026-12-28T10:48:06.889Z"
     },
     "mv": {
       "currency": "USD",
@@ -5821,14 +5821,14 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "USD 1.99",
-          "amount": 1.99
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 19.99",
           "amount": 19.99
+        },
+        {
+          "name": "Microsoft 365 Basic",
+          "price": "USD 1.99",
+          "amount": 1.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -5856,7 +5856,7 @@
           "amount": 8.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:05.505Z"
+      "fetchedAt": "2026-12-28T10:48:08.310Z"
     },
     "mw": {
       "currency": "USD",
@@ -5872,9 +5872,9 @@
           "amount": 10.49
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 19.99",
-          "amount": 19.99
+          "name": "Microsoft 365 Basic",
+          "price": "USD 1.99",
+          "amount": 1.99
         },
         {
           "name": "Microsoft 365 Family",
@@ -5882,9 +5882,9 @@
           "amount": 10.49
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "USD 1.99",
-          "amount": 1.99
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 19.99",
+          "amount": 19.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -5912,7 +5912,7 @@
           "amount": 10.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:06.750Z"
+      "fetchedAt": "2026-12-28T10:48:09.902Z"
     },
     "mx": {
       "currency": "MXN",
@@ -5958,17 +5958,17 @@
           "amount": 184
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "$375.00",
-          "amount": 375
+          "name": " Microsoft 365 Personal",
+          "price": "$1,849.00",
+          "amount": 1849
         },
         {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "$3,749.00",
-          "amount": 3749
+          "name": "Microsoft 365 Family",
+          "price": "$2,299.00",
+          "amount": 2299
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:08.752Z"
+      "fetchedAt": "2026-12-28T10:48:11.503Z"
     },
     "my": {
       "currency": "MYR",
@@ -6004,6 +6004,11 @@
           "amount": 53.9
         },
         {
+          "name": "Microsoft 365 Personal",
+          "price": "RM43.99",
+          "amount": 43.99
+        },
+        {
           "name": " Microsoft 365 Personal",
           "price": "RM439.90",
           "amount": 439.9
@@ -6017,14 +6022,9 @@
           "name": "Microsoft 365 Family",
           "price": "RM478.00",
           "amount": 478
-        },
-        {
-          "name": "Microsoft 365 Personal",
-          "price": "RM43.99",
-          "amount": 43.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:09.913Z"
+      "fetchedAt": "2026-12-28T10:48:12.957Z"
     },
     "mz": {
       "currency": "USD",
@@ -6040,14 +6040,24 @@
           "amount": 10.49
         },
         {
+          "name": "Microsoft 365 Basic",
+          "price": "USD 1.99",
+          "amount": 1.99
+        },
+        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 19.99",
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "USD 1.99",
-          "amount": 1.99
+          "name": "Microsoft 365 Personal",
+          "price": "USD 8.49",
+          "amount": 8.49
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "USD 10.49",
+          "amount": 10.49
         },
         {
           "name": "Microsoft 365 Premium Monthly",
@@ -6060,16 +6070,6 @@
           "amount": 84.99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "USD 10.49",
-          "amount": 10.49
-        },
-        {
-          "name": "Microsoft 365 Personal",
-          "price": "USD 8.49",
-          "amount": 8.49
-        },
-        {
           "name": "Microsoft 365 Personal",
           "price": "USD 8.49",
           "amount": 8.49
@@ -6080,7 +6080,7 @@
           "amount": 84.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:11.506Z"
+      "fetchedAt": "2026-12-28T10:48:44.518Z"
     },
     "na": {
       "currency": "USD",
@@ -6136,7 +6136,7 @@
           "amount": 10.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:12.972Z"
+      "fetchedAt": "2026-12-28T10:48:45.945Z"
     },
     "ne": {
       "currency": "USD",
@@ -6192,7 +6192,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:14.555Z"
+      "fetchedAt": "2026-12-28T10:48:47.572Z"
     },
     "ng": {
       "currency": "NGN",
@@ -6228,27 +6228,27 @@
           "amount": 8900
         },
         {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "₦ 17,000.00",
+          "amount": 17000
+        },
+        {
           "name": " Microsoft 365 Personal",
           "price": "₦ 71,900.00",
           "amount": 71900
         },
         {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "₦ 169,900.00",
-          "amount": 169900
+          "name": "Microsoft 365 Family",
+          "price": "₦ 89,000.00",
+          "amount": 89000
         },
         {
           "name": "Microsoft 365 Personal",
           "price": "₦ 7,200.00",
           "amount": 7200
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "₦ 89,000.00",
-          "amount": 89000
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:15.980Z"
+      "fetchedAt": "2026-12-28T10:49:00.990Z"
     },
     "ni": {
       "currency": "USD",
@@ -6274,14 +6274,14 @@
           "amount": 1.99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 19.99",
-          "amount": 19.99
-        },
-        {
           "name": "Microsoft 365 Family",
           "price": "USD 10.49",
           "amount": 10.49
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 19.99",
+          "amount": 19.99
         },
         {
           "name": "Microsoft 365 Family",
@@ -6304,7 +6304,7 @@
           "amount": 10.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:17.638Z"
+      "fetchedAt": "2026-12-28T10:49:02.517Z"
     },
     "nl": {
       "currency": "EUR",
@@ -6340,11 +6340,6 @@
           "amount": 219
         },
         {
-          "name": " Microsoft 365 Personal",
-          "price": "€ 99,00",
-          "amount": 99
-        },
-        {
           "name": "Microsoft 365 Family",
           "price": "€ 13,00",
           "amount": 13
@@ -6355,12 +6350,17 @@
           "amount": 10
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "€ 22,00",
-          "amount": 22
+          "name": " Microsoft 365 Personal",
+          "price": "€ 99,00",
+          "amount": 99
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "€ 129,00",
+          "amount": 129
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:18.939Z"
+      "fetchedAt": "2026-12-28T10:49:04.066Z"
     },
     "no": {
       "currency": "NOK",
@@ -6396,9 +6396,9 @@
           "amount": 120
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "120,00 kr",
-          "amount": 120
+          "name": "Microsoft 365 Premium Annual",
+          "price": "2.599,00 kr",
+          "amount": 2599
         },
         {
           "name": " Microsoft 365 Personal",
@@ -6411,12 +6411,12 @@
           "amount": 155
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "259,00 kr",
-          "amount": 259
+          "name": "Microsoft 365 Personal",
+          "price": "120,00 kr",
+          "amount": 120
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:20.430Z"
+      "fetchedAt": "2026-12-28T10:49:05.386Z"
     },
     "np": {
       "currency": "USD",
@@ -6472,25 +6472,25 @@
           "amount": 7.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:22.008Z"
+      "fetchedAt": "2026-12-28T10:49:07.051Z"
     },
     "nr": {
       "currency": "USD",
       "items": [
         {
-          "name": "Microsoft 365 Family",
-          "price": "USD 12.99",
-          "amount": 12.99
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "USD 12.99",
-          "amount": 12.99
-        },
-        {
           "name": "Microsoft 365 Personal",
           "price": "USD 9.99",
           "amount": 9.99
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "USD 12.99",
+          "amount": 12.99
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "USD 12.99",
+          "amount": 12.99
         },
         {
           "name": "Microsoft 365 Premium Monthly",
@@ -6528,7 +6528,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:23.523Z"
+      "fetchedAt": "2026-12-28T10:49:08.495Z"
     },
     "nz": {
       "currency": "NZD",
@@ -6559,14 +6559,19 @@
           "amount": 2.99
         },
         {
+          "name": "Microsoft 365 Personal",
+          "price": "$17.00",
+          "amount": 17
+        },
+        {
           "name": "Microsoft 365 Family",
           "price": "$23.00",
           "amount": 23
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "$37.00",
-          "amount": 37
+          "name": "Microsoft 365 Premium Annual",
+          "price": "$369.00",
+          "amount": 369
         },
         {
           "name": " Microsoft 365 Personal",
@@ -6577,14 +6582,9 @@
           "name": "Microsoft 365 Personal",
           "price": "$12.99",
           "amount": 12.99
-        },
-        {
-          "name": "Microsoft 365 Personal",
-          "price": "$17.00",
-          "amount": 17
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:24.931Z"
+      "fetchedAt": "2026-12-28T10:49:09.948Z"
     },
     "om": {
       "currency": "USD",
@@ -6620,14 +6620,14 @@
           "amount": 13.99
         },
         {
-          "name": " Microsoft 365 Personal",
-          "price": "$109.99",
-          "amount": 109.99
-        },
-        {
           "name": "Microsoft 365 Personal",
           "price": "$10.99",
           "amount": 10.99
+        },
+        {
+          "name": " Microsoft 365 Personal",
+          "price": "$109.99",
+          "amount": 109.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -6640,7 +6640,7 @@
           "amount": 139.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:26.446Z"
+      "fetchedAt": "2026-12-28T10:49:11.497Z"
     },
     "pa": {
       "currency": "USD",
@@ -6666,14 +6666,14 @@
           "amount": 1.99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 19.99",
-          "amount": 19.99
-        },
-        {
           "name": "Microsoft 365 Family",
           "price": "USD 10.49",
           "amount": 10.49
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 19.99",
+          "amount": 19.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -6696,7 +6696,7 @@
           "amount": 10.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:28.052Z"
+      "fetchedAt": "2026-12-28T10:49:12.987Z"
     },
     "pe": {
       "currency": "PEN",
@@ -6732,16 +6732,6 @@
           "amount": 37.99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "S/ 379.00",
-          "amount": 379
-        },
-        {
-          "name": "Microsoft 365 Personal",
-          "price": "S/ 30.99",
-          "amount": 30.99
-        },
-        {
           "name": " Microsoft 365 Personal",
           "price": "S/ 309.00",
           "amount": 309
@@ -6750,9 +6740,19 @@
           "name": "Microsoft 365 Personal",
           "price": "S/ 30.99",
           "amount": 30.99
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "S/ 379.00",
+          "amount": 379
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "S/ 30.99",
+          "amount": 30.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:29.540Z"
+      "fetchedAt": "2026-12-28T10:49:14.860Z"
     },
     "pg": {
       "currency": "USD",
@@ -6808,7 +6808,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:30.977Z"
+      "fetchedAt": "2026-12-28T10:49:16.365Z"
     },
     "ph": {
       "currency": "PHP",
@@ -6839,14 +6839,14 @@
           "amount": 99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "₱ 609.00",
-          "amount": 609
-        },
-        {
           "name": "Microsoft 365 Personal",
           "price": "₱ 489.00",
           "amount": 489
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "₱ 609.00",
+          "amount": 609
         },
         {
           "name": " Microsoft 365 Personal",
@@ -6854,17 +6854,17 @@
           "amount": 4890
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "₱ 489.00",
-          "amount": 489
-        },
-        {
           "name": "Microsoft 365 Premium Annual",
           "price": "₱ 10,990.00",
           "amount": 10990
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "₱ 609.00",
+          "amount": 609
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:32.498Z"
+      "fetchedAt": "2026-12-28T10:49:17.811Z"
     },
     "pk": {
       "currency": "PKR",
@@ -6885,11 +6885,6 @@
           "amount": 5599
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "Rs 549.00",
-          "amount": 549
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "Rs 5,599.00",
           "amount": 5599
@@ -6900,9 +6895,9 @@
           "amount": 2899
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "Rs 2,299.00",
-          "amount": 2299
+          "name": "Microsoft 365 Basic",
+          "price": "Rs 549.00",
+          "amount": 549
         },
         {
           "name": " Microsoft 365 Personal",
@@ -6918,9 +6913,14 @@
           "name": "Microsoft 365 Premium Annual",
           "price": "Rs 55,999.00",
           "amount": 55999
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "Rs 2,299.00",
+          "amount": 2299
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:34.018Z"
+      "fetchedAt": "2026-12-28T10:49:18.988Z"
     },
     "pl": {
       "currency": "PLN",
@@ -6936,14 +6936,29 @@
           "amount": 55.99
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "34,99 zł",
-          "amount": 34.99
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "97,99 zł",
+          "amount": 97.99
         },
         {
           "name": "Microsoft 365 Basic",
           "price": "4,99 zł",
           "amount": 4.99
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "97,99 zł",
+          "amount": 97.99
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "55,99 zł",
+          "amount": 55.99
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "42,99 zł",
+          "amount": 42.99
         },
         {
           "name": "Microsoft 365 Family",
@@ -6956,27 +6971,12 @@
           "amount": 429.99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "97,99 zł",
-          "amount": 97.99
-        },
-        {
           "name": "Microsoft 365 Premium Annual",
           "price": "979,99 zł",
           "amount": 979.99
-        },
-        {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "979,99 zł",
-          "amount": 979.99
-        },
-        {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "97,99 zł",
-          "amount": 97.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:35.509Z"
+      "fetchedAt": "2026-12-28T10:49:20.431Z"
     },
     "pt": {
       "currency": "EUR",
@@ -7012,19 +7012,19 @@
           "amount": 13
         },
         {
+          "name": "Microsoft 365 Personal",
+          "price": "10,00 €",
+          "amount": 10
+        },
+        {
           "name": " Microsoft 365 Personal",
           "price": "99,00 €",
           "amount": 99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "129,00 €",
-          "amount": 129
-        },
-        {
-          "name": "Microsoft 365 Personal",
-          "price": "10,00 €",
-          "amount": 10
+          "name": "Microsoft 365 Premium Annual",
+          "price": "219,00 €",
+          "amount": 219
         },
         {
           "name": "Microsoft 365 Family",
@@ -7032,7 +7032,7 @@
           "amount": 13
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:36.953Z"
+      "fetchedAt": "2026-12-28T10:49:21.961Z"
     },
     "pw": {
       "currency": "USD",
@@ -7088,7 +7088,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:38.545Z"
+      "fetchedAt": "2026-12-28T10:49:23.481Z"
     },
     "py": {
       "currency": "USD",
@@ -7109,11 +7109,6 @@
           "amount": 21.99
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "USD 1.99",
-          "amount": 1.99
-        },
-        {
           "name": "Microsoft 365 Family",
           "price": "USD 10.99",
           "amount": 10.99
@@ -7122,6 +7117,11 @@
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 21.99",
           "amount": 21.99
+        },
+        {
+          "name": "Microsoft 365 Basic",
+          "price": "USD 1.99",
+          "amount": 1.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -7144,7 +7144,7 @@
           "amount": 10.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:40.024Z"
+      "fetchedAt": "2026-12-28T10:49:25.389Z"
     },
     "qa": {
       "currency": "QAR",
@@ -7175,9 +7175,9 @@
           "amount": 7.99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "QAR 46.99",
-          "amount": 46.99
+          "name": "Microsoft 365 Premium Annual",
+          "price": "QAR 749.99",
+          "amount": 749.99
         },
         {
           "name": " Microsoft 365 Personal",
@@ -7185,9 +7185,9 @@
           "amount": 359.99
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "QAR 35.99",
-          "amount": 35.99
+          "name": "Microsoft 365 Family",
+          "price": "QAR 46.99",
+          "amount": 46.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -7196,11 +7196,11 @@
         },
         {
           "name": "Microsoft 365 Personal",
-          "price": "QAR 359.99",
-          "amount": 359.99
+          "price": "QAR 35.99",
+          "amount": 35.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:41.419Z"
+      "fetchedAt": "2026-12-28T10:49:26.631Z"
     },
     "ro": {
       "currency": "RON",
@@ -7256,7 +7256,7 @@
           "amount": 484.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:42.932Z"
+      "fetchedAt": "2026-12-28T10:49:27.888Z"
     },
     "rs": {
       "currency": "EUR",
@@ -7282,14 +7282,14 @@
           "amount": 1.99
         },
         {
-          "name": " Microsoft 365 Personal",
-          "price": "99,00 €",
-          "amount": 99
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "21,99 €",
           "amount": 21.99
+        },
+        {
+          "name": " Microsoft 365 Personal",
+          "price": "99,00 €",
+          "amount": 99
         },
         {
           "name": "Microsoft 365 Family",
@@ -7312,7 +7312,7 @@
           "amount": 12.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:44.440Z"
+      "fetchedAt": "2026-12-28T10:49:29.442Z"
     },
     "ru": {
       "available": false,
@@ -7372,7 +7372,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:57:46.123Z"
+      "fetchedAt": "2026-12-28T10:49:31.001Z"
     },
     "sa": {
       "currency": "SAR",
@@ -7393,14 +7393,14 @@
           "amount": 85.99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "SAR 85.99",
-          "amount": 85.99
-        },
-        {
           "name": "Microsoft 365 Basic",
           "price": "SAR 9.99",
           "amount": 9.99
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "SAR 85.99",
+          "amount": 85.99
         },
         {
           "name": "Microsoft 365 Family",
@@ -7408,27 +7408,27 @@
           "amount": 55.99
         },
         {
-          "name": " Microsoft 365 Personal",
-          "price": "SAR 429.99",
-          "amount": 429.99
-        },
-        {
           "name": "Microsoft 365 Personal",
           "price": "SAR 42.99",
           "amount": 42.99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "SAR 559.99",
-          "amount": 559.99
-        },
-        {
           "name": "Microsoft 365 Premium Annual",
           "price": "SAR 859.99",
           "amount": 859.99
+        },
+        {
+          "name": " Microsoft 365 Personal",
+          "price": "SAR 429.99",
+          "amount": 429.99
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "SAR 55.99",
+          "amount": 55.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:58:17.625Z"
+      "fetchedAt": "2026-12-28T10:49:32.619Z"
     },
     "sb": {
       "currency": "USD",
@@ -7484,7 +7484,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:58:49.342Z"
+      "fetchedAt": "2026-12-28T10:49:34.375Z"
     },
     "sc": {
       "currency": "USD",
@@ -7540,7 +7540,7 @@
           "amount": 84.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:59:21.531Z"
+      "fetchedAt": "2026-12-28T10:49:35.506Z"
     },
     "se": {
       "currency": "SEK",
@@ -7571,6 +7571,11 @@
           "amount": 249
         },
         {
+          "name": " Microsoft 365 Personal",
+          "price": "1 199,00 kr",
+          "amount": 1199
+        },
+        {
           "name": "Microsoft 365 Family",
           "price": "155,00 kr",
           "amount": 155
@@ -7579,11 +7584,6 @@
           "name": "Microsoft 365 Personal",
           "price": "115,00 kr",
           "amount": 115
-        },
-        {
-          "name": " Microsoft 365 Personal",
-          "price": "1 199,00 kr",
-          "amount": 1199
         },
         {
           "name": "Microsoft 365 Premium Monthly",
@@ -7596,7 +7596,7 @@
           "amount": 2499
         }
       ],
-      "fetchedAt": "2026-12-21T09:59:53.426Z"
+      "fetchedAt": "2026-12-28T10:49:37.051Z"
     },
     "sg": {
       "currency": "SGD",
@@ -7633,26 +7633,26 @@
         },
         {
           "name": "Microsoft 365 Family",
-          "price": "S$ 189.00",
-          "amount": 189
-        },
-        {
-          "name": "Microsoft 365 Personal",
-          "price": "S$ 15.48",
-          "amount": 15.48
+          "price": "S$ 18.98",
+          "amount": 18.98
         },
         {
           "name": "Microsoft 365 Family",
-          "price": "S$ 18.98",
-          "amount": 18.98
+          "price": "S$ 189.00",
+          "amount": 189
         },
         {
           "name": "Microsoft 365 Premium Annual",
           "price": "S$ 289.98",
           "amount": 289.98
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "S$ 15.48",
+          "amount": 15.48
         }
       ],
-      "fetchedAt": "2026-12-21T09:59:55.011Z"
+      "fetchedAt": "2026-12-28T10:49:38.455Z"
     },
     "si": {
       "currency": "EUR",
@@ -7668,9 +7668,9 @@
           "amount": 13
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "7,49 €",
-          "amount": 7.49
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "22,00 €",
+          "amount": 22
         },
         {
           "name": "Microsoft 365 Basic",
@@ -7679,8 +7679,18 @@
         },
         {
           "name": "Microsoft 365 Family",
-          "price": "129,00 €",
-          "amount": 129
+          "price": "13,00 €",
+          "amount": 13
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "22,00 €",
+          "amount": 22
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "13,00 €",
+          "amount": 13
         },
         {
           "name": " Microsoft 365 Personal",
@@ -7688,27 +7698,17 @@
           "amount": 99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "22,00 €",
-          "amount": 22
+          "name": "Microsoft 365 Personal",
+          "price": "10,00 €",
+          "amount": 10
         },
         {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "219,00 €",
-          "amount": 219
-        },
-        {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "219,00 €",
-          "amount": 219
-        },
-        {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "22,00 €",
-          "amount": 22
+          "name": "Microsoft 365 Personal",
+          "price": "99,00 €",
+          "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-21T09:59:56.350Z"
+      "fetchedAt": "2026-12-28T10:49:39.911Z"
     },
     "sk": {
       "currency": "EUR",
@@ -7749,6 +7749,11 @@
           "amount": 13
         },
         {
+          "name": " Microsoft 365 Personal",
+          "price": "99,00 €",
+          "amount": 99
+        },
+        {
           "name": "Microsoft 365 Personal",
           "price": "10,00 €",
           "amount": 10
@@ -7757,14 +7762,9 @@
           "name": "Microsoft 365 Personal",
           "price": "99,00 €",
           "amount": 99
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "13,00 €",
-          "amount": 13
         }
       ],
-      "fetchedAt": "2026-12-21T09:59:57.952Z"
+      "fetchedAt": "2026-12-28T10:49:41.518Z"
     },
     "sl": {
       "currency": "USD",
@@ -7820,7 +7820,7 @@
           "amount": 8.49
         }
       ],
-      "fetchedAt": "2026-12-21T09:59:59.498Z"
+      "fetchedAt": "2026-12-28T10:49:43.123Z"
     },
     "sn": {
       "currency": "USD",
@@ -7846,19 +7846,24 @@
           "amount": 19.99
         },
         {
+          "name": "Microsoft 365 Personal",
+          "price": "USD 11.49",
+          "amount": 11.49
+        },
+        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "USD 14.49",
-          "amount": 14.49
-        },
-        {
           "name": "Microsoft 365 Personal",
           "price": "USD 11.49",
           "amount": 11.49
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "USD 14.49",
+          "amount": 14.49
         },
         {
           "name": "Microsoft 365 Premium Annual",
@@ -7869,14 +7874,9 @@
           "name": " Microsoft 365 Personal",
           "price": "USD 114.99",
           "amount": 114.99
-        },
-        {
-          "name": "Microsoft 365 Personal",
-          "price": "USD 11.49",
-          "amount": 11.49
         }
       ],
-      "fetchedAt": "2026-12-21T10:00:00.920Z"
+      "fetchedAt": "2026-12-28T10:49:44.500Z"
     },
     "sr": {
       "currency": "USD",
@@ -7932,7 +7932,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:00:02.493Z"
+      "fetchedAt": "2026-12-28T10:49:46.138Z"
     },
     "st": {
       "currency": "USD",
@@ -7988,7 +7988,7 @@
           "amount": 104.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:00:03.946Z"
+      "fetchedAt": "2026-12-28T10:49:47.613Z"
     },
     "sv": {
       "currency": "USD",
@@ -8014,24 +8014,19 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "USD 10.49",
-          "amount": 10.49
-        },
-        {
-          "name": "Microsoft 365 Personal",
-          "price": "USD 8.49",
-          "amount": 8.49
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 19.99",
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "USD 104.99",
-          "amount": 104.99
+          "name": " Microsoft 365 Personal",
+          "price": "USD 84.99",
+          "amount": 84.99
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "USD 8.49",
+          "amount": 8.49
         },
         {
           "name": "Microsoft 365 Family",
@@ -8042,9 +8037,14 @@
           "name": "Microsoft 365 Personal",
           "price": "USD 8.49",
           "amount": 8.49
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "USD 10.49",
+          "amount": 10.49
         }
       ],
-      "fetchedAt": "2026-12-21T10:00:05.558Z"
+      "fetchedAt": "2026-12-28T10:49:49.033Z"
     },
     "sz": {
       "currency": "USD",
@@ -8100,7 +8100,7 @@
           "amount": 8.49
         }
       ],
-      "fetchedAt": "2026-12-21T10:00:07.010Z"
+      "fetchedAt": "2026-12-28T10:49:50.630Z"
     },
     "tc": {
       "currency": "USD",
@@ -8156,7 +8156,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:00:38.668Z"
+      "fetchedAt": "2026-12-28T10:49:51.962Z"
     },
     "td": {
       "currency": "USD",
@@ -8177,14 +8177,14 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 19.99",
-          "amount": 19.99
-        },
-        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 19.99",
+          "amount": 19.99
         },
         {
           "name": "Microsoft 365 Family",
@@ -8212,7 +8212,7 @@
           "amount": 104.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:00:40.071Z"
+      "fetchedAt": "2026-12-28T10:49:53.669Z"
     },
     "th": {
       "currency": "THB",
@@ -8248,27 +8248,27 @@
           "amount": 299
         },
         {
-          "name": " Microsoft 365 Personal",
-          "price": "฿2,999.00",
-          "amount": 2999
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "฿369.00",
-          "amount": 369
-        },
-        {
           "name": "Microsoft 365 Personal",
           "price": "฿299.00",
           "amount": 299
         },
         {
+          "name": " Microsoft 365 Personal",
+          "price": "฿2,999.00",
+          "amount": 2999
+        },
+        {
           "name": "Microsoft 365 Premium Annual",
           "price": "฿6,990.00",
           "amount": 6990
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "฿369.00",
+          "amount": 369
         }
       ],
-      "fetchedAt": "2026-12-21T10:00:41.571Z"
+      "fetchedAt": "2026-12-28T10:49:54.993Z"
     },
     "tj": {
       "currency": "USD",
@@ -8324,7 +8324,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:00:43.170Z"
+      "fetchedAt": "2026-12-28T10:49:56.438Z"
     },
     "tm": {
       "currency": "USD",
@@ -8380,7 +8380,7 @@
           "amount": 199.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:00:44.588Z"
+      "fetchedAt": "2026-12-28T10:49:58.165Z"
     },
     "tn": {
       "currency": "USD",
@@ -8436,7 +8436,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:00:46.096Z"
+      "fetchedAt": "2026-12-28T10:49:59.470Z"
     },
     "to": {
       "currency": "USD",
@@ -8492,7 +8492,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:00:47.764Z"
+      "fetchedAt": "2026-12-28T10:50:00.963Z"
     },
     "tr": {
       "currency": "TRY",
@@ -8533,22 +8533,22 @@
           "amount": 3299.99
         },
         {
-          "name": "Microsoft 365 Family",
-          "price": "₺4.099,99",
-          "amount": 4099.99
+          "name": "Microsoft 365 Personal",
+          "price": "₺329,99",
+          "amount": 329.99
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "₺329,99",
+          "amount": 329.99
         },
         {
           "name": "Microsoft 365 Premium Annual",
           "price": "₺7.199,99",
           "amount": 7199.99
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "₺409,99",
-          "amount": 409.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:00:49.061Z"
+      "fetchedAt": "2026-12-28T10:50:02.520Z"
     },
     "tt": {
       "currency": "USD",
@@ -8574,14 +8574,14 @@
           "amount": 1.99
         },
         {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "USD 199.99",
-          "amount": 199.99
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 19.99",
           "amount": 19.99
+        },
+        {
+          "name": "Microsoft 365 Premium Annual",
+          "price": "USD 199.99",
+          "amount": 199.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -8604,7 +8604,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:00:50.649Z"
+      "fetchedAt": "2026-12-28T10:50:04.262Z"
     },
     "tw": {
       "currency": "TWD",
@@ -8650,17 +8650,17 @@
           "amount": 310
         },
         {
+          "name": "Microsoft 365 Family",
+          "price": "$4,190.00",
+          "amount": 4190
+        },
+        {
           "name": "Microsoft 365 Personal",
           "price": "$310.00",
           "amount": 310
-        },
-        {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "$6,690.00",
-          "amount": 6690
         }
       ],
-      "fetchedAt": "2026-12-21T10:01:01.119Z"
+      "fetchedAt": "2026-12-28T10:50:05.452Z"
     },
     "tz": {
       "currency": "TZS",
@@ -8681,14 +8681,14 @@
           "amount": 50900
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "4,900.00 TZS",
-          "amount": 4900
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "50,900.00 TZS",
           "amount": 50900
+        },
+        {
+          "name": "Microsoft 365 Basic",
+          "price": "4,900.00 TZS",
+          "amount": 4900
         },
         {
           "name": " Microsoft 365 Personal",
@@ -8716,7 +8716,7 @@
           "amount": 39000
         }
       ],
-      "fetchedAt": "2026-12-21T10:01:02.772Z"
+      "fetchedAt": "2026-12-28T10:50:06.966Z"
     },
     "ua": {
       "currency": "USD",
@@ -8737,29 +8737,14 @@
           "amount": 23.99
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "1,99 USD",
-          "amount": 1.99
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "23,99 USD",
           "amount": 23.99
         },
         {
-          "name": " Microsoft 365 Personal",
-          "price": "69,99 USD",
-          "amount": 69.99
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "9,99 USD",
-          "amount": 9.99
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "9,99 USD",
-          "amount": 9.99
+          "name": "Microsoft 365 Basic",
+          "price": "1,99 USD",
+          "amount": 1.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -8767,12 +8752,27 @@
           "amount": 6.99
         },
         {
-          "name": "Microsoft 365 Premium Annual",
-          "price": "239,99 USD",
-          "amount": 239.99
+          "name": "Microsoft 365 Personal",
+          "price": "6,99 USD",
+          "amount": 6.99
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "9,99 USD",
+          "amount": 9.99
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "9,99 USD",
+          "amount": 9.99
+        },
+        {
+          "name": " Microsoft 365 Personal",
+          "price": "69,99 USD",
+          "amount": 69.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:01:04.062Z"
+      "fetchedAt": "2026-12-28T10:50:08.685Z"
     },
     "ug": {
       "currency": "USD",
@@ -8793,14 +8793,14 @@
           "amount": 23.99
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "USD 1.99",
-          "amount": 1.99
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "USD 23.99",
           "amount": 23.99
+        },
+        {
+          "name": "Microsoft 365 Basic",
+          "price": "USD 1.99",
+          "amount": 1.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -8828,7 +8828,7 @@
           "amount": 144.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:01:05.653Z"
+      "fetchedAt": "2026-12-28T10:50:10.066Z"
     },
     "us": {
       "currency": "USD",
@@ -8884,7 +8884,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-28T10:37:46.223Z"
+      "fetchedAt": "2026-12-28T10:50:11.109Z"
     },
     "uy": {
       "currency": "USD",
@@ -8915,19 +8915,19 @@
           "amount": 19.99
         },
         {
+          "name": "Microsoft 365 Family",
+          "price": "USD 10.49",
+          "amount": 10.49
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "USD 10.49",
+          "amount": 10.49
+        },
+        {
           "name": "Microsoft 365 Personal",
           "price": "USD 8.99",
           "amount": 8.99
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "USD 10.49",
-          "amount": 10.49
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "USD 10.49",
-          "amount": 10.49
         },
         {
           "name": "Microsoft 365 Personal",
@@ -8940,7 +8940,7 @@
           "amount": 104.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:01:08.623Z"
+      "fetchedAt": "2026-12-28T10:50:43.746Z"
     },
     "uz": {
       "currency": "USD",
@@ -8961,14 +8961,14 @@
           "amount": 22.99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 22.99",
-          "amount": 22.99
-        },
-        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 22.99",
+          "amount": 22.99
         },
         {
           "name": " Microsoft 365 Personal",
@@ -8996,7 +8996,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:01:10.270Z"
+      "fetchedAt": "2026-12-28T10:50:45.168Z"
     },
     "vc": {
       "currency": "USD",
@@ -9052,7 +9052,7 @@
           "amount": 84.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:01:11.631Z"
+      "fetchedAt": "2026-12-28T10:50:46.822Z"
     },
     "ve": {
       "available": false,
@@ -9112,7 +9112,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:01:13.064Z"
+      "fetchedAt": "2026-12-28T10:50:48.232Z"
     },
     "vn": {
       "currency": "VND",
@@ -9133,14 +9133,14 @@
           "amount": 510000
         },
         {
-          "name": "Microsoft 365 Basic",
-          "price": "49.000đ",
-          "amount": 49000
-        },
-        {
           "name": "Microsoft 365 Premium Monthly",
           "price": "510.000đ",
           "amount": 510000
+        },
+        {
+          "name": "Microsoft 365 Basic",
+          "price": "49.000đ",
+          "amount": 49000
         },
         {
           "name": " Microsoft 365 Personal",
@@ -9148,27 +9148,27 @@
           "amount": 2099000
         },
         {
-          "name": "Microsoft 365 Personal",
-          "price": "210.000đ",
-          "amount": 210000
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "2.599.000đ",
-          "amount": 2599000
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "2.599.000đ",
-          "amount": 2599000
-        },
-        {
           "name": "Microsoft 365 Family",
           "price": "260.000đ",
           "amount": 260000
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "2.599.000đ",
+          "amount": 2599000
+        },
+        {
+          "name": "Microsoft 365 Family",
+          "price": "2.599.000đ",
+          "amount": 2599000
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "210.000đ",
+          "amount": 210000
         }
       ],
-      "fetchedAt": "2026-12-21T10:01:14.585Z"
+      "fetchedAt": "2026-12-28T10:50:49.644Z"
     },
     "vu": {
       "currency": "USD",
@@ -9224,7 +9224,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:01:16.067Z"
+      "fetchedAt": "2026-12-28T10:50:51.168Z"
     },
     "xk": {
       "available": false,
@@ -9284,7 +9284,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:01:17.689Z"
+      "fetchedAt": "2026-12-28T10:51:00.765Z"
     },
     "za": {
       "currency": "ZAR",
@@ -9320,6 +9320,16 @@
           "amount": 199
         },
         {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "R429.00",
+          "amount": 429
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "price": "R159.00",
+          "amount": 159
+        },
+        {
           "name": "Microsoft 365 Personal",
           "price": "R159.00",
           "amount": 159
@@ -9328,19 +9338,9 @@
           "name": " Microsoft 365 Personal",
           "price": "R1,599.00",
           "amount": 1599
-        },
-        {
-          "name": "Microsoft 365 Personal",
-          "price": "R159.00",
-          "amount": 159
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "R199.00",
-          "amount": 199
         }
       ],
-      "fetchedAt": "2026-12-21T10:01:19.108Z"
+      "fetchedAt": "2026-12-28T10:51:02.610Z"
     },
     "zm": {
       "currency": "USD",
@@ -9366,6 +9366,11 @@
           "amount": 19.99
         },
         {
+          "name": "Microsoft 365 Premium Annual",
+          "price": "USD 199.99",
+          "amount": 199.99
+        },
+        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
@@ -9389,14 +9394,9 @@
           "name": "Microsoft 365 Family",
           "price": "USD 10.49",
           "amount": 10.49
-        },
-        {
-          "name": "Microsoft 365 Family",
-          "price": "USD 104.99",
-          "amount": 104.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:01:20.773Z"
+      "fetchedAt": "2026-12-28T10:51:04.067Z"
     },
     "zw": {
       "currency": "USD",
@@ -9417,14 +9417,14 @@
           "amount": 19.99
         },
         {
-          "name": "Microsoft 365 Premium Monthly",
-          "price": "USD 19.99",
-          "amount": 19.99
-        },
-        {
           "name": "Microsoft 365 Basic",
           "price": "USD 1.99",
           "amount": 1.99
+        },
+        {
+          "name": "Microsoft 365 Premium Monthly",
+          "price": "USD 19.99",
+          "amount": 19.99
         },
         {
           "name": "Microsoft 365 Personal",
@@ -9452,7 +9452,7 @@
           "amount": 104.99
         }
       ],
-      "fetchedAt": "2026-12-21T10:01:22.035Z"
+      "fetchedAt": "2026-12-28T10:51:05.497Z"
     }
   }
 }

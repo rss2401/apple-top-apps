@@ -2,7 +2,7 @@
   "id": "6740909540",
   "name": "Manus - AI Agent & Automation",
   "month": "202612",
-  "fetchedAt": "2026-12-28T10:38:19.233Z",
+  "fetchedAt": "2026-12-28T12:07:21.917Z",
   "storefronts": {
     "ae": {
       "currency": "AED",
@@ -48,17 +48,17 @@
           "amount": 399.99
         },
         {
-          "name": "2000 Manus Credits",
-          "price": "AED 79.99",
-          "amount": 79.99
-        },
-        {
           "name": "Manus Pro",
           "price": "AED 799.99",
           "amount": 799.99
+        },
+        {
+          "name": "2000 Manus Credits",
+          "price": "AED 79.99",
+          "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:34.541Z"
+      "fetchedAt": "2026-12-28T12:01:51.371Z"
     },
     "af": {
       "currency": "USD",
@@ -114,7 +114,7 @@
           "amount": 165.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:35.995Z"
+      "fetchedAt": "2026-12-28T12:01:52.836Z"
     },
     "ag": {
       "currency": "USD",
@@ -170,7 +170,7 @@
           "amount": 390
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:37.883Z"
+      "fetchedAt": "2026-12-28T12:01:54.313Z"
     },
     "ai": {
       "currency": "USD",
@@ -226,7 +226,7 @@
           "amount": 229.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:39.113Z"
+      "fetchedAt": "2026-12-28T12:02:00.940Z"
     },
     "al": {
       "currency": "USD",
@@ -282,11 +282,16 @@
           "amount": 49
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:40.510Z"
+      "fetchedAt": "2026-12-28T12:02:02.543Z"
     },
     "am": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Manus Pro",
+          "price": "USD 25.00",
+          "amount": 25
+        },
         {
           "name": "Manus Pro",
           "price": "USD 25.00",
@@ -309,11 +314,6 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 119.00",
-          "amount": 119
-        },
-        {
-          "name": "Manus Pro",
           "price": "USD 70.00",
           "amount": 70
         },
@@ -323,14 +323,14 @@
           "amount": 25
         },
         {
+          "name": "Manus Pro",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
           "name": "Manus Plus - Monthly",
           "price": "USD 49.00",
           "amount": 49
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 25.00",
-          "amount": 25
         },
         {
           "name": "Manus Pro",
@@ -338,7 +338,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:42.019Z"
+      "fetchedAt": "2026-12-28T12:02:04.130Z"
     },
     "ao": {
       "currency": "USD",
@@ -349,34 +349,19 @@
           "amount": 20
         },
         {
-          "name": "Manus Pro",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
           "name": "Manus Basic - Monthly",
           "price": "USD 19.00",
           "amount": 19
         },
         {
+          "name": "Manus Pro",
+          "price": "USD 40.00",
+          "amount": 40
+        },
+        {
           "name": "Manus Plus - Monthly",
           "price": "USD 39.00",
           "amount": 39
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 20.00",
-          "amount": 20
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 200.00",
-          "amount": 200
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 60.00",
-          "amount": 60
         },
         {
           "name": "Manus Pro",
@@ -392,9 +377,24 @@
           "name": "Manus Pro",
           "price": "USD 100.00",
           "amount": 100
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 20.00",
+          "amount": 20
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 400.00",
+          "amount": 400
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 60.00",
+          "amount": 60
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:43.513Z"
+      "fetchedAt": "2026-12-28T12:02:05.943Z"
     },
     "ar": {
       "currency": "USD",
@@ -406,13 +406,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 20.00",
-          "amount": 20
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "Manus Pro",
-          "price": "USD 40.00",
-          "amount": 40
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "Manus Basic - Monthly",
@@ -435,14 +435,14 @@
           "amount": 80
         },
         {
+          "name": "Manus Pro",
+          "price": "USD 200.00",
+          "amount": 200
+        },
+        {
           "name": "10000 Manus Credits",
           "price": "USD 100.00",
           "amount": 100
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 20.00",
-          "amount": 20
         },
         {
           "name": "Manus Plus - Monthly",
@@ -450,7 +450,7 @@
           "amount": 39
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:45.274Z"
+      "fetchedAt": "2026-12-28T12:02:07.838Z"
     },
     "at": {
       "currency": "EUR",
@@ -497,16 +497,16 @@
         },
         {
           "name": "Manus Pro",
-          "price": "349,00 €",
-          "amount": 349
+          "price": "22,00 €",
+          "amount": 22
         },
         {
           "name": "Manus Pro",
-          "price": "90,00 €",
-          "amount": 90
+          "price": "349,00 €",
+          "amount": 349
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:46.639Z"
+      "fetchedAt": "2026-12-28T12:02:08.574Z"
     },
     "au": {
       "currency": "AUD",
@@ -527,14 +527,14 @@
           "amount": 60
         },
         {
-          "name": "Manus Plus - Monthly",
-          "price": "$59.00",
-          "amount": 59
-        },
-        {
           "name": "Manus Basic - Monthly",
           "price": "$29.00",
           "amount": 29
+        },
+        {
+          "name": "Manus Plus - Monthly",
+          "price": "$59.00",
+          "amount": 59
         },
         {
           "name": "Manus Pro",
@@ -553,16 +553,16 @@
         },
         {
           "name": "Manus Pro",
-          "price": "$129.00",
-          "amount": 129
+          "price": "$300.00",
+          "amount": 300
         },
         {
           "name": "Manus Pro",
-          "price": "$300.00",
-          "amount": 300
+          "price": "$129.00",
+          "amount": 129
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:48.074Z"
+      "fetchedAt": "2026-12-28T12:02:10.003Z"
     },
     "az": {
       "currency": "USD",
@@ -574,18 +574,23 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 70.00",
-          "amount": 70
-        },
-        {
-          "name": "Manus Pro",
           "price": "USD 25.00",
           "amount": 25
         },
         {
           "name": "Manus Pro",
+          "price": "USD 100.00",
+          "amount": 100
+        },
+        {
+          "name": "Manus Pro",
           "price": "USD 50.00",
           "amount": 50
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 70.00",
+          "amount": 70
         },
         {
           "name": "Manus Basic - Monthly",
@@ -596,11 +601,6 @@
           "name": "Manus Plus - Monthly",
           "price": "USD 49.00",
           "amount": 49
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 100.00",
-          "amount": 100
         },
         {
           "name": "Manus Basic - Monthly",
@@ -618,15 +618,15 @@
           "amount": 250
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:49.572Z"
+      "fetchedAt": "2026-12-28T12:02:11.503Z"
     },
     "ba": {
       "currency": "EUR",
       "items": [
         {
           "name": "Manus Pro",
-          "price": "22,00 €",
-          "amount": 22
+          "price": "44,99 €",
+          "amount": 44.99
         },
         {
           "name": "Manus Pro",
@@ -635,8 +635,8 @@
         },
         {
           "name": "Manus Pro",
-          "price": "44,99 €",
-          "amount": 44.99
+          "price": "22,00 €",
+          "amount": 22
         },
         {
           "name": "Manus Basic - Monthly",
@@ -674,7 +674,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:51.035Z"
+      "fetchedAt": "2026-12-28T12:02:13.086Z"
     },
     "bb": {
       "currency": "USD",
@@ -730,7 +730,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:52.947Z"
+      "fetchedAt": "2026-12-28T12:02:14.869Z"
     },
     "be": {
       "currency": "EUR",
@@ -762,13 +762,18 @@
         },
         {
           "name": "Manus Pro",
+          "price": "100,00 €",
+          "amount": 100
+        },
+        {
+          "name": "Manus Pro",
           "price": "70,00 €",
           "amount": 70
         },
         {
           "name": "Manus Pro",
-          "price": "100,00 €",
-          "amount": 100
+          "price": "229,00 €",
+          "amount": 229
         },
         {
           "name": "Manus Pro",
@@ -779,14 +784,9 @@
           "name": "2000 Manus Credits",
           "price": "22,00 €",
           "amount": 22
-        },
-        {
-          "name": "Manus Plus - Monthly",
-          "price": "45,00 €",
-          "amount": 45
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:54.092Z"
+      "fetchedAt": "2026-12-28T12:02:16.403Z"
     },
     "bf": {
       "currency": "USD",
@@ -795,6 +795,11 @@
           "name": "Manus Pro",
           "price": "USD 20.00",
           "amount": 20
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 400.00",
+          "amount": 400
         },
         {
           "name": "Manus Pro",
@@ -828,11 +833,6 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 400.00",
-          "amount": 400
-        },
-        {
-          "name": "Manus Pro",
           "price": "USD 60.00",
           "amount": 60
         },
@@ -842,7 +842,7 @@
           "amount": 200
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:55.558Z"
+      "fetchedAt": "2026-12-28T12:02:18.083Z"
     },
     "bg": {
       "currency": "EUR",
@@ -868,9 +868,24 @@
           "amount": 22
         },
         {
+          "name": "Manus Pro",
+          "price": "22,00 €",
+          "amount": 22
+        },
+        {
           "name": "Manus Pro - Monthly",
           "price": "229,00 €",
           "amount": 229
+        },
+        {
+          "name": "Manus Pro",
+          "price": "45,00 €",
+          "amount": 45
+        },
+        {
+          "name": "Manus Pro",
+          "price": "89,99 €",
+          "amount": 89.99
         },
         {
           "name": "Manus Pro",
@@ -881,24 +896,9 @@
           "name": "Manus Plus - Monthly",
           "price": "44,99 €",
           "amount": 44.99
-        },
-        {
-          "name": "Manus Plus - Monthly",
-          "price": "44,99 €",
-          "amount": 44.99
-        },
-        {
-          "name": "Manus Pro",
-          "price": "22,00 €",
-          "amount": 22
-        },
-        {
-          "name": "Manus Pro",
-          "price": "449,99 €",
-          "amount": 449.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:57.060Z"
+      "fetchedAt": "2026-12-28T12:02:19.376Z"
     },
     "bh": {
       "currency": "USD",
@@ -929,32 +929,32 @@
           "amount": 39
         },
         {
-          "name": "Manus Pro",
-          "price": "$70.00",
-          "amount": 70
-        },
-        {
           "name": "2000 Manus Credits",
           "price": "$22.00",
           "amount": 22
         },
         {
           "name": "Manus Pro",
+          "price": "$70.00",
+          "amount": 70
+        },
+        {
+          "name": "Manus Pro",
+          "price": "$100.00",
+          "amount": 100
+        },
+        {
+          "name": "Manus Plus - Monthly",
+          "price": "$39.00",
+          "amount": 39
+        },
+        {
+          "name": "Manus Pro",
           "price": "$90.00",
           "amount": 90
-        },
-        {
-          "name": "Manus Pro",
-          "price": "$200.00",
-          "amount": 200
-        },
-        {
-          "name": "Manus Pro",
-          "price": "$300.00",
-          "amount": 300
         }
       ],
-      "fetchedAt": "2026-12-21T11:15:58.553Z"
+      "fetchedAt": "2026-12-28T12:02:20.735Z"
     },
     "bj": {
       "currency": "USD",
@@ -1010,7 +1010,7 @@
           "amount": 11.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:00.049Z"
+      "fetchedAt": "2026-12-28T12:02:22.198Z"
     },
     "bm": {
       "currency": "USD",
@@ -1066,20 +1066,20 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:01.484Z"
+      "fetchedAt": "2026-12-28T12:02:23.472Z"
     },
     "bn": {
       "currency": "USD",
       "items": [
         {
           "name": "Manus Pro",
-          "price": "USD 39.99",
-          "amount": 39.99
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "Manus Pro",
-          "price": "USD 20.00",
-          "amount": 20
+          "price": "USD 39.99",
+          "amount": 39.99
         },
         {
           "name": "Manus Plus - Monthly",
@@ -1122,16 +1122,11 @@
           "amount": 479
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:03.024Z"
+      "fetchedAt": "2026-12-28T12:02:25.385Z"
     },
     "bo": {
       "currency": "USD",
       "items": [
-        {
-          "name": "Manus Pro",
-          "price": "USD 60.00",
-          "amount": 60
-        },
         {
           "name": "Manus Pro",
           "price": "USD 20.00",
@@ -1141,6 +1136,11 @@
           "name": "Manus Pro",
           "price": "USD 40.00",
           "amount": 40
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 60.00",
+          "amount": 60
         },
         {
           "name": "Manus Pro",
@@ -1178,7 +1178,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:04.621Z"
+      "fetchedAt": "2026-12-28T12:02:26.681Z"
     },
     "br": {
       "currency": "BRL",
@@ -1214,12 +1214,12 @@
           "amount": 399.9
         },
         {
-          "name": "Manus Pro",
+          "name": "2000 Manus Credits",
           "price": "R$ 129,90",
           "amount": 129.9
         },
         {
-          "name": "2000 Manus Credits",
+          "name": "Manus Pro",
           "price": "R$ 129,90",
           "amount": 129.9
         },
@@ -1229,16 +1229,21 @@
           "amount": 249.9
         },
         {
-          "name": "Manus Pro - Monthly",
-          "price": "R$ 1.299,90",
-          "amount": 1299.9
+          "name": "Manus Pro",
+          "price": "R$ 599,90",
+          "amount": 599.9
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:06.100Z"
+      "fetchedAt": "2026-12-28T12:02:28.112Z"
     },
     "bs": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Manus Pro",
+          "price": "USD 40.00",
+          "amount": 40
+        },
         {
           "name": "Manus Pro",
           "price": "USD 39.99",
@@ -1248,11 +1253,6 @@
           "name": "Manus Pro",
           "price": "USD 70.00",
           "amount": 70
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 40.00",
-          "amount": 40
         },
         {
           "name": "Manus Pro",
@@ -1290,7 +1290,7 @@
           "amount": 500
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:07.535Z"
+      "fetchedAt": "2026-12-28T12:02:29.538Z"
     },
     "bt": {
       "currency": "USD",
@@ -1346,7 +1346,7 @@
           "amount": 229.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:09.066Z"
+      "fetchedAt": "2026-12-28T12:02:31.349Z"
     },
     "bw": {
       "currency": "USD",
@@ -1357,19 +1357,14 @@
           "amount": 60
         },
         {
-          "name": "Manus Pro",
-          "price": "USD 20.00",
-          "amount": 20
-        },
-        {
           "name": "Manus Plus - Monthly",
           "price": "USD 39.00",
           "amount": 39
         },
         {
           "name": "Manus Pro",
-          "price": "USD 80.00",
-          "amount": 80
+          "price": "USD 100.00",
+          "amount": 100
         },
         {
           "name": "Manus Pro",
@@ -1380,6 +1375,11 @@
           "name": "Manus Basic - Monthly",
           "price": "USD 19.00",
           "amount": 19
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "Manus Basic - Monthly",
@@ -1397,12 +1397,12 @@
           "amount": 39.99
         },
         {
-          "name": "2000 Manus Credits",
-          "price": "USD 22.00",
-          "amount": 22
+          "name": "Manus Pro",
+          "price": "USD 80.00",
+          "amount": 80
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:10.599Z"
+      "fetchedAt": "2026-12-28T12:02:32.999Z"
     },
     "by": {
       "available": false,
@@ -1462,7 +1462,7 @@
           "amount": 414.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:12.188Z"
+      "fetchedAt": "2026-12-28T12:02:34.154Z"
     },
     "ca": {
       "currency": "CAD",
@@ -1488,14 +1488,14 @@
           "amount": 25
         },
         {
-          "name": "Manus Plus - Monthly",
-          "price": "$49.00",
-          "amount": 49
-        },
-        {
           "name": "Manus Pro",
           "price": "$80.00",
           "amount": 80
+        },
+        {
+          "name": "Manus Plus - Monthly",
+          "price": "$49.00",
+          "amount": 49
         },
         {
           "name": "Manus Pro",
@@ -1518,7 +1518,7 @@
           "amount": 249
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:13.651Z"
+      "fetchedAt": "2026-12-28T12:02:35.651Z"
     },
     "cd": {
       "currency": "USD",
@@ -1535,8 +1535,8 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 59.99",
-          "amount": 59.99
+          "price": "USD 100.00",
+          "amount": 100
         },
         {
           "name": "Manus Basic - Monthly",
@@ -1554,14 +1554,14 @@
           "amount": 60
         },
         {
-          "name": "Manus Basic - Monthly",
-          "price": "USD 19.00",
-          "amount": 19
-        },
-        {
           "name": "Manus Pro",
           "price": "USD 39.99",
           "amount": 39.99
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 59.99",
+          "amount": 59.99
         },
         {
           "name": "Manus Plus - Monthly",
@@ -1574,7 +1574,7 @@
           "amount": 80
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:15.062Z"
+      "fetchedAt": "2026-12-28T12:02:37.258Z"
     },
     "cg": {
       "currency": "USD",
@@ -1630,7 +1630,7 @@
           "amount": 11.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:16.564Z"
+      "fetchedAt": "2026-12-28T12:02:38.561Z"
     },
     "ch": {
       "currency": "CHF",
@@ -1642,13 +1642,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "CHF 35.00",
-          "amount": 35
+          "price": "CHF 18.00",
+          "amount": 18
         },
         {
           "name": "Manus Pro",
-          "price": "CHF 18.00",
-          "amount": 18
+          "price": "CHF 35.00",
+          "amount": 35
         },
         {
           "name": "Manus Basic - Monthly",
@@ -1672,21 +1672,21 @@
         },
         {
           "name": "Manus Pro",
-          "price": "CHF 70.00",
-          "amount": 70
-        },
-        {
-          "name": "Manus Pro",
           "price": "CHF 90.00",
           "amount": 90
         },
         {
           "name": "Manus Pro",
-          "price": "CHF 180.00",
-          "amount": 180
+          "price": "CHF 70.00",
+          "amount": 70
+        },
+        {
+          "name": "Manus Pro",
+          "price": "CHF 400.00",
+          "amount": 400
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:18.144Z"
+      "fetchedAt": "2026-12-28T12:02:40.103Z"
     },
     "ci": {
       "currency": "USD",
@@ -1702,11 +1702,6 @@
           "amount": 50
         },
         {
-          "name": "Manus Pro",
-          "price": "70,00 $US",
-          "amount": 70
-        },
-        {
           "name": "Manus Basic - Monthly",
           "price": "22,00 $US",
           "amount": 22
@@ -1720,6 +1715,11 @@
           "name": "Manus Plus - Monthly",
           "price": "49,00 $US",
           "amount": 49
+        },
+        {
+          "name": "Manus Pro",
+          "price": "70,00 $US",
+          "amount": 70
         },
         {
           "name": "Manus Pro",
@@ -1742,7 +1742,7 @@
           "amount": 25
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:19.557Z"
+      "fetchedAt": "2026-12-28T12:02:41.596Z"
     },
     "cl": {
       "currency": "CLP",
@@ -1753,14 +1753,14 @@
           "amount": 49990
         },
         {
-          "name": "Manus Pro",
-          "price": "$22.990",
-          "amount": 22990
-        },
-        {
           "name": "Manus Basic - Monthly",
           "price": "$19.990",
           "amount": 19990
+        },
+        {
+          "name": "Manus Pro",
+          "price": "$22.990",
+          "amount": 22990
         },
         {
           "name": "Manus Plus - Monthly",
@@ -1773,19 +1773,9 @@
           "amount": 49990
         },
         {
-          "name": "2000 Manus Credits",
-          "price": "$22.990",
-          "amount": 22990
-        },
-        {
           "name": "Manus Plus - Monthly",
           "price": "$39.990",
           "amount": 39990
-        },
-        {
-          "name": "Manus Pro",
-          "price": "$99.990",
-          "amount": 99990
         },
         {
           "name": "Manus Pro",
@@ -1793,12 +1783,22 @@
           "amount": 69990
         },
         {
+          "name": "Manus Pro",
+          "price": "$99.990",
+          "amount": 99990
+        },
+        {
+          "name": "2000 Manus Credits",
+          "price": "$22.990",
+          "amount": 22990
+        },
+        {
           "name": "10000 Manus Credits",
           "price": "$99.990",
           "amount": 99990
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:21.274Z"
+      "fetchedAt": "2026-12-28T12:02:43.168Z"
     },
     "cm": {
       "currency": "USD",
@@ -1854,7 +1854,7 @@
           "amount": 11.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:22.605Z"
+      "fetchedAt": "2026-12-28T12:02:44.602Z"
     },
     "cn": {
       "available": false,
@@ -1874,19 +1874,24 @@
           "amount": 99900
         },
         {
-          "name": "Manus Pro",
-          "price": "$ 199.900,00",
-          "amount": 199900
-        },
-        {
           "name": "Manus Basic - Monthly",
           "price": "$ 89.900,00",
           "amount": 89900
         },
         {
           "name": "Manus Pro",
+          "price": "$ 199.900,00",
+          "amount": 199900
+        },
+        {
+          "name": "Manus Pro",
           "price": "$ 299.900,00",
           "amount": 299900
+        },
+        {
+          "name": "Manus Pro",
+          "price": "$ 499.900,00",
+          "amount": 499900
         },
         {
           "name": "2000 Manus Credits",
@@ -1904,17 +1909,12 @@
           "amount": 3499900
         },
         {
-          "name": "Manus Pro",
-          "price": "$ 499.900,00",
-          "amount": 499900
-        },
-        {
-          "name": "Manus Pro",
-          "price": "$ 399.900,00",
-          "amount": 399900
+          "name": "Manus Plus - Monthly",
+          "price": "$ 199.900,00",
+          "amount": 199900
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:24.286Z"
+      "fetchedAt": "2026-12-28T12:02:46.137Z"
     },
     "cr": {
       "currency": "USD",
@@ -1946,13 +1946,8 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 300.00",
-          "amount": 300
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 20.00",
-          "amount": 20
+          "price": "USD 200.00",
+          "amount": 200
         },
         {
           "name": "Manus Pro",
@@ -1968,9 +1963,14 @@
           "name": "Manus Pro",
           "price": "USD 100.00",
           "amount": 100
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 300.00",
+          "amount": 300
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:25.690Z"
+      "fetchedAt": "2026-12-28T12:02:47.685Z"
     },
     "cv": {
       "currency": "USD",
@@ -1981,14 +1981,14 @@
           "amount": 20
         },
         {
-          "name": "Manus Basic - Monthly",
-          "price": "USD 19.00",
-          "amount": 19
-        },
-        {
           "name": "Manus Pro",
           "price": "USD 40.00",
           "amount": 40
+        },
+        {
+          "name": "Manus Basic - Monthly",
+          "price": "USD 19.00",
+          "amount": 19
         },
         {
           "name": "Manus Plus - Monthly",
@@ -2026,16 +2026,11 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:27.048Z"
+      "fetchedAt": "2026-12-28T12:02:49.046Z"
     },
     "cy": {
       "currency": "EUR",
       "items": [
-        {
-          "name": "Manus Pro",
-          "price": "45,00 €",
-          "amount": 45
-        },
         {
           "name": "Manus Pro",
           "price": "44,99 €",
@@ -2048,13 +2043,8 @@
         },
         {
           "name": "Manus Pro",
-          "price": "22,00 €",
-          "amount": 22
-        },
-        {
-          "name": "2000 Manus Credits",
-          "price": "22,00 €",
-          "amount": 22
+          "price": "45,00 €",
+          "amount": 45
         },
         {
           "name": "Manus Plus - Monthly",
@@ -2062,9 +2052,24 @@
           "amount": 45
         },
         {
+          "name": "2000 Manus Credits",
+          "price": "22,00 €",
+          "amount": 22
+        },
+        {
+          "name": "Manus Pro",
+          "price": "22,00 €",
+          "amount": 22
+        },
+        {
           "name": "10000 Manus Credits",
           "price": "100,00 €",
           "amount": 100
+        },
+        {
+          "name": "Manus Pro",
+          "price": "1.000,00 €",
+          "amount": 1000
         },
         {
           "name": "Manus Pro",
@@ -2075,14 +2080,9 @@
           "name": "Manus Pro",
           "price": "22,00 €",
           "amount": 22
-        },
-        {
-          "name": "Manus Pro",
-          "price": "229,00 €",
-          "amount": 229
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:28.568Z"
+      "fetchedAt": "2026-12-28T12:02:50.758Z"
     },
     "cz": {
       "currency": "CZK",
@@ -2108,14 +2108,14 @@
           "amount": 999
         },
         {
-          "name": "Manus Basic - Monthly",
-          "price": "499,00 Kč",
-          "amount": 499
-        },
-        {
           "name": "Manus Pro",
           "price": "2 790,00 Kč",
           "amount": 2790
+        },
+        {
+          "name": "Manus Basic - Monthly",
+          "price": "499,00 Kč",
+          "amount": 499
         },
         {
           "name": "Manus Pro",
@@ -2123,22 +2123,22 @@
           "amount": 1490
         },
         {
+          "name": "Manus Pro",
+          "price": "499,00 Kč",
+          "amount": 499
+        },
+        {
+          "name": "Manus Pro",
+          "price": "9 990,00 Kč",
+          "amount": 9990
+        },
+        {
           "name": "2000 Manus Credits",
           "price": "499,00 Kč",
           "amount": 499
-        },
-        {
-          "name": "Manus Pro",
-          "price": "499,00 Kč",
-          "amount": 499
-        },
-        {
-          "name": "Manus Pro",
-          "price": "1 990,00 Kč",
-          "amount": 1990
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:30.055Z"
+      "fetchedAt": "2026-12-28T12:02:52.063Z"
     },
     "de": {
       "currency": "EUR",
@@ -2185,16 +2185,16 @@
         },
         {
           "name": "Manus Pro",
-          "price": "90,00 €",
-          "amount": 90
+          "price": "100,00 €",
+          "amount": 100
         },
         {
           "name": "Manus Pro",
-          "price": "100,00 €",
-          "amount": 100
+          "price": "229,00 €",
+          "amount": 229
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:31.556Z"
+      "fetchedAt": "2026-12-28T12:02:53.631Z"
     },
     "dk": {
       "currency": "DKK",
@@ -2220,11 +2220,6 @@
           "amount": 349
         },
         {
-          "name": "Manus Pro",
-          "price": "499,00 kr",
-          "amount": 499
-        },
-        {
           "name": "2000 Manus Credits",
           "price": "179,00 kr",
           "amount": 179
@@ -2236,13 +2231,18 @@
         },
         {
           "name": "Manus Pro",
-          "price": "349,00 kr",
-          "amount": 349
+          "price": "499,00 kr",
+          "amount": 499
         },
         {
           "name": "Manus Pro",
-          "price": "179,00 kr",
-          "amount": 179
+          "price": "499,00 kr",
+          "amount": 499
+        },
+        {
+          "name": "Manus Pro",
+          "price": "699,00 kr",
+          "amount": 699
         },
         {
           "name": "Manus Pro",
@@ -2250,7 +2250,7 @@
           "amount": 899
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:33.035Z"
+      "fetchedAt": "2026-12-28T12:02:55.067Z"
     },
     "dm": {
       "currency": "USD",
@@ -2306,7 +2306,7 @@
           "amount": 165.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:16:34.539Z"
+      "fetchedAt": "2026-12-28T12:02:56.517Z"
     },
     "do": {
       "currency": "USD",
@@ -2332,6 +2332,21 @@
           "amount": 19
         },
         {
+          "name": "Manus Pro",
+          "price": "USD 20.00",
+          "amount": 20
+        },
+        {
+          "name": "Manus Plus - Monthly",
+          "price": "USD 39.00",
+          "amount": 39
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
           "name": "Manus Plus - Monthly",
           "price": "USD 39.00",
           "amount": 39
@@ -2345,33 +2360,13 @@
           "name": "Manus Pro",
           "price": "USD 80.00",
           "amount": 80
-        },
-        {
-          "name": "Manus Plus - Monthly",
-          "price": "USD 39.00",
-          "amount": 39
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 400.00",
-          "amount": 400
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 39.99",
-          "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:06.324Z"
+      "fetchedAt": "2026-12-28T12:02:58.220Z"
     },
     "dz": {
       "currency": "USD",
       "items": [
-        {
-          "name": "Manus Pro",
-          "price": "$200.00",
-          "amount": 200
-        },
         {
           "name": "Manus Pro",
           "price": "$40.00",
@@ -2379,13 +2374,23 @@
         },
         {
           "name": "Manus Pro",
-          "price": "$20.00",
-          "amount": 20
+          "price": "$100.00",
+          "amount": 100
         },
         {
           "name": "Manus Basic - Monthly",
           "price": "$19.00",
           "amount": 19
+        },
+        {
+          "name": "Manus Pro",
+          "price": "$20.00",
+          "amount": 20
+        },
+        {
+          "name": "Manus Pro",
+          "price": "$200.00",
+          "amount": 200
         },
         {
           "name": "2000 Manus Credits",
@@ -2403,11 +2408,6 @@
           "amount": 60
         },
         {
-          "name": "Manus Pro",
-          "price": "$100.00",
-          "amount": 100
-        },
-        {
           "name": "Manus Plus - Monthly",
           "price": "$39.00",
           "amount": 39
@@ -2418,7 +2418,7 @@
           "amount": 20
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:07.546Z"
+      "fetchedAt": "2026-12-28T12:02:59.588Z"
     },
     "ec": {
       "currency": "USD",
@@ -2429,24 +2429,19 @@
           "amount": 20
         },
         {
+          "name": "Manus Pro",
+          "price": "USD 40.00",
+          "amount": 40
+        },
+        {
           "name": "Manus Basic - Monthly",
           "price": "USD 19.00",
           "amount": 19
         },
         {
           "name": "Manus Pro",
-          "price": "USD 40.00",
-          "amount": 40
-        },
-        {
-          "name": "Manus Pro",
           "price": "USD 60.00",
           "amount": 60
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 80.00",
-          "amount": 80
         },
         {
           "name": "2000 Manus Credits",
@@ -2464,6 +2459,11 @@
           "amount": 39
         },
         {
+          "name": "Manus Pro",
+          "price": "USD 80.00",
+          "amount": 80
+        },
+        {
           "name": "Manus Basic - Monthly",
           "price": "USD 19.00",
           "amount": 19
@@ -2474,11 +2474,16 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:09.173Z"
+      "fetchedAt": "2026-12-28T12:03:01.214Z"
     },
     "ee": {
       "currency": "EUR",
       "items": [
+        {
+          "name": "Manus Pro",
+          "price": "22,00 €",
+          "amount": 22
+        },
         {
           "name": "Manus Pro",
           "price": "44,99 €",
@@ -2486,18 +2491,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "22,00 €",
-          "amount": 22
+          "price": "45,00 €",
+          "amount": 45
         },
         {
           "name": "Manus Basic - Monthly",
           "price": "22,00 €",
           "amount": 22
-        },
-        {
-          "name": "Manus Pro",
-          "price": "45,00 €",
-          "amount": 45
         },
         {
           "name": "Manus Pro",
@@ -2530,7 +2530,7 @@
           "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:10.533Z"
+      "fetchedAt": "2026-12-28T12:03:02.429Z"
     },
     "eg": {
       "currency": "EGP",
@@ -2541,14 +2541,14 @@
           "amount": 999.99
         },
         {
-          "name": "Manus Basic - Monthly",
-          "price": "EGP 999.99",
-          "amount": 999.99
-        },
-        {
           "name": "Manus Pro",
           "price": "EGP 1,999.99",
           "amount": 1999.99
+        },
+        {
+          "name": "Manus Basic - Monthly",
+          "price": "EGP 999.99",
+          "amount": 999.99
         },
         {
           "name": "Manus Plus - Monthly",
@@ -2557,13 +2557,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "EGP 1,999.99",
-          "amount": 1999.99
+          "price": "EGP 2,999.99",
+          "amount": 2999.99
         },
         {
           "name": "Manus Pro",
-          "price": "EGP 2,999.99",
-          "amount": 2999.99
+          "price": "EGP 1,999.99",
+          "amount": 1999.99
         },
         {
           "name": "Manus Pro",
@@ -2586,7 +2586,7 @@
           "amount": 9999.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:12.098Z"
+      "fetchedAt": "2026-12-28T12:03:03.824Z"
     },
     "es": {
       "currency": "EUR",
@@ -2632,9 +2632,9 @@
           "amount": 100
         },
         {
-          "name": "Manus Plus - Monthly",
-          "price": "45,00 €",
-          "amount": 45
+          "name": "Manus Pro",
+          "price": "22,00 €",
+          "amount": 22
         },
         {
           "name": "Manus Pro",
@@ -2642,7 +2642,7 @@
           "amount": 90
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:13.559Z"
+      "fetchedAt": "2026-12-28T12:03:05.508Z"
     },
     "fi": {
       "currency": "EUR",
@@ -2651,11 +2651,6 @@
           "name": "Manus Pro",
           "price": "44,99 €",
           "amount": 44.99
-        },
-        {
-          "name": "Manus Pro",
-          "price": "22,00 €",
-          "amount": 22
         },
         {
           "name": "Manus Plus - Monthly",
@@ -2669,16 +2664,16 @@
         },
         {
           "name": "Manus Pro",
-          "price": "45,00 €",
-          "amount": 45
-        },
-        {
-          "name": "2000 Manus Credits",
           "price": "22,00 €",
           "amount": 22
         },
         {
           "name": "Manus Pro",
+          "price": "45,00 €",
+          "amount": 45
+        },
+        {
+          "name": "2000 Manus Credits",
           "price": "22,00 €",
           "amount": 22
         },
@@ -2696,9 +2691,14 @@
           "name": "Manus Pro - Monthly",
           "price": "229,00 €",
           "amount": 229
+        },
+        {
+          "name": "Manus Pro",
+          "price": "22,00 €",
+          "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:15.093Z"
+      "fetchedAt": "2026-12-28T12:03:07.125Z"
     },
     "fj": {
       "currency": "USD",
@@ -2754,7 +2754,7 @@
           "amount": 390
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:16.619Z"
+      "fetchedAt": "2026-12-28T12:03:08.706Z"
     },
     "fm": {
       "currency": "USD",
@@ -2810,7 +2810,7 @@
           "amount": 165.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:18.038Z"
+      "fetchedAt": "2026-12-28T12:03:09.983Z"
     },
     "fr": {
       "currency": "EUR",
@@ -2866,7 +2866,7 @@
           "amount": 229
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:19.608Z"
+      "fetchedAt": "2026-12-28T12:03:11.680Z"
     },
     "ga": {
       "currency": "USD",
@@ -2922,7 +2922,7 @@
           "amount": 414.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:21.094Z"
+      "fetchedAt": "2026-12-28T12:03:43.307Z"
     },
     "gb": {
       "currency": "GBP",
@@ -2964,13 +2964,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "£100.00",
-          "amount": 100
+          "price": "£80.00",
+          "amount": 80
         },
         {
           "name": "Manus Pro",
-          "price": "£80.00",
-          "amount": 80
+          "price": "£100.00",
+          "amount": 100
         },
         {
           "name": "Manus Pro",
@@ -2978,7 +2978,7 @@
           "amount": 20
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:22.558Z"
+      "fetchedAt": "2026-12-28T12:03:44.977Z"
     },
     "gd": {
       "currency": "USD",
@@ -3034,7 +3034,7 @@
           "amount": 229.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:24.042Z"
+      "fetchedAt": "2026-12-28T12:03:46.404Z"
     },
     "ge": {
       "currency": "USD",
@@ -3046,13 +3046,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 70.00",
-          "amount": 70
+          "price": "USD 50.00",
+          "amount": 50
         },
         {
           "name": "Manus Pro",
-          "price": "USD 50.00",
-          "amount": 50
+          "price": "USD 70.00",
+          "amount": 70
         },
         {
           "name": "Manus Pro",
@@ -3080,17 +3080,17 @@
           "amount": 49
         },
         {
-          "name": "Manus Pro",
-          "price": "USD 100.00",
-          "amount": 100
-        },
-        {
           "name": "Manus Basic - Monthly",
           "price": "USD 22.00",
           "amount": 22
+        },
+        {
+          "name": "Manus Plus - Monthly",
+          "price": "USD 49.00",
+          "amount": 49
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:25.692Z"
+      "fetchedAt": "2026-12-28T12:03:47.909Z"
     },
     "gh": {
       "currency": "USD",
@@ -3107,6 +3107,11 @@
         },
         {
           "name": "Manus Pro",
+          "price": "USD 250.00",
+          "amount": 250
+        },
+        {
+          "name": "Manus Pro",
           "price": "USD 119.00",
           "amount": 119
         },
@@ -3114,6 +3119,11 @@
           "name": "Manus Basic - Monthly",
           "price": "USD 22.00",
           "amount": 22
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 25.00",
+          "amount": 25
         },
         {
           "name": "Manus Pro",
@@ -3134,19 +3144,9 @@
           "name": "Manus Pro",
           "price": "USD 100.00",
           "amount": 100
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 70.00",
-          "amount": 70
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 250.00",
-          "amount": 250
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:26.863Z"
+      "fetchedAt": "2026-12-28T12:03:49.504Z"
     },
     "gm": {
       "currency": "USD",
@@ -3202,20 +3202,20 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:28.350Z"
+      "fetchedAt": "2026-12-28T12:03:50.872Z"
     },
     "gr": {
       "currency": "EUR",
       "items": [
         {
           "name": "Manus Pro",
-          "price": "44,99 €",
-          "amount": 44.99
+          "price": "22,00 €",
+          "amount": 22
         },
         {
           "name": "Manus Pro",
-          "price": "22,00 €",
-          "amount": 22
+          "price": "44,99 €",
+          "amount": 44.99
         },
         {
           "name": "Manus Pro",
@@ -3234,31 +3234,31 @@
         },
         {
           "name": "Manus Pro",
+          "price": "90,00 €",
+          "amount": 90
+        },
+        {
+          "name": "Manus Pro",
+          "price": "4.499,99 €",
+          "amount": 4499.99
+        },
+        {
+          "name": "Manus Pro",
           "price": "100,00 €",
           "amount": 100
         },
         {
           "name": "Manus Pro",
-          "price": "90,00 €",
-          "amount": 90
+          "price": "70,00 €",
+          "amount": 70
         },
         {
           "name": "2000 Manus Credits",
           "price": "22,00 €",
           "amount": 22
-        },
-        {
-          "name": "Manus Pro",
-          "price": "22,00 €",
-          "amount": 22
-        },
-        {
-          "name": "Manus Plus - Monthly",
-          "price": "45,00 €",
-          "amount": 45
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:30.056Z"
+      "fetchedAt": "2026-12-28T12:03:52.451Z"
     },
     "gt": {
       "currency": "USD",
@@ -3274,11 +3274,6 @@
           "amount": 40
         },
         {
-          "name": "Manus Pro",
-          "price": "USD 80.00",
-          "amount": 80
-        },
-        {
           "name": "Manus Basic - Monthly",
           "price": "USD 19.00",
           "amount": 19
@@ -3287,6 +3282,11 @@
           "name": "Manus Plus - Monthly",
           "price": "USD 39.00",
           "amount": 39
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 80.00",
+          "amount": 80
         },
         {
           "name": "Manus Pro - Monthly",
@@ -3314,7 +3314,7 @@
           "amount": 20
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:31.689Z"
+      "fetchedAt": "2026-12-28T12:03:54.048Z"
     },
     "gw": {
       "currency": "USD",
@@ -3370,11 +3370,16 @@
           "amount": 390
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:33.083Z"
+      "fetchedAt": "2026-12-28T12:03:55.389Z"
     },
     "gy": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Manus Pro",
+          "price": "USD 40.00",
+          "amount": 40
+        },
         {
           "name": "Manus Pro",
           "price": "USD 39.99",
@@ -3384,11 +3389,6 @@
           "name": "Manus Pro",
           "price": "USD 60.00",
           "amount": 60
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 40.00",
-          "amount": 40
         },
         {
           "name": "Manus Pro",
@@ -3426,7 +3426,7 @@
           "amount": 414.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:34.555Z"
+      "fetchedAt": "2026-12-28T12:03:56.914Z"
     },
     "hk": {
       "currency": "HKD",
@@ -3457,14 +3457,14 @@
           "amount": 588
         },
         {
-          "name": "Manus Basic - Monthly",
-          "price": "HK$ 148.00",
-          "amount": 148
-        },
-        {
           "name": "Manus Pro",
           "price": "HK$ 788.00",
           "amount": 788
+        },
+        {
+          "name": "Manus Basic - Monthly",
+          "price": "HK$ 148.00",
+          "amount": 148
         },
         {
           "name": "Manus Plus - Monthly",
@@ -3482,7 +3482,7 @@
           "amount": 2288
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:36.087Z"
+      "fetchedAt": "2026-12-28T12:03:58.410Z"
     },
     "hn": {
       "currency": "USD",
@@ -3494,13 +3494,18 @@
         },
         {
           "name": "Manus Pro",
+          "price": "USD 60.00",
+          "amount": 60
+        },
+        {
+          "name": "Manus Pro",
           "price": "USD 40.00",
           "amount": 40
         },
         {
           "name": "Manus Pro",
-          "price": "USD 60.00",
-          "amount": 60
+          "price": "USD 300.00",
+          "amount": 300
         },
         {
           "name": "2000 Manus Credits",
@@ -3523,22 +3528,17 @@
           "amount": 39.99
         },
         {
-          "name": "Manus Pro",
-          "price": "USD 80.00",
-          "amount": 80
-        },
-        {
           "name": "Manus Basic - Monthly",
           "price": "USD 19.00",
           "amount": 19
         },
         {
           "name": "Manus Pro",
-          "price": "USD 100.00",
-          "amount": 100
+          "price": "USD 80.00",
+          "amount": 80
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:37.672Z"
+      "fetchedAt": "2026-12-28T12:04:00.093Z"
     },
     "hr": {
       "currency": "EUR",
@@ -3559,6 +3559,16 @@
           "amount": 45
         },
         {
+          "name": "Manus Pro",
+          "price": "349,00 €",
+          "amount": 349
+        },
+        {
+          "name": "Manus Pro",
+          "price": "22,00 €",
+          "amount": 22
+        },
+        {
           "name": "Manus Plus - Monthly",
           "price": "45,00 €",
           "amount": 45
@@ -3569,14 +3579,9 @@
           "amount": 229
         },
         {
-          "name": "Manus Pro",
-          "price": "349,00 €",
-          "amount": 349
-        },
-        {
-          "name": "Manus Pro",
-          "price": "229,00 €",
-          "amount": 229
+          "name": "2000 Manus Credits",
+          "price": "22,00 €",
+          "amount": 22
         },
         {
           "name": "Manus Pro",
@@ -3584,17 +3589,12 @@
           "amount": 70
         },
         {
-          "name": "2000 Manus Credits",
+          "name": "Manus Basic - Monthly",
           "price": "22,00 €",
           "amount": 22
-        },
-        {
-          "name": "Manus Pro",
-          "price": "1.000,00 €",
-          "amount": 1000
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:39.088Z"
+      "fetchedAt": "2026-12-28T12:04:01.512Z"
     },
     "hu": {
       "currency": "HUF",
@@ -3630,27 +3630,27 @@
           "amount": 24990
         },
         {
+          "name": "Manus Pro",
+          "price": "HUF24,990.00",
+          "amount": 24990
+        },
+        {
+          "name": "Manus Pro",
+          "price": "HUF89,990.00",
+          "amount": 89990
+        },
+        {
           "name": "Manus Plus - Monthly",
           "price": "HUF17,990.00",
           "amount": 17990
         },
         {
           "name": "Manus Pro",
-          "price": "HUF179,990.00",
-          "amount": 179990
-        },
-        {
-          "name": "Manus Pro",
-          "price": "HUF8,990.00",
-          "amount": 8990
-        },
-        {
-          "name": "Manus Pro",
-          "price": "HUF44,990.00",
-          "amount": 44990
+          "price": "HUF34,990.00",
+          "amount": 34990
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:40.653Z"
+      "fetchedAt": "2026-12-28T12:04:03.073Z"
     },
     "id": {
       "currency": "IDR",
@@ -3692,21 +3692,21 @@
         },
         {
           "name": "Manus Pro",
-          "price": "Rp 1,999juta",
-          "amount": 1999
-        },
-        {
-          "name": "Manus Pro",
-          "price": "Rp 3,999juta",
-          "amount": 3999
-        },
-        {
-          "name": "Manus Pro",
           "price": "Rp 1,499juta",
           "amount": 1499
+        },
+        {
+          "name": "Manus Pro",
+          "price": "Rp 9,999juta",
+          "amount": 9999
+        },
+        {
+          "name": "Manus Pro",
+          "price": "Rp 1,999juta",
+          "amount": 1999
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:42.103Z"
+      "fetchedAt": "2026-12-28T12:04:04.383Z"
     },
     "ie": {
       "currency": "EUR",
@@ -3722,19 +3722,19 @@
           "amount": 22
         },
         {
-          "name": "Manus Pro",
-          "price": "€45.00",
-          "amount": 45
-        },
-        {
           "name": "Manus Basic - Monthly",
           "price": "€22.00",
           "amount": 22
         },
         {
           "name": "Manus Pro",
-          "price": "€70.00",
-          "amount": 70
+          "price": "€45.00",
+          "amount": 45
+        },
+        {
+          "name": "Manus Pro",
+          "price": "€100.00",
+          "amount": 100
         },
         {
           "name": "Manus Plus - Monthly",
@@ -3747,22 +3747,22 @@
           "amount": 22
         },
         {
+          "name": "Manus Pro",
+          "price": "€70.00",
+          "amount": 70
+        },
+        {
           "name": "2000 Manus Credits",
           "price": "€22.00",
           "amount": 22
         },
         {
-          "name": "Manus Pro",
-          "price": "€2,299.99",
-          "amount": 2299.99
-        },
-        {
-          "name": "Manus Pro",
-          "price": "€799.00",
-          "amount": 799
+          "name": "10000 Manus Credits",
+          "price": "€100.00",
+          "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:43.620Z"
+      "fetchedAt": "2026-12-28T12:04:05.946Z"
     },
     "il": {
       "currency": "ILS",
@@ -3818,7 +3818,7 @@
           "amount": 599.9
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:45.079Z"
+      "fetchedAt": "2026-12-28T12:04:07.410Z"
     },
     "in": {
       "currency": "INR",
@@ -3845,11 +3845,6 @@
         },
         {
           "name": "Manus Pro",
-          "price": "₹ 7,900",
-          "amount": 7900
-        },
-        {
-          "name": "Manus Pro",
           "price": "₹ 5,900",
           "amount": 5900
         },
@@ -3859,22 +3854,27 @@
           "amount": 3999
         },
         {
+          "name": "Manus Pro",
+          "price": "₹ 9,900",
+          "amount": 9900
+        },
+        {
           "name": "2000 Manus Credits",
           "price": "₹ 1,999",
           "amount": 1999
         },
         {
           "name": "Manus Pro",
-          "price": "₹ 9,900",
-          "amount": 9900
+          "price": "₹ 7,900",
+          "amount": 7900
         },
         {
-          "name": "Manus Pro - Monthly",
-          "price": "₹ 19,900",
-          "amount": 19900
+          "name": "Manus Pro",
+          "price": "₹ 3,999",
+          "amount": 3999
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:46.607Z"
+      "fetchedAt": "2026-12-28T12:04:08.877Z"
     },
     "iq": {
       "currency": "USD",
@@ -3920,17 +3920,17 @@
           "amount": 39
         },
         {
+          "name": "Manus Pro",
+          "price": "$400.00",
+          "amount": 400
+        },
+        {
           "name": "Manus Pro - Monthly",
           "price": "$199.00",
           "amount": 199
-        },
-        {
-          "name": "Manus Pro",
-          "price": "$80.00",
-          "amount": 80
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:48.087Z"
+      "fetchedAt": "2026-12-28T12:04:10.485Z"
     },
     "is": {
       "currency": "USD",
@@ -3941,24 +3941,14 @@
           "amount": 49.99
         },
         {
-          "name": "Manus Pro",
-          "price": "USD 25.00",
-          "amount": 25
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 50.00",
-          "amount": 50
-        },
-        {
           "name": "Manus Basic - Monthly",
           "price": "USD 22.00",
           "amount": 22
         },
         {
           "name": "Manus Pro",
-          "price": "USD 119.00",
-          "amount": 119
+          "price": "USD 50.00",
+          "amount": 50
         },
         {
           "name": "Manus Plus - Monthly",
@@ -3977,6 +3967,16 @@
         },
         {
           "name": "Manus Pro",
+          "price": "USD 25.00",
+          "amount": 25
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 119.00",
+          "amount": 119
+        },
+        {
+          "name": "Manus Pro",
           "price": "USD 70.00",
           "amount": 70
         },
@@ -3986,7 +3986,7 @@
           "amount": 49
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:49.562Z"
+      "fetchedAt": "2026-12-28T12:04:11.974Z"
     },
     "it": {
       "currency": "EUR",
@@ -4017,14 +4017,14 @@
           "amount": 45
         },
         {
-          "name": "Manus Pro",
-          "price": "70,00 €",
-          "amount": 70
-        },
-        {
           "name": "2000 Manus Credits",
           "price": "22,00 €",
           "amount": 22
+        },
+        {
+          "name": "Manus Pro",
+          "price": "70,00 €",
+          "amount": 70
         },
         {
           "name": "Manus Pro",
@@ -4037,12 +4037,12 @@
           "amount": 22
         },
         {
-          "name": "10000 Manus Credits",
-          "price": "100,00 €",
-          "amount": 100
+          "name": "Manus Pro",
+          "price": "22,00 €",
+          "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:51.078Z"
+      "fetchedAt": "2026-12-28T12:04:13.476Z"
     },
     "jm": {
       "currency": "USD",
@@ -4051,6 +4051,11 @@
           "name": "Manus Pro",
           "price": "USD 20.00",
           "amount": 20
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 80.00",
+          "amount": 80
         },
         {
           "name": "Manus Pro",
@@ -4064,18 +4069,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 80.00",
-          "amount": 80
+          "price": "USD 39.99",
+          "amount": 39.99
         },
         {
           "name": "Manus Pro",
           "price": "USD 100.00",
           "amount": 100
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 39.99",
-          "amount": 39.99
         },
         {
           "name": "2000 Manus Credits",
@@ -4098,7 +4098,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:52.582Z"
+      "fetchedAt": "2026-12-28T12:04:14.833Z"
     },
     "jo": {
       "currency": "USD",
@@ -4140,13 +4140,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "$80.00",
-          "amount": 80
+          "price": "$100.00",
+          "amount": 100
         },
         {
           "name": "Manus Pro",
-          "price": "$100.00",
-          "amount": 100
+          "price": "$749.00",
+          "amount": 749
         },
         {
           "name": "Manus Plus - Monthly",
@@ -4154,7 +4154,7 @@
           "amount": 39
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:54.049Z"
+      "fetchedAt": "2026-12-28T12:04:16.796Z"
     },
     "jp": {
       "currency": "JPY",
@@ -4186,6 +4186,11 @@
         },
         {
           "name": "Manus Pro",
+          "price": "¥13,000",
+          "amount": 13000
+        },
+        {
+          "name": "Manus Pro",
           "price": "¥15,000",
           "amount": 15000
         },
@@ -4196,21 +4201,16 @@
         },
         {
           "name": "Manus Pro",
-          "price": "¥13,000",
-          "amount": 13000
+          "price": "¥3,000",
+          "amount": 3000
         },
         {
           "name": "Manus Pro",
           "price": "¥3,000",
           "amount": 3000
-        },
-        {
-          "name": "2000 Manus Credits",
-          "price": "¥3,000",
-          "amount": 3000
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:55.564Z"
+      "fetchedAt": "2026-12-28T12:04:17.928Z"
     },
     "ke": {
       "currency": "USD",
@@ -4247,8 +4247,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 100.00",
-          "amount": 100
+          "price": "USD 400.00",
+          "amount": 400
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 119.00",
+          "amount": 119
         },
         {
           "name": "2000 Manus Credits",
@@ -4256,17 +4261,12 @@
           "amount": 25
         },
         {
-          "name": "Manus Basic - Monthly",
-          "price": "USD 22.00",
-          "amount": 22
-        },
-        {
           "name": "Manus Pro",
-          "price": "USD 119.00",
-          "amount": 119
+          "price": "USD 100.00",
+          "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:57.129Z"
+      "fetchedAt": "2026-12-28T12:04:19.403Z"
     },
     "kg": {
       "currency": "USD",
@@ -4287,14 +4287,19 @@
           "amount": 39.99
         },
         {
+          "name": "Manus Pro",
+          "price": "USD 90.00",
+          "amount": 90
+        },
+        {
           "name": "Manus Basic - Monthly",
           "price": "USD 19.00",
           "amount": 19
         },
         {
           "name": "Manus Pro",
-          "price": "USD 90.00",
-          "amount": 90
+          "price": "USD 70.00",
+          "amount": 70
         },
         {
           "name": "Manus Plus - Monthly",
@@ -4307,11 +4312,6 @@
           "amount": 200
         },
         {
-          "name": "Manus Pro",
-          "price": "USD 70.00",
-          "amount": 70
-        },
-        {
           "name": "Manus Basic - Monthly",
           "price": "USD 19.00",
           "amount": 19
@@ -4322,7 +4322,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:58.543Z"
+      "fetchedAt": "2026-12-28T12:04:20.923Z"
     },
     "kh": {
       "currency": "USD",
@@ -4344,8 +4344,8 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 100.00",
-          "amount": 100
+          "price": "USD 70.00",
+          "amount": 70
         },
         {
           "name": "Manus Basic - Monthly",
@@ -4353,14 +4353,14 @@
           "amount": 19
         },
         {
-          "name": "Manus Pro",
-          "price": "USD 70.00",
-          "amount": 70
-        },
-        {
           "name": "Manus Plus - Monthly",
           "price": "USD 39.00",
           "amount": 39
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 100.00",
+          "amount": 100
         },
         {
           "name": "Manus Pro",
@@ -4378,7 +4378,7 @@
           "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-21T11:17:59.885Z"
+      "fetchedAt": "2026-12-28T12:04:22.466Z"
     },
     "kn": {
       "currency": "USD",
@@ -4434,7 +4434,7 @@
           "amount": 479
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:01.836Z"
+      "fetchedAt": "2026-12-28T12:04:24.093Z"
     },
     "kr": {
       "currency": "KRW",
@@ -4490,7 +4490,7 @@
           "amount": 66000
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:03.246Z"
+      "fetchedAt": "2026-12-28T12:04:25.463Z"
     },
     "kw": {
       "currency": "USD",
@@ -4527,26 +4527,26 @@
         },
         {
           "name": "Manus Pro",
-          "price": "$80.00",
-          "amount": 80
-        },
-        {
-          "name": "Manus Pro",
           "price": "$100.00",
           "amount": 100
         },
         {
-          "name": "Manus Plus - Monthly",
-          "price": "$39.00",
-          "amount": 39
+          "name": "Manus Pro",
+          "price": "$80.00",
+          "amount": 80
         },
         {
           "name": "2000 Manus Credits",
           "price": "$20.00",
           "amount": 20
+        },
+        {
+          "name": "Manus Plus - Monthly",
+          "price": "$39.00",
+          "amount": 39
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:04.557Z"
+      "fetchedAt": "2026-12-28T12:04:26.976Z"
     },
     "ky": {
       "currency": "USD",
@@ -4602,7 +4602,7 @@
           "amount": 414.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:06.101Z"
+      "fetchedAt": "2026-12-28T12:04:28.482Z"
     },
     "kz": {
       "currency": "KZT",
@@ -4629,8 +4629,8 @@
         },
         {
           "name": "Manus Pro",
-          "price": "119,990.00₸",
-          "amount": 119990
+          "price": "34,990.00₸",
+          "amount": 34990
         },
         {
           "name": "Manus Plus - Monthly",
@@ -4639,8 +4639,8 @@
         },
         {
           "name": "Manus Pro",
-          "price": "34,990.00₸",
-          "amount": 34990
+          "price": "119,990.00₸",
+          "amount": 119990
         },
         {
           "name": "Manus Pro",
@@ -4648,17 +4648,17 @@
           "amount": 59990
         },
         {
-          "name": "Manus Pro",
-          "price": "11,990.00₸",
-          "amount": 11990
-        },
-        {
           "name": "Manus Pro - Monthly",
           "price": "119,990.00₸",
           "amount": 119990
+        },
+        {
+          "name": "Manus Pro",
+          "price": "229,990.00₸",
+          "amount": 229990
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:07.621Z"
+      "fetchedAt": "2026-12-28T12:04:30.048Z"
     },
     "la": {
       "currency": "USD",
@@ -4714,7 +4714,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:09.048Z"
+      "fetchedAt": "2026-12-28T12:04:31.502Z"
     },
     "lb": {
       "currency": "USD",
@@ -4735,19 +4735,14 @@
           "amount": 40
         },
         {
-          "name": "Manus Basic - Monthly",
-          "price": "$19.00",
-          "amount": 19
-        },
-        {
           "name": "Manus Plus - Monthly",
           "price": "$39.00",
           "amount": 39
         },
         {
-          "name": "Manus Pro",
-          "price": "$60.00",
-          "amount": 60
+          "name": "Manus Basic - Monthly",
+          "price": "$19.00",
+          "amount": 19
         },
         {
           "name": "2000 Manus Credits",
@@ -4756,21 +4751,26 @@
         },
         {
           "name": "Manus Pro",
+          "price": "$100.00",
+          "amount": 100
+        },
+        {
+          "name": "Manus Pro",
+          "price": "$60.00",
+          "amount": 60
+        },
+        {
+          "name": "Manus Pro",
           "price": "$20.00",
           "amount": 20
         },
         {
           "name": "Manus Pro",
-          "price": "$80.00",
-          "amount": 80
-        },
-        {
-          "name": "Manus Plus - Monthly",
-          "price": "$39.00",
-          "amount": 39
+          "price": "$20.00",
+          "amount": 20
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:10.540Z"
+      "fetchedAt": "2026-12-28T12:04:32.929Z"
     },
     "lc": {
       "currency": "USD",
@@ -4826,7 +4826,7 @@
           "amount": 229.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:12.026Z"
+      "fetchedAt": "2026-12-28T12:04:34.521Z"
     },
     "lk": {
       "currency": "USD",
@@ -4845,6 +4845,11 @@
           "name": "Manus Plus - Monthly",
           "price": "USD 39.00",
           "amount": 39
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 60.00",
+          "amount": 60
         },
         {
           "name": "Manus Plus - Monthly",
@@ -4873,16 +4878,11 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 60.00",
-          "amount": 60
-        },
-        {
-          "name": "Manus Pro",
           "price": "USD 200.00",
           "amount": 200
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:13.572Z"
+      "fetchedAt": "2026-12-28T12:04:36.084Z"
     },
     "lr": {
       "currency": "USD",
@@ -4938,7 +4938,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:15.060Z"
+      "fetchedAt": "2026-12-28T12:04:37.530Z"
     },
     "lt": {
       "currency": "EUR",
@@ -4959,14 +4959,19 @@
           "amount": 22
         },
         {
-          "name": "Manus Pro",
-          "price": "45,00 €",
-          "amount": 45
-        },
-        {
           "name": "Manus Basic - Monthly",
           "price": "22,00 €",
           "amount": 22
+        },
+        {
+          "name": "Manus Pro",
+          "price": "70,00 €",
+          "amount": 70
+        },
+        {
+          "name": "Manus Pro",
+          "price": "45,00 €",
+          "amount": 45
         },
         {
           "name": "Manus Pro",
@@ -4979,11 +4984,6 @@
           "amount": 45
         },
         {
-          "name": "Manus Pro",
-          "price": "70,00 €",
-          "amount": 70
-        },
-        {
           "name": "Manus Pro - Monthly",
           "price": "229,00 €",
           "amount": 229
@@ -4994,7 +4994,7 @@
           "amount": 349
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:16.569Z"
+      "fetchedAt": "2026-12-28T12:04:39.012Z"
     },
     "lu": {
       "currency": "EUR",
@@ -5010,14 +5010,14 @@
           "amount": 22
         },
         {
+          "name": "Manus Pro",
+          "price": "70,00 €",
+          "amount": 70
+        },
+        {
           "name": "Manus Plus - Monthly",
           "price": "45,00 €",
           "amount": 45
-        },
-        {
-          "name": "Manus Basic - Monthly",
-          "price": "22,00 €",
-          "amount": 22
         },
         {
           "name": "Manus Pro",
@@ -5028,6 +5028,11 @@
           "name": "Manus Pro",
           "price": "70,00 €",
           "amount": 70
+        },
+        {
+          "name": "Manus Basic - Monthly",
+          "price": "22,00 €",
+          "amount": 22
         },
         {
           "name": "Manus Pro",
@@ -5043,14 +5048,9 @@
           "name": "Manus Pro",
           "price": "100,00 €",
           "amount": 100
-        },
-        {
-          "name": "2000 Manus Credits",
-          "price": "22,00 €",
-          "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:18.066Z"
+      "fetchedAt": "2026-12-28T12:04:40.495Z"
     },
     "lv": {
       "currency": "EUR",
@@ -5062,18 +5062,28 @@
         },
         {
           "name": "Manus Pro",
+          "price": "45,00 €",
+          "amount": 45
+        },
+        {
+          "name": "Manus Pro",
           "price": "22,00 €",
           "amount": 22
         },
         {
           "name": "Manus Pro",
-          "price": "45,00 €",
-          "amount": 45
+          "price": "100,00 €",
+          "amount": 100
         },
         {
           "name": "Manus Basic - Monthly",
           "price": "22,00 €",
           "amount": 22
+        },
+        {
+          "name": "Manus Pro",
+          "price": "70,00 €",
+          "amount": 70
         },
         {
           "name": "Manus Plus - Monthly",
@@ -5082,8 +5092,8 @@
         },
         {
           "name": "Manus Pro",
-          "price": "70,00 €",
-          "amount": 70
+          "price": "449,00 €",
+          "amount": 449
         },
         {
           "name": "Manus Pro - Monthly",
@@ -5094,19 +5104,9 @@
           "name": "Manus Pro",
           "price": "100,00 €",
           "amount": 100
-        },
-        {
-          "name": "Manus Pro",
-          "price": "45,00 €",
-          "amount": 45
-        },
-        {
-          "name": "2000 Manus Credits",
-          "price": "22,00 €",
-          "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:19.646Z"
+      "fetchedAt": "2026-12-28T12:04:42.017Z"
     },
     "ly": {
       "currency": "USD",
@@ -5117,14 +5117,29 @@
           "amount": 20
         },
         {
+          "name": "Manus Pro",
+          "price": "$40.00",
+          "amount": 40
+        },
+        {
+          "name": "Manus Pro",
+          "price": "$300.00",
+          "amount": 300
+        },
+        {
           "name": "Manus Pro - Monthly",
           "price": "$199.00",
           "amount": 199
         },
         {
-          "name": "Manus Pro",
-          "price": "$200.00",
-          "amount": 200
+          "name": "Manus Basic - Monthly",
+          "price": "$19.00",
+          "amount": 19
+        },
+        {
+          "name": "Manus Basic - Monthly",
+          "price": "$19.00",
+          "amount": 19
         },
         {
           "name": "Manus Pro",
@@ -5133,8 +5148,8 @@
         },
         {
           "name": "Manus Pro",
-          "price": "$40.00",
-          "amount": 40
+          "price": "$39.99",
+          "amount": 39.99
         },
         {
           "name": "Manus Pro",
@@ -5142,27 +5157,12 @@
           "amount": 80
         },
         {
-          "name": "Manus Basic - Monthly",
-          "price": "$19.00",
-          "amount": 19
-        },
-        {
           "name": "Manus Pro",
-          "price": "$60.00",
-          "amount": 60
-        },
-        {
-          "name": "Manus Basic - Monthly",
-          "price": "$19.00",
-          "amount": 19
-        },
-        {
-          "name": "Manus Pro",
-          "price": "$39.99",
-          "amount": 39.99
+          "price": "$200.00",
+          "amount": 200
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:21.024Z"
+      "fetchedAt": "2026-12-28T12:04:43.553Z"
     },
     "ma": {
       "currency": "USD",
@@ -5193,11 +5193,6 @@
           "amount": 70
         },
         {
-          "name": "Manus Pro - Monthly",
-          "price": "$229.00",
-          "amount": 229
-        },
-        {
           "name": "2000 Manus Credits",
           "price": "$25.00",
           "amount": 25
@@ -5208,17 +5203,22 @@
           "amount": 49.99
         },
         {
+          "name": "Manus Pro - Monthly",
+          "price": "$229.00",
+          "amount": 229
+        },
+        {
           "name": "Manus Plus - Monthly",
           "price": "$49.00",
           "amount": 49
         },
         {
           "name": "Manus Pro",
-          "price": "$25.00",
-          "amount": 25
+          "price": "$119.00",
+          "amount": 119
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:22.574Z"
+      "fetchedAt": "2026-12-28T12:04:44.941Z"
     },
     "md": {
       "currency": "USD",
@@ -5274,7 +5274,7 @@
           "amount": 49
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:24.143Z"
+      "fetchedAt": "2026-12-28T12:04:46.454Z"
     },
     "me": {
       "currency": "EUR",
@@ -5283,6 +5283,11 @@
           "name": "Manus Pro",
           "price": "20,00 €",
           "amount": 20
+        },
+        {
+          "name": "Manus Pro",
+          "price": "100,00 €",
+          "amount": 100
         },
         {
           "name": "Manus Pro",
@@ -5296,18 +5301,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "200,00 €",
-          "amount": 200
-        },
-        {
-          "name": "Manus Pro",
           "price": "60,00 €",
           "amount": 60
         },
         {
           "name": "Manus Pro",
-          "price": "100,00 €",
-          "amount": 100
+          "price": "200,00 €",
+          "amount": 200
         },
         {
           "name": "Brazil Phone Number",
@@ -5330,16 +5330,11 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:25.540Z"
+      "fetchedAt": "2026-12-28T12:04:48.010Z"
     },
     "mg": {
       "currency": "USD",
       "items": [
-        {
-          "name": "Manus Pro",
-          "price": "USD 40.00",
-          "amount": 40
-        },
         {
           "name": "Manus Pro",
           "price": "USD 100.00",
@@ -5347,13 +5342,18 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 20.00",
-          "amount": 20
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "Manus Plus - Monthly",
           "price": "USD 39.00",
           "amount": 39
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "Manus Pro",
@@ -5386,7 +5386,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:27.212Z"
+      "fetchedAt": "2026-12-28T12:04:49.587Z"
     },
     "mk": {
       "currency": "USD",
@@ -5442,30 +5442,25 @@
           "amount": 1000
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:28.616Z"
+      "fetchedAt": "2026-12-28T12:04:51.178Z"
     },
     "ml": {
       "currency": "USD",
       "items": [
         {
           "name": "Manus Pro",
-          "price": "USD 20.00",
-          "amount": 20
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "Manus Pro",
-          "price": "USD 60.00",
-          "amount": 60
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "Manus Basic - Monthly",
           "price": "USD 19.00",
           "amount": 19
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 40.00",
-          "amount": 40
         },
         {
           "name": "Manus Plus - Monthly",
@@ -5476,6 +5471,11 @@
           "name": "Manus Pro",
           "price": "USD 39.99",
           "amount": 39.99
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 60.00",
+          "amount": 60
         },
         {
           "name": "Manus Basic - Monthly",
@@ -5498,7 +5498,7 @@
           "amount": 200
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:30.090Z"
+      "fetchedAt": "2026-12-28T12:05:00.518Z"
     },
     "mm": {
       "currency": "USD",
@@ -5510,13 +5510,23 @@
         },
         {
           "name": "Manus Pro",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
+        {
+          "name": "Manus Pro",
           "price": "USD 40.00",
           "amount": 40
         },
         {
           "name": "Manus Pro",
-          "price": "USD 39.99",
-          "amount": 39.99
+          "price": "USD 200.00",
+          "amount": 200
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 200.00",
+          "amount": 200
         },
         {
           "name": "Manus Pro",
@@ -5527,11 +5537,6 @@
           "name": "Manus Pro",
           "price": "USD 60.00",
           "amount": 60
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 200.00",
-          "amount": 200
         },
         {
           "name": "Manus Pro",
@@ -5547,27 +5552,22 @@
           "name": "Manus Pro",
           "price": "USD 749.00",
           "amount": 749
-        },
-        {
-          "name": "Brazil Phone Number",
-          "price": "USD 9.99",
-          "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:31.348Z"
+      "fetchedAt": "2026-12-28T12:05:02.145Z"
     },
     "mn": {
       "currency": "USD",
       "items": [
         {
           "name": "Manus Pro",
-          "price": "USD 40.00",
-          "amount": 40
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "Manus Pro",
-          "price": "USD 20.00",
-          "amount": 20
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "Manus Pro",
@@ -5588,11 +5588,6 @@
           "name": "Manus Pro",
           "price": "USD 60.00",
           "amount": 60
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 20.00",
-          "amount": 20
         },
         {
           "name": "Manus Pro",
@@ -5606,11 +5601,16 @@
         },
         {
           "name": "Manus Pro",
+          "price": "USD 20.00",
+          "amount": 20
+        },
+        {
+          "name": "Manus Pro",
           "price": "USD 80.00",
           "amount": 80
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:33.046Z"
+      "fetchedAt": "2026-12-28T12:05:03.818Z"
     },
     "mo": {
       "currency": "USD",
@@ -5622,13 +5622,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 40.00",
-          "amount": 40
+          "price": "USD 39.99",
+          "amount": 39.99
         },
         {
           "name": "Manus Pro",
-          "price": "USD 39.99",
-          "amount": 39.99
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "Manus Pro",
@@ -5642,11 +5642,6 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 80.00",
-          "amount": 80
-        },
-        {
-          "name": "Manus Pro",
           "price": "USD 100.00",
           "amount": 100
         },
@@ -5657,16 +5652,21 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 300.00",
-          "amount": 300
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
-          "name": "2000 Manus Credits",
-          "price": "USD 20.00",
-          "amount": 20
+          "name": "Manus Pro",
+          "price": "USD 200.00",
+          "amount": 200
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 80.00",
+          "amount": 80
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:34.625Z"
+      "fetchedAt": "2026-12-28T12:05:05.193Z"
     },
     "mr": {
       "currency": "USD",
@@ -5677,14 +5677,14 @@
           "amount": 20
         },
         {
-          "name": "Manus Plus - Monthly",
-          "price": "$39.00",
-          "amount": 39
-        },
-        {
           "name": "Manus Pro",
           "price": "$40.00",
           "amount": 40
+        },
+        {
+          "name": "Manus Plus - Monthly",
+          "price": "$39.00",
+          "amount": 39
         },
         {
           "name": "Manus Pro",
@@ -5722,7 +5722,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:36.074Z"
+      "fetchedAt": "2026-12-28T12:05:06.634Z"
     },
     "ms": {
       "currency": "USD",
@@ -5778,7 +5778,7 @@
           "amount": 165.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:37.652Z"
+      "fetchedAt": "2026-12-28T12:05:08.098Z"
     },
     "mt": {
       "currency": "EUR",
@@ -5834,7 +5834,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:39.092Z"
+      "fetchedAt": "2026-12-28T12:05:09.605Z"
     },
     "mu": {
       "currency": "USD",
@@ -5890,15 +5890,15 @@
           "amount": 11.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:40.576Z"
+      "fetchedAt": "2026-12-28T12:05:11.117Z"
     },
     "mv": {
       "currency": "USD",
       "items": [
         {
           "name": "Manus Pro",
-          "price": "USD 60.00",
-          "amount": 60
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "Manus Plus - Monthly",
@@ -5916,6 +5916,11 @@
           "amount": 40
         },
         {
+          "name": "Manus Pro",
+          "price": "USD 60.00",
+          "amount": 60
+        },
+        {
           "name": "Manus Basic - Monthly",
           "price": "USD 19.00",
           "amount": 19
@@ -5924,11 +5929,6 @@
           "name": "Manus Plus - Monthly",
           "price": "USD 39.00",
           "amount": 39
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 20.00",
-          "amount": 20
         },
         {
           "name": "Brazil Phone Number",
@@ -5946,7 +5946,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:42.132Z"
+      "fetchedAt": "2026-12-28T12:05:12.583Z"
     },
     "mw": {
       "currency": "USD",
@@ -6002,7 +6002,7 @@
           "amount": 390
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:43.577Z"
+      "fetchedAt": "2026-12-28T12:05:14.295Z"
     },
     "mx": {
       "currency": "MXN",
@@ -6028,24 +6028,14 @@
           "amount": 899
         },
         {
-          "name": "Manus Plus - Monthly",
-          "price": "$799.00",
-          "amount": 799
-        },
-        {
           "name": "Manus Pro",
           "price": "$1,299.00",
           "amount": 1299
         },
         {
-          "name": "Manus Pro",
-          "price": "$1,999.00",
-          "amount": 1999
-        },
-        {
-          "name": "2000 Manus Credits",
-          "price": "$399.00",
-          "amount": 399
+          "name": "Manus Plus - Monthly",
+          "price": "$799.00",
+          "amount": 799
         },
         {
           "name": "Manus Pro",
@@ -6053,12 +6043,22 @@
           "amount": 1799
         },
         {
-          "name": "Manus Pro - Monthly",
-          "price": "$3,999.00",
-          "amount": 3999
+          "name": "2000 Manus Credits",
+          "price": "$399.00",
+          "amount": 399
+        },
+        {
+          "name": "Manus Plus - Monthly",
+          "price": "$799.00",
+          "amount": 799
+        },
+        {
+          "name": "Manus Pro",
+          "price": "$5,999.00",
+          "amount": 5999
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:45.395Z"
+      "fetchedAt": "2026-12-28T12:05:16.070Z"
     },
     "my": {
       "currency": "MYR",
@@ -6070,13 +6070,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "RM199.90",
-          "amount": 199.9
+          "price": "RM99.90",
+          "amount": 99.9
         },
         {
           "name": "Manus Pro",
-          "price": "RM99.90",
-          "amount": 99.9
+          "price": "RM199.90",
+          "amount": 199.9
         },
         {
           "name": "Manus Basic - Monthly",
@@ -6099,9 +6099,9 @@
           "amount": 399.9
         },
         {
-          "name": "Manus Pro",
-          "price": "RM499.90",
-          "amount": 499.9
+          "name": "Manus Basic - Monthly",
+          "price": "RM89.90",
+          "amount": 89.9
         },
         {
           "name": "2000 Manus Credits",
@@ -6109,12 +6109,12 @@
           "amount": 99.9
         },
         {
-          "name": "Manus Basic - Monthly",
-          "price": "RM89.90",
-          "amount": 89.9
+          "name": "Manus Plus - Monthly",
+          "price": "RM179.90",
+          "amount": 179.9
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:46.781Z"
+      "fetchedAt": "2026-12-28T12:05:17.163Z"
     },
     "mz": {
       "currency": "USD",
@@ -6136,8 +6136,8 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 60.00",
-          "amount": 60
+          "price": "USD 400.00",
+          "amount": 400
         },
         {
           "name": "Manus Plus - Monthly",
@@ -6150,6 +6150,16 @@
           "amount": 39.99
         },
         {
+          "name": "Manus Pro",
+          "price": "USD 80.00",
+          "amount": 80
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 60.00",
+          "amount": 60
+        },
+        {
           "name": "2000 Manus Credits",
           "price": "USD 20.00",
           "amount": 20
@@ -6158,23 +6168,18 @@
           "name": "Manus Pro - Monthly",
           "price": "USD 199.00",
           "amount": 199
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 300.00",
-          "amount": 300
-        },
-        {
-          "name": "10000 Manus Credits",
-          "price": "USD 100.00",
-          "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:48.032Z"
+      "fetchedAt": "2026-12-28T12:05:18.633Z"
     },
     "na": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Manus Pro",
+          "price": "USD 40.00",
+          "amount": 40
+        },
         {
           "name": "Manus Pro",
           "price": "USD 20.00",
@@ -6192,8 +6197,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 40.00",
-          "amount": 40
+          "price": "USD 300.00",
+          "amount": 300
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 39.99",
+          "amount": 39.99
         },
         {
           "name": "Manus Pro",
@@ -6214,19 +6224,9 @@
           "name": "Manus Pro",
           "price": "USD 80.00",
           "amount": 80
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 500.00",
-          "amount": 500
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 39.99",
-          "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:49.575Z"
+      "fetchedAt": "2026-12-28T12:05:20.157Z"
     },
     "ne": {
       "currency": "USD",
@@ -6282,7 +6282,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:51.076Z"
+      "fetchedAt": "2026-12-28T12:05:21.646Z"
     },
     "ng": {
       "currency": "NGN",
@@ -6314,8 +6314,18 @@
         },
         {
           "name": "Manus Pro",
+          "price": "₦ 149,900.00",
+          "amount": 149900
+        },
+        {
+          "name": "Manus Pro",
           "price": "₦ 129,900.00",
           "amount": 129900
+        },
+        {
+          "name": "Manus Plus - Monthly",
+          "price": "₦ 59,900.00",
+          "amount": 59900
         },
         {
           "name": "Manus Pro",
@@ -6326,19 +6336,9 @@
           "name": "Manus Plus - Monthly",
           "price": "₦ 59,900.00",
           "amount": 59900
-        },
-        {
-          "name": "Manus Pro",
-          "price": "₦ 149,900.00",
-          "amount": 149900
-        },
-        {
-          "name": "Manus Pro",
-          "price": "₦ 29,900.00",
-          "amount": 29900
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:52.553Z"
+      "fetchedAt": "2026-12-28T12:05:23.450Z"
     },
     "ni": {
       "currency": "USD",
@@ -6394,20 +6394,20 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:54.260Z"
+      "fetchedAt": "2026-12-28T12:05:24.795Z"
     },
     "nl": {
       "currency": "EUR",
       "items": [
         {
           "name": "Manus Pro",
-          "price": "€ 22,00",
-          "amount": 22
+          "price": "€ 44,99",
+          "amount": 44.99
         },
         {
           "name": "Manus Pro",
-          "price": "€ 44,99",
-          "amount": 44.99
+          "price": "€ 22,00",
+          "amount": 22
         },
         {
           "name": "Manus Pro",
@@ -6440,17 +6440,17 @@
           "amount": 100
         },
         {
-          "name": "10000 Manus Credits",
-          "price": "€ 100,00",
-          "amount": 100
-        },
-        {
           "name": "Manus Pro",
           "price": "€ 90,00",
           "amount": 90
+        },
+        {
+          "name": "Manus Pro",
+          "price": "€ 229,00",
+          "amount": 229
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:55.244Z"
+      "fetchedAt": "2026-12-28T12:05:26.259Z"
     },
     "no": {
       "currency": "NOK",
@@ -6481,32 +6481,32 @@
           "amount": 499
         },
         {
+          "name": "Manus Pro",
+          "price": "799,00 kr",
+          "amount": 799
+        },
+        {
           "name": "2000 Manus Credits",
           "price": "249,00 kr",
           "amount": 249
         },
         {
           "name": "Manus Pro",
-          "price": "799,00 kr",
-          "amount": 799
-        },
-        {
-          "name": "Manus Pro",
-          "price": "499,00 kr",
-          "amount": 499
-        },
-        {
-          "name": "Manus Pro",
           "price": "1.290,00 kr",
           "amount": 1290
         },
         {
+          "name": "20000 Manus Credits",
+          "price": "2.490,00 kr",
+          "amount": 2490
+        },
+        {
           "name": "Manus Pro",
-          "price": "1.290,00 kr",
-          "amount": 1290
+          "price": "2.490,00 kr",
+          "amount": 2490
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:57.166Z"
+      "fetchedAt": "2026-12-28T12:05:27.680Z"
     },
     "np": {
       "currency": "USD",
@@ -6562,7 +6562,7 @@
           "amount": 299.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:18:59.241Z"
+      "fetchedAt": "2026-12-28T12:05:29.161Z"
     },
     "nr": {
       "currency": "USD",
@@ -6618,7 +6618,7 @@
           "amount": 165.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:19:00.060Z"
+      "fetchedAt": "2026-12-28T12:05:30.637Z"
     },
     "nz": {
       "currency": "NZD",
@@ -6629,6 +6629,11 @@
           "amount": 69.99
         },
         {
+          "name": "Manus Basic - Monthly",
+          "price": "$35.00",
+          "amount": 35
+        },
+        {
           "name": "Manus Pro",
           "price": "$40.00",
           "amount": 40
@@ -6637,16 +6642,6 @@
           "name": "Manus Pro",
           "price": "$70.00",
           "amount": 70
-        },
-        {
-          "name": "Manus Pro",
-          "price": "$100.00",
-          "amount": 100
-        },
-        {
-          "name": "Manus Basic - Monthly",
-          "price": "$35.00",
-          "amount": 35
         },
         {
           "name": "2000 Manus Credits",
@@ -6660,8 +6655,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "$400.00",
-          "amount": 400
+          "price": "$100.00",
+          "amount": 100
+        },
+        {
+          "name": "Manus Pro",
+          "price": "$200.00",
+          "amount": 200
         },
         {
           "name": "Manus Pro",
@@ -6674,7 +6674,7 @@
           "amount": 500
         }
       ],
-      "fetchedAt": "2026-12-21T11:19:01.613Z"
+      "fetchedAt": "2026-12-28T12:05:32.202Z"
     },
     "om": {
       "currency": "USD",
@@ -6711,11 +6711,6 @@
         },
         {
           "name": "Manus Pro",
-          "price": "$20.00",
-          "amount": 20
-        },
-        {
-          "name": "Manus Pro",
           "price": "$100.00",
           "amount": 100
         },
@@ -6728,18 +6723,18 @@
           "name": "2000 Manus Credits",
           "price": "$20.00",
           "amount": 20
+        },
+        {
+          "name": "Manus Pro",
+          "price": "$200.00",
+          "amount": 200
         }
       ],
-      "fetchedAt": "2026-12-21T11:19:03.073Z"
+      "fetchedAt": "2026-12-28T12:05:33.703Z"
     },
     "pa": {
       "currency": "USD",
       "items": [
-        {
-          "name": "Manus Pro",
-          "price": "USD 20.00",
-          "amount": 20
-        },
         {
           "name": "Manus Pro",
           "price": "USD 40.00",
@@ -6747,8 +6742,8 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 60.00",
-          "amount": 60
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "Manus Basic - Monthly",
@@ -6762,13 +6757,8 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 300.00",
-          "amount": 300
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 200.00",
-          "amount": 200
+          "price": "USD 60.00",
+          "amount": 60
         },
         {
           "name": "2000 Manus Credits",
@@ -6777,16 +6767,26 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 500.00",
-          "amount": 500
+          "price": "USD 39.99",
+          "amount": 39.99
         },
         {
           "name": "Manus Pro",
-          "price": "USD 39.99",
-          "amount": 39.99
+          "price": "USD 200.00",
+          "amount": 200
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 80.00",
+          "amount": 80
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 100.00",
+          "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-21T11:19:04.763Z"
+      "fetchedAt": "2026-12-28T12:05:35.310Z"
     },
     "pe": {
       "currency": "PEN",
@@ -6807,9 +6807,9 @@
           "amount": 179.9
         },
         {
-          "name": "Manus Basic - Monthly",
-          "price": "S/ 79.90",
-          "amount": 79.9
+          "name": "Manus Pro",
+          "price": "S/ 249.90",
+          "amount": 249.9
         },
         {
           "name": "Manus Plus - Monthly",
@@ -6817,19 +6817,14 @@
           "amount": 179.9
         },
         {
-          "name": "Manus Pro",
-          "price": "S/ 249.90",
-          "amount": 249.9
+          "name": "Manus Basic - Monthly",
+          "price": "S/ 79.90",
+          "amount": 79.9
         },
         {
           "name": "Manus Pro",
           "price": "S/ 179.90",
           "amount": 179.9
-        },
-        {
-          "name": "Manus Pro",
-          "price": "S/ 349.90",
-          "amount": 349.9
         },
         {
           "name": "Manus Pro",
@@ -6838,11 +6833,16 @@
         },
         {
           "name": "Manus Pro",
-          "price": "S/ 4,499.90",
-          "amount": 4499.9
+          "price": "S/ 349.90",
+          "amount": 349.9
+        },
+        {
+          "name": "Manus Plus - Monthly",
+          "price": "S/ 179.90",
+          "amount": 179.9
         }
       ],
-      "fetchedAt": "2026-12-21T11:19:06.215Z"
+      "fetchedAt": "2026-12-28T12:05:36.775Z"
     },
     "pg": {
       "currency": "USD",
@@ -6898,7 +6898,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:19:07.567Z"
+      "fetchedAt": "2026-12-28T12:05:38.190Z"
     },
     "ph": {
       "currency": "PHP",
@@ -6944,30 +6944,30 @@
           "amount": 4990
         },
         {
-          "name": "Manus Pro",
-          "price": "₱ 12,990.00",
-          "amount": 12990
-        },
-        {
           "name": "2000 Manus Credits",
           "price": "₱ 1,290.00",
           "amount": 1290
+        },
+        {
+          "name": "Manus Plus - Monthly",
+          "price": "₱ 2,490.00",
+          "amount": 2490
         }
       ],
-      "fetchedAt": "2026-12-21T11:19:09.064Z"
+      "fetchedAt": "2026-12-28T12:05:39.614Z"
     },
     "pk": {
       "currency": "PKR",
       "items": [
         {
           "name": "Manus Pro",
-          "price": "Rs 9,900.00",
-          "amount": 9900
+          "price": "Rs 4,900.00",
+          "amount": 4900
         },
         {
           "name": "Manus Pro",
-          "price": "Rs 4,900.00",
-          "amount": 4900
+          "price": "Rs 9,900.00",
+          "amount": 9900
         },
         {
           "name": "Manus Basic - Monthly",
@@ -6981,18 +6981,18 @@
         },
         {
           "name": "Manus Pro",
-          "price": "Rs 14,900.00",
-          "amount": 14900
-        },
-        {
-          "name": "Manus Pro",
-          "price": "Rs 49,900.00",
-          "amount": 49900
+          "price": "Rs 19,900.00",
+          "amount": 19900
         },
         {
           "name": "Manus Pro",
           "price": "Rs 9,900.00",
           "amount": 9900
+        },
+        {
+          "name": "Manus Pro",
+          "price": "Rs 14,900.00",
+          "amount": 14900
         },
         {
           "name": "2000 Manus Credits",
@@ -7005,12 +7005,12 @@
           "amount": 24900
         },
         {
-          "name": "Manus Plus - Monthly",
-          "price": "Rs 9,900.00",
-          "amount": 9900
+          "name": "Manus Pro",
+          "price": "Rs 49,900.00",
+          "amount": 49900
         }
       ],
-      "fetchedAt": "2026-12-21T11:19:10.626Z"
+      "fetchedAt": "2026-12-28T12:05:41.270Z"
     },
     "pl": {
       "currency": "PLN",
@@ -7036,14 +7036,14 @@
           "amount": 89.99
         },
         {
-          "name": "Manus Plus - Monthly",
-          "price": "179,99 zł",
-          "amount": 179.99
-        },
-        {
           "name": "Manus Pro",
           "price": "299,99 zł",
           "amount": 299.99
+        },
+        {
+          "name": "Manus Plus - Monthly",
+          "price": "179,99 zł",
+          "amount": 179.99
         },
         {
           "name": "2000 Manus Credits",
@@ -7061,12 +7061,12 @@
           "amount": 399.99
         },
         {
-          "name": "20000 Manus Credits",
+          "name": "Manus Pro - Monthly",
           "price": "999,99 zł",
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:19:12.052Z"
+      "fetchedAt": "2026-12-28T12:05:42.751Z"
     },
     "pt": {
       "currency": "EUR",
@@ -7082,14 +7082,14 @@
           "amount": 22
         },
         {
-          "name": "Manus Basic - Monthly",
-          "price": "22,00 €",
-          "amount": 22
-        },
-        {
           "name": "Manus Pro",
           "price": "45,00 €",
           "amount": 45
+        },
+        {
+          "name": "Manus Basic - Monthly",
+          "price": "22,00 €",
+          "amount": 22
         },
         {
           "name": "Manus Plus - Monthly",
@@ -7107,6 +7107,11 @@
           "amount": 22
         },
         {
+          "name": "Manus Pro",
+          "price": "22,00 €",
+          "amount": 22
+        },
+        {
           "name": "2000 Manus Credits",
           "price": "22,00 €",
           "amount": 22
@@ -7115,14 +7120,9 @@
           "name": "Manus Pro - Monthly",
           "price": "229,00 €",
           "amount": 229
-        },
-        {
-          "name": "Manus Pro",
-          "price": "100,00 €",
-          "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-21T11:19:13.563Z"
+      "fetchedAt": "2026-12-28T12:05:44.178Z"
     },
     "pw": {
       "currency": "USD",
@@ -7178,7 +7178,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:19:14.868Z"
+      "fetchedAt": "2026-12-28T12:05:45.657Z"
     },
     "py": {
       "currency": "USD",
@@ -7187,11 +7187,6 @@
           "name": "Manus Pro",
           "price": "USD 39.99",
           "amount": 39.99
-        },
-        {
-          "name": "Manus Basic - Monthly",
-          "price": "USD 19.00",
-          "amount": 19
         },
         {
           "name": "Manus Pro",
@@ -7204,6 +7199,11 @@
           "amount": 20
         },
         {
+          "name": "Manus Basic - Monthly",
+          "price": "USD 19.00",
+          "amount": 19
+        },
+        {
           "name": "Manus Plus - Monthly",
           "price": "USD 39.00",
           "amount": 39
@@ -7214,27 +7214,27 @@
           "amount": 60
         },
         {
-          "name": "Manus Pro",
-          "price": "USD 100.00",
-          "amount": 100
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 80.00",
-          "amount": 80
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 100.00",
-          "amount": 100
+          "name": "Manus Basic - Monthly",
+          "price": "USD 19.00",
+          "amount": 19
         },
         {
           "name": "Manus Pro",
           "price": "USD 200.00",
           "amount": 200
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 500.00",
+          "amount": 500
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 100.00",
+          "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-21T11:19:16.725Z"
+      "fetchedAt": "2026-12-28T12:05:47.267Z"
     },
     "qa": {
       "currency": "QAR",
@@ -7255,14 +7255,14 @@
           "amount": 149.99
         },
         {
-          "name": "Manus Basic - Monthly",
-          "price": "QAR 69.99",
-          "amount": 69.99
-        },
-        {
           "name": "Manus Pro",
           "price": "QAR 199.99",
           "amount": 199.99
+        },
+        {
+          "name": "Manus Basic - Monthly",
+          "price": "QAR 69.99",
+          "amount": 69.99
         },
         {
           "name": "Manus Plus - Monthly",
@@ -7290,7 +7290,7 @@
           "amount": 149.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:19:17.872Z"
+      "fetchedAt": "2026-12-28T12:05:48.721Z"
     },
     "ro": {
       "currency": "RON",
@@ -7332,21 +7332,21 @@
         },
         {
           "name": "Manus Pro",
-          "price": "99,99 lei",
-          "amount": 99.99
+          "price": "999,99 lei",
+          "amount": 999.99
         },
         {
           "name": "Manus Pro",
+          "price": "199,99 lei",
+          "amount": 199.99
+        },
+        {
+          "name": "10000 Manus Credits",
           "price": "499,99 lei",
           "amount": 499.99
-        },
-        {
-          "name": "Manus Pro",
-          "price": "1 499,99 lei",
-          "amount": 1499.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:19:19.542Z"
+      "fetchedAt": "2026-12-28T12:05:50.125Z"
     },
     "rs": {
       "currency": "EUR",
@@ -7358,18 +7358,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "22,00 €",
-          "amount": 22
-        },
-        {
-          "name": "Manus Pro",
           "price": "45,00 €",
           "amount": 45
         },
         {
           "name": "Manus Pro",
-          "price": "100,00 €",
-          "amount": 100
+          "price": "22,00 €",
+          "amount": 22
         },
         {
           "name": "Manus Basic - Monthly",
@@ -7388,6 +7383,11 @@
         },
         {
           "name": "Manus Pro",
+          "price": "100,00 €",
+          "amount": 100
+        },
+        {
+          "name": "Manus Pro",
           "price": "90,00 €",
           "amount": 90
         },
@@ -7402,7 +7402,7 @@
           "amount": 349
         }
       ],
-      "fetchedAt": "2026-12-21T11:19:51.232Z"
+      "fetchedAt": "2026-12-28T12:05:51.733Z"
     },
     "ru": {
       "available": false,
@@ -7462,7 +7462,7 @@
           "amount": 414.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:23.139Z"
+      "fetchedAt": "2026-12-28T12:05:53.097Z"
     },
     "sa": {
       "currency": "SAR",
@@ -7508,17 +7508,17 @@
           "amount": 349.99
         },
         {
-          "name": "2000 Manus Credits",
-          "price": "SAR 89.99",
-          "amount": 89.99
-        },
-        {
           "name": "Manus Pro",
           "price": "SAR 899.99",
           "amount": 899.99
+        },
+        {
+          "name": "2000 Manus Credits",
+          "price": "SAR 89.99",
+          "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:24.473Z"
+      "fetchedAt": "2026-12-28T12:05:54.634Z"
     },
     "sb": {
       "currency": "USD",
@@ -7574,7 +7574,7 @@
           "amount": 479
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:25.800Z"
+      "fetchedAt": "2026-12-28T12:05:56.156Z"
     },
     "sc": {
       "currency": "USD",
@@ -7630,7 +7630,7 @@
           "amount": 414.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:27.510Z"
+      "fetchedAt": "2026-12-28T12:05:57.643Z"
     },
     "se": {
       "currency": "SEK",
@@ -7651,14 +7651,19 @@
           "amount": 249
         },
         {
+          "name": "Manus Pro",
+          "price": "499,00 kr",
+          "amount": 499
+        },
+        {
           "name": "Manus Plus - Monthly",
           "price": "499,00 kr",
           "amount": 499
         },
         {
           "name": "Manus Pro",
-          "price": "499,00 kr",
-          "amount": 499
+          "price": "249,00 kr",
+          "amount": 249
         },
         {
           "name": "2000 Manus Credits",
@@ -7667,26 +7672,21 @@
         },
         {
           "name": "Manus Pro",
-          "price": "999,00 kr",
-          "amount": 999
+          "price": "1 295,00 kr",
+          "amount": 1295
+        },
+        {
+          "name": "Manus Basic - Monthly",
+          "price": "249,00 kr",
+          "amount": 249
         },
         {
           "name": "Manus Pro",
-          "price": "2 495,00 kr",
-          "amount": 2495
-        },
-        {
-          "name": "Manus Pro",
-          "price": "499,00 kr",
-          "amount": 499
-        },
-        {
-          "name": "Manus Pro",
-          "price": "799,00 kr",
-          "amount": 799
+          "price": "4 995,00 kr",
+          "amount": 4995
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:29.004Z"
+      "fetchedAt": "2026-12-28T12:05:59.135Z"
     },
     "sg": {
       "currency": "SGD",
@@ -7702,14 +7702,14 @@
           "amount": 29.98
         },
         {
-          "name": "Manus Pro",
-          "price": "S$ 59.98",
-          "amount": 59.98
-        },
-        {
           "name": "Manus Basic - Monthly",
           "price": "S$ 29.98",
           "amount": 29.98
+        },
+        {
+          "name": "Manus Pro",
+          "price": "S$ 59.98",
+          "amount": 59.98
         },
         {
           "name": "Manus Plus - Monthly",
@@ -7718,18 +7718,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "S$ 89.98",
-          "amount": 89.98
-        },
-        {
-          "name": "Manus Pro",
-          "price": "S$ 299.98",
-          "amount": 299.98
-        },
-        {
-          "name": "Manus Pro",
           "price": "S$ 99.98",
           "amount": 99.98
+        },
+        {
+          "name": "Manus Pro",
+          "price": "S$ 89.98",
+          "amount": 89.98
         },
         {
           "name": "Manus Pro",
@@ -7738,11 +7733,16 @@
         },
         {
           "name": "Manus Pro",
-          "price": "S$ 399.98",
-          "amount": 399.98
+          "price": "S$ 299.98",
+          "amount": 299.98
+        },
+        {
+          "name": "Manus Plus - Monthly",
+          "price": "S$ 59.98",
+          "amount": 59.98
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:30.530Z"
+      "fetchedAt": "2026-12-28T12:06:00.691Z"
     },
     "si": {
       "currency": "EUR",
@@ -7763,6 +7763,11 @@
           "amount": 45
         },
         {
+          "name": "Manus Pro",
+          "price": "22,00 €",
+          "amount": 22
+        },
+        {
           "name": "Manus Basic - Monthly",
           "price": "22,00 €",
           "amount": 22
@@ -7771,6 +7776,11 @@
           "name": "2000 Manus Credits",
           "price": "22,00 €",
           "amount": 22
+        },
+        {
+          "name": "Manus Pro",
+          "price": "70,00 €",
+          "amount": 70
         },
         {
           "name": "Manus Pro - Monthly",
@@ -7786,19 +7796,9 @@
           "name": "Manus Pro",
           "price": "100,00 €",
           "amount": 100
-        },
-        {
-          "name": "Manus Pro",
-          "price": "45,00 €",
-          "amount": 45
-        },
-        {
-          "name": "Manus Pro",
-          "price": "22,00 €",
-          "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:31.989Z"
+      "fetchedAt": "2026-12-28T12:06:02.178Z"
     },
     "sk": {
       "currency": "EUR",
@@ -7824,6 +7824,11 @@
           "amount": 45
         },
         {
+          "name": "Manus Pro",
+          "price": "70,00 €",
+          "amount": 70
+        },
+        {
           "name": "Manus Pro - Monthly",
           "price": "229,00 €",
           "amount": 229
@@ -7844,17 +7849,12 @@
           "amount": 229
         },
         {
-          "name": "Manus Pro",
-          "price": "70,00 €",
-          "amount": 70
-        },
-        {
           "name": "2000 Manus Credits",
           "price": "22,00 €",
           "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:33.470Z"
+      "fetchedAt": "2026-12-28T12:06:03.675Z"
     },
     "sl": {
       "currency": "USD",
@@ -7910,7 +7910,7 @@
           "amount": 479
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:34.795Z"
+      "fetchedAt": "2026-12-28T12:06:05.186Z"
     },
     "sn": {
       "currency": "USD",
@@ -7926,14 +7926,14 @@
           "amount": 50
         },
         {
-          "name": "Manus Pro",
-          "price": "USD 70.00",
-          "amount": 70
-        },
-        {
           "name": "Manus Basic - Monthly",
           "price": "USD 22.00",
           "amount": 22
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 100.00",
+          "amount": 100
         },
         {
           "name": "Manus Pro",
@@ -7942,8 +7942,8 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 100.00",
-          "amount": 100
+          "price": "USD 70.00",
+          "amount": 70
         },
         {
           "name": "Manus Plus - Monthly",
@@ -7966,7 +7966,7 @@
           "amount": 250
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:36.526Z"
+      "fetchedAt": "2026-12-28T12:06:06.695Z"
     },
     "sr": {
       "currency": "USD",
@@ -8022,7 +8022,7 @@
           "amount": 249.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:38.085Z"
+      "fetchedAt": "2026-12-28T12:06:08.297Z"
     },
     "st": {
       "currency": "USD",
@@ -8078,7 +8078,7 @@
           "amount": 165.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:39.328Z"
+      "fetchedAt": "2026-12-28T12:06:09.687Z"
     },
     "sv": {
       "currency": "USD",
@@ -8134,7 +8134,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:41.226Z"
+      "fetchedAt": "2026-12-28T12:06:11.314Z"
     },
     "sz": {
       "currency": "USD",
@@ -8190,7 +8190,7 @@
           "amount": 414.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:42.451Z"
+      "fetchedAt": "2026-12-28T12:06:12.643Z"
     },
     "tc": {
       "currency": "USD",
@@ -8246,20 +8246,25 @@
           "amount": 390
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:44.060Z"
+      "fetchedAt": "2026-12-28T12:06:14.149Z"
     },
     "td": {
       "currency": "USD",
       "items": [
         {
-          "name": "Manus Pro",
-          "price": "USD 20.00",
-          "amount": 20
-        },
-        {
           "name": "Manus Basic - Monthly",
           "price": "USD 19.00",
           "amount": 19
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 80.00",
+          "amount": 80
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 20.00",
+          "amount": 20
         },
         {
           "name": "Manus Pro",
@@ -8275,11 +8280,6 @@
           "name": "Manus Plus - Monthly",
           "price": "USD 39.00",
           "amount": 39
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 80.00",
-          "amount": 80
         },
         {
           "name": "Manus Pro",
@@ -8302,7 +8302,7 @@
           "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:45.300Z"
+      "fetchedAt": "2026-12-28T12:06:15.716Z"
     },
     "th": {
       "currency": "THB",
@@ -8338,11 +8338,6 @@
           "amount": 1490
         },
         {
-          "name": "Manus Pro",
-          "price": "฿3,990.00",
-          "amount": 3990
-        },
-        {
           "name": "Manus Plus - Monthly",
           "price": "฿1,490.00",
           "amount": 1490
@@ -8354,11 +8349,16 @@
         },
         {
           "name": "Manus Pro",
-          "price": "฿6,990.00",
-          "amount": 6990
+          "price": "฿699.00",
+          "amount": 699
+        },
+        {
+          "name": "Manus Pro",
+          "price": "฿3,990.00",
+          "amount": 3990
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:47.021Z"
+      "fetchedAt": "2026-12-28T12:06:17.235Z"
     },
     "tj": {
       "currency": "USD",
@@ -8374,19 +8374,14 @@
           "amount": 39.99
         },
         {
+          "name": "Manus Pro",
+          "price": "USD 40.00",
+          "amount": 40
+        },
+        {
           "name": "Manus Basic - Monthly",
           "price": "USD 19.00",
           "amount": 19
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 22.00",
-          "amount": 22
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 200.00",
-          "amount": 200
         },
         {
           "name": "Manus Pro",
@@ -8404,17 +8399,22 @@
           "amount": 22
         },
         {
-          "name": "Manus Plus - Monthly",
-          "price": "USD 39.00",
-          "amount": 39
+          "name": "Manus Pro",
+          "price": "USD 200.00",
+          "amount": 200
         },
         {
           "name": "Manus Pro",
-          "price": "USD 100.00",
-          "amount": 100
+          "price": "USD 22.00",
+          "amount": 22
+        },
+        {
+          "name": "Manus Plus - Monthly",
+          "price": "USD 39.00",
+          "amount": 39
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:48.317Z"
+      "fetchedAt": "2026-12-28T12:06:18.688Z"
     },
     "tm": {
       "currency": "USD",
@@ -8470,7 +8470,7 @@
           "amount": 414.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:49.928Z"
+      "fetchedAt": "2026-12-28T12:06:20.273Z"
     },
     "tn": {
       "currency": "USD",
@@ -8526,7 +8526,7 @@
           "amount": 414.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:51.670Z"
+      "fetchedAt": "2026-12-28T12:06:21.624Z"
     },
     "to": {
       "currency": "USD",
@@ -8582,7 +8582,7 @@
           "amount": 165.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:53.006Z"
+      "fetchedAt": "2026-12-28T12:06:23.140Z"
     },
     "tr": {
       "currency": "TRY",
@@ -8624,39 +8624,34 @@
         },
         {
           "name": "Manus Pro",
-          "price": "₺4.999,99",
-          "amount": 4999.99
+          "price": "₺3.999,99",
+          "amount": 3999.99
+        },
+        {
+          "name": "Manus Pro",
+          "price": "₺9.999,99",
+          "amount": 9999.99
         },
         {
           "name": "Manus Plus - Monthly",
           "price": "₺1.999,99",
           "amount": 1999.99
-        },
-        {
-          "name": "Manus Pro",
-          "price": "₺3.999,99",
-          "amount": 3999.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:54.466Z"
+      "fetchedAt": "2026-12-28T12:06:24.696Z"
     },
     "tt": {
       "currency": "USD",
       "items": [
         {
           "name": "Manus Pro",
-          "price": "USD 40.00",
-          "amount": 40
+          "price": "USD 80.00",
+          "amount": 80
         },
         {
           "name": "Manus Pro",
           "price": "USD 39.99",
           "amount": 39.99
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 200.00",
-          "amount": 200
         },
         {
           "name": "Manus Pro",
@@ -8670,11 +8665,6 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 60.00",
-          "amount": 60
-        },
-        {
-          "name": "Manus Pro",
           "price": "USD 40.00",
           "amount": 40
         },
@@ -8682,6 +8672,16 @@
           "name": "Manus Plus - Monthly",
           "price": "USD 39.00",
           "amount": 39
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 200.00",
+          "amount": 200
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 40.00",
+          "amount": 40
         },
         {
           "name": "2000 Manus Credits",
@@ -8694,7 +8694,7 @@
           "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:55.971Z"
+      "fetchedAt": "2026-12-28T12:06:26.158Z"
     },
     "tw": {
       "currency": "TWD",
@@ -8726,13 +8726,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "$2,990.00",
-          "amount": 2990
+          "price": "$2,490.00",
+          "amount": 2490
         },
         {
           "name": "Manus Pro",
-          "price": "$2,490.00",
-          "amount": 2490
+          "price": "$2,990.00",
+          "amount": 2990
         },
         {
           "name": "Manus Pro",
@@ -8750,7 +8750,7 @@
           "amount": 590
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:57.577Z"
+      "fetchedAt": "2026-12-28T12:06:27.708Z"
     },
     "tz": {
       "currency": "TZS",
@@ -8767,6 +8767,11 @@
         },
         {
           "name": "Manus Pro",
+          "price": "229,900.00 TZS",
+          "amount": 229900
+        },
+        {
+          "name": "Manus Pro",
           "price": "99,900.00 TZS",
           "amount": 99900
         },
@@ -8774,11 +8779,6 @@
           "name": "Manus Basic - Monthly",
           "price": "49,900.00 TZS",
           "amount": 49900
-        },
-        {
-          "name": "Manus Pro",
-          "price": "229,900.00 TZS",
-          "amount": 229900
         },
         {
           "name": "Manus Pro",
@@ -8806,7 +8806,7 @@
           "amount": 99900
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:59.050Z"
+      "fetchedAt": "2026-12-28T12:07:01.050Z"
     },
     "ua": {
       "currency": "USD",
@@ -8838,8 +8838,8 @@
         },
         {
           "name": "Manus Pro",
-          "price": "100,00 USD",
-          "amount": 100
+          "price": "250,00 USD",
+          "amount": 250
         },
         {
           "name": "Manus Plus - Monthly",
@@ -8852,17 +8852,17 @@
           "amount": 49
         },
         {
-          "name": "Manus Pro - Monthly",
-          "price": "229,00 USD",
-          "amount": 229
+          "name": "2000 Manus Credits",
+          "price": "25,00 USD",
+          "amount": 25
         },
         {
           "name": "Manus Pro",
-          "price": "250,00 USD",
-          "amount": 250
+          "price": "100,00 USD",
+          "amount": 100
         }
       ],
-      "fetchedAt": "2026-12-21T11:21:00.509Z"
+      "fetchedAt": "2026-12-28T12:07:02.519Z"
     },
     "ug": {
       "currency": "USD",
@@ -8879,13 +8879,13 @@
         },
         {
           "name": "Manus Pro",
-          "price": "USD 50.00",
-          "amount": 50
+          "price": "USD 49.99",
+          "amount": 49.99
         },
         {
           "name": "Manus Pro",
-          "price": "USD 49.99",
-          "amount": 49.99
+          "price": "USD 50.00",
+          "amount": 50
         },
         {
           "name": "Manus Plus - Monthly",
@@ -8918,7 +8918,7 @@
           "amount": 49
         }
       ],
-      "fetchedAt": "2026-12-21T11:21:01.989Z"
+      "fetchedAt": "2026-12-28T12:07:04.035Z"
     },
     "us": {
       "currency": "USD",
@@ -8974,7 +8974,7 @@
           "amount": 200
         }
       ],
-      "fetchedAt": "2026-12-28T10:38:19.233Z"
+      "fetchedAt": "2026-12-28T12:07:05.326Z"
     },
     "uy": {
       "currency": "USD",
@@ -9000,11 +9000,6 @@
           "amount": 20
         },
         {
-          "name": "Manus Pro",
-          "price": "USD 60.00",
-          "amount": 60
-        },
-        {
           "name": "Manus Plus - Monthly",
           "price": "USD 39.00",
           "amount": 39
@@ -9013,6 +9008,11 @@
           "name": "Manus Pro",
           "price": "USD 80.00",
           "amount": 80
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 60.00",
+          "amount": 60
         },
         {
           "name": "Manus Pro",
@@ -9030,7 +9030,7 @@
           "amount": 300
         }
       ],
-      "fetchedAt": "2026-12-21T11:21:05.124Z"
+      "fetchedAt": "2026-12-28T12:07:07.062Z"
     },
     "uz": {
       "currency": "USD",
@@ -9041,19 +9041,29 @@
           "amount": 22
         },
         {
+          "name": "Manus Pro",
+          "price": "USD 40.00",
+          "amount": 40
+        },
+        {
           "name": "Manus Basic - Monthly",
           "price": "USD 19.00",
           "amount": 19
         },
         {
           "name": "Manus Pro",
-          "price": "USD 40.00",
-          "amount": 40
+          "price": "USD 39.99",
+          "amount": 39.99
         },
         {
           "name": "Manus Pro",
-          "price": "USD 39.99",
-          "amount": 39.99
+          "price": "USD 200.00",
+          "amount": 200
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 100.00",
+          "amount": 100
         },
         {
           "name": "Manus Pro",
@@ -9074,19 +9084,9 @@
           "name": "Manus Plus - Monthly",
           "price": "USD 39.00",
           "amount": 39
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 90.00",
-          "amount": 90
-        },
-        {
-          "name": "Manus Pro",
-          "price": "USD 200.00",
-          "amount": 200
         }
       ],
-      "fetchedAt": "2026-12-21T11:21:06.467Z"
+      "fetchedAt": "2026-12-28T12:07:08.535Z"
     },
     "vc": {
       "currency": "USD",
@@ -9142,7 +9142,7 @@
           "amount": 229.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:21:07.955Z"
+      "fetchedAt": "2026-12-28T12:07:09.963Z"
     },
     "ve": {
       "available": false,
@@ -9202,7 +9202,7 @@
           "amount": 479
         }
       ],
-      "fetchedAt": "2026-12-21T11:21:09.454Z"
+      "fetchedAt": "2026-12-28T12:07:11.537Z"
     },
     "vn": {
       "currency": "VND",
@@ -9223,11 +9223,6 @@
           "amount": 599000
         },
         {
-          "name": "Manus Pro",
-          "price": "1.999.000đ",
-          "amount": 1999000
-        },
-        {
           "name": "Manus Plus - Monthly",
           "price": "1.199.000đ",
           "amount": 1199000
@@ -9239,13 +9234,18 @@
         },
         {
           "name": "Manus Pro",
-          "price": "2.999.000đ",
-          "amount": 2999000
+          "price": "1.999.000đ",
+          "amount": 1999000
         },
         {
           "name": "Manus Pro",
-          "price": "11.999.000đ",
-          "amount": 11999000
+          "price": "1.199.000đ",
+          "amount": 1199000
+        },
+        {
+          "name": "Manus Pro",
+          "price": "2.999.000đ",
+          "amount": 2999000
         },
         {
           "name": "Manus Pro",
@@ -9254,11 +9254,11 @@
         },
         {
           "name": "Manus Pro",
-          "price": "5.999.000đ",
-          "amount": 5999000
+          "price": "9.999.000đ",
+          "amount": 9999000
         }
       ],
-      "fetchedAt": "2026-12-21T11:21:10.981Z"
+      "fetchedAt": "2026-12-28T12:07:13.012Z"
     },
     "vu": {
       "currency": "USD",
@@ -9314,11 +9314,16 @@
           "amount": 165.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:21:12.509Z"
+      "fetchedAt": "2026-12-28T12:07:14.435Z"
     },
     "xk": {
       "currency": "EUR",
       "items": [
+        {
+          "name": "Manus Pro",
+          "price": "70,00 €",
+          "amount": 70
+        },
         {
           "name": "Manus Pro",
           "price": "22,00 €",
@@ -9363,14 +9368,9 @@
           "name": "Brazil Phone Number",
           "price": "9,99 €",
           "amount": 9.99
-        },
-        {
-          "name": "Brazil Phone Number",
-          "price": "9,99 €",
-          "amount": 9.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:21:13.980Z"
+      "fetchedAt": "2026-12-28T12:07:16.014Z"
     },
     "ye": {
       "currency": "USD",
@@ -9379,6 +9379,11 @@
           "name": "Manus Pro",
           "price": "$20.00",
           "amount": 20
+        },
+        {
+          "name": "Manus Pro",
+          "price": "$100.00",
+          "amount": 100
         },
         {
           "name": "2000 Manus Credits",
@@ -9392,18 +9397,8 @@
         },
         {
           "name": "Manus Pro",
-          "price": "$100.00",
-          "amount": 100
-        },
-        {
-          "name": "Manus Pro",
-          "price": "$60.00",
-          "amount": 60
-        },
-        {
-          "name": "Manus Pro",
-          "price": "$40.00",
-          "amount": 40
+          "price": "$80.00",
+          "amount": 80
         },
         {
           "name": "Manus Pro",
@@ -9417,16 +9412,21 @@
         },
         {
           "name": "Manus Pro",
-          "price": "$80.00",
-          "amount": 80
+          "price": "$40.00",
+          "amount": 40
         },
         {
-          "name": "Manus Plus - Monthly",
-          "price": "$39.00",
-          "amount": 39
+          "name": "Manus Pro",
+          "price": "$20.00",
+          "amount": 20
+        },
+        {
+          "name": "Manus Pro",
+          "price": "$60.00",
+          "amount": 60
         }
       ],
-      "fetchedAt": "2026-12-21T11:21:15.483Z"
+      "fetchedAt": "2026-12-28T12:07:17.559Z"
     },
     "za": {
       "currency": "ZAR",
@@ -9442,14 +9442,14 @@
           "amount": 399.99
         },
         {
-          "name": "Manus Pro",
-          "price": "R799.99",
-          "amount": 799.99
-        },
-        {
           "name": "Manus Basic - Monthly",
           "price": "R399.99",
           "amount": 399.99
+        },
+        {
+          "name": "Manus Pro",
+          "price": "R799.99",
+          "amount": 799.99
         },
         {
           "name": "Manus Pro",
@@ -9460,6 +9460,11 @@
           "name": "Manus Plus - Monthly",
           "price": "R799.99",
           "amount": 799.99
+        },
+        {
+          "name": "Manus Pro",
+          "price": "R1,999.99",
+          "amount": 1999.99
         },
         {
           "name": "2000 Manus Credits",
@@ -9473,29 +9478,24 @@
         },
         {
           "name": "Manus Pro",
-          "price": "R1,999.99",
-          "amount": 1999.99
-        },
-        {
-          "name": "Manus Pro",
-          "price": "R3,999.99",
-          "amount": 3999.99
+          "price": "R1,499.99",
+          "amount": 1499.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:21:17.110Z"
+      "fetchedAt": "2026-12-28T12:07:19.026Z"
     },
     "zm": {
       "currency": "USD",
       "items": [
         {
           "name": "Manus Pro",
-          "price": "USD 50.00",
-          "amount": 50
+          "price": "USD 25.00",
+          "amount": 25
         },
         {
           "name": "Manus Pro",
-          "price": "USD 25.00",
-          "amount": 25
+          "price": "USD 50.00",
+          "amount": 50
         },
         {
           "name": "Manus Basic - Monthly",
@@ -9538,7 +9538,7 @@
           "amount": 11.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:21:18.487Z"
+      "fetchedAt": "2026-12-28T12:07:20.841Z"
     },
     "zw": {
       "currency": "USD",
@@ -9547,6 +9547,11 @@
           "name": "Manus Pro",
           "price": "USD 25.00",
           "amount": 25
+        },
+        {
+          "name": "Manus Pro",
+          "price": "USD 70.00",
+          "amount": 70
         },
         {
           "name": "Manus Pro",
@@ -9569,11 +9574,6 @@
           "amount": 49
         },
         {
-          "name": "Manus Pro",
-          "price": "USD 70.00",
-          "amount": 70
-        },
-        {
           "name": "Brazil Phone Number",
           "price": "USD 11.99",
           "amount": 11.99
@@ -9594,7 +9594,7 @@
           "amount": 11.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:21:20.030Z"
+      "fetchedAt": "2026-12-28T12:07:21.917Z"
     }
   }
 }

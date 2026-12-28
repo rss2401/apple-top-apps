@@ -2,11 +2,16 @@
   "id": "6749606485",
   "name": "Dreamina AI: Image&Video Maker",
   "month": "202612",
-  "fetchedAt": "2026-12-28T10:38:22.142Z",
+  "fetchedAt": "2026-12-28T12:24:04.960Z",
   "storefronts": {
     "ae": {
       "currency": "AED",
       "items": [
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "AED 59.00",
+          "amount": 59
+        },
         {
           "name": "Basic Monthly Subscription",
           "price": "AED 59.00",
@@ -18,14 +23,19 @@
           "amount": 37
         },
         {
-          "name": "Basic Monthly Subscription",
-          "price": "AED 59.00",
-          "amount": 59
-        },
-        {
           "name": "Credits Pack",
           "price": "AED 55.00",
           "amount": 55
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "AED 131.99",
+          "amount": 131.99
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "AED 131.99",
+          "amount": 131.99
         },
         {
           "name": "Credits Pack",
@@ -38,19 +48,9 @@
           "amount": 290
         },
         {
-          "name": "Standard Monthly Subscription",
-          "price": "AED 131.99",
-          "amount": 131.99
-        },
-        {
           "name": "Advanced Monthly Subscription",
           "price": "AED 290.00",
           "amount": 290
-        },
-        {
-          "name": "Standard Monthly Subscription",
-          "price": "AED 131.99",
-          "amount": 131.99
         },
         {
           "name": "Basic Member_One - Month",
@@ -58,7 +58,7 @@
           "amount": 69
         }
       ],
-      "fetchedAt": "2026-12-21T11:31:28.240Z"
+      "fetchedAt": "2026-12-28T12:18:49.080Z"
     },
     "af": {
       "currency": "USD",
@@ -114,7 +114,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:31:29.814Z"
+      "fetchedAt": "2026-12-28T12:18:50.843Z"
     },
     "ag": {
       "currency": "USD",
@@ -170,7 +170,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:31:31.191Z"
+      "fetchedAt": "2026-12-28T12:18:52.095Z"
     },
     "ai": {
       "currency": "USD",
@@ -226,7 +226,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:31:32.721Z"
+      "fetchedAt": "2026-12-28T12:18:53.763Z"
     },
     "al": {
       "currency": "USD",
@@ -282,11 +282,16 @@
           "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-21T11:31:34.289Z"
+      "fetchedAt": "2026-12-28T12:18:55.174Z"
     },
     "am": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Credits Pack",
+          "price": "USD 10.00",
+          "amount": 10
+        },
         {
           "name": "Basic Monthly Subscription",
           "price": "USD 19.00",
@@ -318,11 +323,6 @@
           "amount": 15
         },
         {
-          "name": "Credits Pack",
-          "price": "USD 10.00",
-          "amount": 10
-        },
-        {
           "name": "Advanced Member_One - Month",
           "price": "USD 99.00",
           "amount": 99
@@ -338,7 +338,7 @@
           "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-21T11:31:35.729Z"
+      "fetchedAt": "2026-12-28T12:18:56.624Z"
     },
     "ao": {
       "currency": "USD",
@@ -347,6 +347,11 @@
           "name": "Credits Pack",
           "price": "USD 10.00",
           "amount": 10
+        },
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "USD 15.00",
+          "amount": 15
         },
         {
           "name": "Credits Pack",
@@ -387,14 +392,9 @@
           "name": "Basic Member_One - Month",
           "price": "USD 18.00",
           "amount": 18
-        },
-        {
-          "name": "Advanced Annual Subscription",
-          "price": "USD 900.00",
-          "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:31:37.416Z"
+      "fetchedAt": "2026-12-28T12:18:58.113Z"
     },
     "ar": {
       "currency": "USD",
@@ -410,6 +410,11 @@
           "amount": 10
         },
         {
+          "name": "Standard Monthly Subscription",
+          "price": "USD 36.00",
+          "amount": 36
+        },
+        {
           "name": "Credits Pack",
           "price": "USD 179.99",
           "amount": 179.99
@@ -443,25 +448,20 @@
           "name": "Standard Member_One - Month",
           "price": "USD 42.00",
           "amount": 42
-        },
-        {
-          "name": "Basic Member_One - Month",
-          "price": "USD 18.00",
-          "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-21T11:31:38.674Z"
+      "fetchedAt": "2026-12-28T12:18:59.888Z"
     },
     "at": {
       "currency": "EUR",
       "items": [
         {
-          "name": "Basic Member_One - Month",
+          "name": "Basic Monthly Subscription",
           "price": "19,00 €",
           "amount": 19
         },
         {
-          "name": "Basic Monthly Subscription",
+          "name": "Basic Member_One - Month",
           "price": "19,00 €",
           "amount": 19
         },
@@ -506,7 +506,7 @@
           "amount": 27
         }
       ],
-      "fetchedAt": "2026-12-21T11:31:40.259Z"
+      "fetchedAt": "2026-12-28T12:19:01.031Z"
     },
     "au": {
       "currency": "AUD",
@@ -518,18 +518,13 @@
         },
         {
           "name": "Credits Pack",
-          "price": "$15.00",
-          "amount": 15
-        },
-        {
-          "name": "Credits Pack",
           "price": "$22.00",
           "amount": 22
         },
         {
           "name": "Credits Pack",
-          "price": "$18.90",
-          "amount": 18.9
+          "price": "$15.00",
+          "amount": 15
         },
         {
           "name": "Credits Pack",
@@ -537,9 +532,9 @@
           "amount": 44
         },
         {
-          "name": "Basic Monthly Subscription",
-          "price": "$22.90",
-          "amount": 22.9
+          "name": "Credits Pack",
+          "price": "$18.90",
+          "amount": 18.9
         },
         {
           "name": "Basic Monthly Subscription",
@@ -557,20 +552,25 @@
           "amount": 22.9
         },
         {
-          "name": "Credits Pack",
-          "price": "$28.00",
-          "amount": 28
+          "name": "Basic Monthly Subscription",
+          "price": "$22.90",
+          "amount": 22.9
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "$111.99",
+          "amount": 111.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:31:41.684Z"
+      "fetchedAt": "2026-12-28T12:19:02.598Z"
     },
     "az": {
       "currency": "USD",
       "items": [
         {
-          "name": "Basic Monthly Subscription",
-          "price": "USD 19.00",
-          "amount": 19
+          "name": "Credits Pack",
+          "price": "USD 10.00",
+          "amount": 10
         },
         {
           "name": "Credits Pack",
@@ -578,14 +578,14 @@
           "amount": 15
         },
         {
+          "name": "Basic Monthly Subscription",
+          "price": "USD 19.00",
+          "amount": 19
+        },
+        {
           "name": "Standard Monthly Subscription",
           "price": "USD 36.00",
           "amount": 36
-        },
-        {
-          "name": "Credits Pack",
-          "price": "USD 10.00",
-          "amount": 10
         },
         {
           "name": "Credits Pack",
@@ -618,7 +618,7 @@
           "amount": 49
         }
       ],
-      "fetchedAt": "2026-12-21T11:31:43.248Z"
+      "fetchedAt": "2026-12-28T12:19:04.192Z"
     },
     "ba": {
       "currency": "EUR",
@@ -674,7 +674,7 @@
           "amount": 779
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:14.877Z"
+      "fetchedAt": "2026-12-28T12:19:05.500Z"
     },
     "bb": {
       "currency": "USD",
@@ -730,7 +730,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:16.577Z"
+      "fetchedAt": "2026-12-28T12:19:07.306Z"
     },
     "be": {
       "currency": "EUR",
@@ -739,6 +739,16 @@
           "name": "Basic Monthly Subscription",
           "price": "19,00 €",
           "amount": 19
+        },
+        {
+          "name": "Credits Pack",
+          "price": "9,00 €",
+          "amount": 9
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "31,00 €",
+          "amount": 31
         },
         {
           "name": "Advanced Monthly Subscription",
@@ -754,11 +764,6 @@
           "name": "Credits Pack",
           "price": "13,00 €",
           "amount": 13
-        },
-        {
-          "name": "Credits Pack",
-          "price": "9,00 €",
-          "amount": 9
         },
         {
           "name": "Basic Monthly Subscription",
@@ -779,14 +784,9 @@
           "name": "Credits Pack",
           "price": "40,00 €",
           "amount": 40
-        },
-        {
-          "name": "Credits Pack",
-          "price": "27,00 €",
-          "amount": 27
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:18.042Z"
+      "fetchedAt": "2026-12-28T12:19:08.574Z"
     },
     "bf": {
       "currency": "USD",
@@ -842,7 +842,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:19.563Z"
+      "fetchedAt": "2026-12-28T12:19:10.124Z"
     },
     "bg": {
       "currency": "EUR",
@@ -898,7 +898,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:21.041Z"
+      "fetchedAt": "2026-12-28T12:19:11.556Z"
     },
     "bh": {
       "currency": "USD",
@@ -954,7 +954,7 @@
           "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:22.510Z"
+      "fetchedAt": "2026-12-28T12:19:13.472Z"
     },
     "bj": {
       "currency": "USD",
@@ -1010,7 +1010,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:23.998Z"
+      "fetchedAt": "2026-12-28T12:19:14.537Z"
     },
     "bm": {
       "currency": "USD",
@@ -1066,15 +1066,25 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:25.494Z"
+      "fetchedAt": "2026-12-28T12:19:16.378Z"
     },
     "bn": {
       "currency": "USD",
       "items": [
         {
+          "name": "Credits Pack",
+          "price": "USD 15.00",
+          "amount": 15
+        },
+        {
           "name": "Basic Monthly Subscription",
           "price": "USD 15.00",
           "amount": 15
+        },
+        {
+          "name": "Credits Pack",
+          "price": "USD 10.00",
+          "amount": 10
         },
         {
           "name": "Credits Pack",
@@ -1097,16 +1107,6 @@
           "amount": 30
         },
         {
-          "name": "Credits Pack",
-          "price": "USD 15.00",
-          "amount": 15
-        },
-        {
-          "name": "Credits Pack",
-          "price": "USD 10.00",
-          "amount": 10
-        },
-        {
           "name": "Advanced Member_One - Month",
           "price": "USD 84.00",
           "amount": 84
@@ -1122,7 +1122,7 @@
           "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:27.007Z"
+      "fetchedAt": "2026-12-28T12:19:17.601Z"
     },
     "bo": {
       "currency": "USD",
@@ -1178,7 +1178,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:28.470Z"
+      "fetchedAt": "2026-12-28T12:19:19.553Z"
     },
     "br": {
       "currency": "BRL",
@@ -1234,11 +1234,16 @@
           "amount": 400
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:29.995Z"
+      "fetchedAt": "2026-12-28T12:19:20.629Z"
     },
     "bs": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "USD 17.00",
+          "amount": 17
+        },
         {
           "name": "Credits Pack",
           "price": "USD 179.99",
@@ -1283,14 +1288,9 @@
           "name": "Basic Member_One - Month",
           "price": "USD 19.00",
           "amount": 19
-        },
-        {
-          "name": "Advanced Annual Subscription",
-          "price": "USD 900.00",
-          "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:31.568Z"
+      "fetchedAt": "2026-12-28T12:19:22.041Z"
     },
     "bt": {
       "currency": "USD",
@@ -1346,7 +1346,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:32.969Z"
+      "fetchedAt": "2026-12-28T12:19:23.635Z"
     },
     "bw": {
       "currency": "USD",
@@ -1402,15 +1402,25 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:34.545Z"
+      "fetchedAt": "2026-12-28T12:19:25.120Z"
     },
     "by": {
       "currency": "USD",
       "items": [
         {
+          "name": "Credits Pack",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
           "name": "Basic Monthly Subscription",
           "price": "USD 19.00",
           "amount": 19
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "USD 79.00",
+          "amount": 79
         },
         {
           "name": "Standard Monthly Subscription",
@@ -1418,9 +1428,9 @@
           "amount": 36
         },
         {
-          "name": "Advanced Monthly Subscription",
-          "price": "USD 79.00",
-          "amount": 79
+          "name": "Standard Monthly Subscription",
+          "price": "USD 36.00",
+          "amount": 36
         },
         {
           "name": "Credits Pack",
@@ -1446,19 +1456,9 @@
           "name": "Credits Pack",
           "price": "USD 15.00",
           "amount": 15
-        },
-        {
-          "name": "Credits Pack",
-          "price": "USD 10.00",
-          "amount": 10
-        },
-        {
-          "name": "Advanced Member_One - Month",
-          "price": "USD 99.00",
-          "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:35.984Z"
+      "fetchedAt": "2026-12-28T12:19:26.596Z"
     },
     "bz": {
       "currency": "USD",
@@ -1514,7 +1514,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:37.475Z"
+      "fetchedAt": "2026-12-28T12:19:28.208Z"
     },
     "ca": {
       "currency": "CAD",
@@ -1535,29 +1535,9 @@
           "amount": 20.49
         },
         {
-          "name": "Basic Monthly Subscription",
-          "price": "$20.49",
-          "amount": 20.49
-        },
-        {
-          "name": "Credits Pack",
-          "price": "$42.00",
-          "amount": 42
-        },
-        {
           "name": "Credits Pack",
           "price": "$21.00",
           "amount": 21
-        },
-        {
-          "name": "Credits Pack",
-          "price": "$126.99",
-          "amount": 126.99
-        },
-        {
-          "name": "Credits Pack",
-          "price": "$64.00",
-          "amount": 64
         },
         {
           "name": "Basic Monthly Subscription",
@@ -1568,9 +1548,29 @@
           "name": "Credits Pack",
           "price": "$12.49",
           "amount": 12.49
+        },
+        {
+          "name": "Credits Pack",
+          "price": "$42.00",
+          "amount": 42
+        },
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "$20.49",
+          "amount": 20.49
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "$109.99",
+          "amount": 109.99
+        },
+        {
+          "name": "Credits Pack",
+          "price": "$126.99",
+          "amount": 126.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:39.035Z"
+      "fetchedAt": "2026-12-28T12:19:29.719Z"
     },
     "cd": {
       "currency": "USD",
@@ -1626,7 +1626,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:40.531Z"
+      "fetchedAt": "2026-12-28T12:19:31.094Z"
     },
     "cg": {
       "currency": "USD",
@@ -1682,7 +1682,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:42.058Z"
+      "fetchedAt": "2026-12-28T12:19:32.604Z"
     },
     "ch": {
       "currency": "CHF",
@@ -1691,11 +1691,6 @@
           "name": "Basic Monthly Subscription",
           "price": "CHF 19.00",
           "amount": 19
-        },
-        {
-          "name": "Advanced Monthly Subscription",
-          "price": "CHF 64.00",
-          "amount": 64
         },
         {
           "name": "Credits Pack",
@@ -1713,19 +1708,19 @@
           "amount": 19
         },
         {
-          "name": "Basic Member_One - Month",
-          "price": "CHF 19.00",
-          "amount": 19
-        },
-        {
-          "name": "Credits Pack",
-          "price": "CHF 148.00",
-          "amount": 148
-        },
-        {
           "name": "Credits Pack",
           "price": "CHF 74.00",
           "amount": 74
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "CHF 64.00",
+          "amount": 64
+        },
+        {
+          "name": "Basic Member_One - Month",
+          "price": "CHF 19.00",
+          "amount": 19
         },
         {
           "name": "Credits Pack",
@@ -1734,15 +1729,25 @@
         },
         {
           "name": "Credits Pack",
+          "price": "CHF 148.00",
+          "amount": 148
+        },
+        {
+          "name": "Credits Pack",
           "price": "CHF 25.00",
           "amount": 25
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:43.497Z"
+      "fetchedAt": "2026-12-28T12:19:34.020Z"
     },
     "ci": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Credits Pack",
+          "price": "10,00 $US",
+          "amount": 10
+        },
         {
           "name": "Basic Monthly Subscription",
           "price": "19,00 $US",
@@ -1774,11 +1779,6 @@
           "amount": 15
         },
         {
-          "name": "Credits Pack",
-          "price": "10,00 $US",
-          "amount": 10
-        },
-        {
           "name": "Advanced Member_One - Month",
           "price": "99,00 $US",
           "amount": 99
@@ -1794,7 +1794,7 @@
           "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:45.122Z"
+      "fetchedAt": "2026-12-28T12:19:35.564Z"
     },
     "cl": {
       "currency": "CLP",
@@ -1803,6 +1803,11 @@
           "name": "Basic Monthly Subscription",
           "price": "$17.990",
           "amount": 17990
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "$71.990",
+          "amount": 71990
         },
         {
           "name": "Credits Pack",
@@ -1843,14 +1848,9 @@
           "name": "Standard Member_One - Month",
           "price": "$49.990",
           "amount": 49990
-        },
-        {
-          "name": "Basic Member_One - Month",
-          "price": "$19.990",
-          "amount": 19990
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:46.478Z"
+      "fetchedAt": "2026-12-28T12:19:37.051Z"
     },
     "cm": {
       "currency": "USD",
@@ -1906,7 +1906,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:48.088Z"
+      "fetchedAt": "2026-12-28T12:19:38.628Z"
     },
     "cn": {
       "available": false,
@@ -1931,9 +1931,14 @@
           "amount": 97500
         },
         {
-          "name": "Credits Pack",
-          "price": "$ 32.500,00",
-          "amount": 32500
+          "name": "Basic Monthly Subscription",
+          "price": "$ 55.500,00",
+          "amount": 55500
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "$ 249.900,00",
+          "amount": 249900
         },
         {
           "name": "Basic Member_One - Month",
@@ -1946,9 +1951,9 @@
           "amount": 249900
         },
         {
-          "name": "Basic Monthly Subscription",
-          "price": "$ 55.500,00",
-          "amount": 55500
+          "name": "Credits Pack",
+          "price": "$ 32.500,00",
+          "amount": 32500
         },
         {
           "name": "Standard Monthly Subscription",
@@ -1959,18 +1964,18 @@
           "name": "Credits Pack",
           "price": "$ 584.900,00",
           "amount": 584900
-        },
-        {
-          "name": "Credits Pack",
-          "price": "$ 290.000,00",
-          "amount": 290000
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:49.477Z"
+      "fetchedAt": "2026-12-28T12:19:40.113Z"
     },
     "cr": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Credits Pack",
+          "price": "USD 10.00",
+          "amount": 10
+        },
         {
           "name": "Basic Monthly Subscription",
           "price": "USD 15.00",
@@ -2012,17 +2017,12 @@
           "amount": 15
         },
         {
-          "name": "Credits Pack",
-          "price": "USD 10.00",
-          "amount": 10
-        },
-        {
           "name": "Advanced Member_One - Month",
           "price": "USD 84.00",
           "amount": 84
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:50.977Z"
+      "fetchedAt": "2026-12-28T12:19:41.974Z"
     },
     "cv": {
       "currency": "USD",
@@ -2078,11 +2078,21 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:52.511Z"
+      "fetchedAt": "2026-12-28T12:20:13.148Z"
     },
     "cy": {
       "currency": "EUR",
       "items": [
+        {
+          "name": "Credits Pack",
+          "price": "9,00 €",
+          "amount": 9
+        },
+        {
+          "name": "Credits Pack",
+          "price": "13,00 €",
+          "amount": 13
+        },
         {
           "name": "Basic Monthly Subscription",
           "price": "17,00 €",
@@ -2092,11 +2102,6 @@
           "name": "Standard Monthly Subscription",
           "price": "31,00 €",
           "amount": 31
-        },
-        {
-          "name": "Credits Pack",
-          "price": "13,00 €",
-          "amount": 13
         },
         {
           "name": "Credits Pack",
@@ -2119,11 +2124,6 @@
           "amount": 27
         },
         {
-          "name": "Credits Pack",
-          "price": "9,00 €",
-          "amount": 9
-        },
-        {
           "name": "Advanced Member_One - Month",
           "price": "99,00 €",
           "amount": 99
@@ -2134,7 +2134,7 @@
           "amount": 49
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:54.059Z"
+      "fetchedAt": "2026-12-28T12:20:14.796Z"
     },
     "cz": {
       "currency": "CZK",
@@ -2143,6 +2143,21 @@
           "name": "Basic Monthly Subscription",
           "price": "399,00 Kč",
           "amount": 399
+        },
+        {
+          "name": "Credits Pack",
+          "price": "219,00 Kč",
+          "amount": 219
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "759,00 Kč",
+          "amount": 759
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "1 660,00 Kč",
+          "amount": 1660
         },
         {
           "name": "Credits Pack",
@@ -2170,27 +2185,12 @@
           "amount": 329
         },
         {
-          "name": "Credits Pack",
-          "price": "219,00 Kč",
-          "amount": 219
-        },
-        {
           "name": "Advanced Member_One - Month",
           "price": "2 290,00 Kč",
           "amount": 2290
-        },
-        {
-          "name": "Standard Member_One - Month",
-          "price": "999,00 Kč",
-          "amount": 999
-        },
-        {
-          "name": "Basic Member_One - Month",
-          "price": "499,00 Kč",
-          "amount": 499
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:55.516Z"
+      "fetchedAt": "2026-12-28T12:20:16.190Z"
     },
     "de": {
       "currency": "EUR",
@@ -2216,14 +2216,14 @@
           "amount": 10
         },
         {
-          "name": "Basic Monthly Subscription",
-          "price": "13,99 €",
-          "amount": 13.99
-        },
-        {
           "name": "Credits Pack",
           "price": "27,00 €",
           "amount": 27
+        },
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "13,99 €",
+          "amount": 13.99
         },
         {
           "name": "Basic Monthly Subscription",
@@ -2246,25 +2246,20 @@
           "amount": 16.49
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:56.996Z"
+      "fetchedAt": "2026-12-28T12:20:17.675Z"
     },
     "dk": {
       "currency": "DKK",
       "items": [
         {
-          "name": "Basic Monthly Subscription",
-          "price": "129,00 kr",
-          "amount": 129
-        },
-        {
-          "name": "Credits Pack",
-          "price": "67,00 kr",
-          "amount": 67
-        },
-        {
           "name": "Credits Pack",
           "price": "200,00 kr",
           "amount": 200
+        },
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "129,00 kr",
+          "amount": 129
         },
         {
           "name": "Credits Pack",
@@ -2275,6 +2270,11 @@
           "name": "Credits Pack",
           "price": "100,00 kr",
           "amount": 100
+        },
+        {
+          "name": "Credits Pack",
+          "price": "67,00 kr",
+          "amount": 67
         },
         {
           "name": "Advanced Monthly Subscription",
@@ -2302,7 +2302,7 @@
           "amount": 349
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:58.511Z"
+      "fetchedAt": "2026-12-28T12:20:19.278Z"
     },
     "dm": {
       "currency": "USD",
@@ -2358,7 +2358,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:32:59.952Z"
+      "fetchedAt": "2026-12-28T12:20:20.600Z"
     },
     "do": {
       "currency": "USD",
@@ -2414,7 +2414,7 @@
           "amount": 42
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:01.588Z"
+      "fetchedAt": "2026-12-28T12:20:22.227Z"
     },
     "dz": {
       "currency": "USD",
@@ -2470,7 +2470,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:02.986Z"
+      "fetchedAt": "2026-12-28T12:20:23.612Z"
     },
     "ec": {
       "currency": "USD",
@@ -2526,7 +2526,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:04.488Z"
+      "fetchedAt": "2026-12-28T12:20:25.105Z"
     },
     "ee": {
       "currency": "EUR",
@@ -2582,7 +2582,7 @@
           "amount": 49
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:05.980Z"
+      "fetchedAt": "2026-12-28T12:20:26.678Z"
     },
     "eg": {
       "currency": "EGP",
@@ -2596,6 +2596,11 @@
           "name": "Basic Monthly Subscription",
           "price": "EGP 799.99",
           "amount": 799.99
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "EGP 3,949.99",
+          "amount": 3949.99
         },
         {
           "name": "Credits Pack",
@@ -2631,14 +2636,9 @@
           "name": "Advanced Member_One - Month",
           "price": "EGP 4,499.99",
           "amount": 4499.99
-        },
-        {
-          "name": "Standard Member_One - Month",
-          "price": "EGP 2,299.99",
-          "amount": 2299.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:07.554Z"
+      "fetchedAt": "2026-12-28T12:20:28.195Z"
     },
     "es": {
       "currency": "EUR",
@@ -2655,23 +2655,13 @@
         },
         {
           "name": "Credits Pack",
-          "price": "13,00 €",
-          "amount": 13
-        },
-        {
-          "name": "Credits Pack",
           "price": "9,00 €",
           "amount": 9
         },
         {
-          "name": "Standard Monthly Subscription",
-          "price": "31,00 €",
-          "amount": 31
-        },
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "13,99 €",
-          "amount": 13.99
+          "name": "Credits Pack",
+          "price": "13,00 €",
+          "amount": 13
         },
         {
           "name": "Advanced Monthly Subscription",
@@ -2684,17 +2674,27 @@
           "amount": 17
         },
         {
+          "name": "Basic Monthly Subscription",
+          "price": "13,99 €",
+          "amount": 13.99
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "31,00 €",
+          "amount": 31
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "31,00 €",
+          "amount": 31
+        },
+        {
           "name": "Basic Annual Subscription",
           "price": "144,99 €",
           "amount": 144.99
-        },
-        {
-          "name": "Credits Pack",
-          "price": "160,99 €",
-          "amount": 160.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:08.982Z"
+      "fetchedAt": "2026-12-28T12:20:29.692Z"
     },
     "fi": {
       "currency": "EUR",
@@ -2708,6 +2708,16 @@
           "name": "Basic Monthly Subscription",
           "price": "19,00 €",
           "amount": 19
+        },
+        {
+          "name": "Credits Pack",
+          "price": "27,00 €",
+          "amount": 27
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "68,00 €",
+          "amount": 68
         },
         {
           "name": "Credits Pack",
@@ -2735,22 +2745,12 @@
           "amount": 40
         },
         {
-          "name": "Credits Pack",
-          "price": "27,00 €",
-          "amount": 27
-        },
-        {
           "name": "Advanced Member_One - Month",
           "price": "79,00 €",
           "amount": 79
-        },
-        {
-          "name": "Standard Member_One - Month",
-          "price": "39,00 €",
-          "amount": 39
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:10.504Z"
+      "fetchedAt": "2026-12-28T12:20:31.257Z"
     },
     "fj": {
       "currency": "USD",
@@ -2806,7 +2806,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:12.047Z"
+      "fetchedAt": "2026-12-28T12:20:32.800Z"
     },
     "fm": {
       "currency": "USD",
@@ -2862,7 +2862,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:13.496Z"
+      "fetchedAt": "2026-12-28T12:20:34.191Z"
     },
     "fr": {
       "currency": "EUR",
@@ -2884,41 +2884,41 @@
         },
         {
           "name": "Credits Pack",
+          "price": "13,00 €",
+          "amount": 13
+        },
+        {
+          "name": "Credits Pack",
           "price": "10,00 €",
           "amount": 10
+        },
+        {
+          "name": "Credits Pack",
+          "price": "27,00 €",
+          "amount": 27
+        },
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "13,99 €",
+          "amount": 13.99
+        },
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "13,99 €",
+          "amount": 13.99
+        },
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "13,99 €",
+          "amount": 13.99
         },
         {
           "name": "Advanced Monthly Subscription",
           "price": "68,00 €",
           "amount": 68
-        },
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "13,99 €",
-          "amount": 13.99
-        },
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "13,99 €",
-          "amount": 13.99
-        },
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "13,99 €",
-          "amount": 13.99
-        },
-        {
-          "name": "Credits Pack",
-          "price": "13,00 €",
-          "amount": 13
-        },
-        {
-          "name": "Basic Member_One - Month",
-          "price": "16,49 €",
-          "amount": 16.49
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:14.885Z"
+      "fetchedAt": "2026-12-28T12:20:35.911Z"
     },
     "ga": {
       "currency": "USD",
@@ -2974,20 +2974,20 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:16.509Z"
+      "fetchedAt": "2026-12-28T12:20:37.232Z"
     },
     "gb": {
       "currency": "GBP",
       "items": [
         {
-          "name": "Basic Monthly Subscription",
-          "price": "£11.90",
-          "amount": 11.9
-        },
-        {
           "name": "Credits Pack",
           "price": "£7.00",
           "amount": 7
+        },
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "£11.90",
+          "amount": 11.9
         },
         {
           "name": "Credits Pack",
@@ -3005,9 +3005,9 @@
           "amount": 13
         },
         {
-          "name": "Basic Monthly Subscription",
-          "price": "£11.90",
-          "amount": 11.9
+          "name": "Credits Pack",
+          "price": "£22.00",
+          "amount": 22
         },
         {
           "name": "Basic Monthly Subscription",
@@ -3015,14 +3015,14 @@
           "amount": 11.9
         },
         {
-          "name": "Advanced Monthly Subscription",
-          "price": "£55.00",
-          "amount": 55
-        },
-        {
           "name": "Basic Monthly Subscription",
           "price": "£11.90",
           "amount": 11.9
+        },
+        {
+          "name": "Credits Pack",
+          "price": "£34.00",
+          "amount": 34
         },
         {
           "name": "Basic Monthly Subscription",
@@ -3030,7 +3030,7 @@
           "amount": 11.9
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:17.967Z"
+      "fetchedAt": "2026-12-28T12:20:38.748Z"
     },
     "gd": {
       "currency": "USD",
@@ -3086,7 +3086,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:19.578Z"
+      "fetchedAt": "2026-12-28T12:20:40.106Z"
     },
     "ge": {
       "currency": "USD",
@@ -3095,6 +3095,11 @@
           "name": "Basic Monthly Subscription",
           "price": "USD 19.00",
           "amount": 19
+        },
+        {
+          "name": "Credits Pack",
+          "price": "USD 10.00",
+          "amount": 10
         },
         {
           "name": "Basic Monthly Subscription",
@@ -3132,17 +3137,12 @@
           "amount": 30
         },
         {
-          "name": "Credits Pack",
-          "price": "USD 10.00",
-          "amount": 10
-        },
-        {
           "name": "Advanced Member_One - Month",
           "price": "USD 99.00",
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:51.198Z"
+      "fetchedAt": "2026-12-28T12:20:41.763Z"
     },
     "gh": {
       "currency": "USD",
@@ -3198,7 +3198,7 @@
           "amount": 49
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:52.874Z"
+      "fetchedAt": "2026-12-28T12:20:43.127Z"
     },
     "gm": {
       "currency": "USD",
@@ -3254,7 +3254,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:54.405Z"
+      "fetchedAt": "2026-12-28T12:20:44.670Z"
     },
     "gr": {
       "currency": "EUR",
@@ -3310,7 +3310,7 @@
           "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:55.925Z"
+      "fetchedAt": "2026-12-28T12:20:46.236Z"
     },
     "gt": {
       "currency": "USD",
@@ -3366,7 +3366,7 @@
           "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:57.307Z"
+      "fetchedAt": "2026-12-28T12:20:47.615Z"
     },
     "gw": {
       "currency": "USD",
@@ -3422,7 +3422,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:33:58.875Z"
+      "fetchedAt": "2026-12-28T12:20:49.205Z"
     },
     "gy": {
       "currency": "USD",
@@ -3478,7 +3478,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:00.291Z"
+      "fetchedAt": "2026-12-28T12:20:50.734Z"
     },
     "hk": {
       "currency": "HKD",
@@ -3489,34 +3489,9 @@
           "amount": 119
         },
         {
-          "name": "Credits Pack",
-          "price": "HK$ 78.00",
-          "amount": 78
-        },
-        {
           "name": "Basic Monthly Subscription",
           "price": "HK$ 119.00",
           "amount": 119
-        },
-        {
-          "name": "Credits Pack",
-          "price": "HK$ 353.00",
-          "amount": 353
-        },
-        {
-          "name": "Advanced Monthly Subscription",
-          "price": "HK$ 620.00",
-          "amount": 620
-        },
-        {
-          "name": "Standard Monthly Subscription",
-          "price": "HK$ 283.00",
-          "amount": 283
-        },
-        {
-          "name": "Credits Pack",
-          "price": "HK$ 233.00",
-          "amount": 233
         },
         {
           "name": "Credits Pack",
@@ -3524,17 +3499,42 @@
           "amount": 118
         },
         {
-          "name": "Standard Monthly Subscription",
-          "price": "HK$ 283.00",
-          "amount": 283
+          "name": "Credits Pack",
+          "price": "HK$ 78.00",
+          "amount": 78
+        },
+        {
+          "name": "Basic Member_One - Month",
+          "price": "HK$ 149.00",
+          "amount": 149
         },
         {
           "name": "Advanced Monthly Subscription",
           "price": "HK$ 620.00",
           "amount": 620
+        },
+        {
+          "name": "Credits Pack",
+          "price": "HK$ 353.00",
+          "amount": 353
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "HK$ 283.00",
+          "amount": 283
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "HK$ 283.00",
+          "amount": 283
+        },
+        {
+          "name": "Basic Annual Subscription",
+          "price": "HK$ 1,318.00",
+          "amount": 1318
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:01.893Z"
+      "fetchedAt": "2026-12-28T12:20:52.096Z"
     },
     "hn": {
       "currency": "USD",
@@ -3590,7 +3590,7 @@
           "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:03.293Z"
+      "fetchedAt": "2026-12-28T12:20:53.663Z"
     },
     "hr": {
       "currency": "EUR",
@@ -3646,7 +3646,7 @@
           "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:04.890Z"
+      "fetchedAt": "2026-12-28T12:20:55.088Z"
     },
     "hu": {
       "currency": "HUF",
@@ -3702,7 +3702,7 @@
           "amount": 19990
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:06.382Z"
+      "fetchedAt": "2026-12-28T12:20:56.793Z"
     },
     "id": {
       "currency": "IDR",
@@ -3738,9 +3738,9 @@
           "amount": 235
         },
         {
-          "name": "Credits Pack",
-          "price": "Rp 270ribu",
-          "amount": 270
+          "name": "Basic Monthly Subscription",
+          "price": "Rp 265ribu",
+          "amount": 265
         },
         {
           "name": "Credits Pack",
@@ -3748,21 +3748,31 @@
           "amount": 815
         },
         {
-          "name": "Basic Monthly Subscription",
-          "price": "Rp 265ribu",
-          "amount": 265
+          "name": "Credits Pack",
+          "price": "Rp 280ribu",
+          "amount": 280
         },
         {
-          "name": "Advanced Monthly Subscription",
-          "price": "Rp 1,399juta",
-          "amount": 1399
+          "name": "Credits Pack",
+          "price": "Rp 270ribu",
+          "amount": 270
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:07.814Z"
+      "fetchedAt": "2026-12-28T12:20:58.172Z"
     },
     "ie": {
       "currency": "EUR",
       "items": [
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "€17.00",
+          "amount": 17
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "€31.00",
+          "amount": 31
+        },
         {
           "name": "Credits Pack",
           "price": "€13.00",
@@ -3770,18 +3780,13 @@
         },
         {
           "name": "Credits Pack",
-          "price": "€27.00",
-          "amount": 27
-        },
-        {
-          "name": "Credits Pack",
           "price": "€9.00",
           "amount": 9
         },
         {
-          "name": "Basic Monthly Subscription",
-          "price": "€17.00",
-          "amount": 17
+          "name": "Credits Pack",
+          "price": "€27.00",
+          "amount": 27
         },
         {
           "name": "Advanced Monthly Subscription",
@@ -3807,14 +3812,9 @@
           "name": "Advanced Member_One - Month",
           "price": "€99.00",
           "amount": 99
-        },
-        {
-          "name": "Standard Member_One - Month",
-          "price": "€49.00",
-          "amount": 49
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:09.453Z"
+      "fetchedAt": "2026-12-28T12:20:59.630Z"
     },
     "il": {
       "currency": "ILS",
@@ -3831,8 +3831,8 @@
         },
         {
           "name": "Credits Pack",
-          "price": "₪569.90",
-          "amount": 569.9
+          "price": "₪96.00",
+          "amount": 96
         },
         {
           "name": "Advanced Monthly Subscription",
@@ -3840,19 +3840,19 @@
           "amount": 239
         },
         {
-          "name": "Basic Monthly Subscription",
-          "price": "₪59.00",
-          "amount": 59
-        },
-        {
           "name": "Credits Pack",
-          "price": "₪96.00",
-          "amount": 96
+          "price": "₪289.00",
+          "amount": 289
         },
         {
           "name": "Credits Pack",
           "price": "₪48.00",
           "amount": 48
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "₪107.90",
+          "amount": 107.9
         },
         {
           "name": "Basic Member_One - Month",
@@ -3865,12 +3865,12 @@
           "amount": 142.9
         },
         {
-          "name": "Standard Monthly Subscription",
-          "price": "₪107.90",
-          "amount": 107.9
+          "name": "Credits Pack",
+          "price": "₪569.90",
+          "amount": 569.9
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:10.851Z"
+      "fetchedAt": "2026-12-28T12:21:01.203Z"
     },
     "in": {
       "available": false,
@@ -3930,7 +3930,7 @@
           "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:12.359Z"
+      "fetchedAt": "2026-12-28T12:21:02.796Z"
     },
     "is": {
       "currency": "USD",
@@ -3986,16 +3986,11 @@
           "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:13.864Z"
+      "fetchedAt": "2026-12-28T12:21:04.257Z"
     },
     "it": {
       "currency": "EUR",
       "items": [
-        {
-          "name": "Credits Pack",
-          "price": "13,00 €",
-          "amount": 13
-        },
         {
           "name": "Basic Monthly Subscription",
           "price": "13,99 €",
@@ -4007,19 +4002,9 @@
           "amount": 9
         },
         {
-          "name": "Advanced Monthly Subscription",
-          "price": "68,00 €",
-          "amount": 68
-        },
-        {
           "name": "Credits Pack",
-          "price": "27,00 €",
-          "amount": 27
-        },
-        {
-          "name": "Basic Member_One - Month",
-          "price": "17,00 €",
-          "amount": 17
+          "price": "13,00 €",
+          "amount": 13
         },
         {
           "name": "Basic Monthly Subscription",
@@ -4032,21 +4017,41 @@
           "amount": 31
         },
         {
+          "name": "Advanced Monthly Subscription",
+          "price": "68,00 €",
+          "amount": 68
+        },
+        {
+          "name": "Credits Pack",
+          "price": "40,00 €",
+          "amount": 40
+        },
+        {
           "name": "Standard Monthly Subscription",
           "price": "31,00 €",
           "amount": 31
         },
         {
-          "name": "Basic Annual Subscription",
-          "price": "144,99 €",
-          "amount": 144.99
+          "name": "Advanced Monthly Subscription",
+          "price": "68,00 €",
+          "amount": 68
+        },
+        {
+          "name": "Credits Pack",
+          "price": "27,00 €",
+          "amount": 27
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:15.389Z"
+      "fetchedAt": "2026-12-28T12:21:05.748Z"
     },
     "jm": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "USD 15.00",
+          "amount": 15
+        },
         {
           "name": "Credits Pack",
           "price": "USD 179.99",
@@ -4091,14 +4096,9 @@
           "name": "Basic Member_One - Month",
           "price": "USD 18.00",
           "amount": 18
-        },
-        {
-          "name": "Advanced Annual Subscription",
-          "price": "USD 900.00",
-          "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:16.831Z"
+      "fetchedAt": "2026-12-28T12:21:07.160Z"
     },
     "jo": {
       "currency": "USD",
@@ -4154,7 +4154,7 @@
           "amount": 84
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:18.378Z"
+      "fetchedAt": "2026-12-28T12:21:08.699Z"
     },
     "jp": {
       "currency": "JPY",
@@ -4171,33 +4171,28 @@
         },
         {
           "name": "Advanced Monthly Subscription",
-          "price": "¥10,400",
-          "amount": 10400
+          "price": "¥12,600",
+          "amount": 12600
         },
         {
           "name": "Basic Monthly Subscription",
+          "price": "¥2,380",
+          "amount": 2380
+        },
+        {
+          "name": "Credits Pack",
           "price": "¥2,380",
           "amount": 2380
         },
         {
           "name": "Advanced Monthly Subscription",
-          "price": "¥12,600",
-          "amount": 12600
-        },
-        {
-          "name": "Credits Pack",
-          "price": "¥2,380",
-          "amount": 2380
+          "price": "¥10,400",
+          "amount": 10400
         },
         {
           "name": "Credits Pack",
           "price": "¥1,880",
           "amount": 1880
-        },
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "¥2,380",
-          "amount": 2380
         },
         {
           "name": "Basic Monthly Subscription",
@@ -4208,9 +4203,14 @@
           "name": "Basic Monthly Subscription",
           "price": "¥2,380",
           "amount": 2380
+        },
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "¥2,300",
+          "amount": 2300
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:19.885Z"
+      "fetchedAt": "2026-12-28T12:21:10.122Z"
     },
     "ke": {
       "currency": "USD",
@@ -4266,7 +4266,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:21.413Z"
+      "fetchedAt": "2026-12-28T12:21:11.831Z"
     },
     "kg": {
       "currency": "USD",
@@ -4322,7 +4322,7 @@
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:22.886Z"
+      "fetchedAt": "2026-12-28T12:21:13.552Z"
     },
     "kh": {
       "currency": "USD",
@@ -4378,7 +4378,7 @@
           "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:24.446Z"
+      "fetchedAt": "2026-12-28T12:21:14.656Z"
     },
     "kn": {
       "currency": "USD",
@@ -4434,16 +4434,11 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:25.826Z"
+      "fetchedAt": "2026-12-28T12:21:16.317Z"
     },
     "kr": {
       "currency": "KRW",
       "items": [
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "￦21,500",
-          "amount": 21500
-        },
         {
           "name": "Basic Monthly Subscription",
           "price": "￦21,500",
@@ -4455,9 +4450,9 @@
           "amount": 13600
         },
         {
-          "name": "Advanced Monthly Subscription",
-          "price": "￦112,000",
-          "amount": 112000
+          "name": "Basic Monthly Subscription",
+          "price": "￦21,500",
+          "amount": 21500
         },
         {
           "name": "Credits Pack",
@@ -4465,19 +4460,14 @@
           "amount": 20500
         },
         {
+          "name": "Advanced Monthly Subscription",
+          "price": "￦112,000",
+          "amount": 112000
+        },
+        {
           "name": "Basic Monthly Subscription",
           "price": "￦22,000",
           "amount": 22000
-        },
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "￦21,500",
-          "amount": 21500
-        },
-        {
-          "name": "Credits Pack",
-          "price": "￦40,900",
-          "amount": 40900
         },
         {
           "name": "Credits Pack",
@@ -4485,68 +4475,27 @@
           "amount": 14000
         },
         {
-          "name": "Advanced Annual Subscription",
-          "price": "￦1,280,000",
-          "amount": 1280000
+          "name": "Standard Monthly Subscription",
+          "price": "￦49,000",
+          "amount": 49000
+        },
+        {
+          "name": "Credits Pack",
+          "price": "￦40,900",
+          "amount": 40900
+        },
+        {
+          "name": "Basic Member_One - Month",
+          "price": "￦25,500",
+          "amount": 25500
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:27.384Z"
+      "fetchedAt": "2026-12-28T12:21:17.640Z"
     },
     "kw": {
       "currency": "USD",
-      "items": [
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "$15.00",
-          "amount": 15
-        },
-        {
-          "name": "Advanced Monthly Subscription",
-          "price": "$79.00",
-          "amount": 79
-        },
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "$15.00",
-          "amount": 15
-        },
-        {
-          "name": "Credits Pack",
-          "price": "$10.00",
-          "amount": 10
-        },
-        {
-          "name": "Credits Pack",
-          "price": "$179.99",
-          "amount": 179.99
-        },
-        {
-          "name": "Credits Pack",
-          "price": "$90.00",
-          "amount": 90
-        },
-        {
-          "name": "Credits Pack",
-          "price": "$45.00",
-          "amount": 45
-        },
-        {
-          "name": "Credits Pack",
-          "price": "$30.00",
-          "amount": 30
-        },
-        {
-          "name": "Credits Pack",
-          "price": "$15.00",
-          "amount": 15
-        },
-        {
-          "name": "Advanced Member_One - Month",
-          "price": "$84.00",
-          "amount": 84
-        }
-      ],
-      "fetchedAt": "2026-12-21T11:34:28.866Z"
+      "items": [],
+      "fetchedAt": "2026-12-28T12:21:19.072Z"
     },
     "ky": {
       "currency": "USD",
@@ -4602,7 +4551,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:30.404Z"
+      "fetchedAt": "2026-12-28T12:21:20.660Z"
     },
     "kz": {
       "currency": "KZT",
@@ -4613,14 +4562,14 @@
           "amount": 8990
         },
         {
-          "name": "Credits Pack",
-          "price": "4,490.00₸",
-          "amount": 4490
-        },
-        {
           "name": "Advanced Monthly Subscription",
           "price": "36,900.00₸",
           "amount": 36900
+        },
+        {
+          "name": "Credits Pack",
+          "price": "4,490.00₸",
+          "amount": 4490
         },
         {
           "name": "Basic Monthly Subscription",
@@ -4634,13 +4583,13 @@
         },
         {
           "name": "Credits Pack",
-          "price": "80,990.00₸",
-          "amount": 80990
+          "price": "20,000.00₸",
+          "amount": 20000
         },
         {
           "name": "Credits Pack",
-          "price": "20,000.00₸",
-          "amount": 20000
+          "price": "80,990.00₸",
+          "amount": 80990
         },
         {
           "name": "Basic Member_One - Month",
@@ -4658,11 +4607,16 @@
           "amount": 13390
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:31.934Z"
+      "fetchedAt": "2026-12-28T12:21:22.156Z"
     },
     "la": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "USD 17.00",
+          "amount": 17
+        },
         {
           "name": "Credits Pack",
           "price": "USD 179.99",
@@ -4707,32 +4661,27 @@
           "name": "Basic Member_One - Month",
           "price": "USD 19.00",
           "amount": 19
-        },
-        {
-          "name": "Advanced Annual Subscription",
-          "price": "USD 900.00",
-          "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:33.405Z"
+      "fetchedAt": "2026-12-28T12:21:23.662Z"
     },
     "lb": {
       "currency": "USD",
       "items": [
         {
+          "name": "Basic Monthly Subscription",
+          "price": "$15.00",
+          "amount": 15
+        },
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "$15.00",
+          "amount": 15
+        },
+        {
           "name": "Advanced Monthly Subscription",
           "price": "$79.00",
           "amount": 79
-        },
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "$15.00",
-          "amount": 15
-        },
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "$15.00",
-          "amount": 15
         },
         {
           "name": "Credits Pack",
@@ -4770,7 +4719,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:35.106Z"
+      "fetchedAt": "2026-12-28T12:21:25.272Z"
     },
     "lc": {
       "currency": "USD",
@@ -4826,7 +4775,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:36.307Z"
+      "fetchedAt": "2026-12-28T12:21:26.741Z"
     },
     "lk": {
       "currency": "USD",
@@ -4882,7 +4831,7 @@
           "amount": 42
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:37.837Z"
+      "fetchedAt": "2026-12-28T12:21:28.083Z"
     },
     "lr": {
       "currency": "USD",
@@ -4938,22 +4887,32 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:39.345Z"
+      "fetchedAt": "2026-12-28T12:21:29.759Z"
     },
     "lt": {
       "currency": "EUR",
       "items": [
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "17,00 €",
+          "amount": 17
+        },
+        {
+          "name": "Credits Pack",
+          "price": "9,00 €",
+          "amount": 9
+        },
+        {
+          "name": "Credits Pack",
+          "price": "13,00 €",
+          "amount": 13
+        },
         {
           "name": "Standard Monthly Subscription",
           "price": "31,00 €",
           "amount": 31
         },
         {
-          "name": "Basic Monthly Subscription",
-          "price": "17,00 €",
-          "amount": 17
-        },
-        {
           "name": "Credits Pack",
           "price": "160,99 €",
           "amount": 160.99
@@ -4974,16 +4933,6 @@
           "amount": 27
         },
         {
-          "name": "Credits Pack",
-          "price": "13,00 €",
-          "amount": 13
-        },
-        {
-          "name": "Credits Pack",
-          "price": "9,00 €",
-          "amount": 9
-        },
-        {
           "name": "Advanced Member_One - Month",
           "price": "99,00 €",
           "amount": 99
@@ -4994,20 +4943,25 @@
           "amount": 49
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:40.883Z"
+      "fetchedAt": "2026-12-28T12:21:31.192Z"
     },
     "lu": {
       "currency": "EUR",
       "items": [
         {
-          "name": "Credits Pack",
-          "price": "40,00 €",
-          "amount": 40
+          "name": "Advanced Monthly Subscription",
+          "price": "68,00 €",
+          "amount": 68
         },
         {
           "name": "Basic Monthly Subscription",
           "price": "17,00 €",
           "amount": 17
+        },
+        {
+          "name": "Credits Pack",
+          "price": "40,00 €",
+          "amount": 40
         },
         {
           "name": "Credits Pack",
@@ -5043,14 +4997,9 @@
           "name": "Standard Member_One - Month",
           "price": "49,00 €",
           "amount": 49
-        },
-        {
-          "name": "Basic Member_One - Month",
-          "price": "19,00 €",
-          "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:42.330Z"
+      "fetchedAt": "2026-12-28T12:21:32.696Z"
     },
     "lv": {
       "currency": "EUR",
@@ -5061,14 +5010,19 @@
           "amount": 17
         },
         {
-          "name": "Credits Pack",
-          "price": "9,00 €",
-          "amount": 9
+          "name": "Advanced Monthly Subscription",
+          "price": "68,00 €",
+          "amount": 68
         },
         {
           "name": "Credits Pack",
           "price": "13,00 €",
           "amount": 13
+        },
+        {
+          "name": "Credits Pack",
+          "price": "9,00 €",
+          "amount": 9
         },
         {
           "name": "Credits Pack",
@@ -5099,14 +5053,9 @@
           "name": "Standard Member_One - Month",
           "price": "49,00 €",
           "amount": 49
-        },
-        {
-          "name": "Basic Member_One - Month",
-          "price": "19,00 €",
-          "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:43.836Z"
+      "fetchedAt": "2026-12-28T12:21:34.160Z"
     },
     "ly": {
       "currency": "USD",
@@ -5162,7 +5111,7 @@
           "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:45.342Z"
+      "fetchedAt": "2026-12-28T12:21:35.627Z"
     },
     "ma": {
       "currency": "USD",
@@ -5218,7 +5167,7 @@
           "amount": 42
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:46.916Z"
+      "fetchedAt": "2026-12-28T12:21:37.206Z"
     },
     "md": {
       "currency": "USD",
@@ -5230,13 +5179,8 @@
         },
         {
           "name": "Credits Pack",
-          "price": "USD 10.00",
-          "amount": 10
-        },
-        {
-          "name": "Credits Pack",
-          "price": "USD 179.99",
-          "amount": 179.99
+          "price": "USD 45.00",
+          "amount": 45
         },
         {
           "name": "Credits Pack",
@@ -5245,8 +5189,13 @@
         },
         {
           "name": "Credits Pack",
-          "price": "USD 45.00",
-          "amount": 45
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Credits Pack",
+          "price": "USD 179.99",
+          "amount": 179.99
         },
         {
           "name": "Credits Pack",
@@ -5274,7 +5223,7 @@
           "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:48.334Z"
+      "fetchedAt": "2026-12-28T12:21:38.585Z"
     },
     "me": {
       "currency": "EUR",
@@ -5330,7 +5279,7 @@
           "amount": 17
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:49.874Z"
+      "fetchedAt": "2026-12-28T12:21:40.138Z"
     },
     "mg": {
       "currency": "USD",
@@ -5386,20 +5335,30 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:51.331Z"
+      "fetchedAt": "2026-12-28T12:21:41.765Z"
     },
     "mk": {
       "currency": "USD",
       "items": [
         {
           "name": "Credits Pack",
-          "price": "USD 10.00",
-          "amount": 10
+          "price": "USD 30.00",
+          "amount": 30
         },
         {
           "name": "Basic Monthly Subscription",
           "price": "USD 15.00",
           "amount": 15
+        },
+        {
+          "name": "Credits Pack",
+          "price": "USD 15.00",
+          "amount": 15
+        },
+        {
+          "name": "Credits Pack",
+          "price": "USD 10.00",
+          "amount": 10
         },
         {
           "name": "Credits Pack",
@@ -5417,16 +5376,6 @@
           "amount": 45
         },
         {
-          "name": "Credits Pack",
-          "price": "USD 30.00",
-          "amount": 30
-        },
-        {
-          "name": "Credits Pack",
-          "price": "USD 15.00",
-          "amount": 15
-        },
-        {
           "name": "Advanced Member_One - Month",
           "price": "USD 84.00",
           "amount": 84
@@ -5442,7 +5391,7 @@
           "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:52.864Z"
+      "fetchedAt": "2026-12-28T12:21:43.217Z"
     },
     "ml": {
       "currency": "USD",
@@ -5498,7 +5447,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:54.496Z"
+      "fetchedAt": "2026-12-28T12:21:44.839Z"
     },
     "mm": {
       "currency": "USD",
@@ -5554,7 +5503,7 @@
           "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:55.850Z"
+      "fetchedAt": "2026-12-28T12:21:46.184Z"
     },
     "mn": {
       "currency": "USD",
@@ -5565,6 +5514,11 @@
           "amount": 15
         },
         {
+          "name": "Advanced Monthly Subscription",
+          "price": "USD 79.00",
+          "amount": 79
+        },
+        {
           "name": "Credits Pack",
           "price": "USD 179.99",
           "amount": 179.99
@@ -5603,29 +5557,29 @@
           "name": "Standard Member_One - Month",
           "price": "USD 42.00",
           "amount": 42
+        }
+      ],
+      "fetchedAt": "2026-12-28T12:21:47.844Z"
+    },
+    "mo": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Credits Pack",
+          "price": "USD 10.00",
+          "amount": 10
         },
         {
           "name": "Basic Member_One - Month",
           "price": "USD 18.00",
           "amount": 18
-        }
-      ],
-      "fetchedAt": "2026-12-21T11:34:57.465Z"
-    },
-    "mo": {
-      "currency": "USD",
-      "items": [
+        },
         {
           "name": "Basic Monthly Subscription",
           "price": "USD 15.00",
           "amount": 15
         },
         {
-          "name": "Basic Member_One - Month",
-          "price": "USD 18.00",
-          "amount": 18
-        },
-        {
           "name": "Credits Pack",
           "price": "USD 179.99",
           "amount": 179.99
@@ -5651,11 +5605,6 @@
           "amount": 15
         },
         {
-          "name": "Credits Pack",
-          "price": "USD 10.00",
-          "amount": 10
-        },
-        {
           "name": "Advanced Member_One - Month",
           "price": "USD 84.00",
           "amount": 84
@@ -5666,7 +5615,7 @@
           "amount": 42
         }
       ],
-      "fetchedAt": "2026-12-21T11:34:58.891Z"
+      "fetchedAt": "2026-12-28T12:21:49.104Z"
     },
     "mr": {
       "currency": "USD",
@@ -5722,7 +5671,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:00.383Z"
+      "fetchedAt": "2026-12-28T12:21:50.763Z"
     },
     "ms": {
       "currency": "USD",
@@ -5778,7 +5727,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:02.009Z"
+      "fetchedAt": "2026-12-28T12:21:52.202Z"
     },
     "mt": {
       "currency": "EUR",
@@ -5834,7 +5783,7 @@
           "amount": 779
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:03.343Z"
+      "fetchedAt": "2026-12-28T12:21:53.731Z"
     },
     "mu": {
       "currency": "USD",
@@ -5890,7 +5839,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:04.866Z"
+      "fetchedAt": "2026-12-28T12:21:55.168Z"
     },
     "mv": {
       "currency": "USD",
@@ -5946,7 +5895,7 @@
           "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:06.417Z"
+      "fetchedAt": "2026-12-28T12:21:56.684Z"
     },
     "mw": {
       "currency": "USD",
@@ -6002,16 +5951,11 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:07.916Z"
+      "fetchedAt": "2026-12-28T12:21:58.559Z"
     },
     "mx": {
       "currency": "MXN",
       "items": [
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "$265.00",
-          "amount": 265
-        },
         {
           "name": "Basic Monthly Subscription",
           "price": "$265.00",
@@ -6028,9 +5972,9 @@
           "amount": 265
         },
         {
-          "name": "Credits Pack",
-          "price": "$559.00",
-          "amount": 559
+          "name": "Basic Monthly Subscription",
+          "price": "$265.00",
+          "amount": 265
         },
         {
           "name": "Advanced Monthly Subscription",
@@ -6038,14 +5982,14 @@
           "amount": 1350
         },
         {
-          "name": "Standard Monthly Subscription",
-          "price": "$619.00",
-          "amount": 619
+          "name": "Credits Pack",
+          "price": "$559.00",
+          "amount": 559
         },
         {
-          "name": "Standard Monthly Subscription",
-          "price": "$619.00",
-          "amount": 619
+          "name": "Basic Monthly Subscription",
+          "price": "$299.00",
+          "amount": 299
         },
         {
           "name": "Credits Pack",
@@ -6053,12 +5997,17 @@
           "amount": 199
         },
         {
-          "name": "Basic Monthly Subscription",
+          "name": "Credits Pack",
+          "price": "$599.00",
+          "amount": 599
+        },
+        {
+          "name": "Credits Pack",
           "price": "$299.00",
           "amount": 299
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:09.351Z"
+      "fetchedAt": "2026-12-28T12:21:59.943Z"
     },
     "my": {
       "currency": "MYR",
@@ -6095,18 +6044,18 @@
         },
         {
           "name": "Credits Pack",
+          "price": "RM60.90",
+          "amount": 60.9
+        },
+        {
+          "name": "Credits Pack",
           "price": "RM50.00",
           "amount": 50
         },
         {
           "name": "Credits Pack",
-          "price": "RM60.90",
-          "amount": 60.9
-        },
-        {
-          "name": "Standard Monthly Subscription",
-          "price": "RM146.90",
-          "amount": 146.9
+          "price": "RM121.90",
+          "amount": 121.9
         },
         {
           "name": "Basic Member_One - Month",
@@ -6114,7 +6063,7 @@
           "amount": 85
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:10.894Z"
+      "fetchedAt": "2026-12-28T12:22:01.425Z"
     },
     "mz": {
       "currency": "USD",
@@ -6170,7 +6119,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:12.440Z"
+      "fetchedAt": "2026-12-28T12:22:03.055Z"
     },
     "na": {
       "currency": "USD",
@@ -6226,7 +6175,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:13.856Z"
+      "fetchedAt": "2026-12-28T12:22:04.319Z"
     },
     "ne": {
       "currency": "USD",
@@ -6282,25 +6231,40 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:15.424Z"
+      "fetchedAt": "2026-12-28T12:22:05.764Z"
     },
     "ng": {
       "currency": "NGN",
       "items": [
         {
-          "name": "Basic Monthly Subscription",
-          "price": "₦ 24,900.00",
-          "amount": 24900
-        },
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "₦ 24,900.00",
-          "amount": 24900
-        },
-        {
           "name": "Credits Pack",
           "price": "₦ 13,500.00",
           "amount": 13500
+        },
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "₦ 24,900.00",
+          "amount": 24900
+        },
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "₦ 24,900.00",
+          "amount": 24900
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "₦ 107,900.00",
+          "amount": 107900
+        },
+        {
+          "name": "Credits Pack",
+          "price": "₦ 20,200.00",
+          "amount": 20200
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "₦ 49,000.00",
+          "amount": 49000
         },
         {
           "name": "Standard Monthly Subscription",
@@ -6321,24 +6285,9 @@
           "name": "Credits Pack",
           "price": "₦ 60,500.00",
           "amount": 60500
-        },
-        {
-          "name": "Credits Pack",
-          "price": "₦ 40,500.00",
-          "amount": 40500
-        },
-        {
-          "name": "Credits Pack",
-          "price": "₦ 20,200.00",
-          "amount": 20200
-        },
-        {
-          "name": "Advanced Member_One - Month",
-          "price": "₦ 129,900.00",
-          "amount": 129900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:16.887Z"
+      "fetchedAt": "2026-12-28T12:22:07.331Z"
     },
     "ni": {
       "currency": "USD",
@@ -6394,7 +6343,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:18.324Z"
+      "fetchedAt": "2026-12-28T12:22:08.988Z"
     },
     "nl": {
       "currency": "EUR",
@@ -6405,29 +6354,14 @@
           "amount": 160.99
         },
         {
-          "name": "Basic Monthly Subscription",
-          "price": "€ 19,00",
-          "amount": 19
-        },
-        {
           "name": "Credits Pack",
           "price": "€ 9,00",
           "amount": 9
         },
         {
-          "name": "Credits Pack",
-          "price": "€ 27,00",
-          "amount": 27
-        },
-        {
-          "name": "Advanced Monthly Subscription",
-          "price": "€ 68,00",
-          "amount": 68
-        },
-        {
-          "name": "Standard Monthly Subscription",
-          "price": "€ 31,00",
-          "amount": 31
+          "name": "Basic Monthly Subscription",
+          "price": "€ 19,00",
+          "amount": 19
         },
         {
           "name": "Credits Pack",
@@ -6440,17 +6374,32 @@
           "amount": 40
         },
         {
-          "name": "Basic Member_One - Month",
-          "price": "€ 19,00",
-          "amount": 19
+          "name": "Basic Annual Subscription",
+          "price": "€ 144,99",
+          "amount": 144.99
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "€ 31,00",
+          "amount": 31
         },
         {
           "name": "Credits Pack",
-          "price": "€ 81,00",
-          "amount": 81
+          "price": "€ 27,00",
+          "amount": 27
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "€ 68,00",
+          "amount": 68
+        },
+        {
+          "name": "Basic Member_One - Month",
+          "price": "€ 19,00",
+          "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:19.907Z"
+      "fetchedAt": "2026-12-28T12:22:10.245Z"
     },
     "no": {
       "currency": "NOK",
@@ -6461,14 +6410,19 @@
           "amount": 199
         },
         {
-          "name": "Credits Pack",
-          "price": "95,00 kr",
-          "amount": 95
-        },
-        {
           "name": "Standard Monthly Subscription",
           "price": "340,00 kr",
           "amount": 340
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "750,00 kr",
+          "amount": 750
+        },
+        {
+          "name": "Credits Pack",
+          "price": "95,00 kr",
+          "amount": 95
         },
         {
           "name": "Credits Pack",
@@ -6499,14 +6453,9 @@
           "name": "Advanced Member_One - Month",
           "price": "999,00 kr",
           "amount": 999
-        },
-        {
-          "name": "Standard Member_One - Month",
-          "price": "499,00 kr",
-          "amount": 499
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:21.395Z"
+      "fetchedAt": "2026-12-28T12:22:11.782Z"
     },
     "np": {
       "currency": "USD",
@@ -6562,7 +6511,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:22.879Z"
+      "fetchedAt": "2026-12-28T12:22:13.150Z"
     },
     "nr": {
       "currency": "USD",
@@ -6618,7 +6567,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:24.522Z"
+      "fetchedAt": "2026-12-28T12:22:14.640Z"
     },
     "nz": {
       "currency": "NZD",
@@ -6627,6 +6576,11 @@
           "name": "Basic Monthly Subscription",
           "price": "$29.00",
           "amount": 29
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "$133.99",
+          "amount": 133.99
         },
         {
           "name": "Credits Pack",
@@ -6667,18 +6621,18 @@
           "name": "Standard Member_One - Month",
           "price": "$79.00",
           "amount": 79
-        },
-        {
-          "name": "Basic Member_One - Month",
-          "price": "$35.00",
-          "amount": 35
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:25.946Z"
+      "fetchedAt": "2026-12-28T12:22:16.339Z"
     },
     "om": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "$15.00",
+          "amount": 15
+        },
         {
           "name": "Basic Monthly Subscription",
           "price": "$15.00",
@@ -6723,14 +6677,9 @@
           "name": "Standard Member_One - Month",
           "price": "$42.00",
           "amount": 42
-        },
-        {
-          "name": "Basic Member_One - Month",
-          "price": "$18.00",
-          "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:27.365Z"
+      "fetchedAt": "2026-12-28T12:22:17.775Z"
     },
     "pa": {
       "currency": "USD",
@@ -6786,7 +6735,7 @@
           "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:28.854Z"
+      "fetchedAt": "2026-12-28T12:22:19.196Z"
     },
     "pe": {
       "currency": "PEN",
@@ -6842,7 +6791,7 @@
           "amount": 61.9
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:30.360Z"
+      "fetchedAt": "2026-12-28T12:22:20.625Z"
     },
     "pg": {
       "currency": "USD",
@@ -6898,7 +6847,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:31.917Z"
+      "fetchedAt": "2026-12-28T12:22:22.123Z"
     },
     "ph": {
       "currency": "PHP",
@@ -6909,19 +6858,14 @@
           "amount": 910
         },
         {
-          "name": "Basic Monthly Subscription",
-          "price": "₱ 959.00",
-          "amount": 959
+          "name": "Credits Pack",
+          "price": "₱ 630.00",
+          "amount": 630
         },
         {
           "name": "Basic Monthly Subscription",
           "price": "₱ 910.00",
           "amount": 910
-        },
-        {
-          "name": "Credits Pack",
-          "price": "₱ 629.00",
-          "amount": 629
         },
         {
           "name": "Basic Monthly Subscription",
@@ -6934,9 +6878,9 @@
           "amount": 4800
         },
         {
-          "name": "Basic Monthly Subscription",
-          "price": "₱ 1,040.00",
-          "amount": 1040
+          "name": "Credits Pack",
+          "price": "₱ 629.00",
+          "amount": 629
         },
         {
           "name": "Credits Pack",
@@ -6944,17 +6888,22 @@
           "amount": 949
         },
         {
-          "name": "Credits Pack",
-          "price": "₱ 630.00",
-          "amount": 630
+          "name": "Standard Monthly Subscription",
+          "price": "₱ 2,250.00",
+          "amount": 2250
+        },
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "₱ 959.00",
+          "amount": 959
         },
         {
           "name": "Credits Pack",
-          "price": "₱ 939.00",
-          "amount": 939
+          "price": "₱ 1,890.00",
+          "amount": 1890
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:33.392Z"
+      "fetchedAt": "2026-12-28T12:22:23.664Z"
     },
     "pk": {
       "currency": "PKR",
@@ -6963,6 +6912,16 @@
           "name": "Basic Monthly Subscription",
           "price": "Rs 3,900.00",
           "amount": 3900
+        },
+        {
+          "name": "Credits Pack",
+          "price": "Rs 2,750.00",
+          "amount": 2750
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "Rs 9,999.00",
+          "amount": 9999
         },
         {
           "name": "Credits Pack",
@@ -6990,11 +6949,6 @@
           "amount": 4150
         },
         {
-          "name": "Credits Pack",
-          "price": "Rs 2,750.00",
-          "amount": 2750
-        },
-        {
           "name": "Advanced Member_One - Month",
           "price": "Rs 22,900.00",
           "amount": 22900
@@ -7003,14 +6957,9 @@
           "name": "Standard Member_One - Month",
           "price": "Rs 9,900.00",
           "amount": 9900
-        },
-        {
-          "name": "Basic Member_One - Month",
-          "price": "Rs 4,900.00",
-          "amount": 4900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:34.947Z"
+      "fetchedAt": "2026-12-28T12:22:25.203Z"
     },
     "pl": {
       "currency": "PLN",
@@ -7021,19 +6970,24 @@
           "amount": 69
         },
         {
-          "name": "Advanced Monthly Subscription",
-          "price": "294,99 zł",
-          "amount": 294.99
-        },
-        {
           "name": "Credits Pack",
           "price": "39,00 zł",
           "amount": 39
         },
         {
+          "name": "Advanced Monthly Subscription",
+          "price": "294,99 zł",
+          "amount": 294.99
+        },
+        {
           "name": "Basic Monthly Subscription",
           "price": "69,00 zł",
           "amount": 69
+        },
+        {
+          "name": "Credits Pack",
+          "price": "59,00 zł",
+          "amount": 59
         },
         {
           "name": "Basic Member_One - Month",
@@ -7059,14 +7013,9 @@
           "name": "Credits Pack",
           "price": "176,99 zł",
           "amount": 176.99
-        },
-        {
-          "name": "Credits Pack",
-          "price": "117,99 zł",
-          "amount": 117.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:36.449Z"
+      "fetchedAt": "2026-12-28T12:22:26.712Z"
     },
     "pt": {
       "currency": "EUR",
@@ -7077,9 +7026,14 @@
           "amount": 19
         },
         {
-          "name": "Advanced Monthly Subscription",
-          "price": "68,00 €",
-          "amount": 68
+          "name": "Credits Pack",
+          "price": "9,00 €",
+          "amount": 9
+        },
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "19,00 €",
+          "amount": 19
         },
         {
           "name": "Credits Pack",
@@ -7087,9 +7041,14 @@
           "amount": 13
         },
         {
-          "name": "Basic Monthly Subscription",
-          "price": "19,00 €",
-          "amount": 19
+          "name": "Standard Monthly Subscription",
+          "price": "31,00 €",
+          "amount": 31
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "68,00 €",
+          "amount": 68
         },
         {
           "name": "Credits Pack",
@@ -7110,24 +7069,65 @@
           "name": "Credits Pack",
           "price": "27,00 €",
           "amount": 27
-        },
-        {
-          "name": "Credits Pack",
-          "price": "9,00 €",
-          "amount": 9
-        },
-        {
-          "name": "Advanced Member_One - Month",
-          "price": "79,00 €",
-          "amount": 79
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:38.253Z"
+      "fetchedAt": "2026-12-28T12:22:28.164Z"
     },
     "pw": {
       "currency": "USD",
-      "items": [],
-      "fetchedAt": "2026-12-21T11:35:39.475Z"
+      "items": [
+        {
+          "name": "Credits Pack",
+          "price": "USD 179.99",
+          "amount": 179.99
+        },
+        {
+          "name": "Credits Pack",
+          "price": "USD 90.00",
+          "amount": 90
+        },
+        {
+          "name": "Credits Pack",
+          "price": "USD 45.00",
+          "amount": 45
+        },
+        {
+          "name": "Credits Pack",
+          "price": "USD 30.00",
+          "amount": 30
+        },
+        {
+          "name": "Credits Pack",
+          "price": "USD 15.00",
+          "amount": 15
+        },
+        {
+          "name": "Credits Pack",
+          "price": "USD 10.00",
+          "amount": 10
+        },
+        {
+          "name": "Advanced Member_One - Month",
+          "price": "USD 84.00",
+          "amount": 84
+        },
+        {
+          "name": "Standard Member_One - Month",
+          "price": "USD 42.00",
+          "amount": 42
+        },
+        {
+          "name": "Basic Member_One - Month",
+          "price": "USD 18.00",
+          "amount": 18
+        },
+        {
+          "name": "Advanced Annual Subscription",
+          "price": "USD 900.00",
+          "amount": 900
+        }
+      ],
+      "fetchedAt": "2026-12-28T12:22:29.687Z"
     },
     "py": {
       "currency": "USD",
@@ -7183,7 +7183,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:40.882Z"
+      "fetchedAt": "2026-12-28T12:22:31.202Z"
     },
     "qa": {
       "currency": "QAR",
@@ -7199,14 +7199,19 @@
           "amount": 49.99
         },
         {
-          "name": "Credits Pack",
-          "price": "QAR 109.00",
-          "amount": 109
+          "name": "Advanced Monthly Subscription",
+          "price": "QAR 289.00",
+          "amount": 289
         },
         {
           "name": "Credits Pack",
           "price": "QAR 55.00",
           "amount": 55
+        },
+        {
+          "name": "Credits Pack",
+          "price": "QAR 109.00",
+          "amount": 109
         },
         {
           "name": "Standard Monthly Subscription",
@@ -7232,18 +7237,18 @@
           "name": "Advanced Member_One - Month",
           "price": "QAR 299.99",
           "amount": 299.99
-        },
-        {
-          "name": "Standard Member_One - Month",
-          "price": "QAR 149.99",
-          "amount": 149.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:42.379Z"
+      "fetchedAt": "2026-12-28T12:22:33.298Z"
     },
     "ro": {
       "currency": "RON",
       "items": [
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "79,99 lei",
+          "amount": 79.99
+        },
         {
           "name": "Credits Pack",
           "price": "48,00 lei",
@@ -7288,14 +7293,9 @@
           "name": "Standard Member_One - Month",
           "price": "229,99 lei",
           "amount": 229.99
-        },
-        {
-          "name": "Basic Member_One - Month",
-          "price": "99,99 lei",
-          "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:43.869Z"
+      "fetchedAt": "2026-12-28T12:22:34.194Z"
     },
     "rs": {
       "currency": "EUR",
@@ -7351,7 +7351,7 @@
           "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:45.375Z"
+      "fetchedAt": "2026-12-28T12:22:35.666Z"
     },
     "ru": {
       "available": false,
@@ -7411,7 +7411,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:46.952Z"
+      "fetchedAt": "2026-12-28T12:22:37.236Z"
     },
     "sa": {
       "currency": "SAR",
@@ -7432,14 +7432,24 @@
           "amount": 59
         },
         {
+          "name": "Advanced Monthly Subscription",
+          "price": "SAR 294.99",
+          "amount": 294.99
+        },
+        {
+          "name": "Credits Pack",
+          "price": "SAR 169.00",
+          "amount": 169
+        },
+        {
           "name": "Basic Member_One - Month",
           "price": "SAR 69.00",
           "amount": 69
         },
         {
-          "name": "Advanced Monthly Subscription",
-          "price": "SAR 294.99",
-          "amount": 294.99
+          "name": "Credits Pack",
+          "price": "SAR 56.00",
+          "amount": 56
         },
         {
           "name": "Standard Monthly Subscription",
@@ -7452,22 +7462,12 @@
           "amount": 59
         },
         {
-          "name": "Credits Pack",
-          "price": "SAR 169.00",
-          "amount": 169
-        },
-        {
-          "name": "Credits Pack",
-          "price": "SAR 56.00",
-          "amount": 56
-        },
-        {
           "name": "Standard Monthly Subscription",
           "price": "SAR 134.99",
           "amount": 134.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:48.417Z"
+      "fetchedAt": "2026-12-28T12:22:38.675Z"
     },
     "sb": {
       "currency": "USD",
@@ -7523,7 +7523,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:49.879Z"
+      "fetchedAt": "2026-12-28T12:22:40.132Z"
     },
     "sc": {
       "currency": "USD",
@@ -7579,7 +7579,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:51.364Z"
+      "fetchedAt": "2026-12-28T12:22:41.695Z"
     },
     "se": {
       "currency": "SEK",
@@ -7590,9 +7590,19 @@
           "amount": 169
         },
         {
+          "name": "Advanced Monthly Subscription",
+          "price": "750,00 kr",
+          "amount": 750
+        },
+        {
           "name": "Credits Pack",
           "price": "99,00 kr",
           "amount": 99
+        },
+        {
+          "name": "Credits Pack",
+          "price": "445,00 kr",
+          "amount": 445
         },
         {
           "name": "Credits Pack",
@@ -7600,9 +7610,9 @@
           "amount": 149
         },
         {
-          "name": "Credits Pack",
-          "price": "445,00 kr",
-          "amount": 445
+          "name": "Basic Monthly Subscription",
+          "price": "169,00 kr",
+          "amount": 169
         },
         {
           "name": "Credits Pack",
@@ -7615,16 +7625,6 @@
           "amount": 299
         },
         {
-          "name": "Advanced Monthly Subscription",
-          "price": "750,00 kr",
-          "amount": 750
-        },
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "169,00 kr",
-          "amount": 169
-        },
-        {
           "name": "Credits Pack",
           "price": "1 780,00 kr",
           "amount": 1780
@@ -7635,16 +7635,11 @@
           "amount": 899
         }
       ],
-      "fetchedAt": "2026-12-21T11:35:52.937Z"
+      "fetchedAt": "2026-12-28T12:22:43.142Z"
     },
     "sg": {
       "currency": "SGD",
       "items": [
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "S$ 20.00",
-          "amount": 20
-        },
         {
           "name": "Credits Pack",
           "price": "S$ 13.00",
@@ -7656,14 +7651,9 @@
           "amount": 20
         },
         {
-          "name": "Advanced Monthly Subscription",
-          "price": "S$ 100.98",
-          "amount": 100.98
-        },
-        {
-          "name": "Credits Pack",
-          "price": "S$ 38.00",
-          "amount": 38
+          "name": "Basic Monthly Subscription",
+          "price": "S$ 20.00",
+          "amount": 20
         },
         {
           "name": "Credits Pack",
@@ -7676,9 +7666,9 @@
           "amount": 24
         },
         {
-          "name": "Standard Monthly Subscription",
-          "price": "S$ 46.00",
-          "amount": 46
+          "name": "Credits Pack",
+          "price": "S$ 38.00",
+          "amount": 38
         },
         {
           "name": "Advanced Monthly Subscription",
@@ -7689,9 +7679,19 @@
           "name": "Advanced Annual Subscription",
           "price": "S$ 1,149.00",
           "amount": 1149
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "S$ 46.00",
+          "amount": 46
+        },
+        {
+          "name": "Standard Monthly Subscription",
+          "price": "S$ 46.00",
+          "amount": 46
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:24.519Z"
+      "fetchedAt": "2026-12-28T12:22:44.617Z"
     },
     "si": {
       "currency": "EUR",
@@ -7747,7 +7747,7 @@
           "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:25.899Z"
+      "fetchedAt": "2026-12-28T12:22:46.137Z"
     },
     "sk": {
       "currency": "EUR",
@@ -7761,6 +7761,16 @@
           "name": "Credits Pack",
           "price": "13,00 €",
           "amount": 13
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "68,00 €",
+          "amount": 68
+        },
+        {
+          "name": "Credits Pack",
+          "price": "9,00 €",
+          "amount": 9
         },
         {
           "name": "Credits Pack",
@@ -7783,11 +7793,6 @@
           "amount": 27
         },
         {
-          "name": "Credits Pack",
-          "price": "9,00 €",
-          "amount": 9
-        },
-        {
           "name": "Advanced Member_One - Month",
           "price": "99,00 €",
           "amount": 99
@@ -7796,14 +7801,9 @@
           "name": "Standard Member_One - Month",
           "price": "49,00 €",
           "amount": 49
-        },
-        {
-          "name": "Basic Member_One - Month",
-          "price": "19,00 €",
-          "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:27.476Z"
+      "fetchedAt": "2026-12-28T12:22:47.650Z"
     },
     "sl": {
       "currency": "USD",
@@ -7859,7 +7859,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:28.980Z"
+      "fetchedAt": "2026-12-28T12:22:49.193Z"
     },
     "sn": {
       "currency": "USD",
@@ -7915,7 +7915,7 @@
           "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:30.436Z"
+      "fetchedAt": "2026-12-28T12:22:50.628Z"
     },
     "sr": {
       "currency": "USD",
@@ -7971,7 +7971,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:31.930Z"
+      "fetchedAt": "2026-12-28T12:22:52.283Z"
     },
     "st": {
       "currency": "USD",
@@ -8027,7 +8027,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:33.467Z"
+      "fetchedAt": "2026-12-28T12:23:24.279Z"
     },
     "sv": {
       "currency": "USD",
@@ -8083,7 +8083,7 @@
           "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:34.970Z"
+      "fetchedAt": "2026-12-28T12:23:25.631Z"
     },
     "sz": {
       "currency": "USD",
@@ -8139,7 +8139,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:36.495Z"
+      "fetchedAt": "2026-12-28T12:23:27.205Z"
     },
     "tc": {
       "currency": "USD",
@@ -8195,7 +8195,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:37.903Z"
+      "fetchedAt": "2026-12-28T12:23:28.610Z"
     },
     "td": {
       "currency": "USD",
@@ -8251,7 +8251,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:39.773Z"
+      "fetchedAt": "2026-12-28T12:23:30.094Z"
     },
     "th": {
       "currency": "THB",
@@ -8265,11 +8265,6 @@
           "name": "Credits Pack",
           "price": "฿500.00",
           "amount": 500
-        },
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "฿540.00",
-          "amount": 540
         },
         {
           "name": "Credits Pack",
@@ -8287,27 +8282,32 @@
           "amount": 540
         },
         {
+          "name": "Basic Monthly Subscription",
+          "price": "฿540.00",
+          "amount": 540
+        },
+        {
+          "name": "Credits Pack",
+          "price": "฿375.00",
+          "amount": 375
+        },
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "฿540.00",
+          "amount": 540
+        },
+        {
           "name": "Advanced Monthly Subscription",
           "price": "฿2,600.00",
           "amount": 2600
         },
         {
           "name": "Credits Pack",
-          "price": "฿1,010.00",
-          "amount": 1010
-        },
-        {
-          "name": "Credits Pack",
-          "price": "฿1,510.00",
-          "amount": 1510
-        },
-        {
-          "name": "Credits Pack",
-          "price": "฿375.00",
-          "amount": 375
+          "price": "฿3,000.00",
+          "amount": 3000
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:41.017Z"
+      "fetchedAt": "2026-12-28T12:23:31.695Z"
     },
     "tj": {
       "currency": "USD",
@@ -8363,7 +8363,7 @@
           "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:42.575Z"
+      "fetchedAt": "2026-12-28T12:23:33.179Z"
     },
     "tm": {
       "currency": "USD",
@@ -8419,7 +8419,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:43.969Z"
+      "fetchedAt": "2026-12-28T12:23:34.633Z"
     },
     "tn": {
       "currency": "USD",
@@ -8475,7 +8475,7 @@
           "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:45.458Z"
+      "fetchedAt": "2026-12-28T12:23:36.125Z"
     },
     "to": {
       "currency": "USD",
@@ -8531,7 +8531,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:47.013Z"
+      "fetchedAt": "2026-12-28T12:23:37.761Z"
     },
     "tr": {
       "currency": "TRY",
@@ -8547,24 +8547,14 @@
           "amount": 500
         },
         {
-          "name": "Advanced Monthly Subscription",
-          "price": "₺3.749,99",
-          "amount": 3749.99
-        },
-        {
           "name": "Basic Monthly Subscription",
           "price": "₺719,00",
           "amount": 719
         },
         {
-          "name": "Credits Pack",
-          "price": "₺750,00",
-          "amount": 750
-        },
-        {
-          "name": "Basic Member_One - Month",
-          "price": "₺859,00",
-          "amount": 859
+          "name": "Advanced Monthly Subscription",
+          "price": "₺3.749,99",
+          "amount": 3749.99
         },
         {
           "name": "Standard Monthly Subscription",
@@ -8573,8 +8563,8 @@
         },
         {
           "name": "Credits Pack",
-          "price": "₺1.509,99",
-          "amount": 1509.99
+          "price": "₺750,00",
+          "amount": 750
         },
         {
           "name": "Credits Pack",
@@ -8585,9 +8575,19 @@
           "name": "Standard Monthly Subscription",
           "price": "₺1.719,99",
           "amount": 1719.99
+        },
+        {
+          "name": "Basic Member_One - Month",
+          "price": "₺859,00",
+          "amount": 859
+        },
+        {
+          "name": "Credits Pack",
+          "price": "₺1.509,99",
+          "amount": 1509.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:48.432Z"
+      "fetchedAt": "2026-12-28T12:23:39.173Z"
     },
     "tt": {
       "currency": "USD",
@@ -8643,7 +8643,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:49.967Z"
+      "fetchedAt": "2026-12-28T12:23:40.649Z"
     },
     "tw": {
       "currency": "TWD",
@@ -8664,14 +8664,14 @@
           "amount": 490
         },
         {
-          "name": "Advanced Monthly Subscription",
-          "price": "$2,550.00",
-          "amount": 2550
-        },
-        {
           "name": "Credits Pack",
           "price": "$495.00",
           "amount": 495
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "$2,550.00",
+          "amount": 2550
         },
         {
           "name": "Basic Member_One - Month",
@@ -8679,14 +8679,14 @@
           "amount": 580
         },
         {
-          "name": "Standard Monthly Subscription",
-          "price": "$1,160.00",
-          "amount": 1160
+          "name": "Credits Pack",
+          "price": "$5,900.00",
+          "amount": 5900
         },
         {
-          "name": "Standard Monthly Subscription",
-          "price": "$1,160.00",
-          "amount": 1160
+          "name": "Credits Pack",
+          "price": "$1,480.00",
+          "amount": 1480
         },
         {
           "name": "Credits Pack",
@@ -8694,12 +8694,12 @@
           "amount": 990
         },
         {
-          "name": "Credits Pack",
-          "price": "$1,480.00",
-          "amount": 1480
+          "name": "Standard Monthly Subscription",
+          "price": "$1,160.00",
+          "amount": 1160
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:51.491Z"
+      "fetchedAt": "2026-12-28T12:23:42.140Z"
     },
     "tz": {
       "currency": "TZS",
@@ -8755,7 +8755,7 @@
           "amount": 119900
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:52.988Z"
+      "fetchedAt": "2026-12-28T12:23:43.726Z"
     },
     "ua": {
       "available": false,
@@ -8815,7 +8815,7 @@
           "amount": 22
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:54.518Z"
+      "fetchedAt": "2026-12-28T12:23:45.095Z"
     },
     "us": {
       "currency": "USD",
@@ -8871,7 +8871,7 @@
           "amount": 30
         }
       ],
-      "fetchedAt": "2026-12-28T10:38:22.134Z"
+      "fetchedAt": "2026-12-28T12:23:46.625Z"
     },
     "uy": {
       "currency": "USD",
@@ -8927,7 +8927,7 @@
           "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:57.419Z"
+      "fetchedAt": "2026-12-28T12:23:48.247Z"
     },
     "uz": {
       "currency": "USD",
@@ -8943,9 +8943,19 @@
           "amount": 17
         },
         {
+          "name": "Credits Pack",
+          "price": "USD 15.00",
+          "amount": 15
+        },
+        {
           "name": "Basic Monthly Subscription",
           "price": "USD 17.00",
           "amount": 17
+        },
+        {
+          "name": "Credits Pack",
+          "price": "USD 45.00",
+          "amount": 45
         },
         {
           "name": "Credits Pack",
@@ -8968,22 +8978,12 @@
           "amount": 90
         },
         {
-          "name": "Credits Pack",
-          "price": "USD 45.00",
-          "amount": 45
-        },
-        {
-          "name": "Credits Pack",
-          "price": "USD 15.00",
-          "amount": 15
-        },
-        {
           "name": "Advanced Member_One - Month",
           "price": "USD 99.00",
           "amount": 99
         }
       ],
-      "fetchedAt": "2026-12-21T11:36:58.965Z"
+      "fetchedAt": "2026-12-28T12:23:49.628Z"
     },
     "vc": {
       "currency": "USD",
@@ -9039,7 +9039,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:37:00.533Z"
+      "fetchedAt": "2026-12-28T12:23:51.062Z"
     },
     "ve": {
       "currency": "USD",
@@ -9095,7 +9095,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:37:01.949Z"
+      "fetchedAt": "2026-12-28T12:23:52.555Z"
     },
     "vg": {
       "currency": "USD",
@@ -9151,7 +9151,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:37:03.800Z"
+      "fetchedAt": "2026-12-28T12:23:54.451Z"
     },
     "vn": {
       "currency": "VND",
@@ -9168,6 +9168,11 @@
         },
         {
           "name": "Basic Monthly Subscription",
+          "price": "390.000đ",
+          "amount": 390000
+        },
+        {
+          "name": "Basic Monthly Subscription",
           "price": "369.000đ",
           "amount": 369000
         },
@@ -9175,21 +9180,6 @@
           "name": "Basic Monthly Subscription",
           "price": "390.000đ",
           "amount": 390000
-        },
-        {
-          "name": "Credits Pack",
-          "price": "255.000đ",
-          "amount": 255000
-        },
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "390.000đ",
-          "amount": 390000
-        },
-        {
-          "name": "Advanced Monthly Subscription",
-          "price": "2.049.000đ",
-          "amount": 2049000
         },
         {
           "name": "Credits Pack",
@@ -9203,11 +9193,21 @@
         },
         {
           "name": "Credits Pack",
-          "price": "385.000đ",
-          "amount": 385000
+          "price": "255.000đ",
+          "amount": 255000
+        },
+        {
+          "name": "Advanced Monthly Subscription",
+          "price": "2.049.000đ",
+          "amount": 2049000
+        },
+        {
+          "name": "Credits Pack",
+          "price": "2.299.000đ",
+          "amount": 2299000
         }
       ],
-      "fetchedAt": "2026-12-21T11:37:05.020Z"
+      "fetchedAt": "2026-12-28T12:23:55.626Z"
     },
     "vu": {
       "currency": "USD",
@@ -9263,7 +9263,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:37:06.543Z"
+      "fetchedAt": "2026-12-28T12:23:57.424Z"
     },
     "xk": {
       "currency": "EUR",
@@ -9319,7 +9319,7 @@
           "amount": 19
         }
       ],
-      "fetchedAt": "2026-12-21T11:37:07.992Z"
+      "fetchedAt": "2026-12-28T12:23:58.618Z"
     },
     "ye": {
       "currency": "USD",
@@ -9375,11 +9375,21 @@
           "amount": 18
         }
       ],
-      "fetchedAt": "2026-12-21T11:37:09.476Z"
+      "fetchedAt": "2026-12-28T12:24:00.223Z"
     },
     "za": {
       "currency": "ZAR",
       "items": [
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "R299.99",
+          "amount": 299.99
+        },
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "R299.99",
+          "amount": 299.99
+        },
         {
           "name": "Credits Pack",
           "price": "R164.99",
@@ -9389,16 +9399,6 @@
           "name": "Credits Pack",
           "price": "R249.00",
           "amount": 249
-        },
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "R299.99",
-          "amount": 299.99
-        },
-        {
-          "name": "Basic Monthly Subscription",
-          "price": "R299.99",
-          "amount": 299.99
         },
         {
           "name": "Credits Pack",
@@ -9431,11 +9431,16 @@
           "amount": 899.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:37:10.959Z"
+      "fetchedAt": "2026-12-28T12:24:01.729Z"
     },
     "zm": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Basic Monthly Subscription",
+          "price": "USD 19.00",
+          "amount": 19
+        },
         {
           "name": "Credits Pack",
           "price": "USD 179.99",
@@ -9480,14 +9485,9 @@
           "name": "Basic Member_One - Month",
           "price": "USD 22.00",
           "amount": 22
-        },
-        {
-          "name": "Advanced Annual Subscription",
-          "price": "USD 900.00",
-          "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:37:12.435Z"
+      "fetchedAt": "2026-12-28T12:24:03.406Z"
     },
     "zw": {
       "currency": "USD",
@@ -9543,7 +9543,7 @@
           "amount": 900
         }
       ],
-      "fetchedAt": "2026-12-21T11:37:13.944Z"
+      "fetchedAt": "2026-12-28T12:24:04.960Z"
     }
   }
 }

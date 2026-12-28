@@ -2,7 +2,7 @@
   "id": "1662773014",
   "name": "Leonardo.Ai - Image Generator",
   "month": "202612",
-  "fetchedAt": "2026-12-28T10:38:15.039Z",
+  "fetchedAt": "2026-12-28T11:50:41.441Z",
   "storefronts": {
     "ae": {
       "currency": "AED",
@@ -13,19 +13,24 @@
           "amount": 59.99
         },
         {
-          "name": "Premium",
-          "price": "AED 149.99",
-          "amount": 149.99
-        },
-        {
           "name": "35,000 Top-up Tokens",
           "price": "AED 249.99",
           "amount": 249.99
         },
         {
+          "name": "Premium",
+          "price": "AED 149.99",
+          "amount": 149.99
+        },
+        {
           "name": "Ultimate",
           "price": "AED 299.99",
           "amount": 299.99
+        },
+        {
+          "name": "5,500 Top-up Tokens",
+          "price": "AED 49.99",
+          "amount": 49.99
         },
         {
           "name": "Essential (yearly)",
@@ -38,11 +43,6 @@
           "amount": 1499.99
         },
         {
-          "name": "5,500 Top-up Tokens",
-          "price": "AED 49.99",
-          "amount": 49.99
-        },
-        {
           "name": "165,000 Top-up Tokens",
           "price": "AED 999.99",
           "amount": 999.99
@@ -53,7 +53,7 @@
           "amount": 2999.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:02.454Z"
+      "fetchedAt": "2026-12-28T11:45:15.922Z"
     },
     "af": {
       "currency": "USD",
@@ -104,7 +104,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:03.966Z"
+      "fetchedAt": "2026-12-28T11:45:17.239Z"
     },
     "ag": {
       "currency": "USD",
@@ -155,7 +155,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:05.494Z"
+      "fetchedAt": "2026-12-28T11:45:18.862Z"
     },
     "ai": {
       "currency": "USD",
@@ -206,7 +206,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:06.958Z"
+      "fetchedAt": "2026-12-28T11:45:20.296Z"
     },
     "al": {
       "currency": "USD",
@@ -257,7 +257,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:08.398Z"
+      "fetchedAt": "2026-12-28T11:45:21.751Z"
     },
     "am": {
       "currency": "USD",
@@ -308,7 +308,7 @@
           "amount": 899.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:09.856Z"
+      "fetchedAt": "2026-12-28T11:45:23.241Z"
     },
     "ao": {
       "currency": "USD",
@@ -359,7 +359,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:11.408Z"
+      "fetchedAt": "2026-12-28T11:45:24.757Z"
     },
     "ar": {
       "currency": "USD",
@@ -410,7 +410,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:12.887Z"
+      "fetchedAt": "2026-12-28T11:45:26.217Z"
     },
     "at": {
       "currency": "EUR",
@@ -431,24 +431,9 @@
           "amount": 89.99
         },
         {
-          "name": "Essential (yearly)",
-          "price": "179,99 €",
-          "amount": 179.99
-        },
-        {
           "name": "35,000 Top-up Tokens",
           "price": "69,00 €",
           "amount": 69
-        },
-        {
-          "name": "5,500 Top-up Tokens",
-          "price": "15,00 €",
-          "amount": 15
-        },
-        {
-          "name": "165,000 Top-up Tokens",
-          "price": "299,00 €",
-          "amount": 299
         },
         {
           "name": "Premium (yearly)",
@@ -456,12 +441,27 @@
           "amount": 399.99
         },
         {
+          "name": "165,000 Top-up Tokens",
+          "price": "299,00 €",
+          "amount": 299
+        },
+        {
+          "name": "Essential (yearly)",
+          "price": "179,99 €",
+          "amount": 179.99
+        },
+        {
+          "name": "5,500 Top-up Tokens",
+          "price": "15,00 €",
+          "amount": 15
+        },
+        {
           "name": "Ultimate (yearly)",
           "price": "799,99 €",
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:14.403Z"
+      "fetchedAt": "2026-12-28T11:45:27.861Z"
     },
     "au": {
       "currency": "AUD",
@@ -482,6 +482,11 @@
           "amount": 59.99
         },
         {
+          "name": "5,500 Top-up Tokens",
+          "price": "$19.00",
+          "amount": 19
+        },
+        {
           "name": "Ultimate",
           "price": "$129.99",
           "amount": 129.99
@@ -492,19 +497,14 @@
           "amount": 249.99
         },
         {
-          "name": "165,000 Top-up Tokens",
-          "price": "$399.00",
-          "amount": 399
-        },
-        {
-          "name": "5,500 Top-up Tokens",
-          "price": "$19.00",
-          "amount": 19
-        },
-        {
           "name": "Premium (yearly)",
           "price": "$599.99",
           "amount": 599.99
+        },
+        {
+          "name": "165,000 Top-up Tokens",
+          "price": "$399.00",
+          "amount": 399
         },
         {
           "name": "Ultimate (yearly)",
@@ -512,7 +512,7 @@
           "amount": 1199.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:15.940Z"
+      "fetchedAt": "2026-12-28T11:45:29.320Z"
     },
     "az": {
       "currency": "USD",
@@ -563,7 +563,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:17.359Z"
+      "fetchedAt": "2026-12-28T11:45:30.737Z"
     },
     "ba": {
       "currency": "EUR",
@@ -614,7 +614,7 @@
           "amount": 44.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:19.220Z"
+      "fetchedAt": "2026-12-28T11:45:32.261Z"
     },
     "bb": {
       "currency": "USD",
@@ -665,7 +665,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:20.381Z"
+      "fetchedAt": "2026-12-28T11:45:33.729Z"
     },
     "be": {
       "currency": "EUR",
@@ -676,19 +676,24 @@
           "amount": 17.99
         },
         {
-          "name": "Ultimate",
-          "price": "89,99 €",
-          "amount": 89.99
-        },
-        {
           "name": "Premium",
           "price": "44,99 €",
           "amount": 44.99
         },
         {
+          "name": "Ultimate",
+          "price": "89,99 €",
+          "amount": 89.99
+        },
+        {
           "name": "35,000 Top-up Tokens",
           "price": "69,00 €",
           "amount": 69
+        },
+        {
+          "name": "Essential (yearly)",
+          "price": "179,99 €",
+          "amount": 179.99
         },
         {
           "name": "Premium (yearly)",
@@ -701,11 +706,6 @@
           "amount": 15
         },
         {
-          "name": "Essential (yearly)",
-          "price": "179,99 €",
-          "amount": 179.99
-        },
-        {
           "name": "Ultimate (yearly)",
           "price": "799,99 €",
           "amount": 799.99
@@ -716,7 +716,7 @@
           "amount": 299
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:21.923Z"
+      "fetchedAt": "2026-12-28T11:45:35.292Z"
     },
     "bf": {
       "currency": "USD",
@@ -767,7 +767,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:23.423Z"
+      "fetchedAt": "2026-12-28T11:45:36.906Z"
     },
     "bg": {
       "currency": "EUR",
@@ -783,14 +783,14 @@
           "amount": 44.99
         },
         {
-          "name": "35,000 Top-up Tokens",
-          "price": "69,00 €",
-          "amount": 69
-        },
-        {
           "name": "Ultimate",
           "price": "89,99 €",
           "amount": 89.99
+        },
+        {
+          "name": "35,000 Top-up Tokens",
+          "price": "69,00 €",
+          "amount": 69
         },
         {
           "name": "Essential (yearly)",
@@ -818,7 +818,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:25.088Z"
+      "fetchedAt": "2026-12-28T11:45:38.256Z"
     },
     "bh": {
       "currency": "USD",
@@ -869,7 +869,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:26.452Z"
+      "fetchedAt": "2026-12-28T11:45:39.802Z"
     },
     "bj": {
       "currency": "USD",
@@ -920,7 +920,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:27.918Z"
+      "fetchedAt": "2026-12-28T11:45:41.257Z"
     },
     "bm": {
       "currency": "USD",
@@ -971,7 +971,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:29.399Z"
+      "fetchedAt": "2026-12-28T11:45:42.758Z"
     },
     "bn": {
       "currency": "USD",
@@ -1022,7 +1022,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:30.883Z"
+      "fetchedAt": "2026-12-28T11:45:44.251Z"
     },
     "bo": {
       "currency": "USD",
@@ -1073,7 +1073,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:32.405Z"
+      "fetchedAt": "2026-12-28T11:45:45.746Z"
     },
     "br": {
       "currency": "BRL",
@@ -1089,12 +1089,12 @@
           "amount": 199.9
         },
         {
-          "name": "Ultimate",
+          "name": "35,000 Top-up Tokens",
           "price": "R$ 399,90",
           "amount": 399.9
         },
         {
-          "name": "35,000 Top-up Tokens",
+          "name": "Ultimate",
           "price": "R$ 399,90",
           "amount": 399.9
         },
@@ -1124,11 +1124,16 @@
           "amount": 3999.9
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:33.938Z"
+      "fetchedAt": "2026-12-28T11:45:47.229Z"
     },
     "bs": {
       "currency": "USD",
       "items": [
+        {
+          "name": "Premium",
+          "price": "USD 39.99",
+          "amount": 39.99
+        },
         {
           "name": "Essential",
           "price": "USD 17.99",
@@ -1138,11 +1143,6 @@
           "name": "Essential (yearly)",
           "price": "USD 179.99",
           "amount": 179.99
-        },
-        {
-          "name": "Premium",
-          "price": "USD 39.99",
-          "amount": 39.99
         },
         {
           "name": "165,000 Top-up Tokens",
@@ -1175,7 +1175,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:35.361Z"
+      "fetchedAt": "2026-12-28T11:45:48.781Z"
     },
     "bt": {
       "currency": "USD",
@@ -1226,7 +1226,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:36.895Z"
+      "fetchedAt": "2026-12-28T11:45:50.259Z"
     },
     "bw": {
       "currency": "USD",
@@ -1277,7 +1277,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:38.373Z"
+      "fetchedAt": "2026-12-28T11:45:51.734Z"
     },
     "by": {
       "currency": "USD",
@@ -1328,7 +1328,7 @@
           "amount": 899.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:39.868Z"
+      "fetchedAt": "2026-12-28T11:45:53.303Z"
     },
     "bz": {
       "currency": "USD",
@@ -1379,7 +1379,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:41.441Z"
+      "fetchedAt": "2026-12-28T11:45:54.730Z"
     },
     "ca": {
       "currency": "CAD",
@@ -1390,24 +1390,24 @@
           "amount": 19.99
         },
         {
-          "name": "Premium",
-          "price": "$49.99",
-          "amount": 49.99
-        },
-        {
           "name": "35,000 Top-up Tokens",
           "price": "$89.00",
           "amount": 89
         },
         {
-          "name": "Ultimate",
-          "price": "$99.99",
-          "amount": 99.99
+          "name": "Premium",
+          "price": "$49.99",
+          "amount": 49.99
         },
         {
           "name": "5,500 Top-up Tokens",
           "price": "$19.00",
           "amount": 19
+        },
+        {
+          "name": "Ultimate",
+          "price": "$99.99",
+          "amount": 99.99
         },
         {
           "name": "Essential (yearly)",
@@ -1430,7 +1430,7 @@
           "amount": 999.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:42.991Z"
+      "fetchedAt": "2026-12-28T11:45:56.255Z"
     },
     "cd": {
       "currency": "USD",
@@ -1481,7 +1481,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:44.450Z"
+      "fetchedAt": "2026-12-28T11:45:57.825Z"
     },
     "cg": {
       "currency": "USD",
@@ -1532,7 +1532,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:45.932Z"
+      "fetchedAt": "2026-12-28T11:45:59.283Z"
     },
     "ch": {
       "currency": "CHF",
@@ -1548,19 +1548,24 @@
           "amount": 40
         },
         {
-          "name": "35,000 Top-up Tokens",
-          "price": "CHF 60.00",
-          "amount": 60
-        },
-        {
           "name": "Ultimate",
           "price": "CHF 80.00",
           "amount": 80
         },
         {
+          "name": "35,000 Top-up Tokens",
+          "price": "CHF 60.00",
+          "amount": 60
+        },
+        {
           "name": "Essential (yearly)",
           "price": "CHF 150.00",
           "amount": 150
+        },
+        {
+          "name": "5,500 Top-up Tokens",
+          "price": "CHF 10.00",
+          "amount": 10
         },
         {
           "name": "165,000 Top-up Tokens",
@@ -1573,17 +1578,12 @@
           "amount": 400
         },
         {
-          "name": "5,500 Top-up Tokens",
-          "price": "CHF 10.00",
-          "amount": 10
-        },
-        {
           "name": "Ultimate (yearly)",
           "price": "CHF 700.00",
           "amount": 700
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:47.479Z"
+      "fetchedAt": "2026-12-28T11:46:00.773Z"
     },
     "ci": {
       "currency": "USD",
@@ -1634,7 +1634,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:48.905Z"
+      "fetchedAt": "2026-12-28T11:46:02.442Z"
     },
     "cl": {
       "currency": "CLP",
@@ -1645,9 +1645,9 @@
           "amount": 14990
         },
         {
-          "name": "Essential (yearly)",
-          "price": "$149.990",
-          "amount": 149990
+          "name": "5,500 Top-up Tokens",
+          "price": "$14.990",
+          "amount": 14990
         },
         {
           "name": "Premium",
@@ -1655,9 +1655,9 @@
           "amount": 39990
         },
         {
-          "name": "5,500 Top-up Tokens",
-          "price": "$14.990",
-          "amount": 14990
+          "name": "Essential (yearly)",
+          "price": "$149.990",
+          "amount": 149990
         },
         {
           "name": "35,000 Top-up Tokens",
@@ -1685,7 +1685,7 @@
           "amount": 699990
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:50.368Z"
+      "fetchedAt": "2026-12-28T11:46:03.868Z"
     },
     "cm": {
       "currency": "USD",
@@ -1736,7 +1736,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:52.443Z"
+      "fetchedAt": "2026-12-28T11:46:05.309Z"
     },
     "cn": {
       "available": false,
@@ -1751,14 +1751,14 @@
           "amount": 99900
         },
         {
-          "name": "5,500 Top-up Tokens",
-          "price": "$ 49.900,00",
-          "amount": 49900
-        },
-        {
           "name": "Premium",
           "price": "$ 229.900,00",
           "amount": 229900
+        },
+        {
+          "name": "5,500 Top-up Tokens",
+          "price": "$ 49.900,00",
+          "amount": 49900
         },
         {
           "name": "Essential (yearly)",
@@ -1791,7 +1791,7 @@
           "amount": 499900
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:53.415Z"
+      "fetchedAt": "2026-12-28T11:46:06.736Z"
     },
     "cr": {
       "currency": "USD",
@@ -1800,6 +1800,11 @@
           "name": "Essential",
           "price": "USD 15.99",
           "amount": 15.99
+        },
+        {
+          "name": "35,000 Top-up Tokens",
+          "price": "USD 65.00",
+          "amount": 65
         },
         {
           "name": "Premium",
@@ -1815,11 +1820,6 @@
           "name": "5,500 Top-up Tokens",
           "price": "USD 13.00",
           "amount": 13
-        },
-        {
-          "name": "35,000 Top-up Tokens",
-          "price": "USD 65.00",
-          "amount": 65
         },
         {
           "name": "Essential (yearly)",
@@ -1842,7 +1842,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:55.840Z"
+      "fetchedAt": "2026-12-28T11:46:08.223Z"
     },
     "cv": {
       "currency": "USD",
@@ -1893,7 +1893,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:56.386Z"
+      "fetchedAt": "2026-12-28T11:46:09.718Z"
     },
     "cy": {
       "currency": "EUR",
@@ -1944,7 +1944,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:57.935Z"
+      "fetchedAt": "2026-12-28T11:46:11.192Z"
     },
     "cz": {
       "currency": "CZK",
@@ -1970,14 +1970,14 @@
           "amount": 999
         },
         {
-          "name": "165,000 Top-up Tokens",
-          "price": "6 990,00 Kč",
-          "amount": 6990
-        },
-        {
           "name": "Ultimate",
           "price": "1 990,00 Kč",
           "amount": 1990
+        },
+        {
+          "name": "165,000 Top-up Tokens",
+          "price": "6 990,00 Kč",
+          "amount": 6990
         },
         {
           "name": "Essential (yearly)",
@@ -1995,7 +1995,7 @@
           "amount": 19990
         }
       ],
-      "fetchedAt": "2026-12-21T11:01:59.400Z"
+      "fetchedAt": "2026-12-28T11:46:12.804Z"
     },
     "de": {
       "currency": "EUR",
@@ -2031,14 +2031,14 @@
           "amount": 179.99
         },
         {
-          "name": "Premium (yearly)",
-          "price": "399,99 €",
-          "amount": 399.99
-        },
-        {
           "name": "165,000 Top-up Tokens",
           "price": "299,00 €",
           "amount": 299
+        },
+        {
+          "name": "Premium (yearly)",
+          "price": "399,99 €",
+          "amount": 399.99
         },
         {
           "name": "Ultimate (yearly)",
@@ -2046,7 +2046,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:00.962Z"
+      "fetchedAt": "2026-12-28T11:46:14.421Z"
     },
     "dk": {
       "currency": "DKK",
@@ -2062,14 +2062,14 @@
           "amount": 349
         },
         {
-          "name": "165,000 Top-up Tokens",
-          "price": "2.299,00 kr",
-          "amount": 2299
-        },
-        {
           "name": "35,000 Top-up Tokens",
           "price": "599,00 kr",
           "amount": 599
+        },
+        {
+          "name": "Ultimate",
+          "price": "699,00 kr",
+          "amount": 699
         },
         {
           "name": "5,500 Top-up Tokens",
@@ -2077,9 +2077,9 @@
           "amount": 99
         },
         {
-          "name": "Ultimate",
-          "price": "699,00 kr",
-          "amount": 699
+          "name": "165,000 Top-up Tokens",
+          "price": "2.299,00 kr",
+          "amount": 2299
         },
         {
           "name": "Essential (yearly)",
@@ -2097,7 +2097,7 @@
           "amount": 6999
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:02.384Z"
+      "fetchedAt": "2026-12-28T11:46:16.119Z"
     },
     "dm": {
       "currency": "USD",
@@ -2148,7 +2148,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:03.999Z"
+      "fetchedAt": "2026-12-28T11:46:17.375Z"
     },
     "do": {
       "currency": "USD",
@@ -2199,7 +2199,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:05.360Z"
+      "fetchedAt": "2026-12-28T11:46:18.874Z"
     },
     "dz": {
       "currency": "USD",
@@ -2250,7 +2250,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:06.912Z"
+      "fetchedAt": "2026-12-28T11:46:20.394Z"
     },
     "ec": {
       "currency": "USD",
@@ -2301,7 +2301,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:08.514Z"
+      "fetchedAt": "2026-12-28T11:46:21.834Z"
     },
     "ee": {
       "currency": "EUR",
@@ -2352,7 +2352,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:09.930Z"
+      "fetchedAt": "2026-12-28T11:46:23.359Z"
     },
     "eg": {
       "currency": "EGP",
@@ -2403,7 +2403,7 @@
           "amount": 22999.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:11.369Z"
+      "fetchedAt": "2026-12-28T11:46:24.880Z"
     },
     "es": {
       "currency": "EUR",
@@ -2434,14 +2434,14 @@
           "amount": 179.99
         },
         {
-          "name": "Premium (yearly)",
-          "price": "399,99 €",
-          "amount": 399.99
-        },
-        {
           "name": "5,500 Top-up Tokens",
           "price": "15,00 €",
           "amount": 15
+        },
+        {
+          "name": "Premium (yearly)",
+          "price": "399,99 €",
+          "amount": 399.99
         },
         {
           "name": "165,000 Top-up Tokens",
@@ -2454,7 +2454,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:12.950Z"
+      "fetchedAt": "2026-12-28T11:46:26.220Z"
     },
     "fi": {
       "currency": "EUR",
@@ -2505,7 +2505,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:14.415Z"
+      "fetchedAt": "2026-12-28T11:46:27.851Z"
     },
     "fj": {
       "currency": "USD",
@@ -2556,7 +2556,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:15.834Z"
+      "fetchedAt": "2026-12-28T11:46:29.200Z"
     },
     "fm": {
       "currency": "USD",
@@ -2607,7 +2607,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:17.512Z"
+      "fetchedAt": "2026-12-28T11:46:30.864Z"
     },
     "fr": {
       "currency": "EUR",
@@ -2623,14 +2623,14 @@
           "amount": 44.99
         },
         {
-          "name": "Ultimate",
-          "price": "89,99 €",
-          "amount": 89.99
-        },
-        {
           "name": "5,500 Top-up Tokens",
           "price": "15,00 €",
           "amount": 15
+        },
+        {
+          "name": "Ultimate",
+          "price": "89,99 €",
+          "amount": 89.99
         },
         {
           "name": "35,000 Top-up Tokens",
@@ -2658,7 +2658,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:18.863Z"
+      "fetchedAt": "2026-12-28T11:46:32.304Z"
     },
     "ga": {
       "currency": "USD",
@@ -2709,7 +2709,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:20.388Z"
+      "fetchedAt": "2026-12-28T11:46:33.787Z"
     },
     "gb": {
       "currency": "GBP",
@@ -2725,14 +2725,14 @@
           "amount": 39.99
         },
         {
-          "name": "35,000 Top-up Tokens",
-          "price": "£69.00",
-          "amount": 69
-        },
-        {
           "name": "5,500 Top-up Tokens",
           "price": "£12.00",
           "amount": 12
+        },
+        {
+          "name": "35,000 Top-up Tokens",
+          "price": "£69.00",
+          "amount": 69
         },
         {
           "name": "Ultimate",
@@ -2760,7 +2760,7 @@
           "amount": 699.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:21.953Z"
+      "fetchedAt": "2026-12-28T11:46:35.582Z"
     },
     "gd": {
       "currency": "USD",
@@ -2811,7 +2811,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:23.406Z"
+      "fetchedAt": "2026-12-28T11:46:36.762Z"
     },
     "ge": {
       "currency": "USD",
@@ -2862,7 +2862,7 @@
           "amount": 899.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:25.052Z"
+      "fetchedAt": "2026-12-28T11:46:38.310Z"
     },
     "gh": {
       "currency": "USD",
@@ -2913,7 +2913,7 @@
           "amount": 899.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:26.355Z"
+      "fetchedAt": "2026-12-28T11:46:39.774Z"
     },
     "gm": {
       "currency": "USD",
@@ -2964,7 +2964,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:27.937Z"
+      "fetchedAt": "2026-12-28T11:46:41.241Z"
     },
     "gr": {
       "currency": "EUR",
@@ -3015,7 +3015,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:29.415Z"
+      "fetchedAt": "2026-12-28T11:46:42.821Z"
     },
     "gt": {
       "currency": "USD",
@@ -3024,6 +3024,11 @@
           "name": "Essential",
           "price": "USD 15.99",
           "amount": 15.99
+        },
+        {
+          "name": "Essential (yearly)",
+          "price": "USD 159.99",
+          "amount": 159.99
         },
         {
           "name": "Premium",
@@ -3051,11 +3056,6 @@
           "amount": 13
         },
         {
-          "name": "Essential (yearly)",
-          "price": "USD 159.99",
-          "amount": 159.99
-        },
-        {
           "name": "Ultimate (yearly)",
           "price": "USD 749.99",
           "amount": 749.99
@@ -3066,7 +3066,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:30.902Z"
+      "fetchedAt": "2026-12-28T11:46:44.276Z"
     },
     "gw": {
       "currency": "USD",
@@ -3117,7 +3117,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:32.367Z"
+      "fetchedAt": "2026-12-28T11:47:16.111Z"
     },
     "gy": {
       "currency": "USD",
@@ -3168,7 +3168,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:33.856Z"
+      "fetchedAt": "2026-12-28T11:47:17.892Z"
     },
     "hk": {
       "currency": "HKD",
@@ -3199,14 +3199,14 @@
           "amount": 98
         },
         {
-          "name": "165,000 Top-up Tokens",
-          "price": "HK$ 1,888.00",
-          "amount": 1888
-        },
-        {
           "name": "Essential (yearly)",
           "price": "HK$ 1,288.00",
           "amount": 1288
+        },
+        {
+          "name": "165,000 Top-up Tokens",
+          "price": "HK$ 1,888.00",
+          "amount": 1888
         },
         {
           "name": "Premium (yearly)",
@@ -3219,7 +3219,7 @@
           "amount": 5888
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:35.446Z"
+      "fetchedAt": "2026-12-28T11:47:19.312Z"
     },
     "hn": {
       "currency": "USD",
@@ -3270,7 +3270,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:36.969Z"
+      "fetchedAt": "2026-12-28T11:47:20.916Z"
     },
     "hr": {
       "currency": "EUR",
@@ -3321,7 +3321,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:38.445Z"
+      "fetchedAt": "2026-12-28T11:47:22.435Z"
     },
     "hu": {
       "currency": "HUF",
@@ -3372,7 +3372,7 @@
           "amount": 349990
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:40.042Z"
+      "fetchedAt": "2026-12-28T11:47:23.904Z"
     },
     "id": {
       "currency": "IDR",
@@ -3383,14 +3383,14 @@
           "amount": 299
         },
         {
-          "name": "Ultimate",
-          "price": "Rp 1,299juta",
-          "amount": 1299
-        },
-        {
           "name": "Premium",
           "price": "Rp 699ribu",
           "amount": 699
+        },
+        {
+          "name": "Ultimate",
+          "price": "Rp 1,299juta",
+          "amount": 1299
         },
         {
           "name": "35,000 Top-up Tokens",
@@ -3423,7 +3423,7 @@
           "amount": 12999
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:41.391Z"
+      "fetchedAt": "2026-12-28T11:47:25.429Z"
     },
     "ie": {
       "currency": "EUR",
@@ -3474,7 +3474,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:42.847Z"
+      "fetchedAt": "2026-12-28T11:47:26.895Z"
     },
     "il": {
       "currency": "ILS",
@@ -3495,11 +3495,6 @@
           "amount": 299.9
         },
         {
-          "name": "Premium (yearly)",
-          "price": "₪1,299.90",
-          "amount": 1299.9
-        },
-        {
           "name": "Essential (yearly)",
           "price": "₪599.90",
           "amount": 599.9
@@ -3508,6 +3503,11 @@
           "name": "35,000 Top-up Tokens",
           "price": "₪199.90",
           "amount": 199.9
+        },
+        {
+          "name": "Premium (yearly)",
+          "price": "₪1,299.90",
+          "amount": 1299.9
         },
         {
           "name": "165,000 Top-up Tokens",
@@ -3525,7 +3525,7 @@
           "amount": 2499.9
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:44.373Z"
+      "fetchedAt": "2026-12-28T11:47:28.348Z"
     },
     "in": {
       "currency": "INR",
@@ -3546,14 +3546,14 @@
           "amount": 7900
         },
         {
-          "name": "5,500 Top-up Tokens",
-          "price": "₹ 1,299",
-          "amount": 1299
-        },
-        {
           "name": "35,000 Top-up Tokens",
           "price": "₹ 6,900",
           "amount": 6900
+        },
+        {
+          "name": "5,500 Top-up Tokens",
+          "price": "₹ 1,299",
+          "amount": 1299
         },
         {
           "name": "Essential (yearly)",
@@ -3576,7 +3576,7 @@
           "amount": 79900
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:45.912Z"
+      "fetchedAt": "2026-12-28T11:47:29.964Z"
     },
     "iq": {
       "currency": "USD",
@@ -3627,7 +3627,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:47.482Z"
+      "fetchedAt": "2026-12-28T11:47:31.466Z"
     },
     "is": {
       "currency": "USD",
@@ -3678,7 +3678,7 @@
           "amount": 899.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:48.927Z"
+      "fetchedAt": "2026-12-28T11:47:32.905Z"
     },
     "it": {
       "currency": "EUR",
@@ -3687,6 +3687,16 @@
           "name": "Essential",
           "price": "17,99 €",
           "amount": 17.99
+        },
+        {
+          "name": "5,500 Top-up Tokens",
+          "price": "15,00 €",
+          "amount": 15
+        },
+        {
+          "name": "35,000 Top-up Tokens",
+          "price": "69,00 €",
+          "amount": 69
         },
         {
           "name": "Premium",
@@ -3699,19 +3709,9 @@
           "amount": 89.99
         },
         {
-          "name": "35,000 Top-up Tokens",
-          "price": "69,00 €",
-          "amount": 69
-        },
-        {
           "name": "Essential (yearly)",
           "price": "179,99 €",
           "amount": 179.99
-        },
-        {
-          "name": "5,500 Top-up Tokens",
-          "price": "15,00 €",
-          "amount": 15
         },
         {
           "name": "Premium (yearly)",
@@ -3729,7 +3729,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:50.391Z"
+      "fetchedAt": "2026-12-28T11:47:34.277Z"
     },
     "jm": {
       "currency": "USD",
@@ -3780,7 +3780,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:51.915Z"
+      "fetchedAt": "2026-12-28T11:47:35.729Z"
     },
     "jo": {
       "currency": "USD",
@@ -3831,7 +3831,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:53.370Z"
+      "fetchedAt": "2026-12-28T11:47:37.229Z"
     },
     "jp": {
       "currency": "JPY",
@@ -3842,14 +3842,14 @@
           "amount": 2200
         },
         {
-          "name": "Premium",
-          "price": "¥6,000",
-          "amount": 6000
-        },
-        {
           "name": "35,000 Top-up Tokens",
           "price": "¥11,000",
           "amount": 11000
+        },
+        {
+          "name": "Premium",
+          "price": "¥6,000",
+          "amount": 6000
         },
         {
           "name": "Ultimate",
@@ -3857,9 +3857,9 @@
           "amount": 12000
         },
         {
-          "name": "Essential (yearly)",
-          "price": "¥22,000",
-          "amount": 22000
+          "name": "5,500 Top-up Tokens",
+          "price": "¥2,000",
+          "amount": 2000
         },
         {
           "name": "165,000 Top-up Tokens",
@@ -3867,9 +3867,9 @@
           "amount": 40000
         },
         {
-          "name": "5,500 Top-up Tokens",
-          "price": "¥2,000",
-          "amount": 2000
+          "name": "Essential (yearly)",
+          "price": "¥22,000",
+          "amount": 22000
         },
         {
           "name": "Premium (yearly)",
@@ -3882,7 +3882,7 @@
           "amount": 110000
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:54.877Z"
+      "fetchedAt": "2026-12-28T11:47:38.846Z"
     },
     "ke": {
       "currency": "USD",
@@ -3933,7 +3933,7 @@
           "amount": 899.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:56.426Z"
+      "fetchedAt": "2026-12-28T11:47:40.430Z"
     },
     "kg": {
       "currency": "USD",
@@ -3984,7 +3984,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:57.946Z"
+      "fetchedAt": "2026-12-28T11:47:41.887Z"
     },
     "kh": {
       "currency": "USD",
@@ -4035,7 +4035,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:02:59.358Z"
+      "fetchedAt": "2026-12-28T11:47:43.339Z"
     },
     "kn": {
       "currency": "USD",
@@ -4086,7 +4086,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:00.902Z"
+      "fetchedAt": "2026-12-28T11:47:44.794Z"
     },
     "kr": {
       "currency": "KRW",
@@ -4137,7 +4137,7 @@
           "amount": 999000
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:02.401Z"
+      "fetchedAt": "2026-12-28T11:47:46.230Z"
     },
     "kw": {
       "currency": "USD",
@@ -4158,14 +4158,14 @@
           "amount": 79.99
         },
         {
-          "name": "5,500 Top-up Tokens",
-          "price": "$13.00",
-          "amount": 13
-        },
-        {
           "name": "35,000 Top-up Tokens",
           "price": "$65.00",
           "amount": 65
+        },
+        {
+          "name": "5,500 Top-up Tokens",
+          "price": "$13.00",
+          "amount": 13
         },
         {
           "name": "Essential (yearly)",
@@ -4188,7 +4188,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:03.843Z"
+      "fetchedAt": "2026-12-28T11:47:48.121Z"
     },
     "ky": {
       "currency": "USD",
@@ -4239,7 +4239,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:05.672Z"
+      "fetchedAt": "2026-12-28T11:47:49.237Z"
     },
     "kz": {
       "currency": "KZT",
@@ -4290,7 +4290,7 @@
           "amount": 399990
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:06.894Z"
+      "fetchedAt": "2026-12-28T11:47:50.767Z"
     },
     "la": {
       "currency": "USD",
@@ -4341,7 +4341,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:08.394Z"
+      "fetchedAt": "2026-12-28T11:47:52.356Z"
     },
     "lb": {
       "currency": "USD",
@@ -4392,7 +4392,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:09.877Z"
+      "fetchedAt": "2026-12-28T11:47:53.859Z"
     },
     "lc": {
       "currency": "USD",
@@ -4443,7 +4443,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:11.681Z"
+      "fetchedAt": "2026-12-28T11:47:55.469Z"
     },
     "lk": {
       "currency": "USD",
@@ -4494,7 +4494,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:12.843Z"
+      "fetchedAt": "2026-12-28T11:47:57.166Z"
     },
     "lr": {
       "currency": "USD",
@@ -4545,7 +4545,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:14.369Z"
+      "fetchedAt": "2026-12-28T11:47:58.393Z"
     },
     "lt": {
       "currency": "EUR",
@@ -4596,7 +4596,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:15.945Z"
+      "fetchedAt": "2026-12-28T11:48:00.057Z"
     },
     "lu": {
       "currency": "EUR",
@@ -4647,7 +4647,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:17.604Z"
+      "fetchedAt": "2026-12-28T11:48:01.393Z"
     },
     "lv": {
       "currency": "EUR",
@@ -4698,7 +4698,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:18.955Z"
+      "fetchedAt": "2026-12-28T11:48:02.842Z"
     },
     "ly": {
       "currency": "USD",
@@ -4749,7 +4749,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:20.409Z"
+      "fetchedAt": "2026-12-28T11:48:04.660Z"
     },
     "ma": {
       "currency": "USD",
@@ -4800,7 +4800,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:21.881Z"
+      "fetchedAt": "2026-12-28T11:48:05.914Z"
     },
     "md": {
       "currency": "USD",
@@ -4851,7 +4851,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:23.395Z"
+      "fetchedAt": "2026-12-28T11:48:07.829Z"
     },
     "me": {
       "currency": "EUR",
@@ -4902,7 +4902,7 @@
           "amount": 39.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:24.895Z"
+      "fetchedAt": "2026-12-28T11:48:08.768Z"
     },
     "mg": {
       "currency": "USD",
@@ -4953,7 +4953,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:26.467Z"
+      "fetchedAt": "2026-12-28T11:48:10.374Z"
     },
     "mk": {
       "currency": "USD",
@@ -5004,7 +5004,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:27.918Z"
+      "fetchedAt": "2026-12-28T11:48:11.822Z"
     },
     "ml": {
       "currency": "USD",
@@ -5055,7 +5055,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:29.431Z"
+      "fetchedAt": "2026-12-28T11:48:13.398Z"
     },
     "mm": {
       "currency": "USD",
@@ -5106,7 +5106,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:30.869Z"
+      "fetchedAt": "2026-12-28T11:48:14.770Z"
     },
     "mn": {
       "currency": "USD",
@@ -5157,7 +5157,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:32.433Z"
+      "fetchedAt": "2026-12-28T11:48:16.292Z"
     },
     "mo": {
       "currency": "USD",
@@ -5208,7 +5208,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:33.918Z"
+      "fetchedAt": "2026-12-28T11:48:17.944Z"
     },
     "mr": {
       "currency": "USD",
@@ -5259,7 +5259,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:35.436Z"
+      "fetchedAt": "2026-12-28T11:48:19.523Z"
     },
     "ms": {
       "currency": "USD",
@@ -5310,7 +5310,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:37.048Z"
+      "fetchedAt": "2026-12-28T11:48:21.008Z"
     },
     "mt": {
       "currency": "EUR",
@@ -5361,7 +5361,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:38.408Z"
+      "fetchedAt": "2026-12-28T11:48:22.698Z"
     },
     "mu": {
       "currency": "USD",
@@ -5412,20 +5412,20 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:39.861Z"
+      "fetchedAt": "2026-12-28T11:48:24.403Z"
     },
     "mv": {
       "currency": "USD",
       "items": [
         {
-          "name": "Ultimate",
-          "price": "USD 79.99",
-          "amount": 79.99
-        },
-        {
           "name": "Essential",
           "price": "USD 15.99",
           "amount": 15.99
+        },
+        {
+          "name": "Ultimate",
+          "price": "USD 79.99",
+          "amount": 79.99
         },
         {
           "name": "35,000 Top-up Tokens",
@@ -5463,7 +5463,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:41.430Z"
+      "fetchedAt": "2026-12-28T11:48:25.996Z"
     },
     "mw": {
       "currency": "USD",
@@ -5514,7 +5514,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:42.856Z"
+      "fetchedAt": "2026-12-28T11:48:27.485Z"
     },
     "mx": {
       "currency": "MXN",
@@ -5535,11 +5535,6 @@
           "amount": 1799
         },
         {
-          "name": "Premium (yearly)",
-          "price": "$7,999.00",
-          "amount": 7999
-        },
-        {
           "name": "35,000 Top-up Tokens",
           "price": "$1,299.00",
           "amount": 1299
@@ -5548,6 +5543,11 @@
           "name": "Essential (yearly)",
           "price": "$3,499.00",
           "amount": 3499
+        },
+        {
+          "name": "Premium (yearly)",
+          "price": "$7,999.00",
+          "amount": 7999
         },
         {
           "name": "5,500 Top-up Tokens",
@@ -5565,7 +5565,7 @@
           "amount": 5999
         }
       ],
-      "fetchedAt": "2026-12-21T11:03:44.415Z"
+      "fetchedAt": "2026-12-28T11:48:28.569Z"
     },
     "my": {
       "currency": "MYR",
@@ -5581,14 +5581,9 @@
           "amount": 199.9
         },
         {
-          "name": "35,000 Top-up Tokens",
-          "price": "RM299.90",
-          "amount": 299.9
-        },
-        {
-          "name": "Ultimate",
-          "price": "RM399.90",
-          "amount": 399.9
+          "name": "5,500 Top-up Tokens",
+          "price": "RM59.90",
+          "amount": 59.9
         },
         {
           "name": "Essential (yearly)",
@@ -5596,9 +5591,14 @@
           "amount": 699.9
         },
         {
-          "name": "5,500 Top-up Tokens",
-          "price": "RM59.90",
-          "amount": 59.9
+          "name": "Ultimate",
+          "price": "RM399.90",
+          "amount": 399.9
+        },
+        {
+          "name": "35,000 Top-up Tokens",
+          "price": "RM299.90",
+          "amount": 299.9
         },
         {
           "name": "Premium (yearly)",
@@ -5616,7 +5616,7 @@
           "amount": 3499.9
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:16.297Z"
+      "fetchedAt": "2026-12-28T11:48:29.807Z"
     },
     "mz": {
       "currency": "USD",
@@ -5667,7 +5667,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:17.859Z"
+      "fetchedAt": "2026-12-28T11:48:31.302Z"
     },
     "na": {
       "currency": "USD",
@@ -5718,7 +5718,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:19.256Z"
+      "fetchedAt": "2026-12-28T11:48:32.912Z"
     },
     "ne": {
       "currency": "USD",
@@ -5769,7 +5769,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:20.820Z"
+      "fetchedAt": "2026-12-28T11:48:34.364Z"
     },
     "ng": {
       "currency": "NGN",
@@ -5795,14 +5795,14 @@
           "amount": 99900
         },
         {
-          "name": "165,000 Top-up Tokens",
-          "price": "₦ 399,900.00",
-          "amount": 399900
-        },
-        {
           "name": "Essential (yearly)",
           "price": "₦ 79,900.00",
           "amount": 79900
+        },
+        {
+          "name": "165,000 Top-up Tokens",
+          "price": "₦ 399,900.00",
+          "amount": 399900
         },
         {
           "name": "Premium (yearly)",
@@ -5820,7 +5820,7 @@
           "amount": 19900
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:22.300Z"
+      "fetchedAt": "2026-12-28T11:48:36.048Z"
     },
     "ni": {
       "currency": "USD",
@@ -5871,7 +5871,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:23.737Z"
+      "fetchedAt": "2026-12-28T11:48:37.305Z"
     },
     "nl": {
       "currency": "EUR",
@@ -5922,7 +5922,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:25.249Z"
+      "fetchedAt": "2026-12-28T11:48:38.901Z"
     },
     "no": {
       "currency": "NOK",
@@ -5973,7 +5973,7 @@
           "amount": 9990
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:26.844Z"
+      "fetchedAt": "2026-12-28T11:48:40.373Z"
     },
     "np": {
       "currency": "USD",
@@ -6024,7 +6024,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:28.209Z"
+      "fetchedAt": "2026-12-28T11:48:41.837Z"
     },
     "nr": {
       "currency": "USD",
@@ -6075,7 +6075,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:29.695Z"
+      "fetchedAt": "2026-12-28T11:48:43.351Z"
     },
     "nz": {
       "currency": "NZD",
@@ -6091,11 +6091,6 @@
           "amount": 69.99
         },
         {
-          "name": "Essential (yearly)",
-          "price": "$299.99",
-          "amount": 299.99
-        },
-        {
           "name": "35,000 Top-up Tokens",
           "price": "$119.00",
           "amount": 119
@@ -6104,6 +6099,11 @@
           "name": "Ultimate",
           "price": "$149.99",
           "amount": 149.99
+        },
+        {
+          "name": "Essential (yearly)",
+          "price": "$299.99",
+          "amount": 299.99
         },
         {
           "name": "Ultimate (yearly)",
@@ -6126,7 +6126,7 @@
           "amount": 699.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:31.263Z"
+      "fetchedAt": "2026-12-28T11:48:44.909Z"
     },
     "om": {
       "currency": "USD",
@@ -6177,7 +6177,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:32.712Z"
+      "fetchedAt": "2026-12-28T11:48:46.495Z"
     },
     "pa": {
       "currency": "USD",
@@ -6228,7 +6228,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:34.197Z"
+      "fetchedAt": "2026-12-28T11:48:48.048Z"
     },
     "pe": {
       "currency": "PEN",
@@ -6249,14 +6249,14 @@
           "amount": 149.9
         },
         {
-          "name": "35,000 Top-up Tokens",
-          "price": "S/ 299.90",
-          "amount": 299.9
-        },
-        {
           "name": "Essential (yearly)",
           "price": "S/ 599.90",
           "amount": 599.9
+        },
+        {
+          "name": "35,000 Top-up Tokens",
+          "price": "S/ 299.90",
+          "amount": 299.9
         },
         {
           "name": "5,500 Top-up Tokens",
@@ -6279,7 +6279,7 @@
           "amount": 2999.9
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:35.714Z"
+      "fetchedAt": "2026-12-28T11:48:49.382Z"
     },
     "pg": {
       "currency": "USD",
@@ -6330,7 +6330,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:37.194Z"
+      "fetchedAt": "2026-12-28T11:48:50.970Z"
     },
     "ph": {
       "currency": "PHP",
@@ -6341,14 +6341,14 @@
           "amount": 899
         },
         {
-          "name": "Premium",
-          "price": "₱ 2,290.00",
-          "amount": 2290
-        },
-        {
           "name": "Ultimate",
           "price": "₱ 3,990.00",
           "amount": 3990
+        },
+        {
+          "name": "Premium",
+          "price": "₱ 2,290.00",
+          "amount": 2290
         },
         {
           "name": "165,000 Top-up Tokens",
@@ -6381,7 +6381,7 @@
           "amount": 39990
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:38.680Z"
+      "fetchedAt": "2026-12-28T11:48:52.561Z"
     },
     "pk": {
       "currency": "PKR",
@@ -6432,7 +6432,7 @@
           "amount": 199900
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:40.199Z"
+      "fetchedAt": "2026-12-28T11:48:54.487Z"
     },
     "pl": {
       "currency": "PLN",
@@ -6458,14 +6458,14 @@
           "amount": 299.99
         },
         {
-          "name": "Essential (yearly)",
-          "price": "899,99 zł",
-          "amount": 899.99
-        },
-        {
           "name": "5,500 Top-up Tokens",
           "price": "59,99 zł",
           "amount": 59.99
+        },
+        {
+          "name": "Essential (yearly)",
+          "price": "899,99 zł",
+          "amount": 899.99
         },
         {
           "name": "Premium (yearly)",
@@ -6483,7 +6483,7 @@
           "amount": 3999.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:41.722Z"
+      "fetchedAt": "2026-12-28T11:48:55.950Z"
     },
     "pt": {
       "currency": "EUR",
@@ -6534,7 +6534,7 @@
           "amount": 15
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:43.211Z"
+      "fetchedAt": "2026-12-28T11:48:57.457Z"
     },
     "pw": {
       "currency": "USD",
@@ -6585,7 +6585,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:44.744Z"
+      "fetchedAt": "2026-12-28T11:48:58.429Z"
     },
     "py": {
       "currency": "USD",
@@ -6636,7 +6636,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:46.477Z"
+      "fetchedAt": "2026-12-28T11:49:30.106Z"
     },
     "qa": {
       "currency": "QAR",
@@ -6687,7 +6687,7 @@
           "amount": 2999.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:47.805Z"
+      "fetchedAt": "2026-12-28T11:49:32.021Z"
     },
     "ro": {
       "currency": "RON",
@@ -6738,7 +6738,7 @@
           "amount": 3999.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:49.231Z"
+      "fetchedAt": "2026-12-28T11:49:33.190Z"
     },
     "rs": {
       "currency": "EUR",
@@ -6789,7 +6789,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:50.745Z"
+      "fetchedAt": "2026-12-28T11:49:34.759Z"
     },
     "ru": {
       "currency": "RUB",
@@ -6810,14 +6810,14 @@
           "amount": 6990
         },
         {
-          "name": "35,000 Top-up Tokens",
-          "price": "5 990,00 ₽",
-          "amount": 5990
-        },
-        {
           "name": "5,500 Top-up Tokens",
           "price": "999,00 ₽",
           "amount": 999
+        },
+        {
+          "name": "35,000 Top-up Tokens",
+          "price": "5 990,00 ₽",
+          "amount": 5990
         },
         {
           "name": "Essential (yearly)",
@@ -6840,7 +6840,7 @@
           "amount": 69990
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:52.319Z"
+      "fetchedAt": "2026-12-28T11:49:36.203Z"
     },
     "rw": {
       "currency": "USD",
@@ -6891,7 +6891,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:53.728Z"
+      "fetchedAt": "2026-12-28T11:49:37.815Z"
     },
     "sa": {
       "currency": "SAR",
@@ -6907,14 +6907,19 @@
           "amount": 179.99
         },
         {
-          "name": "Ultimate",
-          "price": "SAR 349.99",
-          "amount": 349.99
-        },
-        {
           "name": "35,000 Top-up Tokens",
           "price": "SAR 299.99",
           "amount": 299.99
+        },
+        {
+          "name": "5,500 Top-up Tokens",
+          "price": "SAR 59.99",
+          "amount": 59.99
+        },
+        {
+          "name": "Ultimate",
+          "price": "SAR 349.99",
+          "amount": 349.99
         },
         {
           "name": "Essential (yearly)",
@@ -6935,14 +6940,9 @@
           "name": "Ultimate (yearly)",
           "price": "SAR 2,999.99",
           "amount": 2999.99
-        },
-        {
-          "name": "5,500 Top-up Tokens",
-          "price": "SAR 59.99",
-          "amount": 59.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:55.209Z"
+      "fetchedAt": "2026-12-28T11:49:39.303Z"
     },
     "sb": {
       "currency": "USD",
@@ -6993,7 +6993,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:56.727Z"
+      "fetchedAt": "2026-12-28T11:49:40.818Z"
     },
     "sc": {
       "currency": "USD",
@@ -7044,7 +7044,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:58.258Z"
+      "fetchedAt": "2026-12-28T11:49:42.200Z"
     },
     "se": {
       "currency": "SEK",
@@ -7060,14 +7060,19 @@
           "amount": 499
         },
         {
+          "name": "5,500 Top-up Tokens",
+          "price": "179,00 kr",
+          "amount": 179
+        },
+        {
           "name": "35,000 Top-up Tokens",
           "price": "799,00 kr",
           "amount": 799
         },
         {
-          "name": "5,500 Top-up Tokens",
-          "price": "179,00 kr",
-          "amount": 179
+          "name": "Premium (yearly)",
+          "price": "4 995,00 kr",
+          "amount": 4995
         },
         {
           "name": "Essential (yearly)",
@@ -7080,11 +7085,6 @@
           "amount": 999
         },
         {
-          "name": "Premium (yearly)",
-          "price": "4 995,00 kr",
-          "amount": 4995
-        },
-        {
           "name": "165,000 Top-up Tokens",
           "price": "3 495,00 kr",
           "amount": 3495
@@ -7095,7 +7095,7 @@
           "amount": 9995
         }
       ],
-      "fetchedAt": "2026-12-21T11:04:59.723Z"
+      "fetchedAt": "2026-12-28T11:49:43.693Z"
     },
     "sg": {
       "currency": "SGD",
@@ -7111,9 +7111,9 @@
           "amount": 99.98
         },
         {
-          "name": "5,500 Top-up Tokens",
-          "price": "S$ 19.98",
-          "amount": 19.98
+          "name": "Essential (yearly)",
+          "price": "S$ 229.98",
+          "amount": 229.98
         },
         {
           "name": "Premium",
@@ -7126,9 +7126,9 @@
           "amount": 99.98
         },
         {
-          "name": "Essential (yearly)",
-          "price": "S$ 229.98",
-          "amount": 229.98
+          "name": "5,500 Top-up Tokens",
+          "price": "S$ 19.98",
+          "amount": 19.98
         },
         {
           "name": "165,000 Top-up Tokens",
@@ -7146,7 +7146,7 @@
           "amount": 999.98
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:01.206Z"
+      "fetchedAt": "2026-12-28T11:49:45.373Z"
     },
     "si": {
       "currency": "EUR",
@@ -7197,7 +7197,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:02.703Z"
+      "fetchedAt": "2026-12-28T11:49:46.691Z"
     },
     "sk": {
       "currency": "EUR",
@@ -7248,7 +7248,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:04.199Z"
+      "fetchedAt": "2026-12-28T11:49:48.299Z"
     },
     "sl": {
       "currency": "USD",
@@ -7299,7 +7299,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:05.675Z"
+      "fetchedAt": "2026-12-28T11:49:49.860Z"
     },
     "sn": {
       "currency": "USD",
@@ -7350,7 +7350,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:07.256Z"
+      "fetchedAt": "2026-12-28T11:49:51.186Z"
     },
     "sr": {
       "currency": "USD",
@@ -7401,7 +7401,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:08.727Z"
+      "fetchedAt": "2026-12-28T11:49:52.753Z"
     },
     "st": {
       "currency": "USD",
@@ -7452,7 +7452,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:10.200Z"
+      "fetchedAt": "2026-12-28T11:49:54.195Z"
     },
     "sv": {
       "currency": "USD",
@@ -7503,7 +7503,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:11.749Z"
+      "fetchedAt": "2026-12-28T11:50:00.831Z"
     },
     "sz": {
       "currency": "USD",
@@ -7554,7 +7554,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:13.294Z"
+      "fetchedAt": "2026-12-28T11:50:02.390Z"
     },
     "tc": {
       "currency": "USD",
@@ -7605,7 +7605,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:14.692Z"
+      "fetchedAt": "2026-12-28T11:50:03.943Z"
     },
     "td": {
       "currency": "USD",
@@ -7656,7 +7656,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:16.280Z"
+      "fetchedAt": "2026-12-28T11:50:05.376Z"
     },
     "th": {
       "currency": "THB",
@@ -7677,14 +7677,14 @@
           "amount": 2990
         },
         {
-          "name": "5,500 Top-up Tokens",
-          "price": "฿499.00",
-          "amount": 499
-        },
-        {
           "name": "35,000 Top-up Tokens",
           "price": "฿2,290.00",
           "amount": 2290
+        },
+        {
+          "name": "5,500 Top-up Tokens",
+          "price": "฿499.00",
+          "amount": 499
         },
         {
           "name": "Essential (yearly)",
@@ -7707,20 +7707,20 @@
           "amount": 29990
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:17.765Z"
+      "fetchedAt": "2026-12-28T11:50:06.924Z"
     },
     "tj": {
       "currency": "USD",
       "items": [
         {
-          "name": "Premium",
-          "price": "USD 49.99",
-          "amount": 49.99
-        },
-        {
           "name": "Essential",
           "price": "USD 19.99",
           "amount": 19.99
+        },
+        {
+          "name": "Premium",
+          "price": "USD 49.99",
+          "amount": 49.99
         },
         {
           "name": "165,000 Top-up Tokens",
@@ -7758,7 +7758,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:19.418Z"
+      "fetchedAt": "2026-12-28T11:50:08.589Z"
     },
     "tm": {
       "currency": "USD",
@@ -7809,7 +7809,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:20.690Z"
+      "fetchedAt": "2026-12-28T11:50:09.974Z"
     },
     "tn": {
       "currency": "USD",
@@ -7860,7 +7860,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:22.250Z"
+      "fetchedAt": "2026-12-28T11:50:11.533Z"
     },
     "to": {
       "currency": "USD",
@@ -7911,7 +7911,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:23.673Z"
+      "fetchedAt": "2026-12-28T11:50:12.923Z"
     },
     "tr": {
       "currency": "TRY",
@@ -7942,6 +7942,16 @@
           "amount": 3999.99
         },
         {
+          "name": "Premium (yearly)",
+          "price": "₺9.999,99",
+          "amount": 9999.99
+        },
+        {
+          "name": "5,500 Top-up Tokens",
+          "price": "₺799,99",
+          "amount": 799.99
+        },
+        {
           "name": "Ultimate (yearly)",
           "price": "₺19.999,99",
           "amount": 19999.99
@@ -7950,19 +7960,9 @@
           "name": "165,000 Top-up Tokens",
           "price": "₺14.999,99",
           "amount": 14999.99
-        },
-        {
-          "name": "5,500 Top-up Tokens",
-          "price": "₺799,99",
-          "amount": 799.99
-        },
-        {
-          "name": "Premium (yearly)",
-          "price": "₺9.999,99",
-          "amount": 9999.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:25.386Z"
+      "fetchedAt": "2026-12-28T11:50:14.786Z"
     },
     "tt": {
       "currency": "USD",
@@ -8013,7 +8013,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:26.786Z"
+      "fetchedAt": "2026-12-28T11:50:16.023Z"
     },
     "tw": {
       "currency": "TWD",
@@ -8064,7 +8064,7 @@
           "amount": 25000
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:28.242Z"
+      "fetchedAt": "2026-12-28T11:50:17.678Z"
     },
     "tz": {
       "currency": "TZS",
@@ -8115,7 +8115,7 @@
           "amount": 199900
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:29.703Z"
+      "fetchedAt": "2026-12-28T11:50:19.160Z"
     },
     "ua": {
       "currency": "USD",
@@ -8131,19 +8131,24 @@
           "amount": 49.99
         },
         {
+          "name": "5,500 Top-up Tokens",
+          "price": "15,00 USD",
+          "amount": 15
+        },
+        {
           "name": "Ultimate",
           "price": "99,99 USD",
           "amount": 99.99
         },
         {
-          "name": "35,000 Top-up Tokens",
-          "price": "79,00 USD",
-          "amount": 79
-        },
-        {
           "name": "Essential (yearly)",
           "price": "199,99 USD",
           "amount": 199.99
+        },
+        {
+          "name": "35,000 Top-up Tokens",
+          "price": "79,00 USD",
+          "amount": 79
         },
         {
           "name": "Premium (yearly)",
@@ -8156,17 +8161,12 @@
           "amount": 299
         },
         {
-          "name": "5,500 Top-up Tokens",
-          "price": "15,00 USD",
-          "amount": 15
-        },
-        {
           "name": "Ultimate (yearly)",
           "price": "899,99 USD",
           "amount": 899.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:31.234Z"
+      "fetchedAt": "2026-12-28T11:50:20.661Z"
     },
     "ug": {
       "currency": "USD",
@@ -8217,7 +8217,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:32.763Z"
+      "fetchedAt": "2026-12-28T11:50:21.943Z"
     },
     "us": {
       "currency": "USD",
@@ -8268,7 +8268,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-28T10:38:15.039Z"
+      "fetchedAt": "2026-12-28T11:50:23.292Z"
     },
     "uy": {
       "currency": "USD",
@@ -8319,7 +8319,7 @@
           "amount": 749.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:35.677Z"
+      "fetchedAt": "2026-12-28T11:50:25.122Z"
     },
     "uz": {
       "currency": "USD",
@@ -8370,7 +8370,7 @@
           "amount": 799.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:37.275Z"
+      "fetchedAt": "2026-12-28T11:50:26.502Z"
     },
     "vc": {
       "currency": "USD",
@@ -8421,7 +8421,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:38.701Z"
+      "fetchedAt": "2026-12-28T11:50:28.016Z"
     },
     "ve": {
       "currency": "USD",
@@ -8472,7 +8472,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:40.226Z"
+      "fetchedAt": "2026-12-28T11:50:29.557Z"
     },
     "vg": {
       "currency": "USD",
@@ -8523,7 +8523,7 @@
           "amount": 15.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:41.897Z"
+      "fetchedAt": "2026-12-28T11:50:30.980Z"
     },
     "vn": {
       "currency": "VND",
@@ -8539,12 +8539,17 @@
           "amount": 999000
         },
         {
-          "name": "Ultimate",
+          "name": "35,000 Top-up Tokens",
           "price": "1.999.000đ",
           "amount": 1999000
         },
         {
-          "name": "35,000 Top-up Tokens",
+          "name": "Essential (yearly)",
+          "price": "3.999.000đ",
+          "amount": 3999000
+        },
+        {
+          "name": "Ultimate",
           "price": "1.999.000đ",
           "amount": 1999000
         },
@@ -8552,11 +8557,6 @@
           "name": "5,500 Top-up Tokens",
           "price": "399.000đ",
           "amount": 399000
-        },
-        {
-          "name": "Essential (yearly)",
-          "price": "3.999.000đ",
-          "amount": 3999000
         },
         {
           "name": "165,000 Top-up Tokens",
@@ -8574,7 +8574,7 @@
           "amount": 19999000
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:43.171Z"
+      "fetchedAt": "2026-12-28T11:50:32.503Z"
     },
     "vu": {
       "currency": "USD",
@@ -8625,7 +8625,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:44.728Z"
+      "fetchedAt": "2026-12-28T11:50:33.859Z"
     },
     "xk": {
       "currency": "EUR",
@@ -8676,7 +8676,7 @@
           "amount": 89.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:46.253Z"
+      "fetchedAt": "2026-12-28T11:50:35.413Z"
     },
     "ye": {
       "currency": "USD",
@@ -8727,7 +8727,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:47.699Z"
+      "fetchedAt": "2026-12-28T11:50:36.913Z"
     },
     "za": {
       "currency": "ZAR",
@@ -8743,14 +8743,14 @@
           "amount": 799.99
         },
         {
-          "name": "35,000 Top-up Tokens",
-          "price": "R1,299.99",
-          "amount": 1299.99
-        },
-        {
           "name": "Ultimate",
           "price": "R1,499.99",
           "amount": 1499.99
+        },
+        {
+          "name": "35,000 Top-up Tokens",
+          "price": "R1,299.99",
+          "amount": 1299.99
         },
         {
           "name": "Essential (yearly)",
@@ -8778,7 +8778,7 @@
           "amount": 14999.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:49.165Z"
+      "fetchedAt": "2026-12-28T11:50:38.508Z"
     },
     "zm": {
       "currency": "USD",
@@ -8829,7 +8829,7 @@
           "amount": 79.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:50.708Z"
+      "fetchedAt": "2026-12-28T11:50:39.974Z"
     },
     "zw": {
       "currency": "USD",
@@ -8880,7 +8880,7 @@
           "amount": 99.99
         }
       ],
-      "fetchedAt": "2026-12-21T11:05:52.371Z"
+      "fetchedAt": "2026-12-28T11:50:41.441Z"
     }
   }
 }
