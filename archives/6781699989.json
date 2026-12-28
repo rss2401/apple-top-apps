@@ -32,14 +32,25 @@
       "country": "de",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 7,
+      "rank": 22,
       "artistName": "Luca Pasut",
       "id": "6781699989",
       "name": "SportVitals: Daily Readiness",
       "releaseDate": "2026-06-26",
       "kind": "apps",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/33/78/e2337807-e112-8586-18ed-b170326406ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "genres": [],
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/45/0f/74450fd6-9c66-31eb-ab93-70c3619020c5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "6013",
+          "name": "Gesundheit und Fitness",
+          "url": "https://itunes.apple.com/de/genre/id6013"
+        },
+        {
+          "genreId": "6004",
+          "name": "Sport",
+          "url": "https://itunes.apple.com/de/genre/id6004"
+        }
+      ],
       "url": "https://apps.apple.com/de/app/sportvitals-daily-readiness/id6781699989"
     }
   ]

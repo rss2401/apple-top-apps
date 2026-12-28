@@ -51,14 +51,25 @@
       "country": "de",
       "mediaType": "apps",
       "feed": "top-free",
-      "rank": 8,
+      "rank": 13,
       "artistName": "Nect",
       "id": "1331065474",
       "name": "Nect Wallet",
       "releaseDate": "2018-10-08",
       "kind": "apps",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/45/40/1c454048-72e0-a700-5724-7d5751eca7ce/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "genres": [],
+      "genres": [
+        {
+          "genreId": "6007",
+          "name": "Produktivität",
+          "url": "https://itunes.apple.com/de/genre/id6007"
+        },
+        {
+          "genreId": "6015",
+          "name": "Finanzen",
+          "url": "https://itunes.apple.com/de/genre/id6015"
+        }
+      ],
       "url": "https://apps.apple.com/de/app/nect-wallet/id1331065474"
     }
   ]

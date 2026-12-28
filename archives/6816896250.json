@@ -204,7 +204,7 @@
       "country": "de",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 55,
+      "rank": 76,
       "artistName": "Fountain Interactive Ltd",
       "id": "6816896250",
       "name": "Tiny Computers",
@@ -235,7 +235,7 @@
       "country": "fr",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 21,
+      "rank": 29,
       "artistName": "Fountain Interactive Ltd",
       "id": "6816896250",
       "name": "Tiny Computers",
@@ -266,7 +266,7 @@
       "country": "gb",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 42,
+      "rank": 27,
       "artistName": "Fountain Interactive Ltd",
       "id": "6816896250",
       "name": "Tiny Computers",
@@ -297,14 +297,30 @@
       "country": "us",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 8,
+      "rank": 13,
       "artistName": "Fountain Interactive Ltd",
       "id": "6816896250",
       "name": "Tiny Computers",
       "releaseDate": "2026-10-23",
       "kind": "apps",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/f1/84/51f18470-fd8f-1ddf-5058-a2ecc7a06f7a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "genres": [],
+      "genres": [
+        {
+          "genreId": "6016",
+          "name": "Entertainment",
+          "url": "https://itunes.apple.com/us/genre/id6016"
+        },
+        {
+          "genreId": "7015",
+          "name": "Simulation",
+          "url": "https://itunes.apple.com/us/genre/id7015"
+        },
+        {
+          "genreId": "6014",
+          "name": "Games",
+          "url": "https://itunes.apple.com/us/genre/id6014"
+        }
+      ],
       "url": "https://apps.apple.com/us/app/tiny-computers/id6816896250"
     }
   ]

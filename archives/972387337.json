@@ -1,5 +1,5 @@
 {
-  "resultCount": 9,
+  "resultCount": 10,
   "results": [
     {
       "month": "202512",
@@ -211,10 +211,36 @@
     },
     {
       "month": "202612",
+      "country": "gb",
+      "mediaType": "apps",
+      "feed": "top-paid",
+      "rank": 80,
+      "artistName": "Literature & Latte",
+      "id": "972387337",
+      "name": "Scrivener",
+      "releaseDate": "2016-07-20",
+      "kind": "apps",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/31/72/cf3172e3-d090-62ed-5ca3-46e438936bf8/Scrivener-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "6007",
+          "name": "Productivity",
+          "url": "https://itunes.apple.com/gb/genre/id6007"
+        },
+        {
+          "genreId": "6018",
+          "name": "Books",
+          "url": "https://itunes.apple.com/gb/genre/id6018"
+        }
+      ],
+      "url": "https://apps.apple.com/gb/app/scrivener/id972387337"
+    },
+    {
+      "month": "202612",
       "country": "us",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 67,
+      "rank": 64,
       "artistName": "Literature & Latte",
       "id": "972387337",
       "name": "Scrivener",

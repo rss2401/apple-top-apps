@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 4,
   "results": [
     {
       "month": "202611",
@@ -29,16 +29,42 @@
     },
     {
       "month": "202612",
+      "country": "de",
+      "mediaType": "apps",
+      "feed": "top-paid",
+      "rank": 52,
+      "artistName": "David Wilkinson",
+      "id": "6759160117",
+      "name": "What Plane? Overhead Widget",
+      "releaseDate": "2026-02-25",
+      "kind": "apps",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/f2/81/a3f28142-520a-b801-caab-bd5262544ea2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "6002",
+          "name": "Dienst­programme",
+          "url": "https://itunes.apple.com/de/genre/id6002"
+        },
+        {
+          "genreId": "6003",
+          "name": "Reisen",
+          "url": "https://itunes.apple.com/de/genre/id6003"
+        }
+      ],
+      "url": "https://apps.apple.com/de/app/what-plane-overhead-widget/id6759160117"
+    },
+    {
+      "month": "202612",
       "country": "gb",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 48,
+      "rank": 14,
       "artistName": "David Wilkinson",
       "id": "6759160117",
       "name": "What Plane? Overhead Widget",
       "releaseDate": "2026-02-20",
       "kind": "apps",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/c9/26/e7c9262c-755b-3e9b-58fc-e58a7204a518/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/f2/81/a3f28142-520a-b801-caab-bd5262544ea2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "genres": [
         {
           "genreId": "6002",
@@ -52,6 +78,21 @@
         }
       ],
       "url": "https://apps.apple.com/gb/app/what-plane-overhead-widget/id6759160117"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "apps",
+      "feed": "top-paid",
+      "rank": 9,
+      "artistName": "David Wilkinson",
+      "id": "6759160117",
+      "name": "What Plane? Overhead Widget",
+      "releaseDate": "2026-02-20",
+      "kind": "apps",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/f2/81/a3f28142-520a-b801-caab-bd5262544ea2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "genres": [],
+      "url": "https://apps.apple.com/us/app/what-plane-overhead-widget/id6759160117"
     }
   ]
 }

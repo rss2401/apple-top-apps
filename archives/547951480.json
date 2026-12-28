@@ -1,5 +1,5 @@
 {
-  "resultCount": 3,
+  "resultCount": 5,
   "results": [
     {
       "month": "202611",
@@ -55,7 +55,7 @@
     },
     {
       "month": "202612",
-      "country": "fr",
+      "country": "de",
       "mediaType": "apps",
       "feed": "top-free",
       "rank": 76,
@@ -64,7 +64,33 @@
       "name": "ZARA",
       "releaseDate": "2012-08-01",
       "kind": "apps",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/8b/2e/d58b2e2f-19d5-e60f-999f-4c013978392b/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-0-85-220.png/100x100bb.png",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/36/54/59365440-0e3f-9bb5-25c7-e420da04670a/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-0-85-220.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "6024",
+          "name": "Shopping",
+          "url": "https://itunes.apple.com/de/genre/id6024"
+        },
+        {
+          "genreId": "6012",
+          "name": "Lifestyle",
+          "url": "https://itunes.apple.com/de/genre/id6012"
+        }
+      ],
+      "url": "https://apps.apple.com/de/app/zara/id547951480"
+    },
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "apps",
+      "feed": "top-free",
+      "rank": 82,
+      "artistName": "Industria de Diseno Textil, S.A.",
+      "id": "547951480",
+      "name": "ZARA",
+      "releaseDate": "2012-08-01",
+      "kind": "apps",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/36/54/59365440-0e3f-9bb5-25c7-e420da04670a/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-0-85-220.png/100x100bb.png",
       "genres": [
         {
           "genreId": "6024",
@@ -78,6 +104,32 @@
         }
       ],
       "url": "https://apps.apple.com/fr/app/zara/id547951480"
+    },
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "apps",
+      "feed": "top-free",
+      "rank": 57,
+      "artistName": "Industria de Diseno Textil, S.A.",
+      "id": "547951480",
+      "name": "ZARA",
+      "releaseDate": "2012-08-01",
+      "kind": "apps",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/36/54/59365440-0e3f-9bb5-25c7-e420da04670a/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-0-85-220.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "6024",
+          "name": "Shopping",
+          "url": "https://itunes.apple.com/gb/genre/id6024"
+        },
+        {
+          "genreId": "6012",
+          "name": "Lifestyle",
+          "url": "https://itunes.apple.com/gb/genre/id6012"
+        }
+      ],
+      "url": "https://apps.apple.com/gb/app/zara/id547951480"
     }
   ]
 }

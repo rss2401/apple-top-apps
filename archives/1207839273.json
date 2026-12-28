@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 3,
   "results": [
     {
       "month": "202512",
@@ -29,10 +29,36 @@
     },
     {
       "month": "202612",
+      "country": "de",
+      "mediaType": "apps",
+      "feed": "top-paid",
+      "rank": 88,
+      "artistName": "Steinberg Media Technologies GmbH",
+      "id": "1207839273",
+      "name": "Cubasis 3: DAW & Mobile Studio",
+      "releaseDate": "2019-12-18",
+      "kind": "apps",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/cf/0a/7ecf0a9f-a621-8eb2-2c81-85ee4d43a864/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "6011",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id6011"
+        },
+        {
+          "genreId": "6016",
+          "name": "Unterhaltung",
+          "url": "https://itunes.apple.com/de/genre/id6016"
+        }
+      ],
+      "url": "https://apps.apple.com/de/app/cubasis-3-daw-mobile-studio/id1207839273"
+    },
+    {
+      "month": "202612",
       "country": "jp",
       "mediaType": "apps",
       "feed": "top-paid",
-      "rank": 67,
+      "rank": 65,
       "artistName": "Steinberg Media Technologies GmbH",
       "id": "1207839273",
       "name": "Cubasis 3 DAW: 音楽制作アプリ",
