@@ -2,7 +2,7 @@
   "id": "6448176203",
   "name": "GoodShort(グッドショート)-ショートドラマいつでも",
   "month": "202612",
-  "fetchedAt": "2026-12-21T09:24:30.956Z",
+  "fetchedAt": "2026-12-28T10:16:10.175Z",
   "storefronts": {
     "de": {
       "currency": "EUR",
@@ -43,22 +43,22 @@
           "amount": 2.99
         },
         {
-          "name": "Weekly VIP",
-          "price": "17,99 €",
-          "amount": 17.99
-        },
-        {
           "name": "2500 Coins",
           "price": "29,99 €",
           "amount": 29.99
         },
         {
-          "name": "700 Coins",
-          "price": "7,99 €",
-          "amount": 7.99
+          "name": "Weekly VIP",
+          "price": "17,99 €",
+          "amount": 17.99
+        },
+        {
+          "name": "500 Coins",
+          "price": "5,99 €",
+          "amount": 5.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:24:26.246Z"
+      "fetchedAt": "2026-12-28T10:16:05.690Z"
     },
     "fr": {
       "currency": "EUR",
@@ -150,14 +150,14 @@
           "amount": 2.99
         },
         {
-          "name": "1500 Coins",
-          "price": "£14.99",
-          "amount": 14.99
-        },
-        {
           "name": "Weekly VIP",
           "price": "£5.99",
           "amount": 5.99
+        },
+        {
+          "name": "1500 Coins",
+          "price": "£14.99",
+          "amount": 14.99
         },
         {
           "name": "500 Coins",
@@ -170,7 +170,7 @@
           "amount": 12.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:24:29.401Z"
+      "fetchedAt": "2026-12-28T10:16:07.196Z"
     },
     "jp": {
       "currency": "JPY",
@@ -226,7 +226,63 @@
           "amount": 2500
         }
       ],
-      "fetchedAt": "2026-12-21T09:24:30.956Z"
+      "fetchedAt": "2026-12-28T10:16:08.663Z"
+    },
+    "us": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Weekly VIP",
+          "price": "$19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "1000 Coins",
+          "price": "$9.99",
+          "amount": 9.99
+        },
+        {
+          "name": "500 Coins",
+          "price": "$4.99",
+          "amount": 4.99
+        },
+        {
+          "name": "2000 Coins",
+          "price": "$19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "Weekly VIP",
+          "price": "$5.99",
+          "amount": 5.99
+        },
+        {
+          "name": "WeekIy Membership",
+          "price": "$19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "1500 Coins",
+          "price": "$14.99",
+          "amount": 14.99
+        },
+        {
+          "name": "Weekly subscription",
+          "price": "$19.99",
+          "amount": 19.99
+        },
+        {
+          "name": "Weekly VIP",
+          "price": "$9.99",
+          "amount": 9.99
+        },
+        {
+          "name": "2500 Coins",
+          "price": "$24.99",
+          "amount": 24.99
+        }
+      ],
+      "fetchedAt": "2026-12-28T10:16:10.174Z"
     }
   }
 }

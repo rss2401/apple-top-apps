@@ -2,7 +2,7 @@
   "id": "441179131",
   "name": "アイビスペイント",
   "month": "202612",
-  "fetchedAt": "2026-12-21T09:17:39.851Z",
+  "fetchedAt": "2026-12-28T10:07:23.466Z",
   "storefronts": {
     "jp": {
       "currency": "JPY",
@@ -43,7 +43,48 @@
           "amount": 300
         }
       ],
-      "fetchedAt": "2026-12-21T09:17:39.851Z"
+      "fetchedAt": "2026-12-28T10:07:21.839Z"
+    },
+    "us": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Premium Membership (Monthly plan)",
+          "price": "$2.99",
+          "amount": 2.99
+        },
+        {
+          "name": "Premium Membership (Yearly plan)",
+          "price": "$27.99",
+          "amount": 27.99
+        },
+        {
+          "name": "Smart Credit 10,000pt",
+          "price": "$79.99",
+          "amount": 79.99
+        },
+        {
+          "name": "Smart Credit 5,000pt",
+          "price": "$44.99",
+          "amount": 44.99
+        },
+        {
+          "name": "Smart Credit 2,500pt",
+          "price": "$23.99",
+          "amount": 23.99
+        },
+        {
+          "name": "Smart Credit 900pt",
+          "price": "$8.99",
+          "amount": 8.99
+        },
+        {
+          "name": "Smart Credit 300pt",
+          "price": "$2.99",
+          "amount": 2.99
+        }
+      ],
+      "fetchedAt": "2026-12-28T10:07:23.466Z"
     }
   }
 }

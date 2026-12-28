@@ -203,7 +203,9 @@
       "userRatingCount": 46783
     },
     {
-      "isGameCenterEnabled": false,
+      "artistViewUrl": "https://apps.apple.com/us/developer/google/id281956209?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/05/b6/e405b6cd-e0b5-3b22-b05f-64bf7f0158bc/google_earth_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/05/b6/e405b6cd-e0b5-3b22-b05f-64bf7f0158bc/google_earth_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/92/93/dc9293df-fe01-021e-2e58-e5953b39ddeb/APP_IPHONE_67-1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/88/6b/e6886b8f-8184-83cf-2f4b-2031416a3c73/APP_IPHONE_67-2.png/320x480bb.jpg",
@@ -225,15 +227,12 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/3f/b9/153fb93a-7460-843b-2bbd-eb999943563c/APP_IPAD_PRO_3GEN_129-8.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/05/b6/e405b6cd-e0b5-3b22-b05f-64bf7f0158bc/google_earth_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/05/b6/e405b6cd-e0b5-3b22-b05f-64bf7f0158bc/google_earth_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/05/b6/e405b6cd-e0b5-3b22-b05f-64bf7f0158bc/google_earth_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/us/developer/google/id281956209?uo=4",
+      "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
       ],
       "advisories": [],
-      "kind": "software",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -368,19 +367,21 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "releaseNotes": "Now available: weather and site analysis on Google Earth. Plan ahead with 15-day and 24-hour precipitation and temperature forecasts powered by Google’s leading AI models, explore historical weather data layers, and analyze sites on the go with detect change, slope, contours, aspect, and cut and fill.",
-      "sellerUrl": "https://www.google.com/earth/",
-      "averageUserRating": 4.0103,
+      "kind": "software",
+      "averageUserRating": 4.01058,
       "trackCensoredName": "Google Earth",
+      "trackViewUrl": "https://apps.apple.com/us/app/google-earth/id293622097?uo=4",
+      "contentAdvisoryRating": "4+",
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "172921856",
       "formattedPrice": "Free",
-      "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 47738,
-      "trackViewUrl": "https://apps.apple.com/us/app/google-earth/id293622097?uo=4",
+      "userRatingCountForCurrentVersion": 47765,
       "trackContentRating": "4+",
+      "releaseNotes": "Now available: weather and site analysis on Google Earth. Plan ahead with 15-day and 24-hour precipitation and temperature forecasts powered by Google’s leading AI models, explore historical weather data layers, and analyze sites on the go with detect change, slope, contours, aspect, and cut and fill.",
+      "sellerUrl": "https://www.google.com/earth/",
+      "averageUserRatingForCurrentVersion": 4.01058,
       "artistId": 281956209,
       "artistName": "Google",
       "genres": [
@@ -388,26 +389,25 @@
         "Navigation"
       ],
       "price": 0,
-      "bundleId": "com.google.b612",
+      "releaseDate": "2008-10-27T07:00:00Z",
+      "sellerName": "Google LLC",
       "minimumOsVersion": "17.0",
       "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6003",
         "6010"
       ],
-      "sellerName": "Google LLC",
-      "releaseDate": "2008-10-27T07:00:00Z",
       "primaryGenreName": "Travel",
       "primaryGenreId": 6003,
       "currentVersionReleaseDate": "2026-12-15T17:44:18Z",
+      "trackId": 293622097,
+      "trackName": "Google Earth",
       "version": "10.131.78",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Create map projects that turn imagery and information into stories your whole team can act on. Collaborate on a unified canvas where Google Earth’s imagery, data and tools, your own data, and stakeholders converge so you can move faster, together.\n\n• Rich, fresh imagery: Make confident, real-world decisions using up-to-date and historical 3D imagery and Street View.\n\n• Tools and data: Analyze any site remotely. Measure distances, assess terrain, track changes over time, and overlay key data layers—including zoning, climate, transportation, and infrastructure—in seconds.\n\n• Weather: Plan field operations smarter by checking precipitation and temperature forecasts directly alongside your project area before committing crews, equipment, or materials.\n\n• Cloud-based map projects: Build custom maps from anywhere, import your own geospatial data to visualize it on the globe and collaborate with stakeholders.\n\nSome features, weather forecasts, and data layers are not available in all countries, cities, or plans.",
-      "averageUserRatingForCurrentVersion": 4.0103,
-      "trackId": 293622097,
-      "trackName": "Google Earth",
-      "userRatingCount": 47738,
+      "bundleId": "com.google.b612",
+      "userRatingCount": 47765,
       "country": "USA"
     }
   ]

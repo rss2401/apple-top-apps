@@ -190,9 +190,7 @@
       "userRatingCount": 6481
     },
     {
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/fc/f3/2ffcf35f-c58a-efde-426d-cf139e4f78ba/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/fc/f3/2ffcf35f-c58a-efde-426d-cf139e4f78ba/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/jp/developer/flash-co-ltd/id1770505331?uo=4",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/09/3a/8f093a8d-bc9a-6e4e-afd5-a46f254bc766/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/13/57/761357af-30ef-dfcb-1d7e-71b042c2ba5b/15.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/58/e1/2358e19c-86d4-6d67-4dbe-3c90bd6a2a84/16.jpg/320x480bb.jpg",
@@ -209,18 +207,13 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/5b/cd/465bcd9d-b46f-b548-b3d2-e8802f6a644e/ss_0007.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/fc/f3/2ffcf35f-c58a-efde-426d-cf139e4f78ba/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
       "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
       "advisories": [
         "頻繁／極度なホラーまたは恐怖に関するテーマ",
-        "まれ／軽度な成人向けまたはわいせつなテーマ",
         "まれ／軽度な過激な言葉遣いまたは下品なユーモア",
-        "まれ／軽度なアニメまたはファンタジーバイオレンス"
+        "まれ／軽度なアニメまたはファンタジーバイオレンス",
+        "まれ／軽度な成人向けまたはわいせつなテーマ"
       ],
-      "kind": "software",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -355,19 +348,22 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "averageUserRatingForCurrentVersion": 4.34806,
+      "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
+      "artistViewUrl": "https://apps.apple.com/jp/developer/flash-co-ltd/id1770505331?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/09/3a/8f093a8d-bc9a-6e4e-afd5-a46f254bc766/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/09/3a/8f093a8d-bc9a-6e4e-afd5-a46f254bc766/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 4.34574,
       "sellerUrl": "https://flashinc.jp/",
-      "averageUserRating": 4.34806,
-      "trackCensoredName": "ミリオン-ショートドラマ見放題人気ドラマアプリMillion",
       "languageCodesISO2A": [
         "EN",
         "JA"
       ],
-      "fileSizeBytes": "103604224",
+      "fileSizeBytes": "104488960",
       "formattedPrice": "無料",
-      "contentAdvisoryRating": "12+",
-      "userRatingCountForCurrentVersion": 7605,
-      "trackViewUrl": "https://apps.apple.com/jp/app/%E3%83%9F%E3%83%AA%E3%82%AA%E3%83%B3-%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%83%89%E3%83%A9%E3%83%9E%E8%A6%8B%E6%94%BE%E9%A1%8C%E4%BA%BA%E6%B0%97%E3%83%89%E3%83%A9%E3%83%9E%E3%82%A2%E3%83%97%E3%83%AAmillion/id6723876042?uo=4",
+      "userRatingCountForCurrentVersion": 7656,
       "trackContentRating": "12+",
       "releaseNotes": "いつもミリオンをご利用いただきありがとうございます。\n\n【今回のアップデート】\n・新しいドラマ・アニメ・マンガが追加されました。\n・マンガの画面デザインを調整しました。\n・軽微な不具合の修正とパフォーマンスの改善をしました。",
       "artistId": 1770505331,
@@ -377,23 +373,27 @@
       ],
       "price": 0,
       "minimumOsVersion": "16.0",
-      "releaseDate": "2024-11-18T08:00:00Z",
       "isVppDeviceBasedLicensingEnabled": true,
+      "genreIds": [
+        "6016"
+      ],
       "primaryGenreName": "Entertainment",
       "primaryGenreId": 6016,
       "sellerName": "FLASH Co., Ltd.",
-      "currentVersionReleaseDate": "2026-12-14T08:55:13Z",
-      "version": "0.2.6",
+      "releaseDate": "2024-11-18T08:00:00Z",
+      "trackId": 6723876042,
+      "trackName": "ミリオン-ショートドラマ見放題人気ドラマアプリMillion",
+      "currentVersionReleaseDate": "2026-12-21T02:34:05Z",
+      "version": "0.2.7",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "１話ごとにハラハラ楽しめる縦型ショートドラマアプリ\nミリオンに掲載されているドラマは１話2分以内で視聴可能です。\n電車に乗っている時間や、ちょっとした待ち時間など、隙間時間でも満足できるコンテンツを取り揃えています。\n恋愛、コメディ、ミステリー、ホラーなど、他では見られないオリジナル作品を配信中！",
       "bundleId": "com.flash.flashdramaApp",
-      "genreIds": [
-        "6016"
-      ],
-      "trackId": 6723876042,
-      "trackName": "ミリオン-ショートドラマ見放題人気ドラマアプリMillion",
-      "userRatingCount": 7605,
+      "trackCensoredName": "ミリオン-ショートドラマ見放題人気ドラマアプリMillion",
+      "trackViewUrl": "https://apps.apple.com/jp/app/%E3%83%9F%E3%83%AA%E3%82%AA%E3%83%B3-%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%83%89%E3%83%A9%E3%83%9E%E8%A6%8B%E6%94%BE%E9%A1%8C%E4%BA%BA%E6%B0%97%E3%83%89%E3%83%A9%E3%83%9E%E3%82%A2%E3%83%97%E3%83%AAmillion/id6723876042?uo=4",
+      "contentAdvisoryRating": "12+",
+      "averageUserRating": 4.34574,
+      "userRatingCount": 7656,
       "country": "JPN"
     }
   ]

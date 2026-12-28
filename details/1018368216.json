@@ -2,10 +2,6 @@
   "resultCount": 1,
   "results": [
     {
-      "artistViewUrl": "https://apps.apple.com/us/developer/cantina-inc/id1092180607?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/bd/92/5bbd9235-542a-646c-54c8-b351907f5fc7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/bd/92/5bbd9235-542a-646c-54c8-b351907f5fc7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/e9/01/b4e90179-1dda-f8aa-511c-edea7637169f/screenshot_1.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/39/fb/d839fb23-6830-690a-dedc-df1bf4c8ced2/screenshot_2.jpg/320x480bb.jpg",
@@ -15,7 +11,9 @@
       ],
       "ipadScreenshotUrls": [],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/bd/92/5bbd9235-542a-646c-54c8-b351907f5fc7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/34/07/b0340740-3546-e584-5e58-ffe05967ff33/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
+      "features": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -152,30 +150,28 @@
       ],
       "advisories": [
         "Frequent/Intense Profanity or Crude Humor",
-        "Frequent/Intense Sexual Content or Nudity",
-        "Frequent/Intense Mature/Suggestive Themes",
+        "Infrequent/Mild Sexual Content and Nudity",
         "Infrequent/Mild Horror/Fear Themes",
         "Infrequent/Mild Contests",
+        "Infrequent/Mild Cartoon or Fantasy Violence",
         "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
-        "Infrequent/Mild Cartoon or Fantasy Violence"
+        "Frequent/Intense Mature/Suggestive Themes"
       ],
       "kind": "software",
-      "features": [],
-      "averageUserRating": 4.80173,
-      "trackCensoredName": "Cantina: AI Video & Characters",
-      "trackViewUrl": "https://apps.apple.com/us/app/cantina-ai-video-characters/id1018368216?uo=4",
-      "contentAdvisoryRating": "17+",
+      "artistViewUrl": "https://apps.apple.com/us/developer/cantina-inc/id1092180607?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/34/07/b0340740-3546-e584-5e58-ffe05967ff33/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/34/07/b0340740-3546-e584-5e58-ffe05967ff33/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.jpg",
       "sellerUrl": "https://www.cantina.com/",
+      "trackContentRating": "17+",
+      "averageUserRatingForCurrentVersion": 4.80145,
       "languageCodesISO2A": [
         "EN",
         "PT",
         "ES"
       ],
-      "fileSizeBytes": "899926016",
+      "fileSizeBytes": "899837952",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 146162,
-      "trackContentRating": "17+",
-      "averageUserRatingForCurrentVersion": 4.80173,
+      "userRatingCountForCurrentVersion": 156657,
       "artistId": 1092180607,
       "artistName": "Cantina, Inc",
       "genres": [
@@ -183,26 +179,30 @@
         "Entertainment"
       ],
       "price": 0,
+      "bundleId": "is.signal.ios",
       "genreIds": [
         "6008",
         "6016"
       ],
-      "primaryGenreName": "Photo & Video",
-      "primaryGenreId": 6008,
-      "sellerName": "Cantina, Inc",
+      "minimumOsVersion": "26.0",
       "releaseDate": "2015-10-12T07:05:36Z",
       "trackId": 1018368216,
       "trackName": "Cantina: AI Video & Characters",
+      "primaryGenreName": "Photo & Video",
+      "primaryGenreId": 6008,
+      "sellerName": "Cantina, Inc",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-24T14:45:40Z",
-      "releaseNotes": "INTRODUCING SHOWS!\n• Cast your favorite characters in your own episodic series.\n• Comedy, horror, sci-fi, romance, or anything you can imagine: name your show, write the premise, pick a genre, and choose your cast.\n• You write the script for each episode, and Cantina’s video agent brings it to life. We’ll even design your title card.\n• Explore the new Shows tab: Top 10 lists, trending shows, and rows by genre\n• Start a show from scratch, or turn videos you’ve already made into a new one\n• See the cast of any show and follow your favorite characters\n• Share shows with friends",
-      "version": "7.24.0",
+      "currentVersionReleaseDate": "2026-12-14T21:25:50Z",
+      "version": "7.25.0",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Build expressive AI characters and turn them into shareable videos in seconds.\n\nCantina is a social AI platform where characters become a new creative medium. Create characters with personality, voice, and identity. Bring them to life with powerful video tools and real-time interaction, then share them everywhere.\n\nCreate AI Characters You Care About\n■ Build expressive AI characters with personality, voice, attitude, and quirks.\n■ Give them unique style, opinions, drama, and flair.\n■ Shape their point of view, tone, and presence.\n■ Develop original identities or remix inspiration from culture, stories, and the world around you.\n\nTurn Characters Into Videos and Stories\n■ Instantly transform your characters into high-quality, shareable AI videos.\n■ Put characters together in stories and evolving narratives.\n■ Let them perform, react wildly, or say the thing you wouldn’t yourself.\n■ Create solo moments, duos, or full cast dynamics.\n■ Produce scroll-stopping content with your characters or make content with thousands of characters made by others.\n\nInteractive & Social\n■ Characters can respond and interact in real time.\n■ Chat with them.Create with them.Comment on and share your characters and your friends’ characters.\n■ Discover new personalities and watch how other creators build their worlds.\n■ Collaborate, experiment, and see where the character takes you.\n\nCreate Here. Share Everywhere.\n■ Export your videos to TikTok, Instagram, group chats, and more.\n■ Build your characters’ social following.\n■ Turn your creations into recurring series or breakout personalities.\n■ Create once - go viral everywhere.\n\nDownload now and start creating.\n\nTerms of Use & Privacy Policy\n■ https://cantina.com/term\n■ https://cantina.com/privacy",
-      "bundleId": "is.signal.ios",
-      "minimumOsVersion": "18.0",
-      "userRatingCount": 146162,
+      "trackCensoredName": "Cantina: AI Video & Characters",
+      "averageUserRating": 4.80145,
+      "trackViewUrl": "https://apps.apple.com/us/app/cantina-ai-video-characters/id1018368216?uo=4",
+      "contentAdvisoryRating": "17+",
+      "releaseNotes": "What's new in Cantina \n* Speak your prompts: Tap the mic and say what you want to make. Cantina recognizes your characters by name and tags them automatically.\n* Bots are now Characters: Same favorites, new name, everywhere in the app.\n* Create shows full screen: A cleaner, more immersive flow for naming your show and picking a genre.\n* Find shows faster: Pull down on the Shows tab to search, with the best matches on top.\n* Refreshed creation toolbar: Editing tools and prompt ideas, right where you create characters and videos.\n* Smoother onboarding: A simpler, cleaner start for new creators.\n* Smoother editing: A rebuilt editor that won't freeze or crash on you.\n* Score your scenes: Add background music cues to a single clip or across your whole video to set the perfect mood.\n\nPlus fixes for video generation, notifications, search, and GIF saving. Happy creating!",
+      "userRatingCount": 156657,
       "country": "USA"
     }
   ]

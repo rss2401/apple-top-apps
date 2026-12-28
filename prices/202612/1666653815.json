@@ -2,7 +2,7 @@
   "id": "1666653815",
   "name": "HBO Max: Stream Movies & TV",
   "month": "202612",
-  "fetchedAt": "2026-12-21T09:18:32.644Z",
+  "fetchedAt": "2026-12-28T10:09:05.599Z",
   "storefronts": {
     "de": {
       "currency": "EUR",
@@ -28,7 +28,33 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:18:29.275Z"
+      "fetchedAt": "2026-12-28T10:09:00.838Z"
+    },
+    "fr": {
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Standard",
+          "price": "10,99 €",
+          "amount": 10.99
+        },
+        {
+          "name": "Basic avec pub",
+          "price": "6,99 €",
+          "amount": 6.99
+        },
+        {
+          "name": "Premium",
+          "price": "15,99 €",
+          "amount": 15.99
+        },
+        {
+          "name": "Premium & Sport",
+          "price": "20,99 €",
+          "amount": 20.99
+        }
+      ],
+      "fetchedAt": "2026-12-28T10:09:02.307Z"
     },
     "gb": {
       "currency": "GBP",
@@ -39,7 +65,7 @@
           "amount": 30.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:18:30.806Z"
+      "fetchedAt": "2026-12-28T10:09:03.771Z"
     },
     "us": {
       "currency": "USD",
@@ -95,7 +121,7 @@
           "amount": 184.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:18:32.643Z"
+      "fetchedAt": "2026-12-28T10:09:05.598Z"
     }
   }
 }

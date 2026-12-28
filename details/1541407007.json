@@ -2,7 +2,8 @@
   "resultCount": 1,
   "results": [
     {
-      "isGameCenterEnabled": false,
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/04/bc/d104bc3b-aba8-4e09-4236-87189e731d9e/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/26/98/b42698e0-9fba-610f-ee56-eb74d589b24a/5x5-1.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/a3/cd/45a3cddd-1206-fd93-a10a-ca854b6545df/5x5-2.png/392x696bb.png",
@@ -25,11 +26,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/70/ac/a070ace4-da69-1456-1664-0f04f1fbea0a/ipad-13-8.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/89/93/f0899324-7fab-beaa-f481-24477a0dd6cc/ipad-13-9.png/360x480bb.jpg"
       ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/04/bc/d104bc3b-aba8-4e09-4236-87189e731d9e/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -167,9 +164,14 @@
       ],
       "advisories": [],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "artistViewUrl": "https://apps.apple.com/us/developer/captions-llc-us/id418641551?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/04/bc/d104bc3b-aba8-4e09-4236-87189e731d9e/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/04/bc/d104bc3b-aba8-4e09-4236-87189e731d9e/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 4.74332,
+      "sellerUrl": "https://captions.ai/",
       "languageCodesISO2A": [
         "AR",
         "CS",
@@ -205,33 +207,32 @@
         "TR",
         "UK"
       ],
-      "fileSizeBytes": "293685248",
-      "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 39936,
+      "userRatingCountForCurrentVersion": 40057,
       "trackContentRating": "17+",
-      "sellerUrl": "https://captions.ai/",
-      "averageUserRatingForCurrentVersion": 4.74321,
+      "formattedPrice": "Free",
+      "fileSizeBytes": "293685248",
       "artistId": 418641551,
       "artistName": "Captions, LLC (US)",
       "genres": [
         "Photo & Video",
         "Graphics & Design"
       ],
-      "sellerName": "Captions, LLC",
       "price": 0,
-      "trackId": 1541407007,
-      "trackName": "Captions: AI Edits Your Video",
       "bundleId": "boomer.Smart-Video",
-      "releaseDate": "2020-12-01T08:00:00Z",
-      "currentVersionReleaseDate": "2026-12-16T23:30:44Z",
-      "primaryGenreName": "Photo & Video",
-      "primaryGenreId": 6008,
-      "releaseNotes": "Bugfixes and Improvements",
       "genreIds": [
         "6008",
         "6027"
       ],
+      "minimumOsVersion": "16.0",
+      "sellerName": "Captions, LLC",
+      "primaryGenreName": "Photo & Video",
+      "primaryGenreId": 6008,
+      "releaseDate": "2020-12-01T08:00:00Z",
+      "trackId": 1541407007,
+      "trackName": "Captions: AI Edits Your Video",
       "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-12-16T23:30:44Z",
+      "releaseNotes": "Bugfixes and Improvements",
       "version": "13.48.0",
       "wrapperType": "software",
       "currency": "USD",
@@ -239,9 +240,8 @@
       "trackCensoredName": "Captions: AI Edits Your Video",
       "trackViewUrl": "https://apps.apple.com/us/app/captions-ai-edits-your-video/id1541407007?uo=4",
       "contentAdvisoryRating": "17+",
-      "averageUserRating": 4.74321,
-      "minimumOsVersion": "16.0",
-      "userRatingCount": 39936,
+      "averageUserRating": 4.74332,
+      "userRatingCount": 40057,
       "country": "USA"
     }
   ]

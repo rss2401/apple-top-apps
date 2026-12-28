@@ -225,7 +225,8 @@
       "userRatingCount": 2073094
     },
     {
-      "isGameCenterEnabled": false,
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/81/5a/5c815a55-9527-cd1d-447e-0ae63055a66b/podcastsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/79/f3/6e79f323-1464-8057-aac9-49aae8db9c1f/iPhone6p9-iOS27-USEN-Podcasts-Wrapper1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/98/51/0f98513f-981d-33c2-92fb-53f8c340c28b/iPhone6p9-iOS27-USEN-Podcasts-Wrapper2.png/320x480bb.jpg",
@@ -240,11 +241,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/88/69/ea8869f1-9b28-18fe-ec4c-ea39364e7b56/iPadPro11M5-iPadOS27-USEN-Podcasts-Wrapper4.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/82/27/87822765-72e8-5021-1ab8-d464ca081f77/iPadPro11M5-iPadOS27-USEN-Podcasts-Wrapper5.png/360x480bb.jpg"
       ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/81/5a/5c815a55-9527-cd1d-447e-0ae63055a66b/podcastsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -391,9 +388,13 @@
         "Infrequent/Mild Medical/Treatment Information"
       ],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "artistViewUrl": "https://apps.apple.com/us/developer/apple/id284417353?mt=12&uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/81/5a/5c815a55-9527-cd1d-447e-0ae63055a66b/podcastsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/81/5a/5c815a55-9527-cd1d-447e-0ae63055a66b/podcastsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 4.86315,
       "languageCodesISO2A": [
         "AR",
         "CA",
@@ -429,30 +430,30 @@
         "UK",
         "VI"
       ],
-      "fileSizeBytes": "11510784",
-      "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 2076048,
+      "userRatingCountForCurrentVersion": 2076146,
       "trackContentRating": "12+",
-      "averageUserRatingForCurrentVersion": 4.86319,
+      "formattedPrice": "Free",
+      "fileSizeBytes": "11510784",
       "artistId": 284417353,
       "artistName": "Apple",
       "genres": [
         "Entertainment"
       ],
-      "sellerName": "Apple Inc.",
       "price": 0,
-      "trackId": 525463029,
-      "trackName": "Apple Podcasts",
       "bundleId": "com.apple.podcasts",
-      "releaseDate": "2012-06-26T17:40:41Z",
-      "currentVersionReleaseDate": "2026-12-11T17:06:35Z",
-      "primaryGenreName": "Entertainment",
-      "primaryGenreId": 6016,
-      "releaseNotes": "Bug Fixes and Feature Enhancements",
       "genreIds": [
         "6016"
       ],
+      "minimumOsVersion": "10.0",
+      "sellerName": "Apple Inc.",
+      "primaryGenreName": "Entertainment",
+      "primaryGenreId": 6016,
+      "releaseDate": "2012-06-26T17:40:41Z",
+      "trackId": 525463029,
+      "trackName": "Apple Podcasts",
       "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-12-11T17:06:35Z",
+      "releaseNotes": "Bug Fixes and Feature Enhancements",
       "version": "4.8",
       "wrapperType": "software",
       "currency": "USD",
@@ -460,9 +461,8 @@
       "trackCensoredName": "Apple Podcasts",
       "trackViewUrl": "https://apps.apple.com/us/app/apple-podcasts/id525463029?uo=4",
       "contentAdvisoryRating": "12+",
-      "averageUserRating": 4.86319,
-      "minimumOsVersion": "10.0",
-      "userRatingCount": 2076048,
+      "averageUserRating": 4.86315,
+      "userRatingCount": 2076146,
       "country": "USA"
     }
   ]

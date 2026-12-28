@@ -2,7 +2,7 @@
   "id": "6768593043",
   "name": "BlinkDrama: Drames Courts TV",
   "month": "202612",
-  "fetchedAt": "2026-12-21T09:35:29.644Z",
+  "fetchedAt": "2026-12-28T10:27:24.408Z",
   "storefronts": {
     "de": {
       "currency": "EUR",
@@ -48,17 +48,17 @@
           "amount": 22.99
         },
         {
-          "name": "Weekly Pass Pro",
-          "price": "8,99 €",
-          "amount": 8.99
+          "name": "One-time Purchase",
+          "price": "9,99 €",
+          "amount": 9.99
         },
         {
-          "name": "One-time Purchase",
-          "price": "29,99 €",
-          "amount": 29.99
+          "name": "Weekly Pass Pro",
+          "price": "22,99 €",
+          "amount": 22.99
         }
       ],
-      "fetchedAt": "2026-12-14T18:08:58.116Z"
+      "fetchedAt": "2026-12-28T10:27:19.864Z"
     },
     "fr": {
       "currency": "EUR",
@@ -114,7 +114,7 @@
           "amount": 8.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:35:26.673Z"
+      "fetchedAt": "2026-12-28T10:27:21.630Z"
     },
     "gb": {
       "currency": "GBP",
@@ -160,17 +160,17 @@
           "amount": 19.99
         },
         {
-          "name": "Weekly Pass Pro",
-          "price": "£7.99",
-          "amount": 7.99
-        },
-        {
           "name": "One-time Purchase",
           "price": "£6.99",
           "amount": 6.99
+        },
+        {
+          "name": "Weekly Pass Pro",
+          "price": "£7.99",
+          "amount": 7.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:35:28.058Z"
+      "fetchedAt": "2026-12-28T10:27:22.805Z"
     },
     "us": {
       "currency": "USD",
@@ -201,6 +201,11 @@
           "amount": 19.99
         },
         {
+          "name": "Weekly Pass Pro",
+          "price": "$19.99",
+          "amount": 19.99
+        },
+        {
           "name": "One-time Purchase",
           "price": "$19.99",
           "amount": 19.99
@@ -209,24 +214,19 @@
           "name": "Weekly Pass Pro",
           "price": "$19.99",
           "amount": 19.99
-        },
-        {
-          "name": "Weekly Pass Pro",
-          "price": "$19.99",
-          "amount": 19.99
-        },
-        {
-          "name": "Weekly Pass Pro",
-          "price": "$7.99",
-          "amount": 7.99
         },
         {
           "name": "One-time Purchase",
           "price": "$6.99",
           "amount": 6.99
+        },
+        {
+          "name": "One-time Purchase",
+          "price": "$24.99",
+          "amount": 24.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:35:29.644Z"
+      "fetchedAt": "2026-12-28T10:27:24.405Z"
     }
   }
 }

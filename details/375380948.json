@@ -209,7 +209,8 @@
       "userRatingCount": 166083
     },
     {
-      "isGameCenterEnabled": false,
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/06/3d/ce063d6e-134d-6810-9444-65724e9520f8/AppIcon-0-1x_U007epad-0-0-0-1-0-0-P3-85-220-0.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/e0/19/49e019b1-95b3-5981-00d8-ae0f5376ed41/1-Personalization-6_5-English_U0028US_U0029.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/b3/24/64b324dd-da3b-99f1-c211-402a4bfbd45a/2-Browse_U0026Save-6_5-English_U0028US_U0029.png/320x480bb.jpg",
@@ -225,11 +226,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/05/da/0405daa8-ba4e-af72-4de7-ad407ec5d036/3-Go_Further-12_9-English_U0028US_U0029.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/ab/fd/c2abfdbc-3363-977d-63cc-a6af32635cae/5-Order_Tracking-12_9-English_U0028US_U0029.png/360x480bb.jpg"
       ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/3f/08/603f0813-d8d8-4478-3373-5a63288415e6/AppIcon-0-1x_U007epad-0-0-0-1-0-0-P3-85-220-0.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -367,9 +364,13 @@
       ],
       "advisories": [],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "artistViewUrl": "https://apps.apple.com/us/developer/apple/id284417353?mt=12&uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/3f/08/603f0813-d8d8-4478-3373-5a63288415e6/AppIcon-0-1x_U007epad-0-0-0-1-0-0-P3-85-220-0.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/3f/08/603f0813-d8d8-4478-3373-5a63288415e6/AppIcon-0-1x_U007epad-0-0-0-1-0-0-P3-85-220-0.png/100x100bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/06/3d/ce063d6e-134d-6810-9444-65724e9520f8/AppIcon-0-1x_U007epad-0-0-0-1-0-0-P3-85-220-0.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/06/3d/ce063d6e-134d-6810-9444-65724e9520f8/AppIcon-0-1x_U007epad-0-0-0-1-0-0-P3-85-220-0.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 3.51291,
       "languageCodesISO2A": [
         "AR",
         "CS",
@@ -396,32 +397,32 @@
         "TR",
         "VI"
       ],
-      "fileSizeBytes": "201334784",
-      "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 175710,
+      "userRatingCountForCurrentVersion": 176299,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 3.51149,
+      "formattedPrice": "Free",
+      "fileSizeBytes": "201334784",
       "artistId": 284417353,
       "artistName": "Apple",
       "genres": [
         "Shopping",
         "Lifestyle"
       ],
-      "sellerName": "Apple Inc.",
       "price": 0,
-      "trackId": 375380948,
-      "trackName": "Apple Store",
       "bundleId": "com.apple.store.Jolly",
-      "releaseDate": "2010-06-15T11:31:33Z",
-      "currentVersionReleaseDate": "2026-11-17T15:00:49Z",
-      "primaryGenreName": "Shopping",
-      "primaryGenreId": 6024,
-      "releaseNotes": "- Various improvements and performance enhancements.",
       "genreIds": [
         "6024",
         "6012"
       ],
+      "minimumOsVersion": "26.0",
+      "sellerName": "Apple Inc.",
+      "primaryGenreName": "Shopping",
+      "primaryGenreId": 6024,
+      "releaseDate": "2010-06-15T11:31:33Z",
+      "trackId": 375380948,
+      "trackName": "Apple Store",
       "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-17T15:00:49Z",
+      "releaseNotes": "- Various improvements and performance enhancements.",
       "version": "6.10",
       "wrapperType": "software",
       "currency": "USD",
@@ -429,9 +430,8 @@
       "trackCensoredName": "Apple Store",
       "trackViewUrl": "https://apps.apple.com/us/app/apple-store/id375380948?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 3.51149,
-      "minimumOsVersion": "26.0",
-      "userRatingCount": 175710,
+      "averageUserRating": 3.51291,
+      "userRatingCount": 176299,
       "country": "USA"
     }
   ]

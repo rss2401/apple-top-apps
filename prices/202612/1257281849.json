@@ -2,8 +2,29 @@
   "id": "1257281849",
   "name": "SkySafari",
   "month": "202612",
-  "fetchedAt": "2026-12-21T09:26:47.469Z",
+  "fetchedAt": "2026-12-28T10:19:01.292Z",
   "storefronts": {
+    "gb": {
+      "currency": "GBP",
+      "items": [
+        {
+          "name": "SkySafari Premium",
+          "price": "£3.99",
+          "amount": 3.99
+        },
+        {
+          "name": "SkySafari Premium",
+          "price": "£29.99",
+          "amount": 29.99
+        },
+        {
+          "name": "Apollo Lunar Missions",
+          "price": "£0.00",
+          "amount": 0
+        }
+      ],
+      "fetchedAt": "2026-12-28T10:18:29.650Z"
+    },
     "us": {
       "currency": "USD",
       "items": [
@@ -23,7 +44,7 @@
           "amount": 0
         }
       ],
-      "fetchedAt": "2026-12-21T09:26:47.463Z"
+      "fetchedAt": "2026-12-28T10:19:01.291Z"
     }
   }
 }

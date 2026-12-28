@@ -217,7 +217,8 @@
       "userRatingCount": 17674
     },
     {
-      "isGameCenterEnabled": false,
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/ac/0e/4dac0e4f-cf5b-0f7a-e1be-0e5ec3f19469/findmyCalistoga-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/0a/2d/cd0a2d23-211e-453d-dc2e-f79ecec0b5fa/App_Store_Screenshot_2025_Find_My_-_iPhone.001.jpeg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/76/ff/bb76ff07-0559-587e-e828-06d6299f5d66/App_Store_Screenshot_2025_Find_My_-_iPhone.002.jpeg/320x480bb.jpg",
@@ -232,11 +233,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/eb/91/daeb91f1-0ed8-53ad-27ff-39546a975aeb/App_Store_Screenshot_2025_Find_My_-_iPad.003.jpeg/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/de/b3/f6deb3a0-30f2-033a-1e2d-25ed30ad134b/App_Store_Screenshot_2025_Find_My_-_iPad.004.jpeg/360x480bb.jpg"
       ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/ac/0e/4dac0e4f-cf5b-0f7a-e1be-0e5ec3f19469/findmyCalistoga-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -374,9 +371,14 @@
       ],
       "advisories": [],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "artistViewUrl": "https://apps.apple.com/us/developer/apple/id284417353?mt=12&uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/ac/0e/4dac0e4f-cf5b-0f7a-e1be-0e5ec3f19469/findmyCalistoga-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/ac/0e/4dac0e4f-cf5b-0f7a-e1be-0e5ec3f19469/findmyCalistoga-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 2.80374,
+      "sellerUrl": "https://www.apple.com/icloud/find-my/",
       "languageCodesISO2A": [
         "AR",
         "CA",
@@ -412,31 +414,30 @@
         "UK",
         "VI"
       ],
-      "fileSizeBytes": "7988224",
-      "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 19062,
+      "userRatingCountForCurrentVersion": 19128,
       "trackContentRating": "4+",
-      "sellerUrl": "https://www.apple.com/icloud/find-my/",
-      "averageUserRatingForCurrentVersion": 2.80322,
+      "formattedPrice": "Free",
+      "fileSizeBytes": "7988224",
       "artistId": 284417353,
       "artistName": "Apple",
       "genres": [
         "Utilities"
       ],
-      "sellerName": "Apple Inc.",
       "price": 0,
-      "trackId": 1514844621,
-      "trackName": "Find My",
       "bundleId": "com.apple.findmy",
-      "releaseDate": "2020-06-22T07:00:00Z",
-      "currentVersionReleaseDate": "2026-10-19T20:45:01Z",
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "releaseNotes": "Bug Fixes and Feature Enhancements",
       "genreIds": [
         "6002"
       ],
+      "minimumOsVersion": "14.0",
+      "sellerName": "Apple Inc.",
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
+      "releaseDate": "2020-06-22T07:00:00Z",
+      "trackId": 1514844621,
+      "trackName": "Find My",
       "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-10-19T20:45:01Z",
+      "releaseNotes": "Bug Fixes and Feature Enhancements",
       "version": "5.12",
       "wrapperType": "software",
       "currency": "USD",
@@ -444,9 +445,8 @@
       "trackCensoredName": "Find My",
       "trackViewUrl": "https://apps.apple.com/us/app/find-my/id1514844621?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 2.80322,
-      "minimumOsVersion": "14.0",
-      "userRatingCount": 19062,
+      "averageUserRating": 2.80374,
+      "userRatingCount": 19128,
       "country": "USA"
     }
   ]

@@ -216,9 +216,6 @@
       "userRatingCount": 2767
     },
     {
-      "artistViewUrl": "https://apps.apple.com/us/developer/microsoft-corporation/id298856275?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/82/ba/9782bab0-c0fb-5752-da45-78092938eb56/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/82/ba/9782bab0-c0fb-5752-da45-78092938eb56/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
@@ -359,6 +356,9 @@
       ],
       "advisories": [],
       "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/us/developer/microsoft-corporation/id298856275?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/82/ba/9782bab0-c0fb-5752-da45-78092938eb56/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/82/ba/9782bab0-c0fb-5752-da45-78092938eb56/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/91/31/ef9131e8-03ab-f4bf-17ed-c21f9d0a7b95/pr_source.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/c3/fd/34c3fdba-9fce-966e-8fba-af212b199e5b/pr_source.png/392x696bb.png",
@@ -376,10 +376,6 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/82/ba/9782bab0-c0fb-5752-da45-78092938eb56/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
-      "trackCensoredName": "Microsoft Azure",
-      "trackViewUrl": "https://apps.apple.com/us/app/microsoft-azure/id1219013620?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.77668,
       "releaseNotes": "Thank you for using the Azure app. Our regular updates include performance improvements and bug fixes to make the app faster and more reliable.\n\nPlease reach out to us for any questions, concerns, or feature requests.",
       "artistId": 298856275,
       "artistName": "Microsoft Corporation",
@@ -388,17 +384,19 @@
         "Productivity"
       ],
       "price": 0,
-      "isVppDeviceBasedLicensingEnabled": true,
+      "bundleId": "com.microsoft.azure",
+      "releaseDate": "2017-05-09T22:50:43Z",
       "genreIds": [
         "6000",
         "6007"
       ],
       "primaryGenreName": "Business",
       "primaryGenreId": 6000,
+      "sellerName": "Microsoft Corporation",
       "trackId": 1219013620,
       "trackName": "Microsoft Azure",
-      "sellerName": "Microsoft Corporation",
-      "releaseDate": "2017-05-09T22:50:43Z",
+      "minimumOsVersion": "16.0",
+      "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-12-09T16:28:29Z",
       "version": "8.1.15",
       "wrapperType": "software",
@@ -426,13 +424,15 @@
       ],
       "fileSizeBytes": "220398592",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 2839,
+      "userRatingCountForCurrentVersion": 2842,
       "trackContentRating": "4+",
       "sellerUrl": "http://aka.ms/azureapp",
-      "averageUserRatingForCurrentVersion": 4.77668,
-      "bundleId": "com.microsoft.azure",
-      "minimumOsVersion": "16.0",
-      "userRatingCount": 2839,
+      "trackCensoredName": "Microsoft Azure",
+      "trackViewUrl": "https://apps.apple.com/us/app/microsoft-azure/id1219013620?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.77691,
+      "averageUserRatingForCurrentVersion": 4.77691,
+      "userRatingCount": 2842,
       "country": "USA"
     }
   ]

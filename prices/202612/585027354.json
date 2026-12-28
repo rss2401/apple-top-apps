@@ -2,7 +2,7 @@
   "id": "585027354",
   "name": "Google マップ",
   "month": "202612",
-  "fetchedAt": "2026-12-21T09:14:50.533Z",
+  "fetchedAt": "2026-12-28T10:04:23.540Z",
   "storefronts": {
     "de": {
       "currency": "EUR",
@@ -58,7 +58,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:14:44.836Z"
+      "fetchedAt": "2026-12-28T10:04:17.952Z"
     },
     "fr": {
       "currency": "EUR",
@@ -74,14 +74,14 @@
           "amount": 1.99
         },
         {
-          "name": "100 Go",
-          "price": "1,99 €",
-          "amount": 1.99
-        },
-        {
           "name": "200 Go",
           "price": "2,99 €",
           "amount": 2.99
+        },
+        {
+          "name": "100 Go",
+          "price": "1,99 €",
+          "amount": 1.99
         },
         {
           "name": "200 Go",
@@ -114,7 +114,7 @@
           "amount": 29.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:14:46.321Z"
+      "fetchedAt": "2026-12-28T10:04:19.600Z"
     },
     "gb": {
       "currency": "GBP",
@@ -170,7 +170,7 @@
           "amount": 0.69
         }
       ],
-      "fetchedAt": "2026-12-21T09:14:47.941Z"
+      "fetchedAt": "2026-12-28T10:04:20.825Z"
     },
     "jp": {
       "currency": "JPY",
@@ -196,11 +196,6 @@
           "amount": 440
         },
         {
-          "name": "Google AI Plus (2 TB)",
-          "price": "¥1,450",
-          "amount": 1450
-        },
-        {
           "name": "200 GB",
           "price": "¥440",
           "amount": 440
@@ -209,6 +204,11 @@
           "name": "100 GB",
           "price": "¥2,900",
           "amount": 2900
+        },
+        {
+          "name": "Google AI Plus (2 TB)",
+          "price": "¥1,450",
+          "amount": 1450
         },
         {
           "name": "200 GB",
@@ -226,7 +226,7 @@
           "amount": 2900
         }
       ],
-      "fetchedAt": "2026-12-21T09:14:49.372Z"
+      "fetchedAt": "2026-12-28T10:04:22.374Z"
     },
     "us": {
       "currency": "USD",
@@ -252,14 +252,14 @@
           "amount": 2.99
         },
         {
-          "name": "200 GB",
-          "price": "$2.99",
-          "amount": 2.99
-        },
-        {
           "name": "Google AI Plus (2 TB)",
           "price": "$9.99",
           "amount": 9.99
+        },
+        {
+          "name": "200 GB",
+          "price": "$2.99",
+          "amount": 2.99
         },
         {
           "name": "Google AI Plus (2 TB)",
@@ -282,7 +282,7 @@
           "amount": 19.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:14:50.527Z"
+      "fetchedAt": "2026-12-28T10:04:23.532Z"
     }
   }
 }

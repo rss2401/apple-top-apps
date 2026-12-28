@@ -2,7 +2,8 @@
   "resultCount": 1,
   "results": [
     {
-      "isGameCenterEnabled": false,
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/32/5b/3b325b1b-d486-1752-aff3-0b5cb0b1b55f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/c6/25/b6c62552-108f-4345-dd16-fa8166037d2f/1320x2868-3.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/39/f5/7a39f5f2-3bad-e186-eb05-cfe944b32eef/1320x2868-5.jpg/320x480bb.jpg",
@@ -25,11 +26,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/f2/a5/37f2a529-b813-22db-0310-821820d8896d/2048x2732-7.jpg/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/a3/8e/77a38e38-03e9-2131-e2b9-4dbab44253f6/2048x2732-8.jpg/360x480bb.jpg"
       ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/32/5b/3b325b1b-d486-1752-aff3-0b5cb0b1b55f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -170,39 +167,43 @@
         "Infrequent/Mild Profanity or Crude Humor"
       ],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "artistViewUrl": "https://apps.apple.com/us/developer/cocosoft-technology-pte-ltd/id1784213083?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/32/5b/3b325b1b-d486-1752-aff3-0b5cb0b1b55f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/32/5b/3b325b1b-d486-1752-aff3-0b5cb0b1b55f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 4.47879,
+      "sellerUrl": "https://pollo.ai/",
       "languageCodesISO2A": [
         "EN"
       ],
-      "fileSizeBytes": "202505216",
-      "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 14679,
+      "userRatingCountForCurrentVersion": 14994,
       "trackContentRating": "17+",
-      "sellerUrl": "https://pollo.ai/",
-      "averageUserRatingForCurrentVersion": 4.47748,
+      "formattedPrice": "Free",
+      "fileSizeBytes": "202505216",
       "artistId": 1784213083,
       "artistName": "COCOSOFT TECHNOLOGY PTE. LTD.",
       "genres": [
         "Photo & Video",
         "Business"
       ],
-      "sellerName": "COCOSOFT TECHNOLOGY PTE. LTD.",
       "price": 0,
-      "trackId": 6740024098,
-      "trackName": "Pollo AI: AI Video & Image",
       "bundleId": "com.polllo.aivideo",
-      "releaseDate": "2025-01-15T08:00:00Z",
-      "currentVersionReleaseDate": "2026-12-21T08:31:32Z",
-      "primaryGenreName": "Photo & Video",
-      "primaryGenreId": 6008,
-      "releaseNotes": "-New phone? You'll be signed back in automatically, no password needed\n-Upload your own audio\n-Download results as SVG for sharp, scalable graphics\n-Clearer alerts when you hit the upload limit\n-Subscription reminder before account deletion\n-A Santa hat on our icon \nHappy holidays from Pollo!",
       "genreIds": [
         "6008",
         "6000"
       ],
+      "minimumOsVersion": "15.6",
+      "sellerName": "COCOSOFT TECHNOLOGY PTE. LTD.",
+      "primaryGenreName": "Photo & Video",
+      "primaryGenreId": 6008,
+      "releaseDate": "2025-01-15T08:00:00Z",
+      "trackId": 6740024098,
+      "trackName": "Pollo AI: AI Video & Image",
       "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-12-21T08:31:32Z",
+      "releaseNotes": "-New phone? You'll be signed back in automatically, no password needed\n-Upload your own audio\n-Download results as SVG for sharp, scalable graphics\n-Clearer alerts when you hit the upload limit\n-Subscription reminder before account deletion\n-A Santa hat on our icon \nHappy holidays from Pollo!",
       "version": "4.5.2",
       "wrapperType": "software",
       "currency": "USD",
@@ -210,9 +211,8 @@
       "trackCensoredName": "Pollo AI: AI Video & Image",
       "trackViewUrl": "https://apps.apple.com/us/app/pollo-ai-ai-video-image/id6740024098?uo=4",
       "contentAdvisoryRating": "17+",
-      "averageUserRating": 4.47748,
-      "minimumOsVersion": "15.6",
-      "userRatingCount": 14679,
+      "averageUserRating": 4.47879,
+      "userRatingCount": 14994,
       "country": "USA"
     }
   ]

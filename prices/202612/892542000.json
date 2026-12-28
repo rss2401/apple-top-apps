@@ -2,7 +2,7 @@
   "id": "892542000",
   "name": "Board Game Stats",
   "month": "202612",
-  "fetchedAt": "2026-12-21T09:23:59.011Z",
+  "fetchedAt": "2026-12-28T10:15:32.247Z",
   "storefronts": {
     "de": {
       "currency": "EUR",
@@ -23,17 +23,17 @@
           "amount": 1.99
         },
         {
-          "name": "Generous Tip",
-          "price": "2,99 €",
-          "amount": 2.99
-        },
-        {
           "name": "Power Expansion",
           "price": "5,99 €",
           "amount": 5.99
         },
         {
           "name": "Tagging expansion",
+          "price": "2,99 €",
+          "amount": 2.99
+        },
+        {
+          "name": "Generous Tip",
           "price": "2,99 €",
           "amount": 2.99
         },
@@ -53,7 +53,7 @@
           "amount": 14.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:23:56.284Z"
+      "fetchedAt": "2026-12-28T10:15:27.929Z"
     },
     "fr": {
       "currency": "EUR",
@@ -104,7 +104,58 @@
           "amount": 14.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:23:57.806Z"
+      "fetchedAt": "2026-12-28T10:15:29.437Z"
+    },
+    "gb": {
+      "currency": "GBP",
+      "items": [
+        {
+          "name": "One Year of BG Stats Cloud Sync",
+          "price": "£0.99",
+          "amount": 0.99
+        },
+        {
+          "name": "Deep Stats expansion",
+          "price": "£2.99",
+          "amount": 2.99
+        },
+        {
+          "name": "Challenges Expansion",
+          "price": "£1.99",
+          "amount": 1.99
+        },
+        {
+          "name": "Tagging expansion",
+          "price": "£2.99",
+          "amount": 2.99
+        },
+        {
+          "name": "Power Expansion",
+          "price": "£4.99",
+          "amount": 4.99
+        },
+        {
+          "name": "Generous Tip",
+          "price": "£2.99",
+          "amount": 2.99
+        },
+        {
+          "name": "Kind Tip",
+          "price": "£0.99",
+          "amount": 0.99
+        },
+        {
+          "name": "Amazing Tip",
+          "price": "£5.99",
+          "amount": 5.99
+        },
+        {
+          "name": "Mind-blowing Tip",
+          "price": "£14.99",
+          "amount": 14.99
+        }
+      ],
+      "fetchedAt": "2026-12-28T10:15:30.997Z"
     },
     "us": {
       "currency": "USD",
@@ -140,14 +191,14 @@
           "amount": 2.99
         },
         {
-          "name": "Kind Tip",
-          "price": "$0.99",
-          "amount": 0.99
-        },
-        {
           "name": "Amazing Tip",
           "price": "$6.99",
           "amount": 6.99
+        },
+        {
+          "name": "Kind Tip",
+          "price": "$0.99",
+          "amount": 0.99
         },
         {
           "name": "Mind-blowing Tip",
@@ -155,7 +206,7 @@
           "amount": 14.99
         }
       ],
-      "fetchedAt": "2026-12-21T09:23:59.010Z"
+      "fetchedAt": "2026-12-28T10:15:32.246Z"
     }
   }
 }

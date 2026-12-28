@@ -193,7 +193,8 @@
       "userRatingCount": 13873
     },
     {
-      "isGameCenterEnabled": false,
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/bc/44/8bbc44fd-a002-8eb9-ad68-b52c261f9c64/AppIcon-0-1x_U007epad-0-0-0-1-0-0-85-220-0.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/cc/56/f8cc56d7-c1bc-4bdf-b9bb-9b4adeb331e3/Classical-iPhone6p9-Vert-iOS27-GEOS-Wrapper1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/aa/78/90aa789b-b93a-ef78-b02b-f19c1544b94b/Classical-iPhone6p9-Vert-iOS27-GEOS-Wrapper2.png/320x480bb.jpg",
@@ -210,11 +211,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/e3/e7/dae3e784-1bb9-fe20-43bd-eb2d6b2c7534/Classical-iPadPro12p9-Horiz-iOS27-USEN-Wrapper5.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/9c/98/b49c98ae-557b-7ed8-98fa-cf640a6254a6/Classical-iPadPro12p9-Horiz-iOS27-USEN-Wrapper6.png/360x480bb.jpg"
       ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/bc/44/8bbc44fd-a002-8eb9-ad68-b52c261f9c64/AppIcon-0-1x_U007epad-0-0-0-1-0-0-85-220-0.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -351,9 +348,13 @@
       ],
       "advisories": [],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "artistViewUrl": "https://apps.apple.com/us/developer/apple/id284417353?mt=12&uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/bc/44/8bbc44fd-a002-8eb9-ad68-b52c261f9c64/AppIcon-0-1x_U007epad-0-0-0-1-0-0-85-220-0.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/bc/44/8bbc44fd-a002-8eb9-ad68-b52c261f9c64/AppIcon-0-1x_U007epad-0-0-0-1-0-0-85-220-0.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 4.76552,
       "languageCodesISO2A": [
         "NL",
         "EN",
@@ -367,30 +368,30 @@
         "ES",
         "ZH"
       ],
-      "fileSizeBytes": "50293760",
-      "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 28666,
+      "userRatingCountForCurrentVersion": 29542,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.7624,
+      "formattedPrice": "Free",
+      "fileSizeBytes": "50293760",
       "artistId": 284417353,
       "artistName": "Apple",
       "genres": [
         "Music"
       ],
-      "sellerName": "Apple Inc.",
       "price": 0,
-      "trackId": 1598433714,
-      "trackName": "Apple Music Classical",
       "bundleId": "com.apple.music.classical",
-      "releaseDate": "2023-03-28T07:00:00Z",
-      "currentVersionReleaseDate": "2026-11-06T11:12:08Z",
-      "primaryGenreName": "Music",
-      "primaryGenreId": 6011,
-      "releaseNotes": "This update contains stability and performance enhancements.",
       "genreIds": [
         "6011"
       ],
+      "minimumOsVersion": "18.0",
+      "sellerName": "Apple Inc.",
+      "primaryGenreName": "Music",
+      "primaryGenreId": 6011,
+      "releaseDate": "2023-03-28T07:00:00Z",
+      "trackId": 1598433714,
+      "trackName": "Apple Music Classical",
       "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-06T11:12:08Z",
+      "releaseNotes": "This update contains stability and performance enhancements.",
       "version": "4.1",
       "wrapperType": "software",
       "currency": "USD",
@@ -398,9 +399,8 @@
       "trackCensoredName": "Apple Music Classical",
       "trackViewUrl": "https://apps.apple.com/us/app/apple-music-classical/id1598433714?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.7624,
-      "minimumOsVersion": "18.0",
-      "userRatingCount": 28666,
+      "averageUserRating": 4.76552,
+      "userRatingCount": 29542,
       "country": "USA"
     }
   ]

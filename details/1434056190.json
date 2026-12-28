@@ -188,13 +188,6 @@
       "userRatingCount": 716949
     },
     {
-      "isGameCenterEnabled": false,
-      "features": [],
-      "advisories": [],
-      "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/fr/developer/planity/id1192707042?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/e3/6d/ebe36d53-3899-06f9-9a4f-c69e3ee2c7c4/production-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/e3/6d/ebe36d53-3899-06f9-9a4f-c69e3ee2c7c4/production-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/cf/14/d3cf14c2-8a3d-2686-ce7e-f2c3d48c0361/cc08eb15-d15a-496c-ba69-15d4d856f001_1242_x_2208_-_01.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/24/87/bc24872b-2186-9be8-5065-f75e3b2c665d/8128f52e-37be-4c6e-9539-25694ed74c4a_1242px_x_2208px_2.png/392x696bb.png",
@@ -204,6 +197,9 @@
       "ipadScreenshotUrls": [],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/e3/6d/ebe36d53-3899-06f9-9a4f-c69e3ee2c7c4/production-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
+      "features": [],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -338,23 +334,39 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/fr/developer/planity/id1192707042?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/e3/6d/ebe36d53-3899-06f9-9a4f-c69e3ee2c7c4/production-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/e3/6d/ebe36d53-3899-06f9-9a4f-c69e3ee2c7c4/production-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "languageCodesISO2A": [
+        "FR",
+        "DE"
+      ],
+      "fileSizeBytes": "43083776",
+      "formattedPrice": "Gratuit",
+      "userRatingCountForCurrentVersion": 823885,
+      "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 4.87606,
+      "sellerUrl": "https://partenaire.planity.com/",
       "releaseNotes": "Amélioration des performances et correction de bugs",
       "genres": [
         "Style de vie"
       ],
+      "price": 0,
       "artistId": 1192707042,
       "artistName": "Planity",
-      "price": 0,
-      "genreIds": [
-        "6012"
-      ],
-      "minimumOsVersion": "15.6",
-      "releaseDate": "2019-01-21T12:40:55Z",
+      "bundleId": "com.planity.user.mobile",
       "sellerName": "Planity",
       "primaryGenreName": "Lifestyle",
       "primaryGenreId": 6012,
-      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2019-01-21T12:40:55Z",
       "currentVersionReleaseDate": "2026-10-29T09:11:29Z",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "genreIds": [
+        "6012"
+      ],
+      "trackId": 1434056190,
+      "trackName": "Planity",
       "version": "6.7.2",
       "wrapperType": "software",
       "currency": "EUR",
@@ -362,21 +374,9 @@
       "trackCensoredName": "Planity",
       "trackViewUrl": "https://apps.apple.com/fr/app/planity/id1434056190?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.87615,
-      "languageCodesISO2A": [
-        "FR",
-        "DE"
-      ],
-      "fileSizeBytes": "43083776",
-      "formattedPrice": "Gratuit",
-      "userRatingCountForCurrentVersion": 820529,
-      "trackContentRating": "4+",
-      "sellerUrl": "https://partenaire.planity.com/",
-      "averageUserRatingForCurrentVersion": 4.87615,
-      "trackId": 1434056190,
-      "trackName": "Planity",
-      "bundleId": "com.planity.user.mobile",
-      "userRatingCount": 820529,
+      "averageUserRating": 4.87606,
+      "minimumOsVersion": "15.6",
+      "userRatingCount": 823885,
       "country": "FRA"
     }
   ]

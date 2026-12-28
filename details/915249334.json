@@ -228,7 +228,8 @@
       "userRatingCount": 8528
     },
     {
-      "isGameCenterEnabled": false,
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/3e/52/07/3e520776-0908-893c-2248-6c9d29a03cc7/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-7.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/14/3f/66/143f6676-5063-0bc0-b521-4036e4f378a7/mzl.rqiimtmu.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/f9/b7/06/f9b706e0-eabd-56dd-dd37-b9b9db5e59aa/mzl.ywkbczem.png/392x696bb.png",
@@ -241,11 +242,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/27/2b/5f/272b5f95-0cf8-ddbc-88c7-67aa426a02ea/mzl.xmcvowmn.png/552x414bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/5e/3e/32/5e3e323b-db75-47f2-3f83-1a610e99c797/mzl.nyiniqhg.png/552x414bb.png"
       ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/3e/52/07/3e520776-0908-893c-2248-6c9d29a03cc7/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-7.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -382,9 +379,14 @@
       ],
       "advisories": [],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "artistViewUrl": "https://apps.apple.com/us/developer/apple/id284417353?mt=12&uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/3e/52/07/3e520776-0908-893c-2248-6c9d29a03cc7/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-7.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/3e/52/07/3e520776-0908-893c-2248-6c9d29a03cc7/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-7.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 4.21765,
+      "sellerUrl": "https://www.apple.com/siri/",
       "languageCodesISO2A": [
         "AR",
         "CA",
@@ -420,33 +422,32 @@
         "UK",
         "VI"
       ],
-      "fileSizeBytes": "142766080",
-      "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 8522,
+      "userRatingCountForCurrentVersion": 8523,
       "trackContentRating": "4+",
-      "sellerUrl": "https://www.apple.com/siri/",
-      "averageUserRatingForCurrentVersion": 4.21779,
+      "formattedPrice": "Free",
+      "fileSizeBytes": "142766080",
       "artistId": 284417353,
       "artistName": "Apple",
       "genres": [
         "Productivity",
         "Utilities"
       ],
-      "sellerName": "Apple Inc.",
       "price": 0,
-      "trackId": 915249334,
-      "trackName": "Shortcuts",
       "bundleId": "is.workflow.my.app",
-      "releaseDate": "2014-12-11T08:00:00Z",
-      "currentVersionReleaseDate": "2019-07-22T19:06:11Z",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "releaseNotes": "Bug fixes and improvements",
       "genreIds": [
         "6007",
         "6002"
       ],
+      "minimumOsVersion": "12.0",
+      "sellerName": "Apple Inc.",
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
+      "releaseDate": "2014-12-11T08:00:00Z",
+      "trackId": 915249334,
+      "trackName": "Shortcuts",
       "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2019-07-22T19:06:11Z",
+      "releaseNotes": "Bug fixes and improvements",
       "version": "2.2.2",
       "wrapperType": "software",
       "currency": "USD",
@@ -454,9 +455,8 @@
       "trackCensoredName": "Shortcuts",
       "trackViewUrl": "https://apps.apple.com/us/app/shortcuts/id915249334?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.21779,
-      "minimumOsVersion": "12.0",
-      "userRatingCount": 8522,
+      "averageUserRating": 4.21765,
+      "userRatingCount": 8523,
       "country": "USA"
     }
   ]

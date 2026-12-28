@@ -2,7 +2,8 @@
   "resultCount": 1,
   "results": [
     {
-      "isGameCenterEnabled": false,
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/fd/d6/e8fdd60c-8ad5-c12a-fa43-7481afc04206/IconManus-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/a3/60/12a36059-2c06-87c7-9425-e90cb0d85eb6/en_iphone_01.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/3a/d4/873ad4b1-4e8e-3d4c-1766-74ed64fd6bc6/en_iphone_02.png/320x480bb.jpg",
@@ -21,11 +22,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/21/ef/df21ef66-d04b-be8d-86b7-a174e8ceb6e8/en_ipad_08.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/8d/40/388d40be-ff80-f2f2-6bbe-6f04c83b5440/en_ipad_09.png/360x480bb.jpg"
       ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/fd/d6/e8fdd60c-8ad5-c12a-fa43-7481afc04206/IconManus-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -164,9 +161,13 @@
         "Infrequent/Mild Medical/Treatment Information"
       ],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "artistViewUrl": "https://apps.apple.com/us/developer/butterfly-effect-pte-ltd/id1724709802?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/fd/d6/e8fdd60c-8ad5-c12a-fa43-7481afc04206/IconManus-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/fd/d6/e8fdd60c-8ad5-c12a-fa43-7481afc04206/IconManus-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 4.72355,
       "languageCodesISO2A": [
         "AR",
         "CS",
@@ -191,32 +192,32 @@
         "UK",
         "VI"
       ],
-      "fileSizeBytes": "376210432",
-      "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 41987,
+      "userRatingCountForCurrentVersion": 42272,
       "trackContentRating": "12+",
-      "averageUserRatingForCurrentVersion": 4.72461,
+      "formattedPrice": "Free",
+      "fileSizeBytes": "376210432",
       "artistId": 1724709802,
       "artistName": "BUTTERFLY EFFECT PTE. LTD.",
       "genres": [
         "Productivity",
         "Utilities"
       ],
-      "sellerName": "BUTTERFLY EFFECT PTE. LTD.",
       "price": 0,
-      "trackId": 6740909540,
-      "trackName": "Manus - AI Agent & Automation",
       "bundleId": "tech.butterfly.app",
-      "releaseDate": "2025-03-27T07:00:00Z",
-      "currentVersionReleaseDate": "2026-12-20T15:54:42Z",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "releaseNotes": "Introducing Manus 2.0\n- Remote Control: Control your computer or cloud computer from your phone.\n- Manus Studio Collaboration: Let Manus write code, use the apps on your computer, and edit docs, slides, and videos with you.\n- Phone & Cloud Computer: Buy a phone number or cloud computer for Manus to get things done.\n- Bug Fixes: Performance improvements and stability fixes.",
       "genreIds": [
         "6007",
         "6002"
       ],
+      "minimumOsVersion": "18.0",
+      "sellerName": "BUTTERFLY EFFECT PTE. LTD.",
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
+      "releaseDate": "2025-03-27T07:00:00Z",
+      "trackId": 6740909540,
+      "trackName": "Manus - AI Agent & Automation",
       "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-12-20T15:54:42Z",
+      "releaseNotes": "Introducing Manus 2.0\n- Remote Control: Control your computer or cloud computer from your phone.\n- Manus Studio Collaboration: Let Manus write code, use the apps on your computer, and edit docs, slides, and videos with you.\n- Phone & Cloud Computer: Buy a phone number or cloud computer for Manus to get things done.\n- Bug Fixes: Performance improvements and stability fixes.",
       "version": "26.20.15",
       "wrapperType": "software",
       "currency": "USD",
@@ -224,9 +225,8 @@
       "trackCensoredName": "Manus - AI Agent & Automation",
       "trackViewUrl": "https://apps.apple.com/us/app/manus-ai-agent-automation/id6740909540?uo=4",
       "contentAdvisoryRating": "12+",
-      "averageUserRating": 4.72461,
-      "minimumOsVersion": "18.0",
-      "userRatingCount": 41987,
+      "averageUserRating": 4.72355,
+      "userRatingCount": 42272,
       "country": "USA"
     }
   ]

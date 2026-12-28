@@ -184,13 +184,6 @@
       "userRatingCount": 75197
     },
     {
-      "isGameCenterEnabled": false,
-      "features": [],
-      "advisories": [],
-      "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/fr/developer/mondial-relay/id429906899?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/fe/36/41fe36dd-ea83-c497-6055-4ad67c5af5ad/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/fe/36/41fe36dd-ea83-c497-6055-4ad67c5af5ad/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/af/06/bdaf06f6-e1c6-7d3e-b8d1-b96a2a6c5b0d/1242X2688_App_Store_1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/30/7e/6d307e35-fe94-0878-26ec-511b83fdaaa5/1242X2688_App_Store_2.jpg/320x480bb.jpg",
@@ -204,6 +197,9 @@
       "ipadScreenshotUrls": [],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/fe/36/41fe36dd-ea83-c497-6055-4ad67c5af5ad/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
+      "features": [],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -338,25 +334,40 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/fr/developer/mondial-relay/id429906899?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/fe/36/41fe36dd-ea83-c497-6055-4ad67c5af5ad/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/fe/36/41fe36dd-ea83-c497-6055-4ad67c5af5ad/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.jpg",
+      "languageCodesISO2A": [
+        "FR"
+      ],
+      "fileSizeBytes": "150744064",
+      "formattedPrice": "Gratuit",
+      "userRatingCountForCurrentVersion": 93806,
+      "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 4.63821,
+      "sellerUrl": "https://www.mondialrelay.fr",
       "releaseNotes": "Découvrez les Mois Gagnants ! Tout au long du mois de novembre, participez aux Mois Gagnants et tentez votre chance à chaque colis. Voyages, voiture, scooter, de nombreux cadeaux sont à remporter dans votre app. Bonne chance !",
       "genres": [
         "Utilitaires",
         "Shopping"
       ],
+      "price": 0,
       "artistId": 429906899,
       "artistName": "Mondial Relay",
-      "price": 0,
+      "bundleId": "com.mondialrelay.mobile",
+      "sellerName": "Mondial Relay",
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
+      "releaseDate": "2022-09-15T07:00:00Z",
+      "currentVersionReleaseDate": "2026-11-23T13:52:08Z",
+      "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6002",
         "6024"
       ],
-      "minimumOsVersion": "16.6",
-      "releaseDate": "2022-09-15T07:00:00Z",
-      "sellerName": "Mondial Relay",
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-23T13:52:08Z",
+      "trackId": 1633060599,
+      "trackName": "Mondial Relay, suivi de colis",
       "version": "1.32.0",
       "wrapperType": "software",
       "currency": "EUR",
@@ -364,20 +375,9 @@
       "trackCensoredName": "Mondial Relay, suivi de colis",
       "trackViewUrl": "https://apps.apple.com/fr/app/mondial-relay-suivi-de-colis/id1633060599?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.63779,
-      "languageCodesISO2A": [
-        "FR"
-      ],
-      "fileSizeBytes": "150744064",
-      "formattedPrice": "Gratuit",
-      "userRatingCountForCurrentVersion": 92881,
-      "trackContentRating": "4+",
-      "sellerUrl": "https://www.mondialrelay.fr",
-      "averageUserRatingForCurrentVersion": 4.63779,
-      "trackId": 1633060599,
-      "trackName": "Mondial Relay, suivi de colis",
-      "bundleId": "com.mondialrelay.mobile",
-      "userRatingCount": 92881,
+      "averageUserRating": 4.63821,
+      "minimumOsVersion": "16.6",
+      "userRatingCount": 93806,
       "country": "FRA"
     }
   ]

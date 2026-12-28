@@ -202,7 +202,6 @@
       "country": "DEU"
     },
     {
-      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/19/f8/e919f831-3567-73ef-284a-e85ce86b7818/2622_1206_4.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/01/43/e2014353-f04b-8a42-4ea8-4aa8566f5201/2622_1206_2.jpg/320x480bb.jpg",
@@ -221,6 +220,10 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/77/18/ed77183e-dedc-31e4-6416-0c8a6c3fec69/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -360,45 +363,42 @@
       "artistViewUrl": "https://apps.apple.com/us/developer/talez-brian/id6839571332?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/77/18/ed77183e-dedc-31e4-6416-0c8a6c3fec69/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/77/18/ed77183e-dedc-31e4-6416-0c8a6c3fec69/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "averageUserRatingForCurrentVersion": 2.15384,
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "372289536",
       "formattedPrice": "$4.99",
-      "userRatingCountForCurrentVersion": 4,
+      "userRatingCountForCurrentVersion": 13,
       "trackContentRating": "4+",
-      "price": 4.99,
       "artistId": 6839571332,
       "artistName": "Talez Brian",
-      "averageUserRatingForCurrentVersion": 3.5,
-      "sellerName": "Talez Brian",
+      "primaryGenreName": "Entertainment",
+      "primaryGenreId": 6016,
+      "bundleId": "com.talezgames.moonsweepers",
+      "releaseDate": "2026-12-06T08:00:00Z",
       "genreIds": [
         "6016"
       ],
-      "releaseDate": "2026-12-06T08:00:00Z",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "trackName": "Moon Sweepers!",
       "trackId": 6839571330,
-      "primaryGenreName": "Entertainment",
-      "primaryGenreId": 6016,
+      "trackName": "Moon Sweepers!",
+      "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-12-07T07:23:23Z",
       "version": "1.0",
       "wrapperType": "software",
       "currency": "USD",
       "description": "An entire Moon to clean. One toothbrush to start. Team up with up to 16 players, collect and sell lunar dust, upgrade your tools, and unlock cleaning vehicles. Turn a ridiculous job into a thriving operation, if your friends actually help.",
+      "averageUserRating": 2.15384,
       "trackCensoredName": "Moon Sweepers!",
       "trackViewUrl": "https://apps.apple.com/us/app/moon-sweepers/id6839571330?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 3.5,
+      "sellerName": "Talez Brian",
+      "minimumOsVersion": "15.0",
       "genres": [
         "Entertainment"
       ],
-      "minimumOsVersion": "15.0",
-      "bundleId": "com.talezgames.moonsweepers",
-      "userRatingCount": 4,
+      "price": 4.99,
+      "userRatingCount": 13,
       "country": "USA"
     }
   ]

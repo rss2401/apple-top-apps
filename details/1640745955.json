@@ -215,7 +215,8 @@
       "userRatingCount": 54138
     },
     {
-      "isGameCenterEnabled": false,
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ac/1e/ecac1e89-b38c-4fff-aa44-429e9b40de7b/AppIcon_Poe-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/12/ac/a112ac1f-2bae-0f30-7d58-798d650900a2/0_APP_IPHONE_55_0.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/b8/12/4cb812f9-4676-7c27-e55f-2caf04ae27f7/1_APP_IPHONE_55_1.png/392x696bb.png",
@@ -236,11 +237,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/cb/29/f2cb2940-7456-0904-ad5e-a1695f18c516/6_APP_IPAD_PRO_3GEN_129_6.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/fb/35/a7fb35fb-f8c6-51c5-8669-d29fce787302/7_APP_IPAD_PRO_3GEN_129_7.png/360x480bb.jpg"
       ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ac/1e/ecac1e89-b38c-4fff-aa44-429e9b40de7b/AppIcon_Poe-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -387,9 +384,13 @@
         "Infrequent/Mild Sexual Content and Nudity"
       ],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "artistViewUrl": "https://apps.apple.com/us/developer/quora-inc/id456034440?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ac/1e/ecac1e89-b38c-4fff-aa44-429e9b40de7b/AppIcon_Poe-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ac/1e/ecac1e89-b38c-4fff-aa44-429e9b40de7b/AppIcon_Poe-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 4.71635,
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -402,32 +403,32 @@
         "ES",
         "ZH"
       ],
-      "fileSizeBytes": "49373184",
-      "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 53807,
+      "userRatingCountForCurrentVersion": 53812,
       "trackContentRating": "17+",
-      "averageUserRatingForCurrentVersion": 4.71641,
+      "formattedPrice": "Free",
+      "fileSizeBytes": "49373184",
       "artistId": 456034440,
       "artistName": "Quora, Inc.",
       "genres": [
         "Productivity",
         "Reference"
       ],
-      "sellerName": "Quora, Inc",
       "price": 0,
-      "trackId": 1640745955,
-      "trackName": "Poe – Fast AI Chat",
       "bundleId": "com.quora.app.Experts",
-      "releaseDate": "2022-12-19T08:00:00Z",
-      "currentVersionReleaseDate": "2026-12-09T13:39:58Z",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "releaseNotes": "Bug fixes and performance improvements.",
       "genreIds": [
         "6007",
         "6006"
       ],
+      "minimumOsVersion": "17.4",
+      "sellerName": "Quora, Inc",
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
+      "releaseDate": "2022-12-19T08:00:00Z",
+      "trackId": 1640745955,
+      "trackName": "Poe – Fast AI Chat",
       "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-12-09T13:39:58Z",
+      "releaseNotes": "Bug fixes and performance improvements.",
       "version": "6.2.0",
       "wrapperType": "software",
       "currency": "USD",
@@ -435,9 +436,8 @@
       "trackCensoredName": "Poe – Fast AI Chat",
       "trackViewUrl": "https://apps.apple.com/us/app/poe-fast-ai-chat/id1640745955?uo=4",
       "contentAdvisoryRating": "17+",
-      "averageUserRating": 4.71641,
-      "minimumOsVersion": "17.4",
-      "userRatingCount": 53807,
+      "averageUserRating": 4.71635,
+      "userRatingCount": 53812,
       "country": "USA"
     }
   ]

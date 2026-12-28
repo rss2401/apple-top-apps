@@ -186,10 +186,6 @@
       "userRatingCount": 178643
     },
     {
-      "features": [
-        "iosUniversal"
-      ],
-      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/f1/b6/fef1b663-5df9-e23f-567e-a297e42d12bb/oQfQDfpzmEpEAfDKUAWAFEBCIKTgFAJcBBNAJX.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/35/3b/59353b6b-2a75-cfc6-a94b-2d79411e0192/ogZX9AEQBnBiLiICAEkP2kfaAQB0ABAAdAA1xh.png/320x480bb.jpg",
@@ -204,10 +200,15 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/89/7b/3a897b59-5346-7ff9-e781-83ec6239a9c0/oMBAOiRmUhhkBqrAkftB12Z9QBiAgAAAL10PE9.png/576x768bb.png"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/fa/d6/0bfad66c-c238-8478-410a-f727d270efa7/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/9b/91/c59b91e8-9cd7-9472-8c92-da500590a336/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
+      "advisories": [
+        "无限制网页访问"
+      ],
+      "kind": "software",
       "artistViewUrl": "https://apps.apple.com/cn/developer/beijing-douyin-technology-co-ltd/id1170416082?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/fa/d6/0bfad66c-c238-8478-410a-f727d270efa7/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/fa/d6/0bfad66c-c238-8478-410a-f727d270efa7/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/9b/91/c59b91e8-9cd7-9472-8c92-da500590a336/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/9b/91/c59b91e8-9cd7-9472-8c92-da500590a336/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -342,48 +343,47 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "无限制网页访问"
+      "features": [
+        "iosUniversal"
       ],
-      "kind": "software",
-      "averageUserRating": 4.06893,
-      "trackContentRating": "17+",
-      "averageUserRatingForCurrentVersion": 4.06893,
-      "trackCensoredName": "抖音商城-下单返积分、退货包运费",
       "languageCodesISO2A": [
         "EN",
         "ZH"
       ],
-      "fileSizeBytes": "781760512",
+      "fileSizeBytes": "781206528",
       "formattedPrice": "免费",
-      "userRatingCountForCurrentVersion": 224809,
-      "contentAdvisoryRating": "17+",
-      "trackViewUrl": "https://apps.apple.com/cn/app/%E6%8A%96%E9%9F%B3%E5%95%86%E5%9F%8E-%E4%B8%8B%E5%8D%95%E8%BF%94%E7%A7%AF%E5%88%86-%E9%80%80%E8%B4%A7%E5%8C%85%E8%BF%90%E8%B4%B9/id1485191072?uo=4",
-      "artistId": 1170416082,
-      "artistName": "Beijing Douyin Technology Co., Ltd.",
+      "userRatingCountForCurrentVersion": 227615,
+      "trackContentRating": "17+",
+      "averageUserRatingForCurrentVersion": 4.0675,
+      "releaseNotes": "1）优化相关性能，提升用户体验；\n2）好券超省心，好价不费心。抖音商城年终狂欢季，送你惊喜消费券！",
       "genres": [
         "购物"
       ],
-      "price": 0,
       "bundleId": "com.ss.iphone.ugc.Live.lite",
-      "trackId": 1485191072,
+      "price": 0,
       "trackName": "抖音商城-下单返积分、退货包运费",
-      "minimumOsVersion": "15.0",
       "releaseDate": "2019-11-08T08:00:00Z",
       "genreIds": [
         "6024"
       ],
+      "minimumOsVersion": "15.0",
       "primaryGenreName": "Shopping",
       "primaryGenreId": 6024,
       "sellerName": "Beijing Douyin Technology Co., Ltd.",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-12-17T02:55:27Z",
-      "releaseNotes": "1）优化相关性能，提升用户体验；\n2）好券超省心，好价不费心。抖音商城年终狂欢季，送你惊喜消费券！",
-      "version": "41.6.0",
+      "currentVersionReleaseDate": "2026-12-24T02:56:19Z",
+      "version": "41.7.0",
       "wrapperType": "software",
       "currency": "CNY",
       "description": "抖音电商旗下官方购物 APP。汇集精选好物，提供商品浏览、商品选购、订单管理、好物分享等电商功能。现在下载抖音商城APP，随时随地，购物无忧，让美好生活触手可得！\n\n【新人立减，首单包邮】 \n新人首单立减，商品一件包邮，即时开启省心购物之旅！\n【补贴加倍，周末抢5折】\n天天抽红包，下单返优惠，周末更有万人团促销活动，补贴加倍更实惠，尽享购物实惠与乐趣！\n【品类丰富，天天低价】 \n运动服饰、食品生鲜、美妆护肤，家居日用... 平台严选全品类好货，亲民价格畅享高品质商品。\n【直播购物，精选好货】 \n依托直播带货优势，精选好物主播亲测，实时互动展示商品细节，告别盲目下单，购物更加安心！\n【便捷体验，流畅随心】 \n界面简洁，操作流畅。搜商品、去下单、查物流、退换货... 随时随地，便捷购物随心享。",
-      "userRatingCount": 224809,
+      "trackCensoredName": "抖音商城-下单返积分、退货包运费",
+      "trackViewUrl": "https://apps.apple.com/cn/app/%E6%8A%96%E9%9F%B3%E5%95%86%E5%9F%8E-%E4%B8%8B%E5%8D%95%E8%BF%94%E7%A7%AF%E5%88%86-%E9%80%80%E8%B4%A7%E5%8C%85%E8%BF%90%E8%B4%B9/id1485191072?uo=4",
+      "contentAdvisoryRating": "17+",
+      "averageUserRating": 4.0675,
+      "artistId": 1170416082,
+      "artistName": "Beijing Douyin Technology Co., Ltd.",
+      "trackId": 1485191072,
+      "userRatingCount": 227615,
       "country": "CHN"
     }
   ]
