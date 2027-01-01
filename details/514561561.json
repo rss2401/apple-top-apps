@@ -183,6 +183,12 @@
       "userRatingCount": 246562
     },
     {
+      "features": [
+        "iosUniversal"
+      ],
+      "artistViewUrl": "https://apps.apple.com/gb/developer/hmrc/id514561564?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/40/aa/5940aabd-bb4d-1250-89c4-5c3a4f74b93a/AppIcon-Release-Prod-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/40/aa/5940aabd-bb4d-1250-89c4-5c3a4f74b93a/AppIcon-Release-Prod-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
@@ -319,9 +325,6 @@
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "advisories": [],
-      "features": [
-        "iosUniversal"
-      ],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/e3/1d/dfe31d97-ae86-da34-fb4a-c06e2ee9ba23/iOS_6.9_phone_1.png/320x480bb.jpg",
@@ -340,47 +343,44 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/e7/b6/1ce7b6cf-be61-3756-8e4d-642b41e6afc7/iPad_Pro__U002812.9-inch_U0029__U00283rd_generation_U0029_6.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/40/aa/5940aabd-bb4d-1250-89c4-5c3a4f74b93a/AppIcon-Release-Prod-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/40/aa/5940aabd-bb4d-1250-89c4-5c3a4f74b93a/AppIcon-Release-Prod-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/40/aa/5940aabd-bb4d-1250-89c4-5c3a4f74b93a/AppIcon-Release-Prod-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/gb/developer/hmrc/id514561564?uo=4",
-      "releaseNotes": "This release includes a major upgrade to the app’s dark mode settings. It improves usability and accessibility throughout the app.\n\nThis release also makes the app more stable and reliable. Improved monitoring will help us detect and resolve issues quickly.",
+      "bundleId": "uk.gov.hmrc.TaxCalc",
+      "averageUserRating": 4.77695,
+      "trackCensoredName": "HMRC",
+      "trackViewUrl": "https://apps.apple.com/gb/app/hmrc/id514561561?uo=4",
+      "contentAdvisoryRating": "4+",
+      "artistId": 514561564,
+      "artistName": "HMRC",
       "genres": [
         "Finance"
       ],
-      "artistId": 514561564,
-      "artistName": "HMRC",
-      "sellerName": "HMRC",
-      "trackId": 514561561,
-      "trackName": "HMRC",
       "price": 0,
-      "releaseDate": "2012-05-28T07:00:00Z",
-      "primaryGenreName": "Finance",
-      "primaryGenreId": 6015,
-      "bundleId": "uk.gov.hmrc.TaxCalc",
+      "sellerName": "HMRC",
+      "minimumOsVersion": "15.0",
       "genreIds": [
         "6015"
       ],
-      "minimumOsVersion": "15.0",
+      "primaryGenreName": "Finance",
+      "primaryGenreId": 6015,
+      "releaseDate": "2012-05-28T07:00:00Z",
+      "trackId": 514561561,
+      "trackName": "HMRC",
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-12-14T14:45:05Z",
+      "releaseNotes": "This release includes a major upgrade to the app’s dark mode settings. It improves usability and accessibility throughout the app.\n\nThis release also makes the app more stable and reliable. Improved monitoring will help us detect and resolve issues quickly.",
       "version": "19.8.0",
       "wrapperType": "software",
       "currency": "GBP",
       "description": "Take control of your money and tax with the HMRC app\n\nIt’s secure, free to download, and easy to use. Get on it, and join millions of people already saving time with the HMRC app.\n\nKey Features: \n- Quick setup: sign in using face recognition, fingerprint scan, or a six-digit PIN \n- Stay in control: check your tax code and see your pay before it even shows in your bank, so you know you're paying the right amount\n- Claim a tax refund: find out if you’re due any tax back from us and quickly claim a refund if you’re owed one \n- Check your State Pension: see how much State Pension you could get, when you can get it and how to increase it, if you can \n- Self Assessment: a safe and secure way to make Self Assessment payments and get information you'll need to file \n- Child Benefit support: claim, manage, and update your Child Benefit details \n- National Insurance: find and save your National Insurance number so you have it when you need it \n- Go paperless: opt to receive key messages from HMRC online\n\nDownload the HMRC app today and stay on top of your money and taxes",
-      "averageUserRatingForCurrentVersion": 4.77696,
-      "averageUserRating": 4.77696,
-      "trackCensoredName": "HMRC",
+      "averageUserRatingForCurrentVersion": 4.77695,
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "35526656",
       "formattedPrice": "Free",
-      "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 267276,
-      "trackViewUrl": "https://apps.apple.com/gb/app/hmrc/id514561561?uo=4",
+      "userRatingCountForCurrentVersion": 268618,
       "trackContentRating": "4+",
-      "userRatingCount": 267276,
+      "userRatingCount": 268618,
       "country": "GBR"
     }
   ]

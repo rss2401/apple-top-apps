@@ -3,10 +3,6 @@
   "results": [
     {
       "isGameCenterEnabled": false,
-      "advisories": [],
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -141,6 +137,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/b3/31/89/b331899c-020f-8cb8-4f27-50da83c75564/b74eb9d1-c374-4a4b-ae76-afddaee51f6f_12343_DfT_iPhone_5.5_inch_1242x2208_KYTS_App_Store_images_v1_0-01.png/392x696bb.png",
@@ -162,18 +159,22 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/4e/95/8d4e9519-c6a2-57d7-b359-edbcd3dac4ca/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
       "artistViewUrl": "https://apps.apple.com/gb/developer/tso-the-stationery-office/id463289102?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/4e/95/8d4e9519-c6a2-57d7-b359-edbcd3dac4ca/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/4e/95/8d4e9519-c6a2-57d7-b359-edbcd3dac4ca/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "releaseNotes": "App reliability improvements and content updates",
-      "artistId": 463289102,
+      "price": 2.99,
       "artistName": "TSO (The Stationery Office)",
       "genres": [
         "Education",
         "Reference"
       ],
-      "price": 2.99,
+      "artistId": 463289102,
       "bundleId": "uk.gov.dft.knowyourtrafficsigns",
+      "minimumOsVersion": "15.0",
       "genreIds": [
         "6017",
         "6006"
@@ -182,9 +183,6 @@
       "primaryGenreId": 6017,
       "sellerName": "The Stationery Office Limited",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseDate": "2024-02-27T08:00:00Z",
-      "trackId": 6466648716,
-      "trackName": "DfT Know Your Traffic Signs",
       "currentVersionReleaseDate": "2025-09-07T12:14:56Z",
       "version": "1.3.0",
       "wrapperType": "software",
@@ -196,15 +194,17 @@
       ],
       "fileSizeBytes": "104189952",
       "formattedPrice": "£2.99",
-      "userRatingCountForCurrentVersion": 51,
+      "userRatingCountForCurrentVersion": 52,
       "trackContentRating": "4+",
+      "averageUserRating": 4.67307,
+      "averageUserRatingForCurrentVersion": 4.67307,
       "trackCensoredName": "DfT Know Your Traffic Signs",
       "trackViewUrl": "https://apps.apple.com/gb/app/dft-know-your-traffic-signs/id6466648716?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.66667,
-      "averageUserRating": 4.66667,
-      "minimumOsVersion": "15.0",
-      "userRatingCount": 51,
+      "releaseDate": "2024-02-27T08:00:00Z",
+      "trackName": "DfT Know Your Traffic Signs",
+      "trackId": 6466648716,
+      "userRatingCount": 52,
       "country": "GBR"
     }
   ]

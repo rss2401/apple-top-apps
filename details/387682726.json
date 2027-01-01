@@ -192,15 +192,15 @@
       "userRatingCount": 1748507
     },
     {
-      "advisories": [
-        "偶尔/轻微的竞赛"
-      ],
-      "isGameCenterEnabled": false,
       "artistViewUrl": "https://apps.apple.com/cn/developer/%E6%B5%99%E6%B1%9F%E6%B7%98%E5%AE%9D%E7%BD%91%E7%BB%9C%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/id1597411546?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/3a/7e/ad3a7ee2-b3c3-b25a-d3fa-4e7a38bfacea/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/3a/7e/ad3a7ee2-b3c3-b25a-d3fa-4e7a38bfacea/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
+      ],
+      "advisories": [
+        "偶尔/轻微的竞赛"
       ],
       "kind": "software",
       "screenshotUrls": [
@@ -355,10 +355,10 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "averageUserRating": 4.1279,
       "trackCensoredName": "淘宝-年货节！",
       "trackViewUrl": "https://apps.apple.com/cn/app/%E6%B7%98%E5%AE%9D-%E5%B9%B4%E8%B4%A7%E8%8A%82/id387682726?uo=4",
       "contentAdvisoryRating": "12+",
-      "averageUserRating": 4.12795,
       "artistId": 1597411546,
       "artistName": "浙江淘宝网络有限公司",
       "genres": [
@@ -366,24 +366,23 @@
         "生活"
       ],
       "price": 0,
-      "sellerName": "Zhejiang Taobao Network Co.,Ltd",
-      "primaryGenreName": "Shopping",
-      "primaryGenreId": 6024,
-      "minimumOsVersion": "15.0",
       "bundleId": "com.taobao.taobao4iphone",
+      "releaseDate": "2010-09-04T03:48:51Z",
+      "minimumOsVersion": "15.0",
+      "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6024",
         "6012"
       ],
-      "isVppDeviceBasedLicensingEnabled": true,
-      "releaseDate": "2010-09-04T03:48:51Z",
-      "currentVersionReleaseDate": "2026-12-22T13:19:46Z",
       "releaseNotes": "年货节：官方立减商品8.8折起，年货爆款5折起！\n天猫精喜盒：0.01元赢千元惊喜礼\n直播：主播折扣券8.5折起，抢券享折上折\n超级品类周：新趋年货8.8折起\n淘宝秒杀：上淘宝秒杀，天天有好价\n购物金：万券可叠购物金 晚8点限时膨胀5折起",
+      "sellerName": "Zhejiang Taobao Network Co.,Ltd",
+      "primaryGenreName": "Shopping",
+      "primaryGenreId": 6024,
+      "currentVersionReleaseDate": "2026-12-22T13:19:46Z",
       "version": "10.70.30",
       "wrapperType": "software",
       "currency": "CNY",
       "description": "淘宝（iPhone版）是淘宝专为iPhone手机用户推出的一个好逛、丰富、有趣的消费生活社区，淘宝作为中国领先的数字零售平台，构建技术驱动、参与者共创的生态体系，汇聚数十万国际与中国品牌、上千万中小商家、众多内容创作者，提供20亿在线商品和沉浸式体验，满足10亿用户的多样化、个性化、品质化需求，有“万能的淘宝”之称。每天有来自世界各地的消费者来“逛淘宝”，“逛淘宝”已经融入国民特别是年轻人的日常生活习惯之中，他们从淘宝上获取商品信息并感知新潮流，还可以通过直播、短视频与喜爱的商家和KOL进行互动。\n\n产品特色：\n1、齐全的全球品牌供给\n汇聚数十万国际与中国品牌和零售商，向中国及海外消费者供给全球品牌商品以及传统零售店无法提供的商品。\n2、多样的中小卖家供给\n集结上千万中小商家及新生代创业者，从进口尖货到国潮品牌，从土特产、工厂货到设计师品牌、手工艺品，应有尽有。\n3、有趣的内容\n打造丰富的内容场景，汇集上亿的创作者，通过短视频、直播、互动等方式，让消费者不仅快乐购物，还可以看起来，玩起来，逛起来。\n4、安全顺畅的服务体验\n以技术驱动做保障，从搜索推荐、购物车、下单支付、物流、售后等服务全链路，保证消费者安全、快乐、顺畅的购物体验感。\n5、优质的主播严选\n淘宝直播，为用户提供好看又好买的购物体验。通过培养孵化以及扶持优质主播及店铺直播，建立丰富有趣的内容生态。\n6、88VIP的会员专享特权\n超级会员专享百万商品折上95折，同时享受免费包邮、专属客服、专享优惠、专属活动、专属礼品等权益。",
-      "averageUserRatingForCurrentVersion": 4.12795,
       "languageCodesISO2A": [
         "EN",
         "KK",
@@ -394,11 +393,12 @@
       ],
       "fileSizeBytes": "295642112",
       "formattedPrice": "免费",
-      "userRatingCountForCurrentVersion": 1831111,
+      "userRatingCountForCurrentVersion": 1832511,
       "trackContentRating": "12+",
-      "trackName": "淘宝-年货节！",
+      "averageUserRatingForCurrentVersion": 4.1279,
       "trackId": 387682726,
-      "userRatingCount": 1831111,
+      "trackName": "淘宝-年货节！",
+      "userRatingCount": 1832511,
       "country": "CHN"
     }
   ]

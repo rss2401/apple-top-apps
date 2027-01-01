@@ -234,10 +234,6 @@
       "artistViewUrl": "https://apps.apple.com/gb/developer/blue-zoo/id938119031?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/9d/22/119d2274-b584-1269-2f95-e7176d86070f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/9d/22/119d2274-b584-1269-2f95-e7176d86070f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "advisories": [],
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -372,24 +368,35 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
+      "sellerUrl": "http://www.numberblocks.tv",
       "averageUserRatingForCurrentVersion": 3.69565,
       "languageCodesISO2A": [
         "EN"
       ],
-      "sellerUrl": "http://www.numberblocks.tv",
       "fileSizeBytes": "291274752",
       "formattedPrice": "£2.99",
       "userRatingCountForCurrentVersion": 23,
       "trackContentRating": "4+",
-      "averageUserRating": 3.69565,
       "releaseNotes": "- Fixed loading issue",
-      "trackCensoredName": "Numberblocks: Hide and Seek",
-      "trackViewUrl": "https://apps.apple.com/gb/app/numberblocks-hide-and-seek/id1328950963?uo=4",
       "contentAdvisoryRating": "4+",
+      "averageUserRating": 3.69565,
       "artistId": 938119031,
       "artistName": "Blue-Zoo",
+      "genres": [
+        "Education",
+        "Games",
+        "Puzzle",
+        "Family"
+      ],
       "price": 2.99,
+      "bundleId": "uk.co.bluezoo.numberblocks.game1",
+      "trackName": "Numberblocks: Hide and Seek",
+      "trackId": 1328950963,
       "releaseDate": "2018-12-22T01:15:30Z",
       "minimumOsVersion": "13.0",
       "genreIds": [
@@ -400,22 +407,15 @@
       ],
       "primaryGenreName": "Education",
       "primaryGenreId": 6017,
-      "currentVersionReleaseDate": "2025-09-05T18:48:21Z",
-      "trackId": 1328950963,
-      "trackName": "Numberblocks: Hide and Seek",
       "sellerName": "BLUE-ZOO PRODUCTIONS LTD",
       "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2025-09-05T18:48:21Z",
       "version": "1.6.4",
       "wrapperType": "software",
       "currency": "GBP",
       "description": "From the multi award-winning animators and producers of BAFTA nominated pre-school learning favourites Alphablocks and Numberblocks, we bring you Numberblocks Hide and Seek.\n\nAs seen on Cbeebies.\n\nThis app helps your child get to grips with addition, number bonds and other key number skills. Find the hidden Numberblocks, add them together and see what happens. \n\n● Every time you get to Ten, you win something new to play with.\n\n► Play hide and seek! Tap on the Numberblocks when they poke their heads out.\n\n► When you have found two Numberblocks, drag one on top of the other to start the number magic. \n\n► Predict what will happen when you add them together - if you don’t know, take a guess.\n\n► Make the number magic happen yourself: drag both Numberblocks into the white shape. Watch the number magic happen.      \n                  \n► Keep finding more Numberblocks and adding them on until you make a Ten.               \n\n► An animation plays to celebrate every time you make Ten.         \n\n► You will also discover a new interactive plaything in the park. Try playing with it!\n\nAs you keep playing, the sums get gradually harder and the Numberblocks try out new number shapes. This helps children get better at recognising amounts on sight. If a Numberblock looks unfamiliar, try counting their blocks!\n\nKeep going to fill the park with playthings. After discovering all 20, you can restart the game and play again. Repeat play is a great way to get better at your number bonds and predicting which Numberblocks you will make.",
-      "bundleId": "uk.co.bluezoo.numberblocks.game1",
-      "genres": [
-        "Education",
-        "Games",
-        "Puzzle",
-        "Family"
-      ],
+      "trackCensoredName": "Numberblocks: Hide and Seek",
+      "trackViewUrl": "https://apps.apple.com/gb/app/numberblocks-hide-and-seek/id1328950963?uo=4",
       "userRatingCount": 23,
       "country": "GBR"
     }

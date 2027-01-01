@@ -192,6 +192,9 @@
     },
     {
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -326,12 +329,12 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
+      "advisories": [],
       "kind": "software",
-      "appletvScreenshotUrls": [],
+      "artistViewUrl": "https://apps.apple.com/cn/developer/oleksandr-hamlii/id1661419575?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/45/49/8d4549e2-f4a0-1fda-bb46-5e67168a5cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/45/49/8d4549e2-f4a0-1fda-bb46-5e67168a5cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/45/49/8d4549e2-f4a0-1fda-bb46-5e67168a5cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/2c/b6/422cb697-0f48-4556-c539-984e73efc2a4/Frame_Connect.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/93/b4/ba93b45d-641b-739d-1ee9-a1a16a216a20/Frame_Tools.png/320x480bb.jpg",
@@ -356,10 +359,8 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/e4/e0/dae4e0a1-6991-4bb1-689e-9520681d4704/Frame_77.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/78/5d/54785d33-d5f2-3b54-8f96-fa6533ff64b4/Frame_73.png/360x480bb.jpg"
       ],
-      "artistViewUrl": "https://apps.apple.com/cn/developer/oleksandr-hamlii/id1661419575?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/45/49/8d4549e2-f4a0-1fda-bb46-5e67168a5cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/45/49/8d4549e2-f4a0-1fda-bb46-5e67168a5cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "advisories": [],
+      "appletvScreenshotUrls": [],
+      "currentVersionReleaseDate": "2026-12-05T01:14:07Z",
       "releaseNotes": "- 修复和改进",
       "artistId": 1661419575,
       "artistName": "Oleksandr Hamlii",
@@ -368,24 +369,28 @@
         "软件开发工具"
       ],
       "price": 8,
-      "trackId": 1661419573,
-      "trackName": "atvTools",
       "bundleId": "dev.vodik7.atvtools.atvTools",
-      "sellerName": "Oleksandr Hamlii",
+      "releaseDate": "2023-03-15T07:00:00Z",
+      "trackName": "atvTools",
+      "trackId": 1661419573,
       "minimumOsVersion": "15",
       "genreIds": [
         "6002",
         "6026"
       ],
-      "releaseDate": "2023-03-15T07:00:00Z",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
-      "currentVersionReleaseDate": "2026-12-05T01:14:07Z",
+      "sellerName": "Oleksandr Hamlii",
+      "isVppDeviceBasedLicensingEnabled": true,
       "version": "1.7.1",
       "wrapperType": "software",
       "currency": "CNY",
       "description": "开发的应用程序用于通过 iOS 设备控制电视设备。您需要在 Android 设备上启用 USB/网络调试才能使其工作\n根据设备的不同，某些功能可能不可用。此外，它尚未经过测试\n\n应用程序允许：\n- 从 iOS 设备安装（侧载）应用程序到电视设备\n- 控制电视应用程序（包括打开、卸载、禁用/启用和下载 APK）\n- 控制应用程序权限（授予/撤销）\n- 内置文件管理器\n- 截屏或录屏（由于操作系统限制，您无法捕获任何视频内容）\n- 将文件从手机发送到电视\n- 使用应用程序中的遥控器和鼠标模式控制您的设备\n- 在 iOS 设备上打开频道（仅限 Android TV 8+）\n- 从手机粘贴文本\n- 运行 Shell 命令\n- 使用一个按钮清除所有应用程序缓存\n- 重新启动并打开电视设备\n- 查看 CPU、RAM、网络和存储的使用情况\n- 查看正在运行的应用程序并在需要时强制停止它们",
+      "trackViewUrl": "https://apps.apple.com/cn/app/atvtools/id1661419573?uo=4",
       "sellerUrl": "https://tvdevinfo.com",
+      "averageUserRatingForCurrentVersion": 4.52507,
+      "averageUserRating": 4.52507,
+      "trackCensoredName": "atvTools",
       "languageCodesISO2A": [
         "EN",
         "DE",
@@ -394,29 +399,16 @@
         "TR",
         "UK"
       ],
-      "trackContentRating": "4+",
       "fileSizeBytes": "71984128",
       "formattedPrice": "¥8.00",
-      "userRatingCountForCurrentVersion": 1091,
-      "averageUserRatingForCurrentVersion": 4.52245,
-      "trackCensoredName": "atvTools",
-      "trackViewUrl": "https://apps.apple.com/cn/app/atvtools/id1661419573?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.52245,
-      "isVppDeviceBasedLicensingEnabled": true,
-      "userRatingCount": 1091,
+      "userRatingCountForCurrentVersion": 1097,
+      "trackContentRating": "4+",
+      "userRatingCount": 1097,
       "country": "CHN"
     },
     {
-      "artistViewUrl": "https://apps.apple.com/de/developer/oleksandr-hamlii/id1661419575?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/45/49/8d4549e2-f4a0-1fda-bb46-5e67168a5cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/45/49/8d4549e2-f4a0-1fda-bb46-5e67168a5cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
-      "advisories": [],
-      "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/3b/53/b93b53a1-cdea-563c-15dc-f867b34a6fb6/Frame_Connect.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/08/b3/0b08b3e1-dbd8-85ef-80f2-2fa23517a25e/Frame_Tools.png/320x480bb.jpg",
@@ -443,6 +435,9 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/45/49/8d4549e2-f4a0-1fda-bb46-5e67168a5cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -577,38 +572,13 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "averageUserRating": 4.67307,
-      "trackCensoredName": "atvTools",
-      "trackViewUrl": "https://apps.apple.com/de/app/atvtools/id1661419573?uo=4",
-      "contentAdvisoryRating": "4+",
-      "genres": [
-        "Dienst­programme",
-        "Entwickler-Tools"
-      ],
-      "artistId": 1661419575,
-      "artistName": "Oleksandr Hamlii",
-      "price": 0.99,
-      "bundleId": "dev.vodik7.atvtools.atvTools",
-      "trackId": 1661419573,
-      "trackName": "atvTools",
-      "releaseDate": "2023-01-08T08:00:00Z",
+      "advisories": [],
+      "kind": "software",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/45/49/8d4549e2-f4a0-1fda-bb46-5e67168a5cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/45/49/8d4549e2-f4a0-1fda-bb46-5e67168a5cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/de/developer/oleksandr-hamlii/id1661419575?uo=4",
       "currentVersionReleaseDate": "2026-12-05T01:14:07Z",
-      "minimumOsVersion": "15",
-      "genreIds": [
-        "6002",
-        "6026"
-      ],
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "sellerName": "Oleksandr Hamlii",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "- Fehlerbehebungen und Verbesserungen",
-      "version": "1.7.1",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "App zur Steuerung Ihrer TV-Geräte von Ihren iOS-Geräten aus. Sie müssen USB-/Netzwerk-Debugging auf Ihrem Android-Gerät aktiviert haben, damit es funktioniert.\nJe nach Gerät sind einige Funktionen möglicherweise nicht verfügbar. Außerdem wurde es nicht getestet.\n\nApp ermöglicht:\n- Apps von Ihrem iOS-Gerät auf Ihre TV-Geräte installieren (seitladen)\n- Ihre TV-Apps steuern (einschließlich Öffnen, Deinstallieren, Deaktivieren/Aktivieren und Herunterladen von APK)\n- App-Berechtigungen steuern (erteilen/widerrufen)\n- Integrierter Dateimanager\n- Screenshots oder Bildschirmaufnahmen machen (aufgrund von Betriebssystemeinschränkungen können Sie keine Videoinhalte aufnehmen)\n- Dateien von Ihrem Telefon an den Fernseher senden\n- Ihr Gerät mit Fernbedienung und Mausmodus in der App steuern\n- Kanäle auf Ihrem iOS-Gerät öffnen (nur Android TV 8+)\n- Text von Ihrem Telefon einfügen\n- Shell-Befehle ausführen\n- Alle App-Caches mit einer Taste löschen\n- TV-Gerät neu starten und einschalten\n- CPU-, RAM-, Netzwerk- und Speichernutzung anzeigen\n- Laufende Apps anzeigen und sie bei Bedarf zwangsweise stoppen",
       "averageUserRatingForCurrentVersion": 4.67307,
-      "sellerUrl": "https://tvdevinfo.com",
       "languageCodesISO2A": [
         "EN",
         "DE",
@@ -617,10 +587,40 @@
         "TR",
         "UK"
       ],
-      "fileSizeBytes": "71984128",
-      "formattedPrice": "0,99 €",
       "userRatingCountForCurrentVersion": 52,
       "trackContentRating": "4+",
+      "sellerUrl": "https://tvdevinfo.com",
+      "artistId": 1661419575,
+      "artistName": "Oleksandr Hamlii",
+      "genres": [
+        "Dienst­programme",
+        "Entwickler-Tools"
+      ],
+      "price": 0.99,
+      "bundleId": "dev.vodik7.atvtools.atvTools",
+      "releaseNotes": "- Fehlerbehebungen und Verbesserungen",
+      "releaseDate": "2023-01-08T08:00:00Z",
+      "minimumOsVersion": "15",
+      "genreIds": [
+        "6002",
+        "6026"
+      ],
+      "sellerName": "Oleksandr Hamlii",
+      "trackId": 1661419573,
+      "trackName": "atvTools",
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
+      "isVppDeviceBasedLicensingEnabled": true,
+      "version": "1.7.1",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "App zur Steuerung Ihrer TV-Geräte von Ihren iOS-Geräten aus. Sie müssen USB-/Netzwerk-Debugging auf Ihrem Android-Gerät aktiviert haben, damit es funktioniert.\nJe nach Gerät sind einige Funktionen möglicherweise nicht verfügbar. Außerdem wurde es nicht getestet.\n\nApp ermöglicht:\n- Apps von Ihrem iOS-Gerät auf Ihre TV-Geräte installieren (seitladen)\n- Ihre TV-Apps steuern (einschließlich Öffnen, Deinstallieren, Deaktivieren/Aktivieren und Herunterladen von APK)\n- App-Berechtigungen steuern (erteilen/widerrufen)\n- Integrierter Dateimanager\n- Screenshots oder Bildschirmaufnahmen machen (aufgrund von Betriebssystemeinschränkungen können Sie keine Videoinhalte aufnehmen)\n- Dateien von Ihrem Telefon an den Fernseher senden\n- Ihr Gerät mit Fernbedienung und Mausmodus in der App steuern\n- Kanäle auf Ihrem iOS-Gerät öffnen (nur Android TV 8+)\n- Text von Ihrem Telefon einfügen\n- Shell-Befehle ausführen\n- Alle App-Caches mit einer Taste löschen\n- TV-Gerät neu starten und einschalten\n- CPU-, RAM-, Netzwerk- und Speichernutzung anzeigen\n- Laufende Apps anzeigen und sie bei Bedarf zwangsweise stoppen",
+      "formattedPrice": "0,99 €",
+      "averageUserRating": 4.67307,
+      "trackCensoredName": "atvTools",
+      "trackViewUrl": "https://apps.apple.com/de/app/atvtools/id1661419573?uo=4",
+      "contentAdvisoryRating": "4+",
+      "fileSizeBytes": "71984128",
       "userRatingCount": 52,
       "country": "DEU"
     },
@@ -842,6 +842,12 @@
       "country": "GBR"
     },
     {
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
+      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/43/7a/50437ac7-8bac-dc3e-9e4b-af0c13d1800c/Frame_Connect.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/e5/a0/67e5a031-3e47-0dfe-7e4c-ebd9410ebec3/Frame_Tools.png/320x480bb.jpg",
@@ -867,11 +873,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/91/1b/74911b26-2fc7-850d-35d0-328d96964cd3/Frame_69.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/45/49/8d4549e2-f4a0-1fda-bb46-5e67168a5cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/45/49/8d4549e2-f4a0-1fda-bb46-5e67168a5cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/45/49/8d4549e2-f4a0-1fda-bb46-5e67168a5cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/us/developer/oleksandr-hamlii/id1661419575?uo=4",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -1006,14 +1011,33 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
-      "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/us/developer/oleksandr-hamlii/id1661419575?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/45/49/8d4549e2-f4a0-1fda-bb46-5e67168a5cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/45/49/8d4549e2-f4a0-1fda-bb46-5e67168a5cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "sellerUrl": "https://tvdevinfo.com",
-      "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.82474,
+      "currentVersionReleaseDate": "2026-12-05T01:14:07Z",
+      "artistId": 1661419575,
+      "artistName": "Oleksandr Hamlii",
+      "genres": [
+        "Utilities",
+        "Developer Tools"
+      ],
+      "bundleId": "dev.vodik7.atvtools.atvTools",
+      "trackId": 1661419573,
+      "trackName": "atvTools",
+      "minimumOsVersion": "15",
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
+      "releaseNotes": "- Fixes & improvements",
+      "genreIds": [
+        "6002",
+        "6026"
+      ],
+      "releaseDate": "2023-01-08T08:00:00Z",
+      "sellerName": "Oleksandr Hamlii",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "version": "1.7.1",
+      "wrapperType": "software",
+      "currency": "USD",
+      "description": "App developed to control your TV devices from your iOS devices. You need to have enabled USB/Network debugging on your Android device to get it work\nDepending on the device, some functions may not be available. Also it is not tested\n\nApp allows:\n- Install (sideload) apps from your iOS device to your TV devices\n- Control your TV apps (include opening, uninstalling, disabling/enabling and downloading APK)\n- Control apps permissions (grant/revoke)\n- Build-in File Manager\n- Make screenshot or screenrecord (you can't capture any video content due to OS restrictions)\n- Send files from your phone to TV\n- Control your device using remote control and mouse mode in the app \n- Open channels on your iOS device (only Android TV 8+)\n- Paste text from your phone\n- Run Shell commands\n- Clear all apps cache using one button\n- Reboot and power TV device \n- See usage of CPU, RAM, network and storage\n- See running apps and force-stop them if needed",
+      "averageUserRating": 4.82383,
+      "trackCensoredName": "atvTools",
       "languageCodesISO2A": [
         "EN",
         "DE",
@@ -1024,38 +1048,14 @@
       ],
       "fileSizeBytes": "71984128",
       "formattedPrice": "$0.99",
-      "userRatingCountForCurrentVersion": 194,
-      "artistId": 1661419575,
-      "artistName": "Oleksandr Hamlii",
-      "genres": [
-        "Utilities",
-        "Developer Tools"
-      ],
-      "price": 0.99,
-      "bundleId": "dev.vodik7.atvtools.atvTools",
-      "genreIds": [
-        "6002",
-        "6026"
-      ],
-      "minimumOsVersion": "15",
-      "releaseDate": "2023-01-08T08:00:00Z",
-      "trackId": 1661419573,
-      "trackName": "atvTools",
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "sellerName": "Oleksandr Hamlii",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-12-05T01:14:07Z",
-      "version": "1.7.1",
-      "wrapperType": "software",
-      "currency": "USD",
-      "description": "App developed to control your TV devices from your iOS devices. You need to have enabled USB/Network debugging on your Android device to get it work\nDepending on the device, some functions may not be available. Also it is not tested\n\nApp allows:\n- Install (sideload) apps from your iOS device to your TV devices\n- Control your TV apps (include opening, uninstalling, disabling/enabling and downloading APK)\n- Control apps permissions (grant/revoke)\n- Build-in File Manager\n- Make screenshot or screenrecord (you can't capture any video content due to OS restrictions)\n- Send files from your phone to TV\n- Control your device using remote control and mouse mode in the app \n- Open channels on your iOS device (only Android TV 8+)\n- Paste text from your phone\n- Run Shell commands\n- Clear all apps cache using one button\n- Reboot and power TV device \n- See usage of CPU, RAM, network and storage\n- See running apps and force-stop them if needed",
-      "trackCensoredName": "atvTools",
-      "averageUserRating": 4.82474,
-      "trackViewUrl": "https://apps.apple.com/us/app/atvtools/id1661419573?uo=4",
       "contentAdvisoryRating": "4+",
-      "releaseNotes": "- Fixes & improvements",
-      "userRatingCount": 194,
+      "userRatingCountForCurrentVersion": 193,
+      "trackViewUrl": "https://apps.apple.com/us/app/atvtools/id1661419573?uo=4",
+      "averageUserRatingForCurrentVersion": 4.82383,
+      "trackContentRating": "4+",
+      "sellerUrl": "https://tvdevinfo.com",
+      "price": 0.99,
+      "userRatingCount": 193,
       "country": "USA"
     },
     {

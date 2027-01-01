@@ -2,8 +2,6 @@
   "resultCount": 1,
   "results": [
     {
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/46/7b/b6467b0a-91eb-c92b-c9dc-46abffa7cd6c/app-icon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/04/b8/ae04b850-11f1-9b34-3ad4-5fd0bf537a1d/iphone-6.9-001.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/f4/3b/6ff43bb5-2f9a-9786-3de0-6991443aeb28/iphone-6.9-002.png/320x480bb.jpg",
@@ -15,7 +13,15 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/44/4e/c9444ef0-81b5-36be-59c2-37fea248280c/ipad-13-001.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/16/a6/d316a6ab-34d4-0744-699d-2ba0a3d44332/ipad-13-002.png/360x480bb.jpg"
       ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/46/7b/b6467b0a-91eb-c92b-c9dc-46abffa7cd6c/app-icon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/46/7b/b6467b0a-91eb-c92b-c9dc-46abffa7cd6c/app-icon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/46/7b/b6467b0a-91eb-c92b-c9dc-46abffa7cd6c/app-icon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/us/developer/lovable-labs-incorporated/id1867170817?uo=4",
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -154,14 +160,8 @@
         "Unrestricted Web Access"
       ],
       "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
-      "artistViewUrl": "https://apps.apple.com/us/developer/lovable-labs-incorporated/id1867170817?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/46/7b/b6467b0a-91eb-c92b-c9dc-46abffa7cd6c/app-icon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/46/7b/b6467b0a-91eb-c92b-c9dc-46abffa7cd6c/app-icon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/100x100bb.jpg",
-      "averageUserRatingForCurrentVersion": 4.85822,
       "sellerUrl": "https://lovable.dev",
+      "trackCensoredName": "Lovable: Build Apps With AI",
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -175,26 +175,29 @@
         "ES",
         "TH"
       ],
-      "userRatingCountForCurrentVersion": 3992,
-      "trackContentRating": "17+",
-      "formattedPrice": "Free",
       "fileSizeBytes": "122477568",
-      "artistId": 1867170817,
-      "artistName": "Lovable Labs Incorporated",
+      "formattedPrice": "Free",
+      "contentAdvisoryRating": "17+",
+      "trackViewUrl": "https://apps.apple.com/us/app/lovable-build-apps-with-ai/id6757471107?uo=4",
+      "trackContentRating": "17+",
+      "averageUserRatingForCurrentVersion": 4.86069,
+      "averageUserRating": 4.86069,
+      "userRatingCountForCurrentVersion": 4099,
       "genres": [
         "Productivity",
         "Developer Tools"
       ],
+      "artistId": 1867170817,
+      "artistName": "Lovable Labs Incorporated",
       "price": 0,
-      "bundleId": "dev.lovable.build",
+      "minimumOsVersion": "16.4",
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
       "genreIds": [
         "6007",
         "6026"
       ],
-      "minimumOsVersion": "16.4",
       "sellerName": "Lovable Labs Incorporated",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
       "releaseDate": "2026-04-27T07:00:00Z",
       "trackId": 6757471107,
       "trackName": "Lovable: Build Apps With AI",
@@ -205,11 +208,8 @@
       "wrapperType": "software",
       "currency": "USD",
       "description": "Lovable turns your ideas into real, working apps and websites. Just describe what you want to make, and Lovable builds it — design, logic, backend, and all.\n\nYou don't need to know how to code. You don't need a technical co-founder. You don't need to wait months for a developer. If you can describe what you want, you can build it today.\n\nMillions of people are already using Lovable to create things they never thought they could. Founders have launched revenue-generating businesses. Marketing teams have shipped websites in an afternoon instead of waiting six weeks. Product managers bring working prototypes to meetings instead of slide decks.\n\nHere's how it works: open Lovable, describe your idea in plain language — or drop in a screenshot — and watch it come to life. Lovable generates a complete, working app with real code, beautiful design, and everything wired up. Then iterate by chatting: adjust the layout, add features, connect your payment system, refine until it's exactly right. When you're ready, deploy with one click.\n\nWhat people build on Lovable:\n- Web apps and mobile apps\n- Websites and landing pages\n- Internal tools and dashboards\n- SaaS products and marketplaces\n- Custom tools for their team\n\nIt connects to the tools you already use — Stripe for payments, GitHub for code, Notion for docs, Shopify for e-commerce, Slack for notifications, and dozens more. Authentication, database, and hosting are included from the start. No setup, no configuration, no infrastructure decisions.\n\nLovable was built from day one for people with ideas, not just engineers. That's why it feels different from other tools — simple from the first moment, with professional-quality results you'd be proud to share.\n\nOver 25 million projects have been built on the platform. Start building for free.\n\nTerms and policies: https://lovable.dev/terms",
-      "trackCensoredName": "Lovable: Build Apps With AI",
-      "trackViewUrl": "https://apps.apple.com/us/app/lovable-build-apps-with-ai/id6757471107?uo=4",
-      "contentAdvisoryRating": "17+",
-      "averageUserRating": 4.85822,
-      "userRatingCount": 3992,
+      "bundleId": "dev.lovable.build",
+      "userRatingCount": 4099,
       "country": "USA"
     }
   ]

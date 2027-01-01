@@ -210,11 +210,7 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/92/9b/11929b16-cb1f-1845-648e-b153dff0569c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
-      "advisories": [
-        "Infrequent/Mild Mature/Suggestive Themes",
-        "Infrequent/Mild Medical/Treatment Information",
-        "Infrequent/Mild Sexual Content and Nudity"
-      ],
+      "features": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -349,14 +345,15 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [
+        "Infrequent/Mild Mature/Suggestive Themes",
+        "Infrequent/Mild Medical/Treatment Information",
+        "Infrequent/Mild Sexual Content and Nudity"
+      ],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/gb/developer/living-with-ltd/id1407197501?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/92/9b/11929b16-cb1f-1845-648e-b153dff0569c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/92/9b/11929b16-cb1f-1845-648e-b153dff0569c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "features": [],
-      "releaseNotes": "• Fixed an issue where the app would crash when changing the exercise plan\n• Resolved a bug causing the exercise graph to render incorrectly",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "minimumOsVersion": "15.5",
       "averageUserRatingForCurrentVersion": 4.76157,
       "sellerUrl": "https://www.squeezyapp.com/",
       "languageCodesISO2A": [
@@ -367,25 +364,26 @@
       "formattedPrice": "£3.99",
       "userRatingCountForCurrentVersion": 1124,
       "trackContentRating": "12+",
-      "artistId": 1407197501,
-      "artistName": "Living With Ltd",
+      "releaseNotes": "• Fixed an issue where the app would crash when changing the exercise plan\n• Resolved a bug causing the exercise graph to render incorrectly",
       "genres": [
         "Medical",
         "Health & Fitness"
       ],
       "price": 3.99,
       "bundleId": "com.propagata.squeezyformen",
-      "primaryGenreName": "Medical",
-      "primaryGenreId": 6020,
       "releaseDate": "2014-10-31T07:00:00Z",
-      "sellerName": "Living With Ltd",
       "trackId": 929618748,
       "trackName": "Squeezy Men",
-      "currentVersionReleaseDate": "2026-07-03T08:28:29Z",
+      "minimumOsVersion": "15.5",
       "genreIds": [
         "6020",
         "6013"
       ],
+      "primaryGenreName": "Medical",
+      "primaryGenreId": 6020,
+      "sellerName": "Living With Ltd",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-07-03T08:28:29Z",
       "version": "10.1.5",
       "wrapperType": "software",
       "currency": "GBP",
@@ -394,6 +392,8 @@
       "trackViewUrl": "https://apps.apple.com/gb/app/squeezy-men/id929618748?uo=4",
       "contentAdvisoryRating": "12+",
       "averageUserRating": 4.76157,
+      "artistId": 1407197501,
+      "artistName": "Living With Ltd",
       "userRatingCount": 1124,
       "country": "GBR"
     },

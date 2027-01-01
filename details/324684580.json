@@ -289,10 +289,22 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/jp/developer/spotify/id324684583?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
       ],
+      "advisories": [
+        "まれ／軽度なホラーまたは恐怖に関するテーマ",
+        "まれ／軽度なアルコール、タバコ、ドラッグの使用または言及",
+        "まれ／軽度な性的表現またはヌード",
+        "まれ／軽度なアニメまたはファンタジーバイオレンス",
+        "まれ／軽度な過激な言葉遣いまたは下品なユーモア",
+        "まれ／軽度な成人向けまたはわいせつなテーマ"
+      ],
+      "kind": "software",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -428,18 +440,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "まれ／軽度なホラーまたは恐怖に関するテーマ",
-        "まれ／軽度なアルコール、タバコ、ドラッグの使用または言及",
-        "まれ／軽度な性的表現またはヌード",
-        "まれ／軽度なアニメまたはファンタジーバイオレンス",
-        "まれ／軽度な過激な言葉遣いまたは下品なユーモア",
-        "まれ／軽度な成人向けまたはわいせつなテーマ"
-      ],
-      "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/jp/developer/spotify/id324684583?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
       "sellerUrl": "https://www.spotify.com/",
       "languageCodesISO2A": [
         "AF",
@@ -506,28 +506,28 @@
       ],
       "fileSizeBytes": "343387136",
       "formattedPrice": "無料",
-      "userRatingCountForCurrentVersion": 5274665,
+      "userRatingCountForCurrentVersion": 5283566,
       "trackContentRating": "12+",
-      "averageUserRatingForCurrentVersion": 4.57,
+      "trackCensoredName": "Spotify: 音楽とポッドキャスト",
+      "trackViewUrl": "https://apps.apple.com/jp/app/spotify-%E9%9F%B3%E6%A5%BD%E3%81%A8%E3%83%9D%E3%83%83%E3%83%89%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88/id324684580?uo=4",
+      "contentAdvisoryRating": "12+",
       "releaseNotes": "Spotifyには変更と改良が継続的に施されています。[更新]をオンにしておくだけで、こうした情報を見逃さずに済みます。",
+      "averageUserRating": 4.56978,
+      "averageUserRatingForCurrentVersion": 4.56978,
       "artistId": 324684583,
       "artistName": "Spotify",
-      "genres": [
-        "ミュージック",
-        "エンターテインメント"
-      ],
-      "price": 0,
-      "bundleId": "com.spotify.client",
       "minimumOsVersion": "16.1",
-      "trackId": 324684580,
+      "price": 0,
+      "primaryGenreName": "Music",
+      "primaryGenreId": 6011,
+      "bundleId": "com.spotify.client",
       "trackName": "Spotify: 音楽とポッドキャスト",
-      "releaseDate": "2016-09-28T19:53:41Z",
+      "trackId": 324684580,
       "genreIds": [
         "6011",
         "6016"
       ],
-      "primaryGenreName": "Music",
-      "primaryGenreId": 6011,
+      "releaseDate": "2016-09-28T19:53:41Z",
       "sellerName": "Spotify",
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-12-17T07:12:30Z",
@@ -535,18 +535,38 @@
       "wrapperType": "software",
       "currency": "JPY",
       "description": "Spotifyアプリで、幅広い音楽やポッドキャストを無料で楽しもう。スマートフォンやタブレットで厳選プレイリストを作成したり、無数の音楽、アルバム、オリジナルポッドキャストを無料で再生したりできます。さらに、Spotify Premiumに登録すれば、コンテンツをダウンロードして、どこでもオフライン再生することが可能に。オーディオブックのカタログも利用できるようになります。\n\nSpotifyアプリが音楽やポッドキャストを聴くのにぴったりな理由は？\n• 1億以上の曲と600万のポッドキャストが聴き放題\n• Spotifyが厳選したアーティストプレイリストを楽しめる\n• 好きな歌、アルバム、アーティスト、ポッドキャストを簡単検索\n• あなたの好みに合わせて音楽をおすすめ\n• お気に入りの無料ポッドキャストにサブスク登録して、エピソードを逃さずチェック。ライブラリ作成も可能\n\nSpotify Freeでミュージックプレーヤーを超える体験を。\nお気に入りのサウンドを見つけたら、オンラインで音楽やポッドキャストを無料で再生。ほかにもパーソナライズされた音楽プレイリストを楽しめるだけでなく、自作のプレイリストをシェアしたり、注目の新曲リリースや大好きなアーティストのイベントをチェックしたりできます。\n• 無数の音楽とポッドキャストの再生が無料\n• 自分の好きな邦楽や洋楽、K-POPでプレイリストを作成できる\n• 歌やプレイリストを友達や家族とシェア (一部の地域では機能が制限される場合があります)\n• あなただけのパーソナライズされたプレイリストを聴いたり、友達と一緒にプレイリストを作成したりすることも可能\n• 「Discover Weekly」であなたの好みに合った音楽をお届け\n• 「Release Radar」や「New Music Friday」プレイリストで最新の音楽を見逃さない\n• 近くで開催されるお気に入りアーティストのイベント情報をいつでもキャッチ\n• 「Spotifyまとめ」で、その年に一番よく再生した歌、ジャンル、アーティスト、ポッドキャストなどをチェック\n• Spotifyを使って好きなデバイスで音楽を再生\n• Spotify Connectを使って、スマートスピーカーで再生。その他、パソコン、スマートテレビ、Chromecast、PlayStation®、Xbox®、スマートウォッチ、車などで再生可能 (デバイスモデルの数は限られます)\n\nSpotify Premiumでオフライン音楽プレーヤーをフルに楽しもう！\n音楽をダウンロードして、どこでもWi-Fiなしで、好きな歌、プレイリスト、ポッドキャスト、オーディオブックをオフライン再生できます。\n• 音楽、ポッドキャスト、オーディオブックをすべて1つのアプリで再生可能\n• 広告なしの音楽再生。広告に中断されずに音楽を聴ける\n• フルオンデマンド再生を楽しめる\n• Spotify Premiumでのオーディオブックの利用は現在、英国、米国、オーストラリア、アイルランド、ニュージーランド、カナダで可能です。Spotify Premium Standardを定期購入されている方と、Duo、Familyのプラン主契約者の方は、25万を超えるオーディオブックを、毎月15時間聴き放題\n• 対応デバイスで聴ける高音質のサウンド\n• SpotifyのAI DJがあなたの好みにぴったりの音楽をチョイス\n• パソコン、スマートフォン、タブレット、スマートウォッチ、車で楽しめる\n• Jamを開始して、リアルタイムで友達と一緒に再生を楽しんだり管理したりできる\n• 音楽、ポッドキャスト、オーディオブックをダウンロードして、ネットがない場所でもオフライン再生を楽しめる\n• 契約期間の縛りはなし。好きなときにSpotify Premiumをキャンセル可能\n\n音楽をどこでも再生できるSpotifyで、お気に入りの曲を心ゆくまで聴こう。新しい音楽やポッドキャスト、オーディオブックとの出会いもSpotifyアプリで！\n\nSpotifyの最新情報を逃さずチェック\nInstagramでSpotifyをフォロー：https://www.instagram.com/spotify\nTikTokでSpotifyをフォロー：https://www.tiktok.com/@spotify",
-      "trackCensoredName": "Spotify: 音楽とポッドキャスト",
-      "trackViewUrl": "https://apps.apple.com/jp/app/spotify-%E9%9F%B3%E6%A5%BD%E3%81%A8%E3%83%9D%E3%83%83%E3%83%89%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88/id324684580?uo=4",
-      "contentAdvisoryRating": "12+",
-      "averageUserRating": 4.57,
-      "userRatingCount": 5274665,
+      "genres": [
+        "ミュージック",
+        "エンターテインメント"
+      ],
+      "userRatingCount": 5283566,
       "country": "JPN"
     },
     {
-      "artistViewUrl": "https://apps.apple.com/us/developer/spotify/id324684583?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/19/9d/7a199d58-be0e-4ffb-2b02-3925792502ee/IOS_-_6.9_U201d_-__S01_-_EN_U0028US_U0029__U00281_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/cd/77/22cd77c0-749a-bc7e-d368-e4649863cc53/IOS_-_6.9_U201d_-__S02_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/31/45/16314539-f1df-97ad-9983-ad30c3f82505/IOS_-_6.9_U201d_-__S03_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/2a/f7/d42af7f9-abcf-e5bc-d4c3-c2d5e21fa66c/IOS_-_6.9_U201d_-__S04_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/a1/e7/fca1e7b6-5030-f47a-9e2f-e56a2c938d8c/IOS_-_6.9_U201d_-__S05_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/38/12/af381274-b0b1-bab7-f683-6100d537953b/IOS_-_6.9_U201d_-__S06_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/c6/9e/2bc69e56-6551-d927-8a83-cddd3146f7e0/IOS_-_6.9_U201d_-__S07_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/02/25/fb0225c3-168a-2559-add4-987aff78c7ed/IOS_-_6.9_U201d_-__S08_-_EN_U0028US_U0029.png/320x480bb.jpg"
+      ],
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/18/47/f018472e-c860-e4c4-4788-0e6c7acd4949/IOS_-_Ipad_6th_-_S01_-_EN_-_CA_U005bEnglish__U0028Canada_U0029_U005d.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/51/d3/9951d37f-9a35-8146-240f-a7fdae2687e7/IOS_-_Ipad_6th_-_S02_-_EN_-_CA_U005bEnglish__U0028Canada_U0029_U005d.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/98/f3/3398f31e-999d-a219-1963-d87c789bc2eb/IOS_-_Ipad_12.9__-_S03_-_EN_-_CA_U005bEnglish__U0028Canada_U0029_U005d.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/6a/68/0e6a681c-ccd3-05aa-12b5-1441f5a7073c/IOS_-_Ipad_12.9__-_S04_-_EN_-_CA_U005bEnglish__U0028Canada_U0029_U005d.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/3d/b8/bb3db83a-b34c-b609-a286-947209bb61c4/IOS_-_Ipad_12.9__-_S05_-_EN_-_CA_U005bEnglish__U0028Canada_U0029_U005d.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/c0/2e/2dc02e39-0032-132a-19bf-1ae20a1de787/IOS_-_Ipad_12.9__-_S06_-_EN_-_CA_U005bEnglish__U0028Canada_U0029_U005d.png/552x414bb.png"
+      ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
       "advisories": [
         "Infrequent/Mild Horror/Fear Themes",
         "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
@@ -554,9 +574,6 @@
         "Infrequent/Mild Cartoon or Fantasy Violence",
         "Infrequent/Mild Profanity or Crude Humor",
         "Infrequent/Mild Mature/Suggestive Themes"
-      ],
-      "features": [
-        "iosUniversal"
       ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
@@ -694,56 +711,10 @@
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "kind": "software",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/19/9d/7a199d58-be0e-4ffb-2b02-3925792502ee/IOS_-_6.9_U201d_-__S01_-_EN_U0028US_U0029__U00281_U0029.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/cd/77/22cd77c0-749a-bc7e-d368-e4649863cc53/IOS_-_6.9_U201d_-__S02_-_EN_U0028US_U0029.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/31/45/16314539-f1df-97ad-9983-ad30c3f82505/IOS_-_6.9_U201d_-__S03_-_EN_U0028US_U0029.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/2a/f7/d42af7f9-abcf-e5bc-d4c3-c2d5e21fa66c/IOS_-_6.9_U201d_-__S04_-_EN_U0028US_U0029.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/a1/e7/fca1e7b6-5030-f47a-9e2f-e56a2c938d8c/IOS_-_6.9_U201d_-__S05_-_EN_U0028US_U0029.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/38/12/af381274-b0b1-bab7-f683-6100d537953b/IOS_-_6.9_U201d_-__S06_-_EN_U0028US_U0029.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/c6/9e/2bc69e56-6551-d927-8a83-cddd3146f7e0/IOS_-_6.9_U201d_-__S07_-_EN_U0028US_U0029.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/02/25/fb0225c3-168a-2559-add4-987aff78c7ed/IOS_-_6.9_U201d_-__S08_-_EN_U0028US_U0029.png/320x480bb.jpg"
-      ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/18/47/f018472e-c860-e4c4-4788-0e6c7acd4949/IOS_-_Ipad_6th_-_S01_-_EN_-_CA_U005bEnglish__U0028Canada_U0029_U005d.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/51/d3/9951d37f-9a35-8146-240f-a7fdae2687e7/IOS_-_Ipad_6th_-_S02_-_EN_-_CA_U005bEnglish__U0028Canada_U0029_U005d.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/98/f3/3398f31e-999d-a219-1963-d87c789bc2eb/IOS_-_Ipad_12.9__-_S03_-_EN_-_CA_U005bEnglish__U0028Canada_U0029_U005d.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/6a/68/0e6a681c-ccd3-05aa-12b5-1441f5a7073c/IOS_-_Ipad_12.9__-_S04_-_EN_-_CA_U005bEnglish__U0028Canada_U0029_U005d.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/3d/b8/bb3db83a-b34c-b609-a286-947209bb61c4/IOS_-_Ipad_12.9__-_S05_-_EN_-_CA_U005bEnglish__U0028Canada_U0029_U005d.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/c0/2e/2dc02e39-0032-132a-19bf-1ae20a1de787/IOS_-_Ipad_12.9__-_S06_-_EN_-_CA_U005bEnglish__U0028Canada_U0029_U005d.png/552x414bb.png"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
-      "contentAdvisoryRating": "12+",
-      "averageUserRating": 4.76625,
+      "artistViewUrl": "https://apps.apple.com/us/developer/spotify/id324684583?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
       "releaseNotes": "We’re always making changes and improvements to Spotify. To make sure you don’t miss a thing, just keep your Updates turned on.",
-      "genres": [
-        "Music",
-        "Entertainment"
-      ],
-      "artistId": 324684583,
-      "artistName": "Spotify",
-      "bundleId": "com.spotify.client",
-      "releaseDate": "2011-07-14T11:22:37Z",
-      "trackId": 324684580,
-      "trackName": "Spotify: Music and Podcasts",
-      "minimumOsVersion": "16.1",
-      "genreIds": [
-        "6011",
-        "6016"
-      ],
-      "primaryGenreName": "Music",
-      "primaryGenreId": 6011,
-      "sellerName": "Spotify",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-12-17T07:12:30Z",
-      "version": "9.2.10",
-      "wrapperType": "software",
-      "currency": "USD",
-      "description": "With the Spotify app, you can explore an extensive library of music and podcasts for free. Curate the best playlists and stream millions of free songs, albums, and original podcasts on your phone or tablet. Subscribe to Spotify Premium to download and listen offline wherever you are, and unlock our catalog of audiobooks.\n\nWhy choose Spotify as your go-to music and podcast app? Here, you can:\n• Listen to over 100 million songs and 6 million podcast titles\n• Explore our selection of specially-crafted artist playlists\n• Easily search for your favorite songs, albums, artists, and podcasts\n• Discover personalized music recommendations tailored to your unique taste\n• Subscribe to your favorite free podcasts so you never miss an episode, and even curate your own podcast library\n\nSpotify Free is more than a music player - find the sounds you love and stream music and podcasts online, for free. Enjoy personalized playlists or curate and share your own, discover the hottest new releases, explore upcoming events from your favorites, and more.\n\n• Stream millions of free songs and podcasts\n• Create playlists with your favorite music\n• Share songs and playlists with friends and family (feature restrictions may apply in some regions)\n• Discover personalized playlists made just for you, and collaborate on playlists with your friends\n• Enjoy your personal Discover Weekly playlist every week\n• Stay in the know with the Release Radar and New Music Friday playlists\n• Find nearby events and gigs by your favorite artists\n• See your most played songs, genres, artists, and more with yearly Spotify Wrapped\n• Stream music across your devices with Spotify\n• Use Spotify Connect and enjoy listening on smart speakers, desktop, laptop, smart TV, Chromecast, PlayStation®, Xbox®, smartwatch, in your car, and more - limited number of device models apply\n\nSpotify Premium - a great way to enjoy the benefits of an offline music player, and stream music without WiFi. By pressing download, you can access your songs, playlists, podcasts, and audiobooks offline, wherever you are.\n• Listen to music, podcasts, and audiobooks - all in one place\n• Ad-free music listening: enjoy your music with no ad interruptions\n• Enjoy full on-demand playback\n• Audiobooks in Premium are currently available in the US, UK, Australia, Ireland, New Zealand, and Canada. Discover 250,000+ audiobook titles with 15 hours/month of available listening for Premium Individual subscribers and Duo & Family plan managers.\n• Superior sound quality on supported devices\n• AI DJ: a personalized guide that knows your music taste so well it can choose what to play for you\n• Enjoy on desktop, phone, tablet, computer, smartwatch, and in your car\n• Listen and control the listening session together by hosting a Jam in real time with friends\n• Download songs, podcasts, and audiobooks for offline listening, without an internet connection\n• No contract required - cancel your subscription whenever you want\n\nSpotify lets you play music wherever you are. Listen to your favorite songs and discover new music, podcasts, and audiobooks with the Spotify app!\n\nLOVE SPOTIFY?\nFollow us on Instagram: https://www.instagram.com/spotify\nFollow us on TikTok: https://www.tiktok.com/@spotify",
-      "averageUserRatingForCurrentVersion": 4.76625,
-      "trackViewUrl": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4",
-      "sellerUrl": "https://www.spotify.com/",
       "languageCodesISO2A": [
         "AF",
         "AM",
@@ -809,15 +780,79 @@
       ],
       "fileSizeBytes": "343387136",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 43928899,
+      "userRatingCountForCurrentVersion": 44010306,
       "trackContentRating": "12+",
-      "trackCensoredName": "Spotify: Music and Podcasts",
+      "sellerUrl": "https://www.spotify.com/",
+      "artistId": 324684583,
+      "artistName": "Spotify",
+      "genres": [
+        "Music",
+        "Entertainment"
+      ],
       "price": 0,
-      "userRatingCount": 43928899,
+      "averageUserRatingForCurrentVersion": 4.76602,
+      "bundleId": "com.spotify.client",
+      "genreIds": [
+        "6011",
+        "6016"
+      ],
+      "minimumOsVersion": "16.1",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "primaryGenreName": "Music",
+      "primaryGenreId": 6011,
+      "trackId": 324684580,
+      "trackName": "Spotify: Music and Podcasts",
+      "currentVersionReleaseDate": "2026-12-17T07:12:30Z",
+      "releaseDate": "2011-07-14T11:22:37Z",
+      "sellerName": "Spotify",
+      "version": "9.2.10",
+      "wrapperType": "software",
+      "currency": "USD",
+      "description": "With the Spotify app, you can explore an extensive library of music and podcasts for free. Curate the best playlists and stream millions of free songs, albums, and original podcasts on your phone or tablet. Subscribe to Spotify Premium to download and listen offline wherever you are, and unlock our catalog of audiobooks.\n\nWhy choose Spotify as your go-to music and podcast app? Here, you can:\n• Listen to over 100 million songs and 6 million podcast titles\n• Explore our selection of specially-crafted artist playlists\n• Easily search for your favorite songs, albums, artists, and podcasts\n• Discover personalized music recommendations tailored to your unique taste\n• Subscribe to your favorite free podcasts so you never miss an episode, and even curate your own podcast library\n\nSpotify Free is more than a music player - find the sounds you love and stream music and podcasts online, for free. Enjoy personalized playlists or curate and share your own, discover the hottest new releases, explore upcoming events from your favorites, and more.\n\n• Stream millions of free songs and podcasts\n• Create playlists with your favorite music\n• Share songs and playlists with friends and family (feature restrictions may apply in some regions)\n• Discover personalized playlists made just for you, and collaborate on playlists with your friends\n• Enjoy your personal Discover Weekly playlist every week\n• Stay in the know with the Release Radar and New Music Friday playlists\n• Find nearby events and gigs by your favorite artists\n• See your most played songs, genres, artists, and more with yearly Spotify Wrapped\n• Stream music across your devices with Spotify\n• Use Spotify Connect and enjoy listening on smart speakers, desktop, laptop, smart TV, Chromecast, PlayStation®, Xbox®, smartwatch, in your car, and more - limited number of device models apply\n\nSpotify Premium - a great way to enjoy the benefits of an offline music player, and stream music without WiFi. By pressing download, you can access your songs, playlists, podcasts, and audiobooks offline, wherever you are.\n• Listen to music, podcasts, and audiobooks - all in one place\n• Ad-free music listening: enjoy your music with no ad interruptions\n• Enjoy full on-demand playback\n• Audiobooks in Premium are currently available in the US, UK, Australia, Ireland, New Zealand, and Canada. Discover 250,000+ audiobook titles with 15 hours/month of available listening for Premium Individual subscribers and Duo & Family plan managers.\n• Superior sound quality on supported devices\n• AI DJ: a personalized guide that knows your music taste so well it can choose what to play for you\n• Enjoy on desktop, phone, tablet, computer, smartwatch, and in your car\n• Listen and control the listening session together by hosting a Jam in real time with friends\n• Download songs, podcasts, and audiobooks for offline listening, without an internet connection\n• No contract required - cancel your subscription whenever you want\n\nSpotify lets you play music wherever you are. Listen to your favorite songs and discover new music, podcasts, and audiobooks with the Spotify app!\n\nLOVE SPOTIFY?\nFollow us on Instagram: https://www.instagram.com/spotify\nFollow us on TikTok: https://www.tiktok.com/@spotify",
+      "trackCensoredName": "Spotify: Music and Podcasts",
+      "trackViewUrl": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4",
+      "contentAdvisoryRating": "12+",
+      "averageUserRating": 4.76602,
+      "userRatingCount": 44010306,
       "country": "USA"
     },
     {
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/7a/c9/dd7ac9ba-19d5-7f61-3610-983f30112cf1/IOS_-_Ipad_12.9__-_S01_-_de-DE.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/e6/c1/0de6c107-9fb7-fb1e-a4f5-86358d79cf1e/IOS_-_Ipad_12.9__-_S02_-_de-DE.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/34/82/5e348264-a293-2f34-e709-86c676f4b4d3/IOS_-_Ipad_12.9__-_S03_-_U005bGerman__U0028Germany_U0029_U005d.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/4b/f3/474bf32e-1566-81ba-4fe4-f4651a4504ec/IOS_-_Ipad_12.9__-_S04_-_U005bGerman__U0028Germany_U0029_U005d.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/66/29/26662936-aec1-d79c-3513-e15985315b54/IOS_-_Ipad_12.9__-_S05_-_U005bGerman__U0028Germany_U0029_U005d.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/41/d1/d641d1d4-48db-a97e-5541-51ee40196286/IOS_-_Ipad_12.9__-_S06_-_U005bGerman__U0028Germany_U0029_U005d.png/552x414bb.png"
+      ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/f6/b8/fcf6b842-984e-e7f0-c209-0340ec78e2d3/IOS_-_5.5_-_S01_-_de-DE.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/fa/59/73fa5906-c161-151b-b7cb-5b5445d8400a/IOS_-_5.5_-_S02_-_de-DE.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/07/5b/33075b32-d18b-98ea-e00e-2336d9e82899/IOS_-_5.5_-_S03_-_U005bGerman__U0028Germany_U0029_U005d__U00281_U0029.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/bb/ac/6fbbac3b-1235-1eb4-45de-fc3c7aafa6cb/IOS_-_5.5_-_S04_-_U005bGerman__U0028Germany_U0029_U005d.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/1e/b6/341eb6b9-2bcd-f17e-4a03-663e562ea352/IOS_-_5.5_-_S05_-_de-DE.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/71/fc/d071fcf7-b910-58a8-d9fd-8589b3acac45/IOS_-_5.5_-_S05_-_U005bGerman__U0028Germany_U0029_U005d.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/1c/fc/cc1cfc8a-14d1-8c8b-2e23-1c4d0f6524b3/IOS_-_5.5_-_S06_-_U005bGerman__U0028Germany_U0029_U005d.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/af/99/91af9996-d8b0-6337-79e8-26cee515dfa6/IOS_-_5.5_-_S07_-_U005bGerman__U0028Germany_U0029_U005d.png/392x696bb.png"
+      ],
+      "artistViewUrl": "https://apps.apple.com/de/developer/spotify/id324684583?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
+      "advisories": [
+        "Selten/schwach ausgeprägt: Horror-/Gruselszenen",
+        "Selten/schwach ausgeprägt: Gebrauch von Alkohol, Tabak oder Drogen bzw. Verweise hierzu",
+        "Selten/schwach ausgeprägt: sexuelle Inhalte oder Nacktheit",
+        "Selten/schwach ausgeprägt: Zeichentrick- oder Fantasy-Gewalt",
+        "Selten/schwach ausgeprägt: obszöner oder vulgärer Humor",
+        "Selten/schwach ausgeprägt: Szenen mit erotischen Anspielungen"
+      ],
+      "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -953,67 +988,10 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [
-        "Selten/schwach ausgeprägt: Horror-/Gruselszenen",
-        "Selten/schwach ausgeprägt: Gebrauch von Alkohol, Tabak oder Drogen bzw. Verweise hierzu",
-        "Selten/schwach ausgeprägt: sexuelle Inhalte oder Nacktheit",
-        "Selten/schwach ausgeprägt: Zeichentrick- oder Fantasy-Gewalt",
-        "Selten/schwach ausgeprägt: obszöner oder vulgärer Humor",
-        "Selten/schwach ausgeprägt: Szenen mit erotischen Anspielungen"
-      ],
-      "kind": "software",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/f6/b8/fcf6b842-984e-e7f0-c209-0340ec78e2d3/IOS_-_5.5_-_S01_-_de-DE.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/fa/59/73fa5906-c161-151b-b7cb-5b5445d8400a/IOS_-_5.5_-_S02_-_de-DE.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/07/5b/33075b32-d18b-98ea-e00e-2336d9e82899/IOS_-_5.5_-_S03_-_U005bGerman__U0028Germany_U0029_U005d__U00281_U0029.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/bb/ac/6fbbac3b-1235-1eb4-45de-fc3c7aafa6cb/IOS_-_5.5_-_S04_-_U005bGerman__U0028Germany_U0029_U005d.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/1e/b6/341eb6b9-2bcd-f17e-4a03-663e562ea352/IOS_-_5.5_-_S05_-_de-DE.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/71/fc/d071fcf7-b910-58a8-d9fd-8589b3acac45/IOS_-_5.5_-_S05_-_U005bGerman__U0028Germany_U0029_U005d.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/1c/fc/cc1cfc8a-14d1-8c8b-2e23-1c4d0f6524b3/IOS_-_5.5_-_S06_-_U005bGerman__U0028Germany_U0029_U005d.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/af/99/91af9996-d8b0-6337-79e8-26cee515dfa6/IOS_-_5.5_-_S07_-_U005bGerman__U0028Germany_U0029_U005d.png/392x696bb.png"
-      ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/7a/c9/dd7ac9ba-19d5-7f61-3610-983f30112cf1/IOS_-_Ipad_12.9__-_S01_-_de-DE.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/e6/c1/0de6c107-9fb7-fb1e-a4f5-86358d79cf1e/IOS_-_Ipad_12.9__-_S02_-_de-DE.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/34/82/5e348264-a293-2f34-e709-86c676f4b4d3/IOS_-_Ipad_12.9__-_S03_-_U005bGerman__U0028Germany_U0029_U005d.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/4b/f3/474bf32e-1566-81ba-4fe4-f4651a4504ec/IOS_-_Ipad_12.9__-_S04_-_U005bGerman__U0028Germany_U0029_U005d.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/66/29/26662936-aec1-d79c-3513-e15985315b54/IOS_-_Ipad_12.9__-_S05_-_U005bGerman__U0028Germany_U0029_U005d.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/41/d1/d641d1d4-48db-a97e-5541-51ee40196286/IOS_-_Ipad_12.9__-_S06_-_U005bGerman__U0028Germany_U0029_U005d.png/552x414bb.png"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/de/developer/spotify/id324684583?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
-      "trackCensoredName": "Spotify Musik und Podcasts",
-      "trackViewUrl": "https://apps.apple.com/de/app/spotify-musik-und-podcasts/id324684580?uo=4",
-      "currentVersionReleaseDate": "2026-12-17T07:12:30Z",
-      "price": 0,
-      "genres": [
-        "Musik",
-        "Unterhaltung"
-      ],
-      "artistId": 324684583,
-      "artistName": "Spotify",
-      "releaseDate": "2012-03-13T00:27:39Z",
-      "bundleId": "com.spotify.client",
-      "minimumOsVersion": "16.1",
-      "genreIds": [
-        "6011",
-        "6016"
-      ],
-      "primaryGenreName": "Music",
-      "primaryGenreId": 6011,
-      "sellerName": "Spotify",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "version": "9.2.10",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Entdecke eine riesige Auswahl an Podcasts und Musik – kostenlos auf Spotify. Stelle Playlists zusammen und streame Millionen von Songs, Alben und Podcasts kostenlos auf dem Smartphone oder Tablet. Mit Spotify Premium kannst du Musik herunterladen, Musik offline hören und mit Hörbüchern aus aller Welt in spannende Geschichten eintauchen.\n\nWarum Spotify als Musikplayer und Podcast-App verwenden? Hier einige der Vorteile:\n• Streame über 100 Millionen Songs und 6 Millionen Podcasts.\n• Entdecke von Spotify zusammengestellte Playlists mit Musik von deinen Lieblingskünstler*innen.\n• Suche schnell und einfach nach Lieblingssongs, -alben und -Podcasts.\n• Erhalte personalisierte Musikempfehlungen ganz nach deinem Geschmack.\n• Abonniere deine Lieblings-Podcasts kostenlos und stelle deine eigene Podcast-Bibliothek zusammen.\n\nSpotify Free ist mehr als ein Musikplayer. Du kannst Podcasts und Musik kostenlos streamen, personalisierte Playlists entdecken oder deine eigenen zusammenstellen und teilen. Und auch bei Neuerscheinungen und Events deiner Lieblingskünstler*innen bleibst du immer auf dem Laufenden.\n• Streame Millionen Songs und Podcasts kostenlos.\n• Erstelle Playlists mit deiner Lieblingsmusik.\n• Teile Songs und Playlists mit Freund*innen und Familie. (In manchen Regionen können Einschränkungen gelten.)\n• Entdecke personalisierte Playlists. Du kannst auch welche mit Freund*innen erstellen.\n• In „Dein Mix der Woche“ findest du jede Woche neue Songs, die dir gefallen könnten.\n• Mit der Playlist „Release Radar“ und „New Music Friday“ bleibst du auf dem Laufenden.\n• Finde heraus, wann deine Lieblingskünstler*innen in der Nähe auftreten.\n• In Spotify Wrapped siehst du jedes Jahr deine am meisten gestreamten Songs, Genres, Künstler*innen, Podcasts und mehr.\n• Höre Musik auf mehreren Geräten – Spotify macht’s möglich.\n• Streame Musik über Spotify Connect auf Smart Speakern und gib Musik über PC, Laptop, Smart-TV, Chromecast, PlayStation®, XBOX®, Wearables, in deinem Auto und mehr wieder. Begrenzte Anzahl von Gerätemodellen.\n\nMit Spotify Premium genießt du die Vorteile eines Offline-Musikplayers und von Musik ohne Internet. Dank der Downloader-Funktion kannst du Songs, Podcasts und Playlists auch offline wiedergeben, egal wo du bist.\n• Hör Musik, Podcasts und Hörbücher an einem Ort.\n• Musik ohne Werbeunterbrechungen: Genieße deine Musik ohne Ads.\n• Spiele Inhalte auf Abruf ab.\n• Hörbücher mit Spotify Premium sind derzeit in Australien, Kanada, Irland, Neuseeland, den USA und dem Vereinigten Königreich verfügbar. Nutzer*innen von Premium Individual und Manager*innen von Duo und Family Abos können mit 15 Wiedergabestunden/Monat mehr als 250.000 Hörbücher streamen.\n• Genieße hochwertiges Audio auf unterstützen Geräten.\n• Spotify bietet jetzt einen KI-DJ: Dieser persönliche DJ kennt deinen Musikgeschmack und wählt Songs für dich aus.\n• Streame über PC, Smartphone, Tablet, Smartwatch und im Auto.\n• Hoste einen Jam mit Freund*innen, um in Echtzeit miteinander Musik zu hören und gemeinsam zu bestimmen, was als Nächstes läuft.\n• Lade Musik herunter und hör Podcasts und Hörbücher offline, auch ohne Internetverbindung.\n• Kein Vertrag erforderlich – das Spotify Premium Abo ist jederzeit kündbar.\n\nMit Spotify kannst du überall Musik spielen. Streame deine Lieblingssongs und entdecke neue Musik, Podcasts und Hörbücher mit der Musik-App von Spotify.\n\nDIR GEFÄLLT SPOTIFY?\nFolge uns auf Instagram: https://www.instagram.com/spotify\nFolge uns auf TikTok: https://www.tiktok.com/@spotify",
-      "averageUserRatingForCurrentVersion": 4.68957,
+      "fileSizeBytes": "343387136",
+      "formattedPrice": "Gratis",
+      "userRatingCountForCurrentVersion": 6008411,
+      "trackContentRating": "12+",
       "languageCodesISO2A": [
         "AF",
         "AM",
@@ -1077,20 +1055,49 @@
         "VI",
         "ZU"
       ],
-      "fileSizeBytes": "343387136",
-      "formattedPrice": "Gratis",
-      "userRatingCountForCurrentVersion": 5997336,
-      "trackContentRating": "12+",
       "sellerUrl": "https://www.spotify.com/",
-      "averageUserRating": 4.68957,
+      "averageUserRatingForCurrentVersion": 4.68924,
+      "trackCensoredName": "Spotify Musik und Podcasts",
+      "trackViewUrl": "https://apps.apple.com/de/app/spotify-musik-und-podcasts/id324684580?uo=4",
       "contentAdvisoryRating": "12+",
-      "releaseNotes": "Wir arbeiten ständig an Spotify, um es für Dich zu verbessern. Bezieh die Updates und bleib auf dem Laufenden.",
+      "averageUserRating": 4.68924,
+      "sellerName": "Spotify",
+      "artistId": 324684583,
+      "price": 0,
       "trackId": 324684580,
       "trackName": "Spotify Musik und Podcasts",
-      "userRatingCount": 5997336,
+      "genreIds": [
+        "6011",
+        "6016"
+      ],
+      "primaryGenreName": "Music",
+      "primaryGenreId": 6011,
+      "releaseDate": "2012-03-13T00:27:39Z",
+      "minimumOsVersion": "16.1",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-12-17T07:12:30Z",
+      "releaseNotes": "Wir arbeiten ständig an Spotify, um es für Dich zu verbessern. Bezieh die Updates und bleib auf dem Laufenden.",
+      "version": "9.2.10",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Entdecke eine riesige Auswahl an Podcasts und Musik – kostenlos auf Spotify. Stelle Playlists zusammen und streame Millionen von Songs, Alben und Podcasts kostenlos auf dem Smartphone oder Tablet. Mit Spotify Premium kannst du Musik herunterladen, Musik offline hören und mit Hörbüchern aus aller Welt in spannende Geschichten eintauchen.\n\nWarum Spotify als Musikplayer und Podcast-App verwenden? Hier einige der Vorteile:\n• Streame über 100 Millionen Songs und 6 Millionen Podcasts.\n• Entdecke von Spotify zusammengestellte Playlists mit Musik von deinen Lieblingskünstler*innen.\n• Suche schnell und einfach nach Lieblingssongs, -alben und -Podcasts.\n• Erhalte personalisierte Musikempfehlungen ganz nach deinem Geschmack.\n• Abonniere deine Lieblings-Podcasts kostenlos und stelle deine eigene Podcast-Bibliothek zusammen.\n\nSpotify Free ist mehr als ein Musikplayer. Du kannst Podcasts und Musik kostenlos streamen, personalisierte Playlists entdecken oder deine eigenen zusammenstellen und teilen. Und auch bei Neuerscheinungen und Events deiner Lieblingskünstler*innen bleibst du immer auf dem Laufenden.\n• Streame Millionen Songs und Podcasts kostenlos.\n• Erstelle Playlists mit deiner Lieblingsmusik.\n• Teile Songs und Playlists mit Freund*innen und Familie. (In manchen Regionen können Einschränkungen gelten.)\n• Entdecke personalisierte Playlists. Du kannst auch welche mit Freund*innen erstellen.\n• In „Dein Mix der Woche“ findest du jede Woche neue Songs, die dir gefallen könnten.\n• Mit der Playlist „Release Radar“ und „New Music Friday“ bleibst du auf dem Laufenden.\n• Finde heraus, wann deine Lieblingskünstler*innen in der Nähe auftreten.\n• In Spotify Wrapped siehst du jedes Jahr deine am meisten gestreamten Songs, Genres, Künstler*innen, Podcasts und mehr.\n• Höre Musik auf mehreren Geräten – Spotify macht’s möglich.\n• Streame Musik über Spotify Connect auf Smart Speakern und gib Musik über PC, Laptop, Smart-TV, Chromecast, PlayStation®, XBOX®, Wearables, in deinem Auto und mehr wieder. Begrenzte Anzahl von Gerätemodellen.\n\nMit Spotify Premium genießt du die Vorteile eines Offline-Musikplayers und von Musik ohne Internet. Dank der Downloader-Funktion kannst du Songs, Podcasts und Playlists auch offline wiedergeben, egal wo du bist.\n• Hör Musik, Podcasts und Hörbücher an einem Ort.\n• Musik ohne Werbeunterbrechungen: Genieße deine Musik ohne Ads.\n• Spiele Inhalte auf Abruf ab.\n• Hörbücher mit Spotify Premium sind derzeit in Australien, Kanada, Irland, Neuseeland, den USA und dem Vereinigten Königreich verfügbar. Nutzer*innen von Premium Individual und Manager*innen von Duo und Family Abos können mit 15 Wiedergabestunden/Monat mehr als 250.000 Hörbücher streamen.\n• Genieße hochwertiges Audio auf unterstützen Geräten.\n• Spotify bietet jetzt einen KI-DJ: Dieser persönliche DJ kennt deinen Musikgeschmack und wählt Songs für dich aus.\n• Streame über PC, Smartphone, Tablet, Smartwatch und im Auto.\n• Hoste einen Jam mit Freund*innen, um in Echtzeit miteinander Musik zu hören und gemeinsam zu bestimmen, was als Nächstes läuft.\n• Lade Musik herunter und hör Podcasts und Hörbücher offline, auch ohne Internetverbindung.\n• Kein Vertrag erforderlich – das Spotify Premium Abo ist jederzeit kündbar.\n\nMit Spotify kannst du überall Musik spielen. Streame deine Lieblingssongs und entdecke neue Musik, Podcasts und Hörbücher mit der Musik-App von Spotify.\n\nDIR GEFÄLLT SPOTIFY?\nFolge uns auf Instagram: https://www.instagram.com/spotify\nFolge uns auf TikTok: https://www.tiktok.com/@spotify",
+      "bundleId": "com.spotify.client",
+      "artistName": "Spotify",
+      "genres": [
+        "Musik",
+        "Unterhaltung"
+      ],
+      "userRatingCount": 6008411,
       "country": "DEU"
     },
     {
+      "features": [
+        "iosUniversal"
+      ],
+      "artistViewUrl": "https://apps.apple.com/fr/developer/spotify/id324684583?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/18/dd/e618ddce-48c7-e3ba-c361-d0fa52d3a744/IOS_-_5.5_-_S01_-_fr-FR.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/12/74/121274f5-712d-eedb-87b0-46023fcbbedb/IOS_-_5.5_-_S02_-_fr-FR.png/392x696bb.png",
@@ -1111,18 +1118,6 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [
-        "Scènes rares/modérées d’horreur ou d’épouvante",
-        "Scènes rares/modérées de consommation ou de référence à l’alcool, au tabac ou à la drogue",
-        "Scènes rares/modérées à caractère sexuel ou de nudité",
-        "Scènes rares/modérées de violence (animation ou fantastique)",
-        "Scènes rares/modérées d’humour vulgaire ou blasphématoire",
-        "Scènes rares/modérées réservées aux adultes (suggestives)"
-      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -1258,10 +1253,22 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [
+        "Scènes rares/modérées d’horreur ou d’épouvante",
+        "Scènes rares/modérées de consommation ou de référence à l’alcool, au tabac ou à la drogue",
+        "Scènes rares/modérées à caractère sexuel ou de nudité",
+        "Scènes rares/modérées de violence (animation ou fantastique)",
+        "Scènes rares/modérées d’humour vulgaire ou blasphématoire",
+        "Scènes rares/modérées réservées aux adultes (suggestives)"
+      ],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/fr/developer/spotify/id324684583?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
+      "bundleId": "com.spotify.client",
+      "averageUserRating": 4.70634,
+      "trackCensoredName": "Spotify : Musique et podcasts",
+      "trackViewUrl": "https://apps.apple.com/fr/app/spotify-musique-et-podcasts/id324684580?uo=4",
+      "contentAdvisoryRating": "12+",
+      "averageUserRatingForCurrentVersion": 4.70634,
+      "sellerUrl": "https://www.spotify.com/",
       "languageCodesISO2A": [
         "AF",
         "AM",
@@ -1327,79 +1334,44 @@
       ],
       "fileSizeBytes": "343387136",
       "formattedPrice": "Gratuit",
-      "userRatingCountForCurrentVersion": 4955097,
+      "userRatingCountForCurrentVersion": 4968083,
       "trackContentRating": "12+",
-      "averageUserRatingForCurrentVersion": 4.70653,
-      "sellerUrl": "https://www.spotify.com/",
-      "releaseNotes": "Nous modifions et améliorons Spotify régulièrement. Pour être sûr de ne rien manquer, activez les mises à jour.",
-      "genres": [
-        "Musique",
-        "Divertissement"
-      ],
-      "price": 0,
       "artistId": 324684583,
       "artistName": "Spotify",
-      "bundleId": "com.spotify.client",
-      "sellerName": "Spotify",
+      "minimumOsVersion": "16.1",
+      "releaseDate": "2009-09-07T00:00:24Z",
       "primaryGenreName": "Music",
       "primaryGenreId": 6011,
-      "releaseDate": "2009-09-07T00:00:24Z",
-      "currentVersionReleaseDate": "2026-12-17T07:12:30Z",
-      "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6011",
         "6016"
       ],
-      "trackId": 324684580,
       "trackName": "Spotify : Musique et podcasts",
+      "trackId": 324684580,
+      "currentVersionReleaseDate": "2026-12-17T07:12:30Z",
+      "releaseNotes": "Nous modifions et améliorons Spotify régulièrement. Pour être sûr de ne rien manquer, activez les mises à jour.",
       "version": "9.2.10",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Avec l'appli Spotify, vous pouvez explorer une bibliothèque complète de musique et de podcasts gratuitement. Sélectionnez les meilleures playlists et streamez des millions de titres, d'albums et de podcasts originaux gratuitement, sur votre mobile ou tablette. Passez à Spotify Premium pour télécharger du contenu et l'écouter hors connexion, partout. Profitez de notre catalogue de livres audio.\n\n\nPourquoi choisir Spotify comme appli de musique et de podcasts ? Vos avantages :\n• Écoutez plus de 100 millions de titres et 6 millions de podcasts.\n• Parcourez notre sélection de playlists d'artistes spécialement créées par nos équipes éditoriales.\n• Recherchez facilement vos titres, albums, artistes et podcasts phares.\n• Découvrez des recommandations personnalisées en fonction de vos goûts uniques.\n• Abonnez-vous à vos podcasts préférés pour ne jamais manquer un épisode ; vous pouvez même créer votre propre bibliothèque de podcasts.\n\nSpotify sans abonnement, c'est bien plus qu'un simple lecteur de musique : trouvez ce que vous aimez, et streamez de la musique et des podcasts en ligne, gratuitement. Profitez de playlists personnalisées, ou créez et partagez les vôtres, découvrez les dernières sorties tendance, explorez les événements à venir de vos artistes phares, et plus encore.\n• Streamez des millions de titres et de podcasts.\n• Créez des playlists avec vos titres préférés.\n• Partagez des titres et des playlists avec vos proches (des restrictions peuvent s'appliquer dans certaines régions).\n• Découvrez des playlists conçues spécialement pour vous, et collaborez sur des playlists avec vos contacts.\n• Profitez de vos Découvertes de la semaine chaque semaine.\n• Restez au diapason avec les playlists Radar des sorties et Vendredi = nouveautés.\n• Trouvez des événements et concerts de vos artistes phares à proximité.\n• Découvrez vos titres, genres, artistes phares et plus encore dans votre Spotify Wrapped annuel.\n• Streamez de la musique sur vos appareils avec Spotify.\n• Utilisez Spotify Connect et écoutez sur des enceintes connectées, sur ordinateur, portable, TV connectée, Chromecast, PlayStation®, XBOX®, montre connectée, dans votre voiture et plus encore (nombre limité de modèles d'appareils).\n\nSpotify Premium, un excellent moyen de profiter des avantages d'un lecteur de musique hors connexion et de streamer de la musique sans Wi-Fi. En appuyant sur Télécharger, vous pouvez accéder à vos titres, playlists, podcasts et livres audio hors connexion, partout.\n• Écoutez de la musique, des podcasts et des livres audio au même endroit.\n• Musique sans pub : profitez de votre musique sans interruption.\n• Profitez de la lecture à la demande.\n• Sur Premium, les livres audio sont actuellement disponibles en Australie, au Canada, aux États-Unis, en Irlande, en Nouvelle-Zélande et au Royaume-Uni. Découvrez plus de 250 000 livres audio. Les membres Premium Personnel et les gestionnaires d'abonnement Duo et Famille profitent de 15 heures d'écoute par mois.\n• Qualité sonore supérieure sur les appareils compatibles.\n• IA DJ : un guide personnel qui vous connaît si bien, vous et vos goûts, qu'il peut choisir des titres pour vous.\n• Profitez de notre service sur ordinateur, mobile, tablette, montre connectée et dans votre voiture.\n• Écoutez et contrôlez la session d'écoute ensemble, en animant un Jam en temps réel avec vos contacts.\n• Téléchargez des titres, podcasts et livres audio pour les écouter hors connexion.\n• Aucun contrat requis : annulez votre abonnement quand vous voulez.\n\nAvec Spotify, écoutez votre musique partout. Savourez vos titres préférés et découvrez des nouveautés, des podcasts et des livres audio sur l'appli Spotify !\n\nVOUS AIMEZ SPOTIFY ?\nSuivez-nous sur Instagram : https://www.instagram.com/spotify\nSuivez-nous sur TikTok : https://www.tiktok.com/@spotify",
-      "trackCensoredName": "Spotify : Musique et podcasts",
-      "trackViewUrl": "https://apps.apple.com/fr/app/spotify-musique-et-podcasts/id324684580?uo=4",
-      "contentAdvisoryRating": "12+",
-      "averageUserRating": 4.70653,
-      "minimumOsVersion": "16.1",
-      "userRatingCount": 4955097,
+      "isVppDeviceBasedLicensingEnabled": true,
+      "price": 0,
+      "genres": [
+        "Musique",
+        "Divertissement"
+      ],
+      "sellerName": "Spotify",
+      "userRatingCount": 4968083,
       "country": "FRA"
     },
     {
-      "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
       ],
-      "advisories": [
-        "Infrequent/Mild Horror/Fear Themes",
-        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
-        "Infrequent/Mild Sexual Content and Nudity",
-        "Infrequent/Mild Cartoon or Fantasy Violence",
-        "Infrequent/Mild Profanity or Crude Humour",
-        "Infrequent/Mild Mature/Suggestive Themes"
-      ],
-      "kind": "software",
       "artistViewUrl": "https://apps.apple.com/gb/developer/spotify/id324684583?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/36/b7/6036b723-bcbd-9ad9-530f-5084e4acd7fc/IOS_-_Ipad_12.9__-_S01_-_EN_-_GB.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/f5/16/cff5166c-b3ca-4809-d104-885235426628/IOS_-_Ipad_12.9__-_S02_-_EN_-_GB.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/d5/0c/b1d50ce3-21f2-68c5-39ce-82a405ac3e38/IOS_-_Ipad_12.9__-_S03_-__U005bEnglish__U0028GB_U0029_U005d.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/23/1a/64231a64-71d6-d9e3-5582-53c812c69fb8/IOS_-_Ipad_12.9__-_S04_-__U005bEnglish__U0028GB_U0029_U005d.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/b1/2a/b3b12a1f-3b1a-b1aa-b9bf-d9ac569ac9f1/IOS_-_Ipad_12.9__-_S05_-__U005bEnglish__U0028GB_U0029_U005d.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/30/db/9230dbda-299d-3f12-200b-d69b0b48788c/IOS_-_Ipad_12.9__-_S06_-__U005bEnglish__U0028GB_U0029_U005d.png/552x414bb.png"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/85/fb/3285fbfe-4a68-3c55-215e-2c3b087f1cc8/IOS_-_6.9_U201d_-__S01_-_EN_U0028GB_U0029.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/a5/74/daa57452-6849-d326-afec-f3a84ba5ad2b/IOS_-_6.9_U201d_-__S02_-_EN_U0028GB_U0029.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/00/a3/7900a3d4-432c-fdf9-a9d5-4bb5d212ecf2/IOS_-_6.9_U201d_-__S03_-_EN_U0028GB_U0029.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/d4/63/67d46359-2f4e-21e0-5fd3-4b02e19014b5/IOS_-_6.9_U201d_-__S04_-_EN_U0028GB_U0029.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/f2/fe/68f2fec5-2b6b-89a2-a7dc-4e69c0cc8b0c/IOS_-_6.9_U201d_-__S05_-_EN_U0028GB_U0029.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/a2/a4/76a2a40e-fd44-f883-81c0-f058a3cd1e36/IOS_-_6.9_U201d_-__S06_-_EN_U0028GB_U0029.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/e7/c3/43e7c3fd-e2dd-753a-dc25-d52138dd93ef/IOS_-_6.9_U201d_-__S07_-_EN_U0028GB_U0029.png/320x480bb.jpg"
-      ],
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -1535,33 +1507,66 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "releaseNotes": "We’re always making changes and improvements to Spotify. To make sure you don’t miss a thing, just keep your Updates turned on.",
+      "advisories": [
+        "Infrequent/Mild Horror/Fear Themes",
+        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
+        "Infrequent/Mild Sexual Content and Nudity",
+        "Infrequent/Mild Cartoon or Fantasy Violence",
+        "Infrequent/Mild Profanity or Crude Humour",
+        "Infrequent/Mild Mature/Suggestive Themes"
+      ],
+      "kind": "software",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/85/fb/3285fbfe-4a68-3c55-215e-2c3b087f1cc8/IOS_-_6.9_U201d_-__S01_-_EN_U0028GB_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/a5/74/daa57452-6849-d326-afec-f3a84ba5ad2b/IOS_-_6.9_U201d_-__S02_-_EN_U0028GB_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/00/a3/7900a3d4-432c-fdf9-a9d5-4bb5d212ecf2/IOS_-_6.9_U201d_-__S03_-_EN_U0028GB_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/d4/63/67d46359-2f4e-21e0-5fd3-4b02e19014b5/IOS_-_6.9_U201d_-__S04_-_EN_U0028GB_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/f2/fe/68f2fec5-2b6b-89a2-a7dc-4e69c0cc8b0c/IOS_-_6.9_U201d_-__S05_-_EN_U0028GB_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/a2/a4/76a2a40e-fd44-f883-81c0-f058a3cd1e36/IOS_-_6.9_U201d_-__S06_-_EN_U0028GB_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/e7/c3/43e7c3fd-e2dd-753a-dc25-d52138dd93ef/IOS_-_6.9_U201d_-__S07_-_EN_U0028GB_U0029.png/320x480bb.jpg"
+      ],
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/36/b7/6036b723-bcbd-9ad9-530f-5084e4acd7fc/IOS_-_Ipad_12.9__-_S01_-_EN_-_GB.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/f5/16/cff5166c-b3ca-4809-d104-885235426628/IOS_-_Ipad_12.9__-_S02_-_EN_-_GB.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/d5/0c/b1d50ce3-21f2-68c5-39ce-82a405ac3e38/IOS_-_Ipad_12.9__-_S03_-__U005bEnglish__U0028GB_U0029_U005d.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/23/1a/64231a64-71d6-d9e3-5582-53c812c69fb8/IOS_-_Ipad_12.9__-_S04_-__U005bEnglish__U0028GB_U0029_U005d.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/b1/2a/b3b12a1f-3b1a-b1aa-b9bf-d9ac569ac9f1/IOS_-_Ipad_12.9__-_S05_-__U005bEnglish__U0028GB_U0029_U005d.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/30/db/9230dbda-299d-3f12-200b-d69b0b48788c/IOS_-_Ipad_12.9__-_S06_-__U005bEnglish__U0028GB_U0029_U005d.png/552x414bb.png"
+      ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+      "bundleId": "com.spotify.client",
+      "averageUserRating": 4.73024,
+      "trackCensoredName": "Spotify: Music and Podcasts",
+      "trackViewUrl": "https://apps.apple.com/gb/app/spotify-music-and-podcasts/id324684580?uo=4",
+      "contentAdvisoryRating": "12+",
+      "artistId": 324684583,
+      "artistName": "Spotify",
       "genres": [
         "Music",
         "Entertainment"
       ],
-      "artistId": 324684583,
-      "artistName": "Spotify",
       "price": 0,
-      "bundleId": "com.spotify.client",
+      "sellerName": "Spotify",
+      "minimumOsVersion": "16.1",
       "genreIds": [
         "6011",
         "6016"
       ],
-      "minimumOsVersion": "16.1",
-      "sellerName": "Spotify",
       "primaryGenreName": "Music",
       "primaryGenreId": 6011,
       "releaseDate": "2009-09-07T00:00:24Z",
+      "trackId": 324684580,
+      "trackName": "Spotify: Music and Podcasts",
       "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-12-17T07:12:30Z",
+      "releaseNotes": "We’re always making changes and improvements to Spotify. To make sure you don’t miss a thing, just keep your Updates turned on.",
       "version": "9.2.10",
       "wrapperType": "software",
       "currency": "GBP",
       "description": "With the Spotify app, you can explore an extensive library of music and podcasts for free. Curate the best playlists and stream millions of free songs, albums and original podcasts on your mobile or tablet. Subscribe to Spotify Premium to download and listen offline wherever you are, and unlock our catalogue of audiobooks.\n\nWhy choose Spotify as your go-to music and podcast app? Here, you can:\n• Listen to over 100 million songs and 6 million podcast titles\n• Explore our selection of specially-crafted artist playlists\n• Easily search for your favourite songs, albums, artists and podcasts\n• Discover personalised music recommendations tailored to your unique taste\n• Subscribe to your favourite free podcasts so you never miss an episode and even curate your own podcast library\n\nSpotify Free is more than a music player – find the sounds that you love and stream music and podcasts online for free. Enjoy personalised playlists or curate and share your own, discover the hottest new releases, explore upcoming events from your favourites and more.\n\n• Stream millions of free songs and podcasts\n• Create playlists with your favourite music\n• Share songs and playlists with friends and family (feature restrictions may apply in some regions)\n• Discover personalised playlists made just for you, and collaborate on playlists with your friends\n• Enjoy your personal Discover Weekly playlist every week\n• Stay in the know with the Release Radar and New Music Friday playlists\n• Find nearby events and gigs by your favourite artists\n• See your most played songs, genres, artists and more with yearly Spotify Wrapped\n• Stream music across your devices with Spotify\n• Use Spotify Connect and enjoy listening on smart speakers, desktop, laptop, smart TV, Chromecast, PlayStation®, Xbox®, smartwatch, in your car and more – limited number of device models apply\n\nSpotify Premium – a great way to enjoy the benefits of an offline music player and stream music without Wi-Fi. By pressing download, you can access your songs, playlists, podcasts and audiobooks offline, wherever you are.\n• Listen to music, podcasts and audiobooks – all in one place\n• Ad-free music listening: enjoy your music with no ad interruptions\n• Enjoy full on-demand playback\n• Audiobooks in Premium are currently available in the UK, US, Australia, Ireland, New Zealand and Canada. Discover 250,000+ audiobook titles with 15 hours/month of available listening for Premium Individual subscribers and Duo & Family plan managers.\n• Superior sound quality on supported devices\n• AI DJ: a personalised guide that knows your music taste so well that it can choose what to play for you\n• Enjoy on desktop, mobile phone, tablet, computer, smartwatch and in your car\n• Listen and control the listening session together by hosting a Jam in real time with friends\n• Download songs, podcasts and audiobooks for offline listening without an Internet connection\n• No contract required – cancel your subscription whenever you want\n\nSpotify lets you play music wherever you are. Listen to your favourite songs and discover new music, podcasts and audiobooks with the Spotify app!\n\nLOVE SPOTIFY?\nFollow us on Instagram: https://www.instagram.com/spotify\nFollow us on TikTok: https://www.tiktok.com/@spotify",
-      "averageUserRating": 4.73057,
-      "trackCensoredName": "Spotify: Music and Podcasts",
-      "trackViewUrl": "https://apps.apple.com/gb/app/spotify-music-and-podcasts/id324684580?uo=4",
-      "contentAdvisoryRating": "12+",
+      "averageUserRatingForCurrentVersion": 4.73024,
+      "sellerUrl": "https://www.spotify.com/",
       "languageCodesISO2A": [
         "AF",
         "AM",
@@ -1627,14 +1632,9 @@
       ],
       "fileSizeBytes": "343387136",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 7223561,
+      "userRatingCountForCurrentVersion": 7235919,
       "trackContentRating": "12+",
-      "averageUserRatingForCurrentVersion": 4.73057,
-      "sellerUrl": "https://www.spotify.com/",
-      "trackName": "Spotify: Music and Podcasts",
-      "trackId": 324684580,
-      "currentVersionReleaseDate": "2026-12-17T07:12:30Z",
-      "userRatingCount": 7223561,
+      "userRatingCount": 7235919,
       "country": "GBR"
     }
   ]

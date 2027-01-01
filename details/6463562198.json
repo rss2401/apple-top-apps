@@ -189,6 +189,9 @@
       "userRatingCount": 133
     },
     {
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/36/58/3a3658ac-019a-a47a-fb6d-8cf4b627cf7c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/36/58/3a3658ac-019a-a47a-fb6d-8cf4b627cf7c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/cn/developer/aron-martin-visser/id1664971955?uo=4",
       "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
@@ -323,18 +326,15 @@
         "iPadAir13M4Cellular-iPadAir13M4Cellular",
         "iPhone18Pro-iPhone18Pro",
         "iPhone18ProMax-iPhone18ProMax",
-        "iPhoneDuo-iPhoneDuo"
+        "iPhoneDuo-iPhoneDuo",
+        "iPadMiniA20Pro-iPadMiniA20Pro",
+        "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "advisories": [
         "频繁/强烈的亵渎或低俗幽默",
         "偶尔/轻微的成人或性暗示题材"
       ],
       "kind": "software",
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/b0/97/b4b097fd-b033-90f5-bc7e-cd29c193bac4/2065db21-9aa4-479b-9c03-e49ee28a42a5_Ipad_3.jpg/576x768bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/38/95/bb389551-df6c-030f-0beb-029ddc69fa55/d7ed91df-736e-4ca9-ad66-1f8b233dcfb1_Ipad_4.jpg/576x768bb.jpg"
-      ],
-      "appletvScreenshotUrls": [],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/75/86/61758603-b1ba-d34d-472d-fc5d9b207ff9/1.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/ac/92/63ac921a-35fe-7783-393c-6de27e9a86fa/2.jpg/320x480bb.jpg",
@@ -342,47 +342,49 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/5e/5f/945e5f33-b64a-3555-7aee-c4ef22d19eca/4.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/28/21/cf282170-e6ef-ad2d-a565-3585c97e757d/5.jpg/320x480bb.jpg"
       ],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/36/58/3a3658ac-019a-a47a-fb6d-8cf4b627cf7c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/cn/developer/aron-martin-visser/id1664971955?uo=4",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/36/58/3a3658ac-019a-a47a-fb6d-8cf4b627cf7c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/36/58/3a3658ac-019a-a47a-fb6d-8cf4b627cf7c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "minimumOsVersion": "18.6",
-      "releaseNotes": "- Ye and Graduation theme!\n- Improved notifications.\n- Better experience.",
-      "artistId": 1664971955,
-      "genres": [
-        "娱乐"
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/b0/97/b4b097fd-b033-90f5-bc7e-cd29c193bac4/2065db21-9aa4-479b-9c03-e49ee28a42a5_Ipad_3.jpg/576x768bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/38/95/bb389551-df6c-030f-0beb-029ddc69fa55/d7ed91df-736e-4ca9-ad66-1f8b233dcfb1_Ipad_4.jpg/576x768bb.jpg"
       ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/36/58/3a3658ac-019a-a47a-fb6d-8cf4b627cf7c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "averageUserRating": 4.54545,
+      "contentAdvisoryRating": "12+",
+      "trackCensoredName": "Ye said",
+      "trackViewUrl": "https://apps.apple.com/cn/app/ye-said/id6463562198?uo=4",
+      "currentVersionReleaseDate": "2026-04-23T21:59:34Z",
+      "releaseNotes": "- Ye and Graduation theme!\n- Improved notifications.\n- Better experience.",
+      "bundleId": "com.bpstudios.yesaid",
+      "price": 8,
+      "artistId": 1664971955,
       "artistName": "Aron Martin Visser",
+      "releaseDate": "2023-08-28T07:00:00Z",
+      "minimumOsVersion": "18.6",
+      "trackName": "Ye said",
+      "trackId": 6463562198,
       "primaryGenreName": "Entertainment",
       "primaryGenreId": 6016,
       "genreIds": [
         "6016"
       ],
-      "bundleId": "com.bpstudios.yesaid",
       "sellerName": "Aron Martin Visser",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseDate": "2023-08-28T07:00:00Z",
-      "trackId": 6463562198,
-      "trackName": "Ye said",
-      "currentVersionReleaseDate": "2026-04-23T21:59:34Z",
       "version": "3.1",
       "wrapperType": "software",
       "currency": "CNY",
       "description": "Cheer yourself up with some funny, inspirational, and genius quotes from Ye himself. Swipe down to retrieve a new one.",
-      "contentAdvisoryRating": "12+",
-      "averageUserRatingForCurrentVersion": 4.52381,
-      "trackViewUrl": "https://apps.apple.com/cn/app/ye-said/id6463562198?uo=4",
-      "averageUserRating": 4.52381,
-      "trackContentRating": "12+",
-      "formattedPrice": "¥8.00",
+      "averageUserRatingForCurrentVersion": 4.54545,
       "languageCodesISO2A": [
         "EN"
       ],
-      "trackCensoredName": "Ye said",
       "fileSizeBytes": "10283008",
-      "userRatingCountForCurrentVersion": 21,
-      "price": 8,
-      "userRatingCount": 21,
+      "formattedPrice": "¥8.00",
+      "userRatingCountForCurrentVersion": 22,
+      "trackContentRating": "12+",
+      "genres": [
+        "娱乐"
+      ],
+      "userRatingCount": 22,
       "country": "CHN"
     },
     {

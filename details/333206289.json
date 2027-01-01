@@ -211,14 +211,14 @@
       "userRatingCount": 1138512
     },
     {
-      "advisories": [],
-      "isGameCenterEnabled": false,
       "artistViewUrl": "https://apps.apple.com/cn/developer/alipay-hangzhou-technology-co-ltd/id333206292?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/58/9e/3a589eaa-0b67-043c-2746-67ad634060f3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/58/9e/3a589eaa-0b67-043c-2746-67ad634060f3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
       ],
+      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/82/9d/6f829d4e-1667-9404-cd81-e3b8a305b9e4/5.5.png/392x696bb.png",
@@ -377,10 +377,10 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "averageUserRating": 4.12852,
       "trackCensoredName": "支付宝-你的生活伙伴",
       "trackViewUrl": "https://apps.apple.com/cn/app/%E6%94%AF%E4%BB%98%E5%AE%9D-%E4%BD%A0%E7%9A%84%E7%94%9F%E6%B4%BB%E4%BC%99%E4%BC%B4/id333206289?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.1287,
       "artistId": 333206292,
       "artistName": "Alipay (Hangzhou) Technology Co., Ltd.",
       "genres": [
@@ -388,25 +388,23 @@
         "财务"
       ],
       "price": 0,
-      "sellerName": "Alipay (Hangzhou) Technology Co., Ltd.",
-      "primaryGenreName": "Lifestyle",
-      "primaryGenreId": 6012,
-      "minimumOsVersion": "15.0",
       "bundleId": "com.alipay.iphoneclient",
+      "releaseDate": "2009-10-15T23:00:27Z",
+      "minimumOsVersion": "15.0",
+      "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6012",
         "6015"
       ],
-      "isVppDeviceBasedLicensingEnabled": true,
-      "releaseDate": "2009-10-15T23:00:27Z",
-      "currentVersionReleaseDate": "2026-12-28T03:21:27Z",
       "releaseNotes": "支付宝最新版来啦！适配 iPhone Duo，大屏体验更丝滑，快来更新吧！",
+      "sellerName": "Alipay (Hangzhou) Technology Co., Ltd.",
+      "primaryGenreName": "Lifestyle",
+      "primaryGenreId": 6012,
+      "currentVersionReleaseDate": "2026-12-28T03:21:27Z",
       "version": "12.12.70",
       "wrapperType": "software",
       "currency": "CNY",
       "description": "蚂蚁集团旗下支付宝，是全球领先的数字支付开放平台与服务业数字化开放平台，已经服务10亿用户。我们面向消费者、商家提供便捷、安全的数字支付服务，面向合作伙伴持续开放技术、产品，助力实现数字化升级。\n\n目前，商家、机构合作伙伴通过支付宝APP为消费者提供政务办事、扫码点单、生活缴费等超过1000种生活服务。",
-      "averageUserRatingForCurrentVersion": 4.1287,
-      "sellerUrl": "http://qianbao.alipay.com/",
       "languageCodesISO2A": [
         "EN",
         "ZH",
@@ -414,11 +412,13 @@
       ],
       "fileSizeBytes": "473636864",
       "formattedPrice": "免费",
-      "userRatingCountForCurrentVersion": 1150512,
+      "userRatingCountForCurrentVersion": 1150796,
       "trackContentRating": "4+",
-      "trackName": "支付宝-你的生活伙伴",
+      "sellerUrl": "http://qianbao.alipay.com/",
+      "averageUserRatingForCurrentVersion": 4.12852,
       "trackId": 333206289,
-      "userRatingCount": 1150512,
+      "trackName": "支付宝-你的生活伙伴",
+      "userRatingCount": 1150796,
       "country": "CHN"
     }
   ]

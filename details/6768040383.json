@@ -3,8 +3,30 @@
   "results": [
     {
       "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
+      "artistViewUrl": "https://apps.apple.com/jp/developer/techflow-studio-limited/id1896533428?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/fc/a4/22fca441-1a73-7078-f5b6-9d9de0804240/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/fc/a4/22fca441-1a73-7078-f5b6-9d9de0804240/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/fc/a4/22fca441-1a73-7078-f5b6-9d9de0804240/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/58/61/31586155-0ed3-9596-132e-63e08f93cc5d/gr-snap-1.8.0-iphone-ja-01-camera-roll.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/d3/82/7ed3820c-1c41-4f35-bc61-e88561491b16/gr-snap-1.8.0-iphone-ja-02-downloads.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/3f/df/db3fdfb5-fa95-f64e-85bd-a0aceb2b9d53/gr-snap-1.8.0-iphone-ja-03-geotag.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/a2/d0/c7a2d049-94cf-eed0-2c5e-9c9f8922fd70/gr-snap-1.8.0-iphone-ja-05-share.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/bf/f0/6dbff016-b614-7bed-11cd-e84891bca95e/05-recipes.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/0d/a2/520da2bc-8767-6233-caec-471ddd5da2dc/gr-snap-1.8.0-iphone-ja-04-camera.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/f4/5a/28f45aab-e0ed-461c-f37f-fd0e2dd39a1c/gr-snap-1.8.0-iphone-ja-06-connect.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/42/fd/0842fd06-f03a-0c38-b2cc-58c377d30891/gr-snap-1.8.0-iphone-ja-07-reserved.png/320x480bb.jpg"
+      ],
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/54/34/105434e3-33e6-bd99-5188-7f548f890915/gr-snap-1.8.0-ipad-ja-01-camera-roll.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/84/09/a5840994-2569-8161-73d4-fb8d90466da2/gr-snap-1.8.0-ipad-ja-02-downloads.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/22/a7/ab22a7e4-f24a-92c9-e710-1a92f16176c6/gr-snap-1.8.0-ipad-ja-03-geotag.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/da/ab/55daab31-6549-4c75-a2f2-8e2f4e4f348d/gr-snap-1.8.0-ipad-ja-05-share.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/d5/93/cad59331-7004-cc61-a08a-1d16ff28f2fc/05-recipes.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/03/d7/5503d706-b327-9e18-fa66-324ef7c1a08c/gr-snap-1.8.0-ipad-ja-04-camera.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/6a/99/706a99fb-ccbe-df8a-5c87-986b8b3995ca/gr-snap-1.8.0-ipad-ja-06-connect.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/69/4d/1f694d99-45b0-23f3-7de7-500a4b841f8c/gr-snap-1.8.0-ipad-ja-07-reserved.png/360x480bb.jpg"
       ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
@@ -48,6 +70,7 @@
         "iPad834-iPad834",
         "iPad856-iPad856",
         "iPad878-iPad878",
+        "Watch4-Watch4",
         "iPadMini5-iPadMini5",
         "iPadMini5Cellular-iPadMini5Cellular",
         "iPadAir3-iPadAir3",
@@ -142,62 +165,14 @@
       ],
       "advisories": [],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/jp/developer/techflow-studio-limited/id1896533428?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/b3/38/c1b338d9-f732-3469-44ae-f76da6b54de7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/b3/38/c1b338d9-f732-3469-44ae-f76da6b54de7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/70/d4/6570d49c-3b5d-97f1-74fa-932628928efd/gr-snap-1.8.0-iphone-ja-01-camera-roll.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/12/19/9f1219ac-d5fd-94d0-a9d9-f70bc483798c/gr-snap-1.8.0-iphone-ja-02-downloads.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/78/67/e67867ff-b4f4-598d-bfac-243e8313d7f9/gr-snap-1.8.0-iphone-ja-03-geotag.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/aa/22/a9aa22b3-6c8b-d41c-9f33-cea07b8f63a0/gr-snap-1.8.0-iphone-ja-05-share.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/31/d4/5831d4bb-f015-174c-e02c-d945a0c54ed5/05-recipes.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/51/b3/6551b364-fa1a-1cd6-6eac-6de3d74337e4/gr-snap-1.8.0-iphone-ja-04-camera.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/0b/1b/3a0b1be0-36e8-84ea-d63e-27f68b479b74/gr-snap-1.8.0-iphone-ja-06-connect.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/df/24/1edf24dc-4234-1a3e-9a4e-c88e14e8746e/gr-snap-1.8.0-iphone-ja-07-reserved.png/320x480bb.jpg"
+      "features": [
+        "iosUniversal"
       ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/d9/6e/9ed96ec7-d718-e12c-c375-620f0e6f393b/gr-snap-1.8.0-ipad-ja-01-camera-roll.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/ae/c2/47aec290-ae45-8d65-1406-035659077f88/gr-snap-1.8.0-ipad-ja-02-downloads.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/a5/a6/dea5a6c1-b320-f61e-e7f5-725263cd1c18/gr-snap-1.8.0-ipad-ja-03-geotag.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/0a/3e/ba0a3e35-2f76-3cc7-2104-fbd4b7d1bcfe/gr-snap-1.8.0-ipad-ja-05-share.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/bc/fe/4cbcfefd-00f2-31c3-e820-c448c7ebced7/05-recipes.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/d5/a5/fdd5a5e2-abd3-e183-e638-426d241b5243/gr-snap-1.8.0-ipad-ja-04-camera.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/5f/53/f35f53f4-99da-acd9-95a9-789c4597aa63/gr-snap-1.8.0-ipad-ja-06-connect.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/0a/75/770a758b-a04d-6043-59a7-90f8038798b8/gr-snap-1.8.0-ipad-ja-07-reserved.png/360x480bb.jpg"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/b3/38/c1b338d9-f732-3469-44ae-f76da6b54de7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "genres": [
-        "写真／ビデオ",
-        "ユーティリティ"
-      ],
-      "artistId": 1896533428,
-      "artistName": "Techflow Studio Limited",
-      "price": 1500,
-      "isVppDeviceBasedLicensingEnabled": true,
-      "primaryGenreName": "Photo & Video",
-      "primaryGenreId": 6008,
-      "sellerName": "Techflow Studio Limited",
-      "minimumOsVersion": "17.0",
-      "trackId": 6768040383,
-      "trackName": "GR Snap: リコーGR写真転送アプリ",
-      "genreIds": [
-        "6008",
-        "6002"
-      ],
-      "currentVersionReleaseDate": "2026-11-15T23:07:50Z",
-      "releaseNotes": "- レシピが登場。お気に入りの写真の色味を保存・共有し、GR IV に直接適用できます。好きな色味をいつでも撮影に使えます。\n- iPhone Duo に対応。開いても折りたたんでも、快適に写真を見たり操作したりできます。\n- 写真情報が見やすくなり、焦点距離や露出などの撮影時の設定を確認しやすくなりました。\n- カメラの接続案内をわかりやすくしました。",
-      "version": "1.8.0",
-      "wrapperType": "software",
-      "currency": "JPY",
-      "description": "GR Snap は Ricoh GR シリーズのための iOS コンパニオン app です。カメラ内の写真を見て原寸で取り込み、撮影時に位置情報を付け、フレーム付きの画像を作成し、iPhone や iPad から静止画をリモート撮影できます。\n\n主な機能\n\n・ ワイヤレス画像転送：JPG、DNG、MOV に対応。1 枚ずつ、もしくはまとめてダウンロードでき、そのまま写真ライブラリに保存されます。\n・ ジオタグ：撮影時に端末の位置情報を Bluetooth でカメラへ送信。移動ルートは端末内に保存され、ダウンロード後に位置情報が付かなかった写真を補完できます。\n・ 共有スタイル：キャンバス比率、フレーム、ブランドオーバーレイ、カメラモデル、撮影データを調整。元ファイルのまま共有することもできます。\n・ 静止画のリモート撮影：端末をファインダーとして使い、遠隔で構図を決め、ピントを合わせてシャッターを切れます。\n・ ロック画面とダイナミックアイランドで進捗表示：バックグラウンドでも進捗が見え、完了時には通知が届きます。\n・ カメラパラメーターの同期：絞り、シャッター速度、ISO などをリアルタイムに表示し、app から変更できます。\n・ 終了画面（GR IV）：電源オフ時に表示される画面を、お手持ちの写真に変更できます。最新のファームウェアが必要です。\n・ 一括選択：スワイプで複数枚を選び、まとめてダウンロードや共有ができます。\n・ ピンチで原寸表示。\n\n対応カメラ\n\nGR III / GR IIIx（HDF エディション含む）/ GR IV では、ワイヤレス転送、Bluetooth 起動、ジオタグ、ライブビュー、静止画のリモート撮影に対応します。GR II は手動 Wi-Fi 接続による転送のみで、Bluetooth 起動、ライブビュー、リモート撮影には対応しません。撮影中にカメラへ位置情報を送ることはできませんが、GR Snap が iPhone に移動経路を記録し、Wi-Fi でダウンロードした写真に位置情報を補います。終了画面の設定を除き、カメラのファームウェアをアップデートする必要はありません。\n\nプライバシー\n\n写真と保存したルートは端末内に残ります。位置情報はカメラにだけ送られ、写真がサーバーへ送信されることはありません。個人を特定する情報も取得しません。\n\n対応言語\n\n日本語、英語、ドイツ語、韓国語、中国語（簡体・繁体）、スペイン語。",
+      "averageUserRating": 4.57143,
+      "sellerUrl": "https://grsnap.app/ja/",
       "trackCensoredName": "GR Snap: リコーGR写真転送アプリ",
       "trackViewUrl": "https://apps.apple.com/jp/app/gr-snap-%E3%83%AA%E3%82%B3%E3%83%BCgr%E5%86%99%E7%9C%9F%E8%BB%A2%E9%80%81%E3%82%A2%E3%83%97%E3%83%AA/id6768040383?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.5,
-      "bundleId": "studio.techflow.grsnap",
-      "averageUserRatingForCurrentVersion": 4.5,
-      "sellerUrl": "https://grsnap.app/ja/",
       "languageCodesISO2A": [
         "EN",
         "DE",
@@ -207,12 +182,38 @@
         "ES",
         "ZH"
       ],
-      "fileSizeBytes": "61855744",
+      "fileSizeBytes": "71325696",
       "formattedPrice": "¥1,500",
-      "userRatingCountForCurrentVersion": 4,
+      "userRatingCountForCurrentVersion": 7,
       "trackContentRating": "4+",
+      "artistId": 1896533428,
+      "artistName": "Techflow Studio Limited",
+      "genres": [
+        "写真／ビデオ",
+        "ユーティリティ"
+      ],
+      "price": 1500,
+      "bundleId": "studio.techflow.grsnap",
+      "minimumOsVersion": "17.0",
+      "releaseNotes": "- 初めてカメラを接続するときに、Bluetooth をオンにしてペアリングを始めるまでの手順を案内します。\n- ダウンロードの安定性を高め、その他の改善と修正を行いました。",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "trackName": "GR Snap: リコーGR写真転送アプリ",
+      "trackId": 6768040383,
+      "sellerName": "Techflow Studio Limited",
+      "genreIds": [
+        "6008",
+        "6002"
+      ],
       "releaseDate": "2026-05-28T07:00:00Z",
-      "userRatingCount": 4,
+      "primaryGenreName": "Photo & Video",
+      "primaryGenreId": 6008,
+      "currentVersionReleaseDate": "2026-12-30T19:38:19Z",
+      "version": "1.10.1",
+      "wrapperType": "software",
+      "currency": "JPY",
+      "description": "GR Snap は Ricoh GR シリーズのための iOS コンパニオン app です。カメラ内の写真を見て原寸で取り込み、撮影時に位置情報を付け、フレーム付きの画像を作成し、iPhone や iPad から静止画をリモート撮影できます。\n\n主な機能\n\n・ ワイヤレス画像転送：JPG、DNG、MOV に対応。1 枚ずつ、もしくはまとめてダウンロードでき、そのまま写真ライブラリに保存されます。\n・ ジオタグ：撮影時に端末の位置情報を Bluetooth でカメラへ送信。移動ルートは端末内に保存され、ダウンロード後に位置情報が付かなかった写真を補完できます。\n・ 共有スタイル：写真の切り取りと傾き補正に加え、キャンバス比率、フレーム、ブランドオーバーレイ、カメラモデル、撮影データを調整。元ファイルのまま共有することもできます。\n・ レシピ：GR IV / GR IV HDF の写真から写りを保存したり、サイトや投稿のレシピを貼り付けたり、レシピのリンクを開いたりできます。GR IV（GR IV Monochrome を含む）ではカスタム1〜3に書き込み、GR III / GR IIIx では設定値を見ながら手動で設定できます。レシピはテキスト、画像、リンクで共有できます。設定から開くか、「タブをカスタマイズ」でタブに追加できます。\n・ 静止画のリモート撮影：端末をファインダーとして使い、遠隔で構図を決め、ピントを合わせてシャッターを切れます。\n・ Apple Watch：手首からシャッターを切り、露出を変え、ライブビューを確認できます。GR III / GR IIIx / GR IV に対応。\n・ ロック画面とダイナミックアイランドで進捗表示：バックグラウンドでも進捗が見え、完了時には通知が届きます。\n・ カメラパラメーターの同期：絞り、シャッター速度、ISO などをリアルタイムに表示し、app から変更できます。\n・ 終了画面（GR IV）：電源オフ時に表示される画面を、お手持ちの写真に変更できます。最新のファームウェアが必要です。\n・ 一括選択：スワイプで複数枚を選び、まとめてダウンロードや共有ができます。\n・ ピンチで原寸表示。\n\n対応カメラ\n\nGR III / GR IIIx（HDF エディション含む）/ GR IV では、ワイヤレス転送、Bluetooth 起動、ジオタグ、ライブビュー、静止画のリモート撮影に対応します。GR II は手動 Wi-Fi 接続による転送のみで、Bluetooth 起動、ライブビュー、リモート撮影には対応しません。撮影中にカメラへ位置情報を送ることはできませんが、GR Snap が iPhone に移動経路を記録し、Wi-Fi でダウンロードした写真に位置情報を補います。終了画面の設定を除き、カメラのファームウェアをアップデートする必要はありません。\n\nプライバシー\n\n写真と保存したルートは端末内に残ります。位置情報はカメラにだけ送られ、写真がサーバーへ送信されることはありません。個人を特定する情報も取得しません。\n\n対応言語\n\n日本語、英語、ドイツ語、韓国語、中国語（簡体・繁体）、スペイン語。",
+      "averageUserRatingForCurrentVersion": 4.57143,
+      "userRatingCount": 7,
       "country": "JPN"
     }
   ]

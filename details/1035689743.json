@@ -232,15 +232,11 @@
         "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/1f/2f/ab1f2ffe-8e5c-a310-f161-6636e73a6fb8/mzl.shynetdr.png/576x768bb.png"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/0c/c3/f60cc3d8-8515-a298-4351-b92c0d8c8215/BusyCal-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/60x60bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/0c/c3/f60cc3d8-8515-a298-4351-b92c0d8c8215/BusyCal-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/0c/c3/f60cc3d8-8515-a298-4351-b92c0d8c8215/BusyCal-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/gb/developer/busy-apps-fze/id409966805?uo=4",
-      "advisories": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/02/02/55020281-6d9b-5291-8fa0-39c867efdb35/BusyCal-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
+      "artistViewUrl": "https://apps.apple.com/gb/developer/busy-apps-fze/id409966805?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/02/02/55020281-6d9b-5291-8fa0-39c867efdb35/BusyCal-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/02/02/55020281-6d9b-5291-8fa0-39c867efdb35/BusyCal-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -376,10 +372,13 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "sellerUrl": "https://www.busymac.com/busycalios/",
-      "averageUserRating": 4.5488,
-      "trackCensoredName": "BusyCal: Calendar & Tasks",
+      "averageUserRatingForCurrentVersion": 4.55023,
       "languageCodesISO2A": [
         "NL",
         "EN",
@@ -393,16 +392,13 @@
         "ZH",
         "ES"
       ],
-      "fileSizeBytes": "148241408",
+      "fileSizeBytes": "159379456",
       "formattedPrice": "£9.99",
-      "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 625,
-      "trackViewUrl": "https://apps.apple.com/gb/app/busycal-calendar-tasks/id1035689743?uo=4",
+      "userRatingCountForCurrentVersion": 627,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.5488,
-      "sellerName": "Busy Apps FZE",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "· [NEW] Break tasks into sub-tasks on supported calendars, drag them into order, and tap a parent task to show or hide its steps\n· [NEW] Repeat a task with its sub-tasks\n· [NEW] Collapse sections in the Tasks list and drag tasks between sections to change their date, priority, or calendar\n· [NEW] Create, list, and move sub-tasks with Apple Shortcuts\n· [NEW] Choose which week counts as Week 1 to match a semester, project, or training plan\n· Month view remembers your pinch-to-zoom level and follows your event time settings in portrait and landscape\n· Agenda and widget previews show your own notes without the automatic meeting instructions\n· Links in event notes stay intact when you edit the surrounding text\n· BusyCal now uses your default calendar when the calendar chosen for a Calendar Set can’t accept a new item\n· Checking off a repeating task from a widget or Apple Watch now completes the occurrence you tapped\n· Improvements to Microsoft O365 sync\n· Ongoing stability and performance enhancements",
+      "releaseNotes": "· [NEW] 2Do iCloud added as a new account type under Settings  Accounts. Sync and manage your 2Do lists and tasks directly from within BusyCal\n· [NEW] BusyCal opens faster on iPhone and iPad\n· Scroll smoothly across distant dates in Day, Week, Month, and Year views\n· Faster syncs for WebDAV calendars with thousands of events\n· Agenda and Search skip long stretches of empty days more quickly when empty days are hidden\n· Calendar views now reflect changes to working days and display settings when those settings sync through iCloud\n· Event and task details scroll more smoothly, especially with long notes or many invitees\n· When you edit a meeting, the Send button now appears only when saving will send an invitation or update\n· Task checkboxes are easier to see when Bold Text is turned on\n· Large Inboxes load faster, and booking alerts now show the guest’s email address when a single guest has no display name\n· Google Calendar, Google Tasks, Microsoft 365, and Apple Reminders accounts sync faster\n· Birthday calendars update faster when you have many contacts\n· BusyCal finds CalDAV servers faster during setup and syncs events more reliably when you move them between calendars\n· Subscribed calendars refresh faster and keep their existing events if a feed contains invalid calendar data\n· BusyCal now shows progress while removing an account\n· Fixed an issue that could squeeze the weeks together at the top of Month view on first launch\n· Fixed an issue where the last occurrence of a recurring Google Calendar event could reappear after you deleted it\n· Ongoing stability and performance enhancements",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.55023,
       "artistId": 409966805,
       "artistName": "Busy Apps FZE",
       "genres": [
@@ -414,7 +410,6 @@
       "trackName": "BusyCal: Calendar & Tasks",
       "trackId": 1035689743,
       "releaseDate": "2016-06-22T04:44:45Z",
-      "currentVersionReleaseDate": "2026-11-29T21:56:55Z",
       "minimumOsVersion": "18.0",
       "genreIds": [
         "6007",
@@ -422,11 +417,16 @@
       ],
       "primaryGenreName": "Productivity",
       "primaryGenreId": 6007,
-      "version": "6.8.5",
+      "sellerName": "Busy Apps FZE",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-12-20T17:01:10Z",
+      "version": "6.8.8",
       "wrapperType": "software",
       "currency": "GBP",
       "description": "BusyCal is a calendar and task planner built for busy schedules. It connects to every account you already use, shows your events and tasks side by side, and bends to the way you work: pinch to see more days or weeks, type events the way you would say them, and keep everything in sync with BusyCal for Mac.\n\nOne-time purchase. No subscription.\n\nYOUR CALENDAR, YOUR WAY\n• Day, Week, Month, Year and List views, plus a dedicated Task list\n• Pinch to zoom: 2 to 14 days per week and 2 to 8 weeks per month, with separate portrait and landscape layouts\n• Customise colours, text size, weekend shading, week numbers and working hours, or show a Chinese, Hebrew, Islamic or Japanese calendar alongside\n• Year view as a wall planner or heat map, with Highlights that reveal your busiest months, top calendars and meeting stats\n\nTYPE IT THE WAY YOU WOULD SAY IT\n• Type \"Lunch with Sam next Tuesday at noon\" or \"Standup every weekday at 9:30\" and BusyCal fills in the date, time and repeat as you type\n• Understands alarms, time zones, calendars (/work) and links, in English, German, French, Italian, Spanish, Dutch, Japanese, Korean and Simplified Chinese\n\nTASKS IN YOUR CALENDAR\n• Dated, timed and undated tasks appear right in your calendar and carry forward until done\n• Priorities, repeats, and a Task list you can sort by due date, priority, calendar, tag or by hand\n• Works with Apple Reminders, iCloud, Google Tasks, Todoist and Fastmail\n\nEVERY ACCOUNT, ONE APP\n• iCloud, Google Calendar, Microsoft 365, Outlook.com, Exchange, Yahoo, Fastmail, Fruux and any CalDAV server, plus WebDAV subscriptions for holidays and sports\n• Push updates where your server supports them, and accounts you add once are offered to your other devices\n• Syncs with BusyCal for Mac, Apple Calendar and any other app on the same accounts\n\nMEETINGS AND INVITES\n• Invite attendees, and accept, decline or reply Maybe straight from the Inbox\n• Zoom, Microsoft Teams, Google Meet, Webex and GoTo links become one-tap join buttons, and you can create Zoom and Teams meetings from inside the app\n• Block time on a second calendar in a couple of taps, with or without the details\n\nWIDGETS, WATCH, SIRI AND SHORTCUTS\n• Home Screen widgets for what is next, your agenda, the week, two weeks, three weeks, and tasks you can complete from the widget\n• Lock Screen widgets and Control Center buttons for new events and tasks\n• Apple Watch app with calendar, today, up next and tasks views, plus complications for your watch face\n• Siri: \"Add lunch with Sam tomorrow at noon\", \"What's coming up\", \"When am I free\"\n• Shortcuts actions to find, create, move, defer and complete items, and a Focus filter that switches calendar sets\n\nTRAVEL TIME, MAPS AND TIME ZONES\n• Add travel time to an event and get a leave-now alert based on real driving or walking time\n• Maps inside event details, with directions in Apple Maps, Google Maps, Waze, Citymapper or TomTom GO\n• Favourite time zones, and events that start and end in different zones\n\nTAGS, CALENDAR SETS AND PRIVACY\n• Colour-coded tags to track projects, people and priorities across calendars\n• Calendar sets: named groups of calendars, each with its own default calendars and preferred view, synced across your devices\n• Lock the app, or just certain calendar sets, with Face ID or Touch ID\n\nAND MORE\n• Weather and moon phases on your calendar\n• Birthdays and anniversaries from Contacts, with age and years\n• Search titles, locations, notes and tags across past and future\n\nBusyCal has been trusted by Mac users for more than a decade. The iPhone and iPad app is its full-featured companion, made by the same team.\n\nQuestions? Visit busymac.com/docs or write to us from within the app.",
-      "userRatingCount": 625,
+      "trackCensoredName": "BusyCal: Calendar & Tasks",
+      "trackViewUrl": "https://apps.apple.com/gb/app/busycal-calendar-tasks/id1035689743?uo=4",
+      "userRatingCount": 627,
       "country": "GBR"
     },
     {

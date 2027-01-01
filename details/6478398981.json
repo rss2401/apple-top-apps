@@ -2,6 +2,7 @@
   "resultCount": 1,
   "results": [
     {
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/c8/0d/99c80d15-818b-74a3-db05-63f684eb0683/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/c2/e4/6fc2e4f4-24ba-52bb-eb22-667c283ec8de/french.PNG/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/8d/e5/788de5de-587a-583a-bfd3-a980190f78aa/10.png/320x480bb.jpg",
@@ -14,8 +15,12 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/52/5b/30525bd0-9261-cb8e-b8dd-a5642be9211a/3.PNG/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/fb/19/ebfb19f3-6d31-e6b7-6190-da4661ec3583/4.PNG/320x480bb.jpg"
       ],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/c8/0d/99c80d15-818b-74a3-db05-63f684eb0683/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-      "appletvScreenshotUrls": [],
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
+      "kind": "software",
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/0c/d5/420cd582-34b7-c27c-dd6a-0af911b2864d/french.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/e1/33/aee1333b-97ce-ed48-c126-8cb9bc707f9e/9.png/360x480bb.jpg",
@@ -28,15 +33,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/56/7a/71567abb-9296-2e65-e71d-26f587639156/6.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/47/85/16478511-3400-0427-1535-86d53199aa26/8.png/360x480bb.jpg"
       ],
-      "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
-      "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/fr/developer/mehmet-akif-saroglu/id1732697117?uo=4",
+      "appletvScreenshotUrls": [],
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/c8/0d/99c80d15-818b-74a3-db05-63f684eb0683/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/c8/0d/99c80d15-818b-74a3-db05-63f684eb0683/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-      "advisories": [],
+      "artistViewUrl": "https://apps.apple.com/fr/developer/mehmet-akif-saroglu/id1732697117?uo=4",
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -172,8 +172,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "averageUserRatingForCurrentVersion": 4.44534,
-      "sellerUrl": "https://www.discoverapp.store/",
+      "averageUserRatingForCurrentVersion": 4.43145,
       "languageCodesISO2A": [
         "AF",
         "SQ",
@@ -234,41 +233,42 @@
         "UR",
         "VI"
       ],
-      "trackContentRating": "4+",
       "fileSizeBytes": "243567616",
       "formattedPrice": "5,99 €",
-      "userRatingCountForCurrentVersion": 247,
+      "userRatingCountForCurrentVersion": 248,
+      "trackContentRating": "4+",
+      "sellerUrl": "https://www.discoverapp.store/",
+      "releaseNotes": "- Synchronisation automatique entre les appareils (iPhone ↔ iPad ↔ macOS).\n- Amélioration des performances sous iOS et de la stabilité globale.\n- Expérience de streaming optimisée grâce à des améliorations de l'interface et à la correction de bugs importants.\n- Ajout de sous-titres en direct générés par IA et prise en charge de la traduction en temps réel.\n- Intégration du mode « AI Sports » avec des informations intelligentes sur les matchs en direct.\n- Prise en charge de vos propres fournisseurs d'IA et d'API sportives pour des fonctionnalités avancées.\n- Ajout d'une nouvelle interface en mode portrait pour une meilleure expérience de visionnage.\n- Optimisation complète pour iPhone Duo.\n- Ajout de la traduction en direct gratuite par IA pour les flux en direct, dans toutes les langues prises en charge.",
+      "price": 5.99,
       "artistId": 1732697117,
       "artistName": "Mehmet Akif Saroglu",
-      "genres": [
-        "Divertissement",
-        "Style de vie"
-      ],
-      "price": 5.99,
-      "bundleId": "com.ozeito.iptv",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "minimumOsVersion": "15.0",
+      "releaseDate": "2024-03-28T07:00:00Z",
       "genreIds": [
         "6016",
         "6012"
       ],
-      "minimumOsVersion": "15.0",
-      "primaryGenreName": "Entertainment",
-      "primaryGenreId": 6016,
-      "sellerName": "Mehmet Akif Saroglu",
-      "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-11-22T23:06:56Z",
-      "releaseNotes": "- Synchronisation automatique entre les appareils (iPhone ↔ iPad ↔ macOS).\n- Amélioration des performances sous iOS et de la stabilité globale.\n- Expérience de streaming optimisée grâce à des améliorations de l'interface et à la correction de bugs importants.\n- Ajout de sous-titres en direct générés par IA et prise en charge de la traduction en temps réel.\n- Intégration du mode « AI Sports » avec des informations intelligentes sur les matchs en direct.\n- Prise en charge de vos propres fournisseurs d'IA et d'API sportives pour des fonctionnalités avancées.\n- Ajout d'une nouvelle interface en mode portrait pour une meilleure expérience de visionnage.\n- Optimisation complète pour iPhone Duo.\n- Ajout de la traduction en direct gratuite par IA pour les flux en direct, dans toutes les langues prises en charge.",
       "version": "1.0.37",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Découvrez la nouvelle génération de lecture IPTV professionnelle.\n\nProfitez de la télévision en direct, de films et de séries grâce à des commandes de lecture avancées, une organisation intelligente et une expérience de streaming fluide et fiable.\n\nCommencez à regarder sur un appareil et reprenez la lecture sur un autre sans rien manquer. Vos favoris, paramètres et votre progression de visionnage se synchronisent automatiquement entre iOS, iPad et macOS.\n\nConçu pour offrir performance et flexibilité, ce lecteur IPTV intelligent vous donne un contrôle total sur la façon dont vous regardez, gérez et personnalisez votre contenu, le tout dans une seule application puissante.\n\nRegardez la télévision en direct, des films et des séries en haute qualité avec guide électronique des programmes (EPG), la fonction Replay, le suivi de la progression de visionnage, la lecture en différé et une interface utilisateur multilingue.\n\nSmartSwitch : Si une chaîne en direct est interrompue ou se fige, l’application bascule automatiquement vers un flux parallèle alternatif pour la même chaîne, permettant ainsi une lecture continue sans avoir à rechercher une autre connexion.\n\nOrganisez votre contenu avec des catégories personnalisées, chiffrez-le, renommez les chaînes, gérez vos favoris et reprenez la lecture là où vous l’aviez laissée.\n\nUtilisez plusieurs listes de lecture, basculez instantanément entre vos comptes et profitez d'une interface moderne et épurée, conçue pour la rapidité et la stabilité.\n\nFonctionnalités clés :\n\n- Prise en charge multilingue (48 langues)\n\n- Synchronisation automatique entre appareils (iPhone ↔ iPad ↔ macOS)\n\n- Retour en arrière dans le flux en direct (10 s/30 s) **Time Machine**\n\n- Suivi de la progression de visionnage (Reprendre la lecture)\n\n- Synchronisation iCloud (Sauvegarde)\n\n- Enregistrement TV en direct programmé\n\n- Compatible avec les formats 4K, HEVC, RAW, HD, FD et 1080p\n\n- Téléchargez vos films et séries sur votre disque dur.\n\n- Enregistrez vos flux en direct localement. - Création de collections personnalisées\n\n- Surveillance de la connexion\n\n- Surveillance du système\n\n- Ajout/Suppression de chaînes des collections\n\n- Modification du nom des chaînes ou des catégories\n\n- Vérificateur de connexion (test de connexion M3U/Xtream)\n\n- Lecture différée (avant et arrière)\n\n- Interface multilingue\n\n- Prise en charge de la lecture 4K*\n\n- Capture des diffusions et prise en charge du guide électronique des programmes (EPG)\n\n- Affichage multi-écrans\n\n- Favoris et collections personnalisées\n\n- Gestion des catégories et des chaînes\n\n- Tri par glisser-déposer\n\n- Contrôle parental par code PIN\n\n- Prise en charge de la connexion à l'API Xtream\n\n- Listes de lecture et URL M3U\n\nPrise en charge de plusieurs comptes\n\nPrise en charge des lecteurs externes (VLC)\n\n- Filtrage et recherche avancés\n\n- Interface utilisateur moderne et réactive\n\n- Expérience sans publicité\n\nEt bien plus encore\n\nAvis important :\n\nCette application ne fournit aucun contenu multimédia.\n\nPour regarder du contenu, vous devez ajouter votre propre liste de lecture IPTV ou un abonnement auprès d'un fournisseur tiers.\n\nLes captures d'écran présentées sont à titre indicatif uniquement et ne représentent pas le contenu réel.\n\nSmart IPTV Player n'est affilié à aucun fournisseur tiers.\n\nAvertissement : https://www.discoverapp.store/disclaimer\n\nPolitique de confidentialité : https://www.discoverapp.store/ssv-privacy-policy\n\nConditions générales d'utilisation : https://www.discoverapp.store/terms-and-conditions\n\nContact : https://www.discoverapp.store/contact",
-      "averageUserRating": 4.44534,
+      "bundleId": "com.ozeito.iptv",
+      "averageUserRating": 4.43145,
+      "contentAdvisoryRating": "4+",
       "trackCensoredName": "IPTV Smart Pro - TV En Direct",
       "trackViewUrl": "https://apps.apple.com/fr/app/iptv-smart-pro-tv-en-direct/id6478398981?uo=4",
-      "contentAdvisoryRating": "4+",
-      "releaseDate": "2024-03-28T07:00:00Z",
       "trackId": 6478398981,
       "trackName": "IPTV Smart Pro - TV En Direct",
-      "userRatingCount": 247,
+      "primaryGenreName": "Entertainment",
+      "primaryGenreId": 6016,
+      "sellerName": "Mehmet Akif Saroglu",
+      "genres": [
+        "Divertissement",
+        "Style de vie"
+      ],
+      "userRatingCount": 248,
       "country": "FRA"
     }
   ]

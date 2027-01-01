@@ -187,10 +187,6 @@
       "userRatingCount": 5215
     },
     {
-      "artistViewUrl": "https://apps.apple.com/us/developer/gfiber/id6804078716?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/5f/5b/8b5f5b06-9170-9300-7bae-f32cf6ae4c3c/logo_google_fiber_color-0-0-1x_U007epad-0-11-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/5f/5b/8b5f5b06-9170-9300-7bae-f32cf6ae4c3c/logo_google_fiber_color-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/5f/5b/8b5f5b06-9170-9300-7bae-f32cf6ae4c3c/logo_google_fiber_color-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/19/f8/f819f803-60d4-8f45-d316-3a3ca1ecbc4a/Network_Health.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/37/91/8f37919f-61ed-4226-da5b-a261c3b4e199/Chat.png/392x696bb.png",
@@ -200,7 +196,6 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/46/ea/3e46ea0d-6be0-228c-59aa-8dec5681fe39/Device_Management.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/7c/6a/c07c6aee-598b-41fd-f359-64d34420fc52/Awards.png/392x696bb.png"
       ],
-      "isGameCenterEnabled": false,
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/7d/80/497d8035-8a27-a989-ef99-99e75e6d0115/Network_Health.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/04/4c/a5044ca7-8846-8d44-e07c-ee9fae3f2a39/Chat.png/360x480bb.jpg",
@@ -211,9 +206,11 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/9f/81/b09f81b5-9599-2734-d736-abb09283b084/Awards.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "features": [
-        "iosUniversal"
-      ],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/5f/5b/8b5f5b06-9170-9300-7bae-f32cf6ae4c3c/logo_google_fiber_color-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/us/developer/gfiber/id6804078716?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/5f/5b/8b5f5b06-9170-9300-7bae-f32cf6ae4c3c/logo_google_fiber_color-0-0-1x_U007epad-0-11-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/5f/5b/8b5f5b06-9170-9300-7bae-f32cf6ae4c3c/logo_google_fiber_color-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -350,45 +347,48 @@
       ],
       "advisories": [],
       "kind": "software",
-      "trackCensoredName": "gFiber: The Google Fiber App",
-      "trackViewUrl": "https://apps.apple.com/us/app/gfiber-the-google-fiber-app/id1063844759?uo=4",
-      "averageUserRatingForCurrentVersion": 4.53547,
-      "formattedPrice": "Free",
-      "sellerUrl": "http://gfiber.com",
+      "features": [
+        "iosUniversal"
+      ],
       "languageCodesISO2A": [
         "EN",
         "ES"
       ],
       "fileSizeBytes": "135942144",
-      "userRatingCountForCurrentVersion": 6385,
+      "formattedPrice": "Free",
+      "userRatingCountForCurrentVersion": 6406,
       "trackContentRating": "4+",
+      "trackCensoredName": "gFiber: The Google Fiber App",
+      "trackViewUrl": "https://apps.apple.com/us/app/gfiber-the-google-fiber-app/id1063844759?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.53547,
-      "releaseNotes": "Performance enhancements and bug fixes.",
+      "sellerUrl": "http://gfiber.com",
+      "averageUserRating": 4.53667,
       "artistId": 6804078716,
       "artistName": "GFiber",
       "genres": [
         "Utilities"
       ],
       "price": 0,
-      "bundleId": "com.google.myfiber",
       "genreIds": [
         "6002"
       ],
       "releaseDate": "2016-04-12T21:29:18Z",
-      "sellerName": "Google Fiber Inc.",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
-      "isVppDeviceBasedLicensingEnabled": true,
-      "minimumOsVersion": "18.0",
       "trackId": 1063844759,
       "trackName": "gFiber: The Google Fiber App",
+      "sellerName": "Google Fiber Inc.",
+      "minimumOsVersion": "18.0",
+      "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-12-19T01:01:25Z",
+      "releaseNotes": "Performance enhancements and bug fixes.",
       "version": "3.28.2",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Easily manage your GFiber Internet Service. Run speed tests, edit your network settings, restart your router, and share your Wi-Fi password with family and friends.\n\nManage your GFiber account. View your current balance and previous statements, and quickly manage your payments.\n\nAccess the GFiber Help Center. Find answers to common questions and contact the GFiber team to get help.\n\nNote: To use this app you must be a GFiber customer.",
-      "userRatingCount": 6385,
+      "averageUserRatingForCurrentVersion": 4.53667,
+      "bundleId": "com.google.myfiber",
+      "userRatingCount": 6406,
       "country": "USA"
     }
   ]

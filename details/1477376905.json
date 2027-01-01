@@ -2,8 +2,6 @@
   "resultCount": 1,
   "results": [
     {
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/8f/75/d38f75d4-f768-5449-ac01-1578f6ee7c54/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/7f/b9/897fb905-77c5-838d-e684-e5c155cf6191/iPhone_17_Pro_Max-0-Home.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/6d/bf/5d6dbf80-c92a-da4f-68f1-cc38d333226c/iPhone_17_Pro_Max-1-Inbox.png/320x480bb.jpg",
@@ -16,7 +14,15 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/8c/a0/1f8ca0cc-e4c0-ad94-d597-8784e2b19d2f/iPad_Pro_13-inch__U0028M4_U0029-2-PullRequest.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/d6/53/a5d653b0-6751-8162-938f-c1b0b9e491a7/iPad_Pro_13-inch__U0028M4_U0029-3-FilesChanged.png/360x480bb.jpg"
       ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/8f/75/d38f75d4-f768-5449-ac01-1578f6ee7c54/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/8f/75/d38f75d4-f768-5449-ac01-1578f6ee7c54/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/8f/75/d38f75d4-f768-5449-ac01-1578f6ee7c54/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/us/developer/github/id429758986?uo=4",
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -153,14 +159,8 @@
       ],
       "advisories": [],
       "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
-      "artistViewUrl": "https://apps.apple.com/us/developer/github/id429758986?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/8f/75/d38f75d4-f768-5449-ac01-1578f6ee7c54/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/8f/75/d38f75d4-f768-5449-ac01-1578f6ee7c54/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "averageUserRatingForCurrentVersion": 4.83375,
       "sellerUrl": "http://github.com/mobile",
+      "trackCensoredName": "GitHub",
       "languageCodesISO2A": [
         "EN",
         "DE",
@@ -170,26 +170,29 @@
         "ZH",
         "ES"
       ],
-      "userRatingCountForCurrentVersion": 42365,
-      "trackContentRating": "4+",
-      "formattedPrice": "Free",
       "fileSizeBytes": "191987712",
-      "artistId": 429758986,
-      "artistName": "GitHub",
+      "formattedPrice": "Free",
+      "contentAdvisoryRating": "4+",
+      "trackViewUrl": "https://apps.apple.com/us/app/github/id1477376905?uo=4",
+      "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 4.83409,
+      "averageUserRating": 4.83409,
+      "userRatingCountForCurrentVersion": 42614,
       "genres": [
         "Developer Tools",
         "Productivity"
       ],
+      "artistId": 429758986,
+      "artistName": "GitHub",
       "price": 0,
-      "bundleId": "com.github.stormbreaker.prod",
+      "minimumOsVersion": "17.0",
+      "primaryGenreName": "Developer Tools",
+      "primaryGenreId": 6026,
       "genreIds": [
         "6026",
         "6007"
       ],
-      "minimumOsVersion": "17.0",
       "sellerName": "GitHub",
-      "primaryGenreName": "Developer Tools",
-      "primaryGenreId": 6026,
       "releaseDate": "2020-03-17T07:00:00Z",
       "trackId": 1477376905,
       "trackName": "GitHub",
@@ -200,11 +203,8 @@
       "wrapperType": "software",
       "currency": "USD",
       "description": "There’s a lot you can do on GitHub that doesn’t require a complex development environment – like sharing feedback on a design discussion, or reviewing a few lines of code. GitHub for iOS lets you move work forward wherever you are. Stay in touch with your team, triage issues, and even merge, right from the app. We’re making these tasks easy for you to perform, no matter where you work, with a beautifully native experience.\n\nYou can use GitHub for iOS to:\n\n• Browse your latest notifications\n• Read, react, and reply to Issues and Pull Requests\n• Review and merge Pull Requests\n• Organize Issues with labels, assignees, projects, and more\n• Browse your files and code\n• Discover new and trending repositories\n\n———\n\nTerms of Service: https://docs.github.com/en/github/site-policy/github-terms-of-service\nPrivacy Policy: https://docs.github.com/en/github/site-policy/github-privacy-statement",
-      "trackCensoredName": "GitHub",
-      "trackViewUrl": "https://apps.apple.com/us/app/github/id1477376905?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.83375,
-      "userRatingCount": 42365,
+      "bundleId": "com.github.stormbreaker.prod",
+      "userRatingCount": 42614,
       "country": "USA"
     }
   ]

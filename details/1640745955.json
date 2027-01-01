@@ -215,8 +215,6 @@
       "userRatingCount": 54138
     },
     {
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ac/1e/ecac1e89-b38c-4fff-aa44-429e9b40de7b/AppIcon_Poe-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/12/ac/a112ac1f-2bae-0f30-7d58-798d650900a2/0_APP_IPHONE_55_0.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/b8/12/4cb812f9-4676-7c27-e55f-2caf04ae27f7/1_APP_IPHONE_55_1.png/392x696bb.png",
@@ -237,7 +235,15 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/cb/29/f2cb2940-7456-0904-ad5e-a1695f18c516/6_APP_IPAD_PRO_3GEN_129_6.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/fb/35/a7fb35fb-f8c6-51c5-8669-d29fce787302/7_APP_IPAD_PRO_3GEN_129_7.png/360x480bb.jpg"
       ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ac/1e/ecac1e89-b38c-4fff-aa44-429e9b40de7b/AppIcon_Poe-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ac/1e/ecac1e89-b38c-4fff-aa44-429e9b40de7b/AppIcon_Poe-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ac/1e/ecac1e89-b38c-4fff-aa44-429e9b40de7b/AppIcon_Poe-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/us/developer/quora-inc/id456034440?uo=4",
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -384,13 +390,7 @@
         "Infrequent/Mild Sexual Content and Nudity"
       ],
       "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
-      "artistViewUrl": "https://apps.apple.com/us/developer/quora-inc/id456034440?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ac/1e/ecac1e89-b38c-4fff-aa44-429e9b40de7b/AppIcon_Poe-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ac/1e/ecac1e89-b38c-4fff-aa44-429e9b40de7b/AppIcon_Poe-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/100x100bb.jpg",
-      "averageUserRatingForCurrentVersion": 4.71635,
+      "trackCensoredName": "Poe – Fast AI Chat",
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -403,26 +403,29 @@
         "ES",
         "ZH"
       ],
-      "userRatingCountForCurrentVersion": 53812,
-      "trackContentRating": "17+",
-      "formattedPrice": "Free",
       "fileSizeBytes": "49373184",
-      "artistId": 456034440,
-      "artistName": "Quora, Inc.",
+      "formattedPrice": "Free",
+      "contentAdvisoryRating": "17+",
+      "trackViewUrl": "https://apps.apple.com/us/app/poe-fast-ai-chat/id1640745955?uo=4",
+      "trackContentRating": "17+",
+      "averageUserRatingForCurrentVersion": 4.71629,
+      "averageUserRating": 4.71629,
+      "userRatingCountForCurrentVersion": 53801,
       "genres": [
         "Productivity",
         "Reference"
       ],
+      "artistId": 456034440,
+      "artistName": "Quora, Inc.",
       "price": 0,
-      "bundleId": "com.quora.app.Experts",
+      "minimumOsVersion": "17.4",
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
       "genreIds": [
         "6007",
         "6006"
       ],
-      "minimumOsVersion": "17.4",
       "sellerName": "Quora, Inc",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
       "releaseDate": "2022-12-19T08:00:00Z",
       "trackId": 1640745955,
       "trackName": "Poe – Fast AI Chat",
@@ -433,11 +436,8 @@
       "wrapperType": "software",
       "currency": "USD",
       "description": "Poe brings together the best AI, all in one place. It is designed for seamless conversational experiences, enhanced productivity, and creative content generation.\n\nKey Features: \n- Fast and reliable access to the latest AI models\n- Cross-device compatibility\n- State-of-the-art multimedia generation\n- Combine and compare models in a single chat\n- Advanced tools to create customized chatbots\n\nBest-in-Class AI Models, All in One Place\n\nPoe incorporates powerful AI models like OpenAI's o3 and GPT-4.5, Anthropic's Claude 3.7 Sonnet, Google's Gemini 2.0, and multimedia generators from Runway, ElevenLabs, and many more. Experience the cutting edge of AI technology, all in one app.\n\nChat with multiple bots at once\n\nCompare responses from leading AI models and seamlessly combine any bots for any use case - all within a single chat thread.\n\nAI-Powered Search Engine\n\nGet highly relevant results powered by advanced natural language processing and web search technology to find what you need faster.\n\nCreate Stunning Images and Videos Instantly\n\nTransform your ideas into eye-catching images or videos with state-of-the-art generators like FLUX1.1, Ideogram 2.0, Stable Diffusion 3.5, Veo 2, Runway, Hailuo, Dream Machine, and more. \n\nTalk to Custom Bots & AI Personalities\n\nWith access to an ever-growing ecosystem of over 1 million custom bots, you can learn a new language or any topic, chat directly with uploaded files like PDFs and images, search the web for the latest world news, or even have natural conversations with recreations of your favorite characters.\n\nBuild & Share Your Own AI Bots\n\nCreate your own custom chatbots to generate study plans, curate Spotify playlists, run Python code, and do anything else you can imagine in less than a minute. You can also add custom knowledge bases to deliver more unique experience for users. Have your AI chatbots instantly shared with millions of Poe users!\n\nPoe delivers a seamless AI experience via a user-friendly interface. Download Poe now and step into the future of AI. \n\nPoe includes both free and subscription bots. Payments for subscriptions will be charged to your Apple ID at confirmation of purchase. Your subscription will automatically renew unless canceled at least 24 hours before the end of the current period. Your account will be charged for renewal within 24 hours prior to the end of the current period. Subscriptions may be managed by the user, and auto-renew may be turned off after purchase by going to the 'Manage Subscription' page in settings. Any unused portion of a free trial period, if offered, will be forfeited when the user purchases a subscription to that publication, where applicable. The subscription will renew at the same cost.\n\nBy using Poe, you confirm that you have read, acknowledged, and agreed to our Privacy Policy and Terms of Use.\n\nPrivacy Policy: https://poe.com/privacy\n\nTerms of Service: https://poe.com/tos",
-      "trackCensoredName": "Poe – Fast AI Chat",
-      "trackViewUrl": "https://apps.apple.com/us/app/poe-fast-ai-chat/id1640745955?uo=4",
-      "contentAdvisoryRating": "17+",
-      "averageUserRating": 4.71635,
-      "userRatingCount": 53812,
+      "bundleId": "com.quora.app.Experts",
+      "userRatingCount": 53801,
       "country": "USA"
     }
   ]

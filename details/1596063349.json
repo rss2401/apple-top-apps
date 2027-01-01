@@ -410,6 +410,12 @@
       "country": "JPN"
     },
     {
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/9b/58/eb9b5837-cb2f-99aa-ab16-8c1b0b9a661d/eb427951-d78c-4945-b001-c342344e7e95_Frame_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/9e/c3/4f9ec308-e0b3-70f5-95f8-bc17f468d427/a133f7d0-b631-422e-89b9-49b3d7d6ecfa_Frame_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/d6/9c/80d69c56-c715-7d27-1461-939cc34a1d33/6ab2fa35-c154-4821-a36b-e404557c442a_Frame_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/25/0f/06250fca-e0a3-cc23-3c9a-a3e8e08c5b7d/e44cc8b5-bd19-4f39-aadc-35f841cd735c_Frame_4.png/392x696bb.png"
+      ],
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/a6/0f/b3a60fb1-130b-680d-24ea-a155b9faeb3d/a1cec389-5249-428c-acad-b0e68d501571_Frame_1.png/576x768bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/dc/eb/6fdceb2f-77bf-9baf-f089-190192b4d7e7/3dd3adc3-0c0b-4e1a-a701-4c5c998cc55c_Frame_2.png/576x768bb.png",
@@ -418,16 +424,11 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/c1/e5/15c1e5a8-13c8-d08f-0037-030de407c28e/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/9b/58/eb9b5837-cb2f-99aa-ab16-8c1b0b9a661d/eb427951-d78c-4945-b001-c342344e7e95_Frame_1.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/9e/c3/4f9ec308-e0b3-70f5-95f8-bc17f468d427/a133f7d0-b631-422e-89b9-49b3d7d6ecfa_Frame_2.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/d6/9c/80d69c56-c715-7d27-1461-939cc34a1d33/6ab2fa35-c154-4821-a36b-e404557c442a_Frame_3.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/25/0f/06250fca-e0a3-cc23-3c9a-a3e8e08c5b7d/e44cc8b5-bd19-4f39-aadc-35f841cd735c_Frame_4.png/392x696bb.png"
-      ],
       "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
       ],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -562,14 +563,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/us/developer/stash-networks-limited/id1596063351?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/c1/e5/15c1e5a8-13c8-d08f-0037-030de407c28e/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/c1/e5/15c1e5a8-13c8-d08f-0037-030de407c28e/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
-      "trackId": 1596063349,
-      "trackName": "Stash - Rule Based Proxy",
-      "averageUserRatingForCurrentVersion": 4.37481,
+      "averageUserRatingForCurrentVersion": 4.38095,
       "languageCodesISO2A": [
         "EN",
         "JA",
@@ -583,7 +581,7 @@
       ],
       "fileSizeBytes": "132290560",
       "formattedPrice": "$5.99",
-      "userRatingCountForCurrentVersion": 1310,
+      "userRatingCountForCurrentVersion": 1323,
       "trackContentRating": "4+",
       "artistId": 1596063351,
       "artistName": "STASH NETWORKS LIMITED",
@@ -593,27 +591,29 @@
       ],
       "price": 5.99,
       "bundleId": "ws.stash.app",
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "minimumOsVersion": "16.0",
-      "releaseNotes": "Improvements\n• Reduced idle overhead for AnyTLS and XHTTP, and improved Tailscale reconnection\n• Shortened the wait when opening the profile list for the first time\n• Improved UI responsiveness when profiles change or subscriptions are checked: the interface now responds more smoothly when the active profile changes or Stash checks for subscription updates.\n• Reduced peak memory usage when syncing nodes in large Tailnets\n\nFixes\n• Fixed a crash that could occur when switching to the background while saving an override\n• Fixed stuttering or an incorrectly empty profile list while loading\n• Fixed UI stuttering when opening or editing an override\n• Fixed interruptions during long periods of frequent script execution: memory usage is now more stable when scripts run frequently.\n• Fixed subscriptions continuing to update in the background after automatic updates are turned off\n• Fixed old profiles still appearing or being deployable after changing the storage location: the profile list and deployment page now show files from the new location, and any pending deletions started before the switch are canceled.\n• Fixed stuttering caused by loading iCloud overrides or restoring MitM settings at startup\n• Fixed stuttering when long-pressing a policy group, and the edit page opening repeatedly or unexpectedly\n• Fixed UI stuttering when reading the active profile\n• Fixed incorrect Tailscale version reports and node update issues\n• Fixed excessive warnings from REJECT rules\n• Fixed old names still appearing after renaming a profile\n• Fixed resources remaining in use after a UDP proxy connection closes",
-      "sellerName": "Stash Networks Limited",
+      "releaseDate": "2021-12-10T08:00:00Z",
       "genreIds": [
         "6002",
         "6026"
       ],
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
+      "sellerName": "Stash Networks Limited",
+      "trackId": 1596063349,
+      "trackName": "Stash - Rule Based Proxy",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseDate": "2021-12-10T08:00:00Z",
       "currentVersionReleaseDate": "2026-12-28T03:41:43Z",
+      "releaseNotes": "Improvements\n• Reduced idle overhead for AnyTLS and XHTTP, and improved Tailscale reconnection\n• Shortened the wait when opening the profile list for the first time\n• Improved UI responsiveness when profiles change or subscriptions are checked: the interface now responds more smoothly when the active profile changes or Stash checks for subscription updates.\n• Reduced peak memory usage when syncing nodes in large Tailnets\n\nFixes\n• Fixed a crash that could occur when switching to the background while saving an override\n• Fixed stuttering or an incorrectly empty profile list while loading\n• Fixed UI stuttering when opening or editing an override\n• Fixed interruptions during long periods of frequent script execution: memory usage is now more stable when scripts run frequently.\n• Fixed subscriptions continuing to update in the background after automatic updates are turned off\n• Fixed old profiles still appearing or being deployable after changing the storage location: the profile list and deployment page now show files from the new location, and any pending deletions started before the switch are canceled.\n• Fixed stuttering caused by loading iCloud overrides or restoring MitM settings at startup\n• Fixed stuttering when long-pressing a policy group, and the edit page opening repeatedly or unexpectedly\n• Fixed UI stuttering when reading the active profile\n• Fixed incorrect Tailscale version reports and node update issues\n• Fixed excessive warnings from REJECT rules\n• Fixed old names still appearing after renaming a profile\n• Fixed resources remaining in use after a UDP proxy connection closes",
+      "minimumOsVersion": "16.0",
       "version": "5.1.2",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Stash is the best choice for Clash rules on iOS! Full adaptation of Clash Premium configuration. \nStash is a rule-based proxy client with multiple proxy protocol support. Support for Rule Set, JavaScript, HTTP Rewriting, MitM, SSID Policy Groups, On-Demand Connections and other new features.\n\n- Handle TCP / UDP / ICMP traffic and forward to any proxy server\n- Route traffic to different endpoint by rule of domain, IP-CIDR, or User-Agent\n- Support DNS over TCP / DNS over TLS / DNS over HTTPS\n- Native UI dashboard to display HTTP / HTTPS / TCP request\n- Support for Rewriting HTTP(S) requests using JavaScript\n- Decrypt HTTPS traffic with Man-in-the-Middle\n- Support for URL Rewrite\n- Fully IPv6 supports\n- Builtin DNS server with hostname mapping\n- Support for overriding some of the settings of the current configuration file using Override",
-      "averageUserRating": 4.37481,
       "trackCensoredName": "Stash - Rule Based Proxy",
       "trackViewUrl": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349?uo=4",
       "contentAdvisoryRating": "4+",
-      "userRatingCount": 1310,
+      "averageUserRating": 4.38095,
+      "userRatingCount": 1323,
       "country": "USA"
     },
     {

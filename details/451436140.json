@@ -190,6 +190,10 @@
     },
     {
       "isGameCenterEnabled": false,
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/4d/8d/bc4d8d4c-a161-c330-b8ba-2c32bfb8d5f6/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/4d/8d/bc4d8d4c-a161-c330-b8ba-2c32bfb8d5f6/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/jp/developer/nojima-corporation/id451436143?uo=4",
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -320,11 +324,15 @@
         "iPadAir13M4Cellular-iPadAir13M4Cellular",
         "iPhone18Pro-iPhone18Pro",
         "iPhone18ProMax-iPhone18ProMax",
-        "iPhoneDuo-iPhoneDuo"
+        "iPhoneDuo-iPhoneDuo",
+        "iPadMiniA20Pro-iPadMiniA20Pro",
+        "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
       "features": [],
+      "ipadScreenshotUrls": [],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/4d/8d/bc4d8d4c-a161-c330-b8ba-2c32bfb8d5f6/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/4c/1c/1b/4c1c1b22-73c3-dc7f-65bf-76d04949d509/336f7c17-0dd8-433b-afb5-49710f751130_GLApp_Uff08_U4fee_U6b63_Uff09_5.5inc_1.jpg/392x696bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/62/9f/6e/629f6e39-cd9f-4922-7b92-c03485df038a/33974ce6-b0b9-4e04-9937-eca6f32f5764_GLApp_Uff08_U4fee_U6b63_Uff09_5.5inc_2.jpg/392x696bb.jpg",
@@ -332,51 +340,45 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/89/c8/10/89c81077-9e9f-ce07-c56a-01d1d6f0697d/88f6ea0e-90e4-44e8-baa4-17b6530937dc_GLApp_Uff08_U4fee_U6b63_Uff09_5.5inc_4.jpg/392x696bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/0a/f3/80/0af380cb-3388-f6cb-097f-5ac85549b2d6/6923e5a4-a303-440a-af83-25f89d948d50_GLApp_Uff08_U4fee_U6b63_Uff09_5.5inc_5.jpg/392x696bb.jpg"
       ],
-      "ipadScreenshotUrls": [],
-      "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/4d/8d/bc4d8d4c-a161-c330-b8ba-2c32bfb8d5f6/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/60x60bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/4d/8d/bc4d8d4c-a161-c330-b8ba-2c32bfb8d5f6/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/4d/8d/bc4d8d4c-a161-c330-b8ba-2c32bfb8d5f6/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/jp/developer/nojima-corporation/id451436143?uo=4",
-      "artistId": 451436143,
-      "artistName": "Nojima Corporation",
+      "currentVersionReleaseDate": "2026-05-26T22:10:48Z",
+      "contentAdvisoryRating": "4+",
+      "trackCensoredName": "ノジマアプリ",
+      "trackViewUrl": "https://apps.apple.com/jp/app/%E3%83%8E%E3%82%B8%E3%83%9E%E3%82%A2%E3%83%97%E3%83%AA/id451436140?uo=4",
+      "averageUserRating": 3.24888,
       "genres": [
         "ユーティリティ"
       ],
+      "artistId": 451436143,
+      "artistName": "Nojima Corporation",
       "price": 0,
-      "bundleId": "jp.mnoji.application",
       "trackId": 451436140,
       "trackName": "ノジマアプリ",
+      "isVppDeviceBasedLicensingEnabled": true,
       "releaseDate": "2011-09-05T12:41:19Z",
+      "minimumOsVersion": "15.0",
+      "sellerName": "Nojima Corporation",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
-      "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "Nojima Corporation",
-      "genreIds": [
-        "6002"
-      ],
-      "currentVersionReleaseDate": "2026-05-26T22:10:48Z",
-      "releaseNotes": "機能を改修いたしました。",
       "version": "4.5.5",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "デジタル家電専門店ノジマの公式アプリです。\nアプリをポイントカードとして使えて\n他にも最新チラシ、お得な会員特典多数！\n　・会員限定クーポン・来店ポイント！\n　・ご購入後の延長保証！\n　・簡単スピード会計！",
-      "averageUserRatingForCurrentVersion": 3.25105,
-      "minimumOsVersion": "15.0",
+      "bundleId": "jp.mnoji.application",
+      "averageUserRatingForCurrentVersion": 3.24888,
       "sellerUrl": "http://www.nojima.co.jp",
-      "averageUserRating": 3.25105,
-      "trackCensoredName": "ノジマアプリ",
       "languageCodesISO2A": [
         "EN",
         "JA"
       ],
       "fileSizeBytes": "45056000",
       "formattedPrice": "無料",
-      "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 3099,
-      "trackViewUrl": "https://apps.apple.com/jp/app/%E3%83%8E%E3%82%B8%E3%83%9E%E3%82%A2%E3%83%97%E3%83%AA/id451436140?uo=4",
+      "userRatingCountForCurrentVersion": 3138,
       "trackContentRating": "4+",
-      "userRatingCount": 3099,
+      "genreIds": [
+        "6002"
+      ],
+      "releaseNotes": "機能を改修いたしました。",
+      "userRatingCount": 3138,
       "country": "JPN"
     }
   ]

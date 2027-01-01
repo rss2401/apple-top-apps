@@ -194,11 +194,10 @@
       "userRatingCount": 263
     },
     {
-      "artistViewUrl": "https://apps.apple.com/de/developer/tobias-bechtold/id1830364539?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/71/8d/a1718d9b-d944-897c-eee3-fec26730619d/intake-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/71/8d/a1718d9b-d944-897c-eee3-fec26730619d/intake-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
-      "advisories": [],
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -334,7 +333,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/71/8d/a1718d9b-d944-897c-eee3-fec26730619d/intake-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/71/8d/a1718d9b-d944-897c-eee3-fec26730619d/intake-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/de/developer/tobias-bechtold/id1830364539?uo=4",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/af/88/40af88ac-a382-1013-0185-ba042aaacbb5/01-de-1-Onboarding.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/11/ec/f011ec09-c766-bd0a-23f5-22233125153d/02-de-2-Dashboard.png/320x480bb.jpg",
@@ -347,9 +350,6 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/50/b8/8f50b81d-dd12-c385-66c3-0c567d2ffefc/09-de-9-Fasting.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/0c/fb/1b0cfb0e-8ca9-20b3-073d-d80a82520314/10-de-10-Statistics.png/320x480bb.jpg"
       ],
-      "features": [
-        "iosUniversal"
-      ],
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/3b/69/e53b69a4-802c-5fc6-1ea2-e4e6fa8c37d0/1-heute.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/ab/c4/d7abc40f-65ff-6d43-0bd8-5b598e36345a/2-bibliothek.png/360x480bb.jpg",
@@ -359,34 +359,35 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/71/8d/a1718d9b-d944-897c-eee3-fec26730619d/intake-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.7567,
-      "trackCensoredName": "Intake: Kalorienzähler & Diät",
-      "trackViewUrl": "https://apps.apple.com/de/app/intake-kalorienz%C3%A4hler-di%C3%A4t/id6757768955?uo=4",
-      "price": 3.99,
-      "artistId": 1830364539,
-      "artistName": "Tobias Bechtold",
+      "releaseNotes": "Danke, dass du Intake nutzt!\n\nNeu:\n• Kopiere eine Mahlzeit auf mehrere Tage auf einmal: „Mahlzeit kopieren“ wählen, Tage im Kalender antippen, fertig.\n\nIn dieser Version behoben:\n• Heute zeigt alle Aktivitäten des Tages.\n• Deine Ruheenergie stimmt mit der Health-App überein, auch wenn mehrere Geräte sie aufzeichnen.\n• Mahlzeit-Vorschläge zeigen das Foto, das du beim Produkt hinzugefügt hast.\n• Der Export deiner Daten läuft wieder zuverlässig.\n• Das Aktualisieren-Symbol bei der Aktivität dreht sich sauber an seinem Platz.",
       "genres": [
         "Gesundheit und Fitness",
         "Essen und Trinken"
       ],
+      "price": 3.99,
+      "bundleId": "de.bechtoldit.intake",
+      "trackId": 6757768955,
+      "trackName": "Intake: Kalorienzähler & Diät",
+      "genreIds": [
+        "6013",
+        "6023"
+      ],
+      "minimumOsVersion": "26.0",
+      "isVppDeviceBasedLicensingEnabled": true,
       "primaryGenreName": "Health & Fitness",
       "primaryGenreId": 6013,
       "sellerName": "Tobias Bechtold",
       "releaseDate": "2026-01-20T08:00:00Z",
-      "trackId": 6757768955,
-      "trackName": "Intake: Kalorienzähler & Diät",
       "currentVersionReleaseDate": "2026-12-23T07:26:35Z",
-      "releaseNotes": "Danke, dass du Intake nutzt!\n\nNeu:\n• Kopiere eine Mahlzeit auf mehrere Tage auf einmal: „Mahlzeit kopieren“ wählen, Tage im Kalender antippen, fertig.\n\nIn dieser Version behoben:\n• Heute zeigt alle Aktivitäten des Tages.\n• Deine Ruheenergie stimmt mit der Health-App überein, auch wenn mehrere Geräte sie aufzeichnen.\n• Mahlzeit-Vorschläge zeigen das Foto, das du beim Produkt hinzugefügt hast.\n• Der Export deiner Daten läuft wieder zuverlässig.\n• Das Aktualisieren-Symbol bei der Aktivität dreht sich sauber an seinem Platz.",
       "version": "2.8.5",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Intake ist ein minimalistischer Kalorienzähler für Menschen, die einfach nur tracken wollen – mit fairem Einmalkauf, ohne Gamification und ohne unnötige Ernährungstipps.\n\nWas Intake kann:\n\n* Kalorien schnell und unkompliziert eintragen und gesund abnehmen\n* Tagesübersicht mit Ziel, gegessen und verbleibend\n* Wochenbudget: Was du an einem Tag nicht isst, bleibt dir für den Rest der Woche\n* Essen tracken (Frühstück, Mittag, Abendessen, Snacks)\n* Intake AI: Essen per Foto oder Text zu Mahlzeiten hinzufügen\n* KI-Schätzungen als eine Mahlzeit loggen oder jede erkannte Zutat einzeln – mit eigenem Gewicht und Kalorien\n* Schätzungen direkt korrigieren: Zutaten, Kalorien und Portionsgröße anpassen, ohne neu zu schreiben\n* Widgets für noch schnelleres Loggen\n* Nährwertlabel scannen und automatisch ausfüllen lassen\n* Eigene Rezepte erstellen zum schnellen Loggen von selbstgekochten Gerichten\n* Produktsuche & Barcode-Scan\n* Intervallfasten\n* Wasser tracken, um genug zu trinken\n* Lebensmittel-Datenbank auf Basis von Open Food Facts\n* Optionale Apple Health Integration für Aktivitätskalorien\n\nAlles ohne Account – deine Daten bleiben auf deinem Gerät.\n\nIntake AI ist ein optionales Add-on für alle, die ihr Essen noch schneller erfassen möchten. Du kannst eine Mahlzeit fotografieren oder beschreiben, und Intake AI sagt dir genau welche Zutaten enthalten sind und wieviele Kalorien dein Essen hat. Beim Erstellen eigener Mahlzeiten kannst du außerdem ein Nährwertlabel scannen – Intake AI füllt die Angaben automatisch für dich aus.\n\nAlternativ kannst du auch deinen eigenen API Schlüssel von ChatGPT, Claude oder Gemini nutzen. Foto-Logging, Text-Chat und die vollständige Zutatenliste sind dabei enthalten; das nachträgliche Korrigieren einer Schätzung bleibt Intake AI vorbehalten.\n\nDie Nutzung von Intake AI ist großzügig ausgelegt und unterliegt einer fairen Nutzung, damit das Feature für alle zuverlässig und bezahlbar bleibt.\n\nFür wen Intake ist\n\nFür alle, die eine ruhige, ästhetische App wollen, die sich anfühlt wie iOS – und nicht wie ein Fitness-Spiel.\n\nOhne Bullshit\n\nKein Abo für die Basis-App\n\nKein Login\n\nKeine Streaks\n\nKeine Punkte\n\nKeine „Tipps“, die du nicht gefragt hast\n\nIntake. Tracken. Fertig.\n\nNutzungsbedingungen: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "bundleId": "de.bechtoldit.intake",
-      "userRatingCountForCurrentVersion": 485,
-      "averageUserRatingForCurrentVersion": 4.7567,
-      "sellerUrl": "https://www.getintake.de",
-      "trackContentRating": "4+",
+      "contentAdvisoryRating": "4+",
+      "trackViewUrl": "https://apps.apple.com/de/app/intake-kalorienz%C3%A4hler-di%C3%A4t/id6757768955?uo=4",
+      "averageUserRating": 4.7577,
+      "averageUserRatingForCurrentVersion": 4.7577,
+      "trackCensoredName": "Intake: Kalorienzähler & Diät",
       "languageCodesISO2A": [
         "NL",
         "EN",
@@ -399,13 +400,12 @@
       ],
       "fileSizeBytes": "91478016",
       "formattedPrice": "3,99 €",
-      "genreIds": [
-        "6013",
-        "6023"
-      ],
-      "minimumOsVersion": "26.0",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "userRatingCount": 485,
+      "userRatingCountForCurrentVersion": 487,
+      "trackContentRating": "4+",
+      "sellerUrl": "https://www.getintake.de",
+      "artistId": 1830364539,
+      "artistName": "Tobias Bechtold",
+      "userRatingCount": 487,
       "country": "DEU"
     }
   ]

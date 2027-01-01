@@ -205,8 +205,10 @@
       "country": "GBR"
     },
     {
+      "artistViewUrl": "https://apps.apple.com/us/developer/eventbrite/id368260524?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/58/a7/1158a7e5-f449-acd3-7f06-58786ee059b3/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/58/a7/1158a7e5-f449-acd3-7f06-58786ee059b3/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
-      "features": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -337,55 +339,56 @@
         "iPadAir13M4Cellular-iPadAir13M4Cellular",
         "iPhone18Pro-iPhone18Pro",
         "iPhone18ProMax-iPhone18ProMax",
-        "iPhoneDuo-iPhoneDuo"
+        "iPhoneDuo-iPhoneDuo",
+        "iPadMiniA20Pro-iPadMiniA20Pro",
+        "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "advisories": [
+        "Infrequent/Mild Mature/Suggestive Themes",
+        "Infrequent/Mild Sexual Content and Nudity",
         "Infrequent/Mild Medical/Treatment Information",
         "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
-        "Infrequent/Mild Mature/Suggestive Themes",
-        "Infrequent/Mild Profanity or Crude Humor",
-        "Infrequent/Mild Sexual Content and Nudity"
+        "Infrequent/Mild Profanity or Crude Humor"
       ],
       "kind": "software",
+      "features": [],
       "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/b2/c1/24b2c16a-6f16-8423-8d45-4d653501a9e0/0_APP_IPHONE_65_0.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/a5/98/d4a598e7-a9d0-1b64-9225-fc34fb66c516/1_APP_IPHONE_65_1.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/fe/b5/70feb5fa-e4df-f0a9-7923-9e63c439c11c/2_APP_IPHONE_65_2.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/fe/c9/f4fec976-1d68-5bb6-eb18-71f60f6fbfb4/3_APP_IPHONE_65_3.png/320x480bb.jpg"
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/39/a6/d239a69d-2911-79a9-e118-4da2ac351304/0_APP_IPHONE_65_0.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/a5/10/bda51031-e5a0-4e85-f8b9-388329bfc378/1_APP_IPHONE_65_1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/05/ef/4105efae-2af6-e982-fa9c-84a077caa08a/2_APP_IPHONE_65_2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/2d/24/f52d24c0-9273-dca4-7884-989bdaa94549/3_APP_IPHONE_65_3.png/320x480bb.jpg"
       ],
       "ipadScreenshotUrls": [],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/f0/5b/a5f05b13-7874-84fb-8e0a-89229390aa0c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/us/developer/eventbrite/id368260524?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/f0/5b/a5f05b13-7874-84fb-8e0a-89229390aa0c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/f0/5b/a5f05b13-7874-84fb-8e0a-89229390aa0c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/58/a7/1158a7e5-f449-acd3-7f06-58786ee059b3/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "trackCensoredName": "Eventbrite",
+      "trackViewUrl": "https://apps.apple.com/us/app/eventbrite/id487922291?uo=4",
+      "contentAdvisoryRating": "17+",
+      "averageUserRating": 4.89595,
       "releaseNotes": "Meet Eventbrite. In this update:\n- Numerous minor improvements and fixes!",
-      "artistId": 368260524,
-      "artistName": "Eventbrite",
       "genres": [
         "Entertainment",
         "Lifestyle"
       ],
       "price": 0,
       "bundleId": "com.eventbrite.attendee",
+      "releaseDate": "2011-12-18T19:03:15Z",
       "trackId": 487922291,
       "trackName": "Eventbrite",
       "minimumOsVersion": "16.0",
-      "releaseDate": "2011-12-18T19:03:15Z",
-      "sellerName": "Eventbrite",
-      "primaryGenreName": "Entertainment",
-      "primaryGenreId": 6016,
       "genreIds": [
         "6016",
         "6012"
       ],
+      "primaryGenreName": "Entertainment",
+      "primaryGenreId": 6016,
+      "sellerName": "Eventbrite",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-10-26T10:24:01Z",
-      "version": "10.89.0",
+      "currentVersionReleaseDate": "2026-12-22T09:38:14Z",
+      "version": "10.109.0",
       "wrapperType": "software",
       "currency": "USD",
       "description": "The Eventbrite app is the place to get into… whatever you're into. From shows to hobbies,from the club to that new craze—Eventbrite is your place to discover, book, and share all the experiences you’re excited about out there. \n\nFIND IT: Discover more new things to do. \n  \nOur Discover tab is your personalized feed, with more recommendations, search, and filtering options to inspire your next adventure.\nWe’re introducing It-Lists*: Insider guides to cool and unexpected happenings in your city, curated by some of our favorite people and brands. *Initially available in select cities.\n  \nBOOK IT: Commit with confidence.\n\nWe’ve added good-to-know info to our listings.\nYou can now vibe check before checkout with better photos and videos of locations and events.\n\nSHARE IT: And see what everyone’s got going on.\n\nFollow friends and share events you’re excited about.\nSee who’s going and find out first when friends book tickets, so you can too.\nEasily import contacts, find friends, choose organizers to follow, and manage your followers all in the Account tab.\n\nGET INTO IT: It’s everything you need, right in one place. \n\nNever lose track of your best-laid plans with our new like and save features.\nEasily find your tickets in the dedicated tab, or save them to your phone wallet.\nQuick access to last minute key event information such as location and time so that you’re always prepared.\n\nWhat’s Eventbrite?\n\nEventbrite enables anyone to create, promote, and sell tickets to any event imaginable, while also helping people discover and share events that match their passions. Whether it’s a neighborhood block party, an exciting new artist, or that show you’ve had on your calendar for months, Eventbrite helps you get into it.\n\nINFORMATION SHARING: When purchasing tickets or registering for an event, we provide the information entered to the event organizer so they can manage the event. Please review our Privacy Policy and California Privacy Notice for more information on your choices around information sharing.\n\nCalifornia Privacy Notice: \nhttps://www.eventbrite.com/support/articles/en_US/Troubleshooting/supplemental-privacy-notice-for-california-residents?lg=en_US",
-      "sellerUrl": "https://www.eventbrite.com",
       "languageCodesISO2A": [
         "NL",
         "EN",
@@ -395,16 +398,15 @@
         "PT",
         "ES"
       ],
-      "fileSizeBytes": "178947072",
+      "fileSizeBytes": "179526656",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 1834525,
+      "userRatingCountForCurrentVersion": 1866329,
       "trackContentRating": "17+",
-      "averageUserRatingForCurrentVersion": 4.89639,
-      "contentAdvisoryRating": "17+",
-      "trackCensoredName": "Eventbrite",
-      "trackViewUrl": "https://apps.apple.com/us/app/eventbrite/id487922291?uo=4",
-      "averageUserRating": 4.89639,
-      "userRatingCount": 1834525,
+      "sellerUrl": "https://www.eventbrite.com",
+      "averageUserRatingForCurrentVersion": 4.89595,
+      "artistId": 368260524,
+      "artistName": "Eventbrite",
+      "userRatingCount": 1866329,
       "country": "USA"
     }
   ]

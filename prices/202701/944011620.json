@@ -1,0 +1,35 @@
+{
+  "id": "944011620",
+  "name": "Amazon Alexa",
+  "month": "202701",
+  "fetchedAt": "2027-01-01T10:26:35.894Z",
+  "storefronts": {
+    "de": {
+      "currency": "EUR",
+      "items": [],
+      "fetchedAt": "2027-01-01T10:26:32.846Z"
+    },
+    "gb": {
+      "currency": "GBP",
+      "items": [
+        {
+          "name": "Alexa+ Standard Monthly",
+          "price": "£19.99",
+          "amount": 19.99
+        }
+      ],
+      "fetchedAt": "2027-01-01T10:26:34.363Z"
+    },
+    "us": {
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Alexa+ Standard Monthly",
+          "price": "$19.99",
+          "amount": 19.99
+        }
+      ],
+      "fetchedAt": "2027-01-01T10:26:35.889Z"
+    }
+  }
+}

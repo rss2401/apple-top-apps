@@ -190,11 +190,10 @@
       "userRatingCount": 1162
     },
     {
-      "artistViewUrl": "https://apps.apple.com/de/developer/christian-harms/id519574988?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/02/20/6602209e-1637-4405-1e90-45721ab0176a/AppIconIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/02/20/6602209e-1637-4405-1e90-45721ab0176a/AppIconIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
-      "advisories": [],
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -329,7 +328,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/02/20/6602209e-1637-4405-1e90-45721ab0176a/AppIconIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/02/20/6602209e-1637-4405-1e90-45721ab0176a/AppIconIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/de/developer/christian-harms/id519574988?uo=4",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/e3/78/dde37833-b880-8842-cb6d-225948148675/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-26_at_10.09.35.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/f8/9d/d0f89d30-d808-396e-245b-00e45613393d/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2025-12-27_at_09.09.20.png/320x480bb.jpg",
@@ -342,9 +345,6 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/5b/d8/0b5bd8f9-90a6-ebca-3a36-d114d0ab3ae3/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-01-19_at_20.17.20.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/82/47/498247aa-db42-af1c-c5c6-a8fc885380f3/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-01-19_at_20.17.06.png/320x480bb.jpg"
       ],
-      "features": [
-        "iosUniversal"
-      ],
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/83/84/fc8384dc-5f68-bf02-f05b-5c41c926ad30/Simulator_Screenshot_-_iPad_Air_13-inch__U0028M3_U0029_-_2025-12-27_at_09.05.32.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/b4/45/dfb44566-9cc9-e9ef-6dc2-7cbde5918d77/Simulator_Screenshot_-_iPad_Air_13-inch__U0028M3_U0029_-_2025-12-27_at_09.05.40.png/360x480bb.jpg",
@@ -355,34 +355,35 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/02/20/6602209e-1637-4405-1e90-45721ab0176a/AppIconIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 3.92863,
-      "trackCensoredName": "Controller für Bose SoundTouch",
-      "trackViewUrl": "https://apps.apple.com/de/app/controller-f%C3%BCr-bose-soundtouch/id1052863684?uo=4",
-      "price": 2.99,
-      "artistId": 519574988,
-      "artistName": "Christian Harms",
+      "releaseNotes": "Spotify Integration",
       "genres": [
         "Dienst­programme",
         "Musik"
       ],
+      "price": 2.99,
+      "bundleId": "de.meckerzettel.BoseSoundTouch",
+      "trackId": 1052863684,
+      "trackName": "Controller für Bose SoundTouch",
+      "genreIds": [
+        "6002",
+        "6011"
+      ],
+      "minimumOsVersion": "15.0",
+      "isVppDeviceBasedLicensingEnabled": true,
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
       "sellerName": "Christian Harms",
       "releaseDate": "2015-11-19T03:40:00Z",
-      "trackId": 1052863684,
-      "trackName": "Controller für Bose SoundTouch",
       "currentVersionReleaseDate": "2026-07-03T11:12:40Z",
-      "releaseNotes": "Spotify Integration",
       "version": "2.0.0",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Professionelle Fernbedienung für BOSE SoundTouch Geräte - Komfortable Steuerung für iPhone & Apple Watch\nSteuern Sie Ihre BOSE SoundTouch Geräte komfortabler als je zuvor – direkt vom iPhone, iPad oder Ihrer Apple Watch. \nDie ultimative Alternative zur offiziellen App mit erweiterten Funktionen für echte Musik-Enthusiasten.\n\nWARUM UNSERE APP?\nHardware Tasten auf der Box wieder verfügbar auch ohne iPhone in der Nähe\nApple Watch Integration – Steuern Sie Ihr System direkt vom Handgelenk (ab watchOS 2.1)\nBis zu 10 Geräte gleichzeitig – Verwalten Sie Ihr gesamtes Multi-Room-System\nUnbegrenzte Favoriten – Speichern Sie beliebig viele Radiosender und Presets\n\"Überall wiedergeben\" – Synchronisieren Sie alle Geräte mit einem Fingertipp\nStabile Verbindung – Unterstützung für feste IP-Adressen garantiert zuverlässige Funktion\nErweiterte Equalizer-Einstellungen (Bass & Höhen)\nAUX- und Bluetooth-Quellen direkt ansteuerbar\nSpotify Support\nSleep Timer\nCustom Streaming URL\nIntuitive Benutzeroberfläche mit deutschsprachiger Anleitung\n\nVideo-Tutorial für schnelle Einrichtung: https://youtu.be/0VBKtlSr95Q\n\nKOMPATIBLE BOSE SOUNDTOUCH SYSTEME\nFunktioniert perfekt mit allen WLAN-fähigen SoundTouch Geräten:\nLautsprecher:\nSoundTouch 10 • 20 • 30 • wireless Link • Stereo JC • AM3\nHeimkino-Systeme:\nSoundTouch 120 • 130 • 220 • 300 • 520 • SA-4 • SA-5\nLifestyle-Systeme:\nLifestyle SoundTouch 120 • 135 • 235 • 525 • 535\n\nEINFACHE EINRICHTUNG\nUnsere integrierte Schritt-für-Schritt-Anleitung führt Sie durch die Einrichtung. Bei Fragen unterstützen wir Sie gerne persönlich per E-Mail unter info@appproject.de\n\nSUPPORT & HILFE\nWir helfen Ihnen gerne! Kontaktieren Sie uns bei Fragen oder Feature-Wünschen:\ninfo@appproject.de\n\nWichtiger Hinweis:\nDies ist eine inoffizielle Third-Party-Anwendung, die unabhängig entwickelt wurde und nicht mit der Bose Corporation verbunden ist. Die App nutzt die öffentliche SoundTouch API und funktioniert ausschließlich mit WLAN-fähigen Bose SoundTouch Geräten. Die Nennung der Markennamen dient lediglich der Kompatibilitätskennzeichnung.",
-      "bundleId": "de.meckerzettel.BoseSoundTouch",
-      "userRatingCountForCurrentVersion": 1317,
-      "averageUserRatingForCurrentVersion": 3.92863,
-      "sellerUrl": "http://www.appproject.de",
-      "trackContentRating": "4+",
+      "contentAdvisoryRating": "4+",
+      "trackViewUrl": "https://apps.apple.com/de/app/controller-f%C3%BCr-bose-soundtouch/id1052863684?uo=4",
+      "averageUserRating": 3.92808,
+      "averageUserRatingForCurrentVersion": 3.92808,
+      "trackCensoredName": "Controller für Bose SoundTouch",
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -392,13 +393,12 @@
       ],
       "fileSizeBytes": "6547456",
       "formattedPrice": "2,99 €",
-      "genreIds": [
-        "6002",
-        "6011"
-      ],
-      "minimumOsVersion": "15.0",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "userRatingCount": 1317,
+      "userRatingCountForCurrentVersion": 1321,
+      "trackContentRating": "4+",
+      "sellerUrl": "http://www.appproject.de",
+      "artistId": 519574988,
+      "artistName": "Christian Harms",
+      "userRatingCount": 1321,
       "country": "DEU"
     }
   ]

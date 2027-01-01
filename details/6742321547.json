@@ -2,15 +2,7 @@
   "resultCount": 1,
   "results": [
     {
-      "artistViewUrl": "https://apps.apple.com/de/developer/kraftfahrt-bundesamt/id1797752881?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/fb/81/84fb816a-4ffd-decf-34b4-3540fcd34095/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/fb/81/84fb816a-4ffd-decf-34b4-3540fcd34095/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
-      "advisories": [],
-      "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/bb/2b/aabb2b8f-bd2b-b40d-321d-02268bd4764f/startScreen.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/49/30/1b4930fc-18e5-27b3-bdb2-0e4f39c2d0de/startScreen_complete.png/320x480bb.jpg",
@@ -26,6 +18,9 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/fb/81/84fb816a-4ffd-decf-34b4-3540fcd34095/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -160,45 +155,50 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "averageUserRating": 3.71996,
-      "trackCensoredName": "i-Kfz",
-      "trackViewUrl": "https://apps.apple.com/de/app/i-kfz/id6742321547?uo=4",
-      "contentAdvisoryRating": "4+",
-      "genres": [
-        "Dienst­programme"
-      ],
-      "artistId": 1797752881,
-      "artistName": "Kraftfahrt-Bundesamt",
-      "price": 0,
-      "bundleId": "de.kba.ikfz",
-      "trackId": 6742321547,
-      "trackName": "i-Kfz",
-      "releaseDate": "2025-11-05T08:00:00Z",
+      "advisories": [],
+      "kind": "software",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/fb/81/84fb816a-4ffd-decf-34b4-3540fcd34095/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/fb/81/84fb816a-4ffd-decf-34b4-3540fcd34095/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/de/developer/kraftfahrt-bundesamt/id1797752881?uo=4",
       "currentVersionReleaseDate": "2026-12-15T15:16:22Z",
-      "minimumOsVersion": "26.0",
-      "genreIds": [
-        "6002"
-      ],
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "sellerName": "Kraftfahrt-Bundesamt",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "Mit diesem Update ist der Digitale Führerschein (DF) in der App verfügbar:\n- Der DF wird automatisch aktualisiert.\n- Zum jetzigen Zeitpunkt ist der DF nur mit Personalausweis oder Pass gültig.\n\nPrüffunktion für DF und DFZ:\n- Mithilfe der Prüffunktion können Dokumente vorgezeigt werden.\n- Mithilfe eines QR-Codes werden Dokumente vor Ort und offline temporär übertragen.\n\nVerbesserungen:\n- Die Ausstellung und Nutzung des DFZ wurden nutzerfreundlicher gestaltet.\n- Das Design wurde modernisiert.",
-      "version": "2.0.0",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Die i-Kfz-App ermöglicht die Nutzung des Digitalen Führerscheins (DF) und Digitalen Fahrzeugscheins (DFZ) auf dem mobilen Endgerät. Bürgerinnen und Bürger können den Fahrzeugschein (Zulassungsbescheinigung Teil I (ZB I)) und Führerschein (seit dem 01.01.1999 in Deutschland ausgestellte EU-Kartenführerscheine) jederzeit und überall einsehen, aktualisieren und den DFZ bei Bedarf weitergeben. Dies erleichtert den Zugang zu wichtigen Fahrzeug- und Personendaten und reduziert den analogen Aufwand in Papierform. Die App bietet zudem eine sichere und benutzerfreundliche Möglichkeit diese Dokumente digital zu verwalten.\n\n\nFunktionen der App:\n\nAUSSTELLUNG:\nBürgerinnen und Bürger können sich einen DF und DFZ mithilfe der eID‑Funktion (z.B. des Personalausweises) ausstellen lassen. Beim DFZ kann die Ausstellung auch mit Hilfe eines QR-Codes erfolgen. Es gibt mehrere Optionen, einen QR‑Code zu erhalten: QR‑Codes werden sowohl vor Ort, im Zuge eines Zulassungsprozesses oder auf Anfrage, als auch bei der Online‑Durchführung einer Zulassung bereitgestellt. Um einen DF beantragen zu können, muss über einen gültigen, zivilen Kartenführerschein verfügt werden, welcher ab dem 01.01.1999 in Deutschland ausgestellt wurde.\n\nANSICHT:\nMit Hilfe einer nutzerfreundlichen Ansicht können Sie jederzeit, auch ohne Internetverbindung, Ihre fahrzeug- und personenbezogenen Daten einsehen und beispielsweise bei einer Verkehrskontrolle oder einer Hauptuntersuchung vorzeigen.\n\nPRÜFEN:\nIm Rahmen einer Verkehrskontrolle werden die erforderlichen Daten aus dem DF und DFZ schnell und sicher mittels QR-Code-Scanners dem Prüfer übertragen. Hierbei trifft der Geprüfte vorab die Entscheidung über den Datenzugriff und eine Auswahl der zu übermittelnden Dokumente.\n\nAKTUALISIERUNG:\nDie Aktualität und Gültigkeit des DF und DFZ werden automatisch beim Öffnen der App geprüft. Ferner bietet die i-Kfz-App automatische Updates, beispielsweise Erinnerungen an anstehende Hauptuntersuchungen oder Informationsmeldungen, dass eine Löschung vorliegt.\n\nWEITERGABE DFZ:\nMit wenigen Klicks können Fahrzeughaltende beliebig viele Abbilder Ihres DFZ erzeugen und diese für eine dauerhafte oder temporäre Nutzung an Dritte via Link oder QR-Code weitergeben.\n\n\nDie i-Kfz-App wird ständig weiterentwickelt. Das KBA freut sich über Feedback zur App.\n\nBei Fragen oder Anregungen steht Ihnen unser Support gerne zur Verfügung: i-Kfz@support.bdr.de\n\n\nDatenschutzinformationen:\nhttp://www.kba.de/app-dse\n\nErklärung zur Barrierefreiheit:\nhttp://www.kba.de/app-bfe-ios\n\nEndbenutzer-Lizenzvereinbarung (EULA):\nwww.kba.de/app-eula",
-      "averageUserRatingForCurrentVersion": 3.71996,
-      "sellerUrl": "https://www.kba.de/i-kfz-app",
+      "averageUserRatingForCurrentVersion": 3.71082,
       "languageCodesISO2A": [
         "EN",
         "DE"
       ],
-      "fileSizeBytes": "83026944",
-      "formattedPrice": "Gratis",
-      "userRatingCountForCurrentVersion": 2239,
+      "userRatingCountForCurrentVersion": 2265,
       "trackContentRating": "4+",
-      "userRatingCount": 2239,
+      "sellerUrl": "https://www.kba.de/i-kfz-app",
+      "artistId": 1797752881,
+      "artistName": "Kraftfahrt-Bundesamt",
+      "genres": [
+        "Dienst­programme"
+      ],
+      "price": 0,
+      "bundleId": "de.kba.ikfz",
+      "releaseNotes": "Mit diesem Update ist der Digitale Führerschein (DF) in der App verfügbar:\n- Der DF wird automatisch aktualisiert.\n- Zum jetzigen Zeitpunkt ist der DF nur mit Personalausweis oder Pass gültig.\n\nPrüffunktion für DF und DFZ:\n- Mithilfe der Prüffunktion können Dokumente vorgezeigt werden.\n- Mithilfe eines QR-Codes werden Dokumente vor Ort und offline temporär übertragen.\n\nVerbesserungen:\n- Die Ausstellung und Nutzung des DFZ wurden nutzerfreundlicher gestaltet.\n- Das Design wurde modernisiert.",
+      "releaseDate": "2025-11-05T08:00:00Z",
+      "minimumOsVersion": "26.0",
+      "genreIds": [
+        "6002"
+      ],
+      "sellerName": "Kraftfahrt-Bundesamt",
+      "trackId": 6742321547,
+      "trackName": "i-Kfz",
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
+      "isVppDeviceBasedLicensingEnabled": true,
+      "version": "2.0.0",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Die i-Kfz-App ermöglicht die Nutzung des Digitalen Führerscheins (DF) und Digitalen Fahrzeugscheins (DFZ) auf dem mobilen Endgerät. Bürgerinnen und Bürger können den Fahrzeugschein (Zulassungsbescheinigung Teil I (ZB I)) und Führerschein (seit dem 01.01.1999 in Deutschland ausgestellte EU-Kartenführerscheine) jederzeit und überall einsehen, aktualisieren und den DFZ bei Bedarf weitergeben. Dies erleichtert den Zugang zu wichtigen Fahrzeug- und Personendaten und reduziert den analogen Aufwand in Papierform. Die App bietet zudem eine sichere und benutzerfreundliche Möglichkeit diese Dokumente digital zu verwalten.\n\n\nFunktionen der App:\n\nAUSSTELLUNG:\nBürgerinnen und Bürger können sich einen DF und DFZ mithilfe der eID‑Funktion (z.B. des Personalausweises) ausstellen lassen. Beim DFZ kann die Ausstellung auch mit Hilfe eines QR-Codes erfolgen. Es gibt mehrere Optionen, einen QR‑Code zu erhalten: QR‑Codes werden sowohl vor Ort, im Zuge eines Zulassungsprozesses oder auf Anfrage, als auch bei der Online‑Durchführung einer Zulassung bereitgestellt. Um einen DF beantragen zu können, muss über einen gültigen, zivilen Kartenführerschein verfügt werden, welcher ab dem 01.01.1999 in Deutschland ausgestellt wurde.\n\nANSICHT:\nMit Hilfe einer nutzerfreundlichen Ansicht können Sie jederzeit, auch ohne Internetverbindung, Ihre fahrzeug- und personenbezogenen Daten einsehen und beispielsweise bei einer Verkehrskontrolle oder einer Hauptuntersuchung vorzeigen.\n\nPRÜFEN:\nIm Rahmen einer Verkehrskontrolle werden die erforderlichen Daten aus dem DF und DFZ schnell und sicher mittels QR-Code-Scanners dem Prüfer übertragen. Hierbei trifft der Geprüfte vorab die Entscheidung über den Datenzugriff und eine Auswahl der zu übermittelnden Dokumente.\n\nAKTUALISIERUNG:\nDie Aktualität und Gültigkeit des DF und DFZ werden automatisch beim Öffnen der App geprüft. Ferner bietet die i-Kfz-App automatische Updates, beispielsweise Erinnerungen an anstehende Hauptuntersuchungen oder Informationsmeldungen, dass eine Löschung vorliegt.\n\nWEITERGABE DFZ:\nMit wenigen Klicks können Fahrzeughaltende beliebig viele Abbilder Ihres DFZ erzeugen und diese für eine dauerhafte oder temporäre Nutzung an Dritte via Link oder QR-Code weitergeben.\n\n\nDie i-Kfz-App wird ständig weiterentwickelt. Das KBA freut sich über Feedback zur App.\n\nBei Fragen oder Anregungen steht Ihnen unser Support gerne zur Verfügung: i-Kfz@support.bdr.de\n\n\nDatenschutzinformationen:\nhttp://www.kba.de/app-dse\n\nErklärung zur Barrierefreiheit:\nhttp://www.kba.de/app-bfe-ios\n\nEndbenutzer-Lizenzvereinbarung (EULA):\nwww.kba.de/app-eula",
+      "formattedPrice": "Gratis",
+      "averageUserRating": 3.71082,
+      "trackCensoredName": "i-Kfz",
+      "trackViewUrl": "https://apps.apple.com/de/app/i-kfz/id6742321547?uo=4",
+      "contentAdvisoryRating": "4+",
+      "fileSizeBytes": "83026944",
+      "userRatingCount": 2265,
       "country": "DEU"
     }
   ]

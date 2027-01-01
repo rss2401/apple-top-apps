@@ -3,10 +3,6 @@
   "results": [
     {
       "isGameCenterEnabled": false,
-      "advisories": [],
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -141,6 +137,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/9a/ce/dd/9aceddc9-94c6-d29a-b8ea-ac7c81e73e9a/ca504c21-560e-4dbe-b5d7-af90876d22ff__U7ba1_U7406_U4fbf_U6377__U5907_U4efd_7.jpg/392x696bb.jpg",
@@ -158,17 +155,21 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/30/d6/e330d6a0-d793-998b-e4ac-16e4818223bb/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/512x512bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
       "artistViewUrl": "https://apps.apple.com/gb/developer/tp-link-systems-inc/id1713842892?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/30/d6/e330d6a0-d793-998b-e4ac-16e4818223bb/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/30/d6/e330d6a0-d793-998b-e4ac-16e4818223bb/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/100x100bb.jpg",
       "releaseNotes": "- Fixed some bugs and improved stability.",
-      "artistId": 1713842892,
+      "price": 0,
       "artistName": "TP-Link Systems Inc.",
       "genres": [
         "Lifestyle"
       ],
-      "price": 0,
+      "artistId": 1713842892,
       "bundleId": "com.tplink.tapo",
+      "minimumOsVersion": "14.0",
       "genreIds": [
         "6012"
       ],
@@ -176,9 +177,6 @@
       "primaryGenreId": 6012,
       "sellerName": "TP-Link Systems Inc.",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseDate": "2019-09-16T07:00:00Z",
-      "trackId": 1472718009,
-      "trackName": "TP-Link Tapo",
       "currentVersionReleaseDate": "2026-12-23T07:37:15Z",
       "version": "3.23.502",
       "wrapperType": "software",
@@ -222,15 +220,17 @@
       ],
       "fileSizeBytes": "856822784",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 14571,
+      "userRatingCountForCurrentVersion": 14608,
       "trackContentRating": "4+",
+      "averageUserRating": 4.69564,
+      "averageUserRatingForCurrentVersion": 4.69564,
       "trackCensoredName": "TP-Link Tapo",
       "trackViewUrl": "https://apps.apple.com/gb/app/tp-link-tapo/id1472718009?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.69535,
-      "averageUserRating": 4.69535,
-      "minimumOsVersion": "14.0",
-      "userRatingCount": 14571,
+      "releaseDate": "2019-09-16T07:00:00Z",
+      "trackName": "TP-Link Tapo",
+      "trackId": 1472718009,
+      "userRatingCount": 14608,
       "country": "GBR"
     }
   ]
